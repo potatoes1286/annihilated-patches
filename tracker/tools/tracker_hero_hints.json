@@ -1,0 +1,250 @@
+{
+  "Scenario_Hero3": {
+    "Dropout2": {
+      "name": "Two questions",
+      "conditions": [
+        "Hero, Floor 3, second story event. Your two answers set the minimum Sanity for a later scene."
+      ],
+      "reveal": [
+        "Count one favorable answer for Yes to “Are you the Hero?” and one for No to “Are you my enemy?” Only the enemy answer also affects the Floor 3 boss choice."
+      ]
+    },
+    "Dropout2HeroChoice1Hai": {
+      "name": "First question — Yes",
+      "conditions": [
+        "Answer Yes to “Are you the Hero?” Then select any of the four Yes responses."
+      ]
+    },
+    "Dropout2HeroChoice1Iie": {
+      "name": "First question — No",
+      "conditions": [
+        "Answer No to “Are you the Hero?”"
+      ]
+    },
+    "Dropout2HeroChoiceTekiHai": {
+      "name": "Second question — Yes",
+      "conditions": [
+        "Answer Yes to “Are you my enemy?” This adds one point of distrust for the Floor 3 boss choice."
+      ]
+    },
+    "Dropout2HeroChoiceTekiIie": {
+      "name": "Second question — No",
+      "conditions": [
+        "Answer No to “Are you my enemy?” This subtracts one point of distrust for the Floor 3 boss choice."
+      ]
+    },
+    "Dropout3SanSuccess": {
+      "name": "Third story event — Sanity check passed",
+      "conditions": [
+        "At the Floor 3 third story event, meet your Sanity threshold."
+      ],
+      "reveal": [
+        "Count Yes to “Are you the Hero?” and No to “Are you my enemy?” as favorable answers. You need at least 5 Sanity with both, 20 with one, or 40 with neither when the check occurs."
+      ]
+    },
+    "Dropout3SanFail": {
+      "name": "Third story event — Sanity check failed",
+      "conditions": [
+        "At the Floor 3 third story event, fall below your Sanity threshold."
+      ],
+      "reveal": [
+        "Count Yes to “Are you the Hero?” and No to “Are you my enemy?” as favorable answers. Your Sanity must be below 5 with both, below 20 with one, or below 40 with neither when the check occurs."
+      ]
+    },
+    "Dropout3_EliteAfter": {
+      "name": "After the Floor 3 elite",
+      "conditions": [
+        "Complete the third Floor 3 story event and defeat its elite."
+      ],
+      "reveal": [
+        "The sympathetic dialogue is skipped if you chose “I can’t trust the Hero” after the Floor 1 boss and “The Hero is a monster” after the Floor 2 boss."
+      ]
+    },
+    "DropoutBattleBefore": {
+      "name": "Floor 3 boss — choose whom to trust",
+      "conditions": [
+        "Reach the Floor 3 boss. Earlier answers and your current Sanity determine which options appear."
+      ],
+      "reveal": [
+        "Start at 0 distrust. After the Floor 1 boss, “I can’t trust the Hero” adds 1 and “I’ll trust the Hero” subtracts 1. After the Floor 2 boss, “The Hero is a monster” adds 1 and “The Hero must be hurting” subtracts 1. Neutral answers add 0. On Floor 3, answer Yes to “Are you my enemy?” for +1, or No for −1. At the boss choice, add 1 each for Sanity at or below 40, 30, and 20.",
+        "Trusting the Hero is available at 4 distrust or less. Trusting nobody is available at 2 or more. Siding with the person offering the choice is always available."
+      ]
+    },
+    "ChoiceDropoutWithHero": {
+      "name": "Save the world with the Hero",
+      "conditions": [
+        "At the Floor 3 boss, select the option to save the world with the Hero. It appears at 4 distrust or less."
+      ],
+      "reveal": [
+        "For a simple setup, trust the Hero after Floor 1, pick the sympathetic answer about the Hero after Floor 2, and answer No when asked whether the Hero is your enemy on Floor 3. These three choices keep this option available at any Sanity."
+      ]
+    },
+    "ChoiceDropoutWithoutHero": {
+      "name": "Save the world with the other speaker",
+      "conditions": [
+        "At the Floor 3 boss, select “I’ll save the world with you.” This option is always available."
+      ],
+      "reveal": [
+        "This leads directly to the shared Floor 3 bad ending."
+      ]
+    },
+    "ChoiceDropoutNobody": {
+      "name": "Trust nobody",
+      "conditions": [
+        "At the Floor 3 boss, select “I can’t trust anyone.” It appears at 2 distrust or more."
+      ],
+      "reveal": [
+        "For a reliable setup, pick “I can’t trust the Hero” after Floor 1, “The Hero is a monster” after Floor 2, and Yes to “Are you my enemy?” on Floor 3. This guarantees at least 3 distrust. The choice lowers Sanity by up to 50 and caps Sanity recovery at 30."
+      ]
+    }
+  },
+  "Scenario_Hero4": {
+    "ToDungeon4": {
+      "name": "Enter Floor 4 with the Hero",
+      "conditions": [
+        "At the Floor 3 boss, choose to save the world with the Hero and finish the floor."
+      ]
+    },
+    "ToDungeon4NotBelieve": {
+      "name": "Enter Floor 4 — distrust route",
+      "conditions": [
+        "At the Floor 3 boss, choose “I can’t trust anyone” and finish the floor. The choice appears at 2 distrust or more."
+      ]
+    },
+    "SlimeBattleBeforeNotBelieveRoute": {
+      "name": "Floor 4 boss approach — distrust route",
+      "conditions": [
+        "Reach the Floor 4 boss after choosing “I can’t trust anyone” at the Floor 3 boss."
+      ]
+    },
+    "SlimePastDungeonFlashback": {
+      "name": "Floor 4 boss flashback",
+      "conditions": [
+        "On the Hero route, reach the Floor 4 boss after choosing to save the world with the Hero on Floor 3."
+      ],
+      "reveal": [
+        "Priest and Warrior Floor 4 scenes also call this flashback with different dialogue settings."
+      ]
+    },
+    "SlimeBattleAfter": {
+      "name": "Floor 4 boss aftermath",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss, then defeat the Floor 4 boss."
+      ]
+    },
+    "SlimeBattleAfterNotBelieve": {
+      "name": "Floor 4 ending — distrust route",
+      "conditions": [
+        "Choose “I can’t trust anyone” at the Floor 3 boss, then defeat the Floor 4 boss."
+      ],
+      "reveal": [
+        "The alternate aftermath leads to the Hero Floor 4 bad ending. This branch revives the Hero at 1 HP if necessary."
+      ]
+    },
+    "Slime1": {
+      "name": "First Floor 4 story event",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss, then reach this Floor 4 event."
+      ]
+    },
+    "Slime2": {
+      "name": "Second Floor 4 story event",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss, then reach this Floor 4 event."
+      ]
+    },
+    "Slime3": {
+      "name": "Story scene before the Floor 4 elite",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss, then reach this Floor 4 event."
+      ],
+      "reveal": [
+        "The distrust route still gives you the elite fight, skipping the surrounding story scenes."
+      ]
+    },
+    "Slime3_EliteAfter": {
+      "name": "Story scene after the Floor 4 elite",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss, then reach this Floor 4 event."
+      ]
+    }
+  },
+  "Scenario_Hero5": {
+    "ToDungeon5": {
+      "name": "Enter Floor 5 with the Hero",
+      "conditions": [
+        "Choose to save the world with the Hero at the Floor 3 boss and defeat the Floor 4 boss."
+      ]
+    },
+    "OutcastBattleAfter": {
+      "name": "First rematch aftermath",
+      "conditions": [
+        "Win the first Floor 5 rematch."
+      ],
+      "reveal": [
+        "Choose “I’ll trust the Hero” after the Floor 1 boss for one dialogue variation. Either other Floor 1 answer gives the alternate dialogue."
+      ]
+    },
+    "PriestBattleAfter": {
+      "name": "Final boss aftermath",
+      "conditions": [
+        "Reach the finishing action in the Floor 5 boss fight. The result follows where you stop the gauge."
+      ],
+      "reveal": [
+        "Reduce the last form to zero HP, or both break it and steal from it. Select the special card for each character when it’s offered, then aim for the orange band on the finishing gauge."
+      ]
+    },
+    "HeroRoute5_Hit": {
+      "name": "Finishing action — hit",
+      "conditions": [
+        "At the Floor 5 boss’s finishing gauge, stop in the orange band."
+      ],
+      "reveal": [
+        "The marked band spans 27%–73% of the gauge. A hit continues to the Hero ending."
+      ]
+    },
+    "HeroRoute5_Miss": {
+      "name": "Finishing action — miss",
+      "conditions": [
+        "At the Floor 5 boss’s finishing gauge, stop outside the orange band."
+      ],
+      "reveal": [
+        "A miss leads to the retry sequence."
+      ]
+    },
+    "HeroRoute5_End": {
+      "name": "Hero ending",
+      "conditions": [
+        "Land the Floor 5 boss’s finishing gauge in the orange band."
+      ]
+    }
+  },
+  "Battle": {
+    "PriestFinalHeroFinisherHitAttack": {
+      "name": "Hero finishing gauge — hit",
+      "conditions": [
+        "During the Floor 5 Hero boss fight, stop the final gauge in the orange band."
+      ]
+    },
+    "PriestFinalHeroFinisherMiss": {
+      "name": "Hero finishing gauge — miss",
+      "conditions": [
+        "During the Floor 5 Hero boss fight, stop the final gauge outside the orange band."
+      ]
+    },
+    "PriestFinalHeroLinkLightningChoice": {
+      "name": "Prepare the Hero finisher",
+      "conditions": [
+        "Reduce the Floor 5 boss’s last form to zero HP, or both break it and steal from it. Select the special card for each character."
+      ]
+    }
+  },
+  "GameOver": {
+    "PriestFinalHeroRetryBattle": {
+      "name": "Retry the Hero final boss",
+      "conditions": [
+        "Miss the finishing gauge on Floor 5 and continue through the resulting Game Over screen."
+      ]
+    }
+  }
+}

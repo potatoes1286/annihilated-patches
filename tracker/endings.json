@@ -1,0 +1,530 @@
+{
+  "routes": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "conditions": [
+        {
+          "text": "Choose Hero at the opening partner selection and confirm.",
+          "source": "Opening3:1986, 2020–2033"
+        }
+      ]
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "conditions": [
+        {
+          "text": "Choose Warrior at the opening partner selection and confirm.",
+          "source": "Opening3:1987, 2020–2033"
+        }
+      ]
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "conditions": [
+        {
+          "text": "Choose Mage at the opening partner selection and confirm.",
+          "source": "Opening3:1988, 2020–2033"
+        }
+      ]
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "conditions": [
+        {
+          "text": "Die on Floor 1 or 2 outside the tutorial while partnered with another character. Finish the Priest encounter. Agree to go straight to Priest selection, or decline and select Priest on a later run.",
+          "source": "GameOver:38–50; Scenario:32–117"
+        },
+        {
+          "text": "Choose Priest at the opening partner selection and confirm.",
+          "source": "Opening3:1989, 2020–2033"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "hero",
+      "name": "Hero Clear",
+      "route": "hero",
+      "flags": [
+        "G_xSwitchEndingSeen_hero"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, choose to save the world with Hero. This choice needs distrust of 4 or less.",
+          "source": "Scenario_Hero3:2034, 2204–2221"
+        },
+        {
+          "text": "The Floor 3 choices are gated by distrust. Distrust adds 1 each at 40, 30, and 20 Sanity or less. Earlier choices about trusting the Hero, the Villainess, and treating the Dropout as an enemy each move it by 1.",
+          "source": "Scenario_Hero3:2022–2037"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, beat the final encounter and hit the weapon-steal timing window when prompted. Finish the epilogue.",
+        "source": "Scenario_Hero5:1582–1589, 1718–1800, 1906–1957"
+      },
+      "recordSource": "Ending:454"
+    },
+    {
+      "id": "hero4Bad",
+      "name": "Hero Floor 4 Bad End",
+      "route": "hero",
+      "flags": [
+        "G_xSwitchEndingSeen_hero4Bad"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, choose “I can’t trust anyone.” This choice needs distrust of 2 or more.",
+          "source": "Scenario_Hero3:2037, 2286–2292"
+        },
+        {
+          "text": "The Floor 3 choices are gated by distrust. Distrust adds 1 each at 40, 30, and 20 Sanity or less. Earlier choices about trusting the Hero, the Villainess, and treating the Dropout as an enemy each move it by 1.",
+          "source": "Scenario_Hero3:2022–2037"
+        }
+      ],
+      "trigger": {
+        "text": "Complete the alternate Floor 4 Slime encounter and its aftermath.",
+        "source": "Scenario_Hero4:1133–1136, 1648–1743, 2064–2065"
+      },
+      "recordSource": "Ending:455"
+    },
+    {
+      "id": "dropout_hero",
+      "name": "Dropout Ending (Hero)",
+      "route": "hero",
+      "flags": [
+        "G_xSwitchEndingSeen_dropout_hero"
+      ],
+      "conditions": [],
+      "trigger": {
+        "text": "At the Floor 3 Dropout choice, choose “I’ll save the world with you.”",
+        "source": "Scenario_Hero3:2035, 2226–2280; Scenario:650–651"
+      },
+      "recordSource": "Ending:456"
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior Clear",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warrior"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 1, choose anything other than executing the Outcast.",
+          "source": "Scenario_Warrior1:1540–1544; Scenario_Warrior5:1598–1606"
+        },
+        {
+          "text": "On Floor 2, stick with your decision at the post-battle choice.",
+          "source": "Scenario_Warrior2:3485–3517; Scenario_Warrior5:1752"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, choose to stop Warrior and confirm that choice. Finish the ensuing fight and level-1 duel.",
+        "source": "Scenario_Warrior5:1099–1173, 1308–1549, 1962–1970"
+      },
+      "recordSource": "Ending:464"
+    },
+    {
+      "id": "warrior_hakoniwa",
+      "name": "Warrior Sandbox Ending",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warrior_hakoniwa"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 1, choose anything other than executing the Outcast.",
+          "source": "Scenario_Warrior1:1540–1544; Scenario_Warrior5:1598–1606"
+        },
+        {
+          "text": "On Floor 2, choose to reverse your decision and confirm that you still want to reverse it.",
+          "source": "Scenario_Warrior2:3485–3523; Scenario_Warrior5:1752–1871"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, choose to stop Warrior and confirm that choice. Finish the ensuing fight and level-1 duel.",
+        "source": "Scenario_Warrior5:1099–1173, 1308–1549, 1962–1970"
+      },
+      "recordSource": "Ending:465"
+    },
+    {
+      "id": "warriorKill",
+      "name": "Warrior Execution Ending",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warriorKill"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 1, choose to execute the Outcast after the boss battle.",
+          "source": "Scenario_Warrior1:1541, 1728; Scenario_Warrior5:1598–1606"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, choose to stop Warrior and confirm that choice. Finish the ensuing fight and level-1 duel.",
+        "source": "Scenario_Warrior5:1099–1173, 1308–1549, 1962–1970"
+      },
+      "recordSource": "Ending:466"
+    },
+    {
+      "id": "warriorGlitchBad",
+      "name": "Warrior Glitch Interlude",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warriorGlitchBad"
+      ],
+      "conditions": [],
+      "trigger": {
+        "text": "On Floor 5, first say you’ll stop Warrior, then choose to accept after all. The credits sequence returns you to the same run.",
+        "source": "Scenario_Warrior5:1099–1149, 1972–1978, 2203–2214; Ending:7–13, 368–379"
+      },
+      "recordSource": "Ending:469"
+    },
+    {
+      "id": "warriorAfterGlitch",
+      "name": "Warrior Post-Glitch Ending",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warriorAfterGlitch"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 1, choose anything other than executing the Outcast.",
+          "source": "Scenario_Warrior1:1540–1544; Scenario_Warrior5:1598–1606"
+        },
+        {
+          "text": "See the Warrior Glitch Interlude on this run by accepting Warrior’s plan when the confirmation choice appears on Floor 5.",
+          "source": "Scenario_Warrior5:1146–1149, 1972–1978, 2203–2214"
+        }
+      ],
+      "trigger": {
+        "text": "After the story returns you to the decision, stop Warrior. Finish the fight and level-1 duel.",
+        "source": "Scenario_Warrior5:1146–1173, 1308–1549, 1962–1970"
+      },
+      "recordSource": "Ending:467"
+    },
+    {
+      "id": "warriorAfterGlitch_hakoniwa",
+      "name": "Warrior Post-Glitch Sandbox Ending",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_warriorAfterGlitch_hakoniwa"
+      ],
+      "conditions": [
+        {
+          "text": "The history flag requires both the post-glitch and Sandbox outcomes. The only Sandbox branch in the shipped script is bypassed after the Glitch Interlude.",
+          "source": "Scenario_Warrior5:1752–1871, 1962–1970; Ending:467–468"
+        }
+      ],
+      "trigger": {
+        "text": "No verified gameplay path to this history flag.",
+        "source": "Ending:468"
+      },
+      "availability": "unconfirmed",
+      "recordSource": "Ending:468"
+    },
+    {
+      "id": "dropout_warrior",
+      "name": "Dropout Ending (Warrior)",
+      "route": "warrior",
+      "flags": [
+        "G_xSwitchEndingSeen_dropout_warrior"
+      ],
+      "conditions": [],
+      "trigger": {
+        "text": "On Floor 3, agree to abandon the rescue and defeat the Demon Lord with the Dropout.",
+        "source": "Scenario_Warrior3:1436–1438, 1555–1580; Scenario:650–651"
+      },
+      "recordSource": "Ending:457"
+    },
+    {
+      "id": "mageMaryoku",
+      "name": "Mage Restored Magic Ending",
+      "route": "mage",
+      "flags": [
+        "G_xSwitchEndingSeen_mageMaryoku"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, ask Mage to regain their magic.",
+          "source": "Scenario_Mage3:1169, 1176; Scenario_Mage5:34"
+        },
+        {
+          "text": "The pinky promise is available at −50 Sanity or higher.",
+          "source": "Scenario_Mage5:249–253"
+        }
+      ],
+      "trigger": {
+        "text": "Make the pinky promise on Floor 5, then win the final encounter and finish the epilogue.",
+        "source": "Scenario_Mage5:251, 259–263, 488, 627–933"
+      },
+      "recordSource": "Ending:459"
+    },
+    {
+      "id": "mage5YakusokuSinaiBad",
+      "name": "Mage Broken Promise Ending",
+      "route": "mage",
+      "flags": [
+        "G_xSwitchEndingSeen_mage5YakusokuSinaiBad"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, ask Mage to regain their magic.",
+          "source": "Scenario_Mage3:1169, 1176; Scenario_Mage5:34"
+        },
+        {
+          "text": "Staying silent is available at 150 Sanity or lower.",
+          "source": "Scenario_Mage5:249–253"
+        }
+      ],
+      "trigger": {
+        "text": "Stay silent at the Floor 5 pinky promise and play through the resulting final encounter.",
+        "source": "Scenario_Mage5:253, 321–371, 488, 958–1321"
+      },
+      "recordSource": "Ending:460"
+    },
+    {
+      "id": "mageNotMaryokuSuki",
+      "name": "Mage Confession Ending",
+      "route": "mage",
+      "flags": [
+        "G_xSwitchEndingSeen_mageNotMaryokuSuki"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, ask Mage to leave their magic behind.",
+          "source": "Scenario_Mage3:1170, 1263; Dungeon:1271"
+        },
+        {
+          "text": "After the Floor 4 boss, tell Mage you like them.",
+          "source": "Scenario_Mage4:1573–1612"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, take the side passage in the second section. Escape both pursuit fights, then finish the epilogue.",
+        "source": "Dungeon:1261, 1442–1455; Scenario_Mage5:1637–1978, 2688–2689"
+      },
+      "recordSource": "Ending:461"
+    },
+    {
+      "id": "mageNotMaryokuIssyo",
+      "name": "Mage Together Ending",
+      "route": "mage",
+      "flags": [
+        "G_xSwitchEndingSeen_mageNotMaryokuIssyo"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, ask Mage to leave their magic behind.",
+          "source": "Scenario_Mage3:1170, 1263; Dungeon:1271"
+        },
+        {
+          "text": "After the Floor 4 boss, tell Mage they’re important to you.",
+          "source": "Scenario_Mage4:1574, 1612–1624"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, take the side passage in the second section. Escape both pursuit fights, then finish the epilogue.",
+        "source": "Dungeon:1261, 1442–1455; Scenario_Mage5:1637–1978, 2688–2689"
+      },
+      "recordSource": "Ending:462"
+    },
+    {
+      "id": "mageNotMaryokuSpecialWin",
+      "name": "Mage Direct-Fight Ending",
+      "route": "mage",
+      "flags": [
+        "G_xSwitchEndingSeen_mageNotMaryokuSpecialWin"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, ask Mage to leave their magic behind.",
+          "source": "Scenario_Mage3:1170, 1263; Dungeon:1271"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, win one of the Priest fights. The boss path in the second section forces the fight. The side passage also allows you to fight for this ending.",
+        "source": "Dungeon:483–490, 1436–1445; Scenario_Mage5:1810–1817, 1967–1974, 2909–2957, 3037–3038; Battle:5265, 5296–5301"
+      },
+      "recordSource": "Ending:463"
+    },
+    {
+      "id": "dropout_priest",
+      "name": "Dropout Ending (Priest)",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_dropout_priest"
+      ],
+      "conditions": [
+        {
+          "text": "Reach the Floor 3 choice with Priest affinity of 4 or less, on the first pass. Keeping Sanity above 50 avoids its affinity bonus. Don’t abandon your companions on Floor 2.",
+          "source": "Scenario_Priest3:1139–1167; Scenario_Priest2:1627"
+        }
+      ],
+      "trigger": {
+        "text": "Take the Dropout’s offered hand.",
+        "source": "Scenario_Priest3:1166, 1697–1747; Scenario:650–651"
+      },
+      "recordSource": "Ending:458"
+    },
+    {
+      "id": "priest4KilledBad",
+      "name": "Priest Floor 4 Low-Sanity Bad End",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priest4KilledBad"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, look away from the Dropout toward Priest. The option needs Priest affinity of 2 or more. Sanity of 40 or less adds at least 3 before earlier choices are counted. Sanity of 30 or less adds at least 6.",
+          "source": "Scenario_Priest3:1139–1167, 1366"
+        }
+      ],
+      "trigger": {
+        "text": "Beat the Floor 4 Slime encounter and read through its aftermath. The credits send you back to Floor 3 on the same run.",
+        "source": "Scenario_Priest4:2242–2255, 2641–2686"
+      },
+      "recordSource": "Ending:470"
+    },
+    {
+      "id": "priest4NoReachBad",
+      "name": "Priest Floor 4 Bad End",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priest4NoReachBad"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, refuse the Dropout’s hand. On the first pass this choice needs Priest affinity of 4 or less. Keeping Sanity above 50 avoids its affinity bonus. Don’t abandon your companions on Floor 2.",
+          "source": "Scenario_Priest3:1139–1167; Scenario_Priest2:1627"
+        },
+        {
+          "text": "Clear Floor 4 without taking the low-Sanity rollback branch.",
+          "source": "Scenario_Priest4:2242–2255, 2641–2686"
+        }
+      ],
+      "trigger": {
+        "text": "After beating Slime, choose to just look down at what’s happening.",
+        "source": "Scenario_Priest4:2909–2913, 3138–3184"
+      },
+      "recordSource": "Ending:471"
+    },
+    {
+      "id": "priestNod",
+      "name": "Priest Nod Ending",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priestNod"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, refuse the Dropout’s hand. On the first pass this choice needs Priest affinity of 4 or less. Keeping Sanity above 50 avoids its affinity bonus. Don’t abandon your companions on Floor 2.",
+          "source": "Scenario_Priest3:1139–1167; Scenario_Priest2:1627"
+        },
+        {
+          "text": "Clear Floor 4 without taking the low-Sanity rollback branch.",
+          "source": "Scenario_Priest4:2242–2255, 2641–2686"
+        },
+        {
+          "text": "After the Floor 4 Slime fight, choose “I don’t want Priest to die” if prompted.",
+          "source": "Scenario_Priest4:2909–2916"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, nod when Priest asks for your answer.",
+        "source": "Scenario_Priest5:139–143, 1379–1389"
+      },
+      "recordSource": "Ending:474"
+    },
+    {
+      "id": "priestNodAfterLowSan",
+      "name": "Priest Nod After Rollback",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priestNodAfterLowSan"
+      ],
+      "conditions": [
+        {
+          "text": "See the Floor 4 Low-Sanity Bad End on this run. When the story sends you back to Floor 3, refuse the Dropout’s hand this time and continue.",
+          "source": "Scenario_Priest4:2641–2686; Scenario_Priest3:1158–1166, 1697–1704"
+        },
+        {
+          "text": "After the Floor 4 Slime fight, choose “I don’t want Priest to die” if prompted.",
+          "source": "Scenario_Priest4:2909–2916"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, nod when Priest asks for your answer.",
+        "source": "Scenario_Priest5:139–143, 1379–1389"
+      },
+      "recordSource": "Ending:475"
+    },
+    {
+      "id": "priestLowLoop",
+      "name": "Priest Early-Loop Ending",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priestLowLoop"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, refuse the Dropout’s hand. On the first pass this choice needs Priest affinity of 4 or less. Keeping Sanity above 50 avoids its affinity bonus. Don’t abandon your companions on Floor 2.",
+          "source": "Scenario_Priest3:1139–1167; Scenario_Priest2:1627"
+        },
+        {
+          "text": "Clear Floor 4 without taking the low-Sanity rollback branch.",
+          "source": "Scenario_Priest4:2242–2255, 2641–2686"
+        },
+        {
+          "text": "After the Floor 4 Slime fight, choose “I don’t want Priest to die” if prompted.",
+          "source": "Scenario_Priest4:2909–2916"
+        },
+        {
+          "text": "Reach the Floor 5 resolution by loop 8 with zero Hero, restored-magic Mage, regular Warrior, or Warrior Sandbox clears.",
+          "source": "Scenario_Priest5:306–309; Battle:14578; Scenario_Hero5:1906; Scenario_Mage5:819; Scenario_Warrior5:1962–1969"
+        }
+      ],
+      "trigger": {
+        "text": "Shake your head on Floor 5 and win the Priest fight. Continue into the follow-up battle and finish the epilogue.",
+        "source": "Scenario_Priest5:139–162, 299–309, 388–414, 618–619"
+      },
+      "recordSource": "Ending:472"
+    },
+    {
+      "id": "priestHighLoop",
+      "name": "Priest Late-Loop Ending",
+      "route": "priest",
+      "flags": [
+        "G_xSwitchEndingSeen_priestHighLoop"
+      ],
+      "conditions": [
+        {
+          "text": "On Floor 3, refuse the Dropout’s hand. On the first pass this choice needs Priest affinity of 4 or less. Keeping Sanity above 50 avoids its affinity bonus. Don’t abandon your companions on Floor 2.",
+          "source": "Scenario_Priest3:1139–1167; Scenario_Priest2:1627"
+        },
+        {
+          "text": "Clear Floor 4 without taking the low-Sanity rollback branch.",
+          "source": "Scenario_Priest4:2242–2255, 2641–2686"
+        },
+        {
+          "text": "After the Floor 4 Slime fight, choose “I don’t want Priest to die” if prompted.",
+          "source": "Scenario_Priest4:2909–2916"
+        },
+        {
+          "text": "Reach the Floor 5 resolution on loop 9 or later, or after a Hero, restored-magic Mage, regular Warrior, or Warrior Sandbox clear.",
+          "source": "Scenario_Priest5:306–309; Battle:14578; Scenario_Hero5:1906; Scenario_Mage5:819; Scenario_Warrior5:1962–1969"
+        }
+      ],
+      "trigger": {
+        "text": "On Floor 5, shake your head and win the ensuing Priest fight.",
+        "source": "Scenario_Priest5:139–162, 244–307"
+      },
+      "recordSource": "Ending:473"
+    }
+  ]
+}

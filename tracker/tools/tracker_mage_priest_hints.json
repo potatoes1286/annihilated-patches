@@ -1,0 +1,385 @@
+{
+  "Scenario_Mage3": {
+    "MageChoiceGetMaryoku": {
+      "name": "Regain magic",
+      "conditions": [
+        "After winning the Floor 3 boss fight, ask the Mage to regain her magic."
+      ]
+    },
+    "MageChoiceNotMaryoku": {
+      "name": "Leave magic behind",
+      "conditions": [
+        "After winning the Floor 3 boss fight, ask the Mage to leave her magic behind."
+      ]
+    }
+  },
+  "Scenario_Mage4": {
+    "ToDungeon4MaryokuRoute": {
+      "name": "Entering Floor 4 with magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ]
+    },
+    "ToDungeon4NotMaryokuRoute": {
+      "name": "Entering Floor 4 without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    },
+    "Slime1MaryokuRoute": {
+      "name": "First Floor 4 event with magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ]
+    },
+    "Slime1NotMaryokuRoute": {
+      "name": "First Floor 4 event without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    },
+    "Slime2MaryokuRoute": {
+      "name": "Second Floor 4 event with magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ]
+    },
+    "Slime2NotMaryokuRoute": {
+      "name": "Second Floor 4 event without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    },
+    "SlimeBattleBeforeMaryokuRoute": {
+      "name": "Before the Floor 4 boss with magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ]
+    },
+    "SlimeBattleBeforeNotMaryokuRoute": {
+      "name": "Before the Floor 4 boss without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    },
+    "SlimeBattleAfterMaryokuRoute": {
+      "name": "After the Floor 4 boss with magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ]
+    },
+    "SlimeBattleAfterNotMaryokuRoute": {
+      "name": "After the Floor 4 boss without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    }
+  },
+  "Scenario_Mage5": {
+    "ToDungeon5NotMaryokuRoute": {
+      "name": "Entering Floor 5 without magic",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ]
+    },
+    "MageChoiceYakusokuSuru": {
+      "name": "Make the promise",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ],
+      "reveal": [
+        "At the Floor 5 promise, choose the pinky swear. Available at player Sanity -50 or higher."
+      ]
+    },
+    "MageChoiceYakusokuSinai": {
+      "name": "Stay silent",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to regain her magic."
+      ],
+      "reveal": [
+        "At the Floor 5 promise, choose silence. Available at player Sanity 150 or lower."
+      ]
+    },
+    "PriestBattleAfter": {
+      "name": "Mage ending with magic",
+      "conditions": [
+        "Regain the Mage’s magic, make the Floor 5 promise, and win the final fight."
+      ]
+    },
+    "PriestBattleBadRouteBattleFinale": {
+      "name": "Mage ending after silence",
+      "conditions": [
+        "Regain the Mage’s magic, stay silent at the Floor 5 promise, and win the final fight."
+      ]
+    },
+    "WakimitiRoute": {
+      "name": "Take the side path",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ],
+      "reveal": [
+        "On Floor 5, take the side path instead of the main boss space."
+      ]
+    },
+    "NotWakimitiRoute": {
+      "name": "Stay on the main path",
+      "conditions": [
+        "After the Floor 3 boss, ask the Mage to leave her magic behind."
+      ],
+      "reveal": [
+        "On Floor 5, proceed to the main boss space.",
+        "Player Sanity of at least 40 changes the dialogue on this path."
+      ]
+    },
+    "NotMaryokuSpecialWin": {
+      "name": "Win an early Floor 5 fight",
+      "conditions": [
+        "Leave the Mage’s magic behind and defeat the Priest on the main path or in either of the two side-path fights you can flee."
+      ]
+    },
+    "MageNotMaryokuSukiEnd": {
+      "name": "Mage ending with a confession",
+      "conditions": [
+        "Leave the Mage’s magic behind, confess that you like her after the Floor 4 boss, then complete the Floor 5 side path."
+      ],
+      "reveal": [
+        "Flee the first two side-path fights and win the final one."
+      ]
+    },
+    "MageNotMaryokuIssyoEnd": {
+      "name": "Mage ending as partners",
+      "conditions": [
+        "Leave the Mage’s magic behind, tell her she is important to you after the Floor 4 boss, then complete the Floor 5 side path."
+      ],
+      "reveal": [
+        "Flee the first two side-path fights and win the final one."
+      ]
+    },
+    "PriestBattleAfterNige": {
+      "name": "After fleeing the first side-path fight",
+      "conditions": [
+        "On the Floor 5 side path, use the escape command in the first fight."
+      ]
+    },
+    "WakimitiRoute_AfterBattle2": {
+      "name": "After fleeing the second side-path fight",
+      "conditions": [
+        "On the Floor 5 side path, flee both fights and continue to the next story space."
+      ]
+    }
+  },
+  "Scenario_Priest3": {
+    "ChoicePriestLook": {
+      "name": "Look toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest if the choice score is at least 2."
+      ],
+      "reveal": [
+        "The choice score starts at 0. Add 1 each for calling the bread a miracle on Floor 1, opening your mouth for soup on Floor 2, and believing the Floor 3 flashback. Add 10 for abandoning the other party members on Floor 2. Subtract 1 each for striking anyway on Floor 1 and asking what the point is on Floor 2.",
+        "Sanity bonuses stack: +1 at 50 or less, +2 at 40 or less, +3 at 30 or less, and +5 at 20 or less.",
+        "After the low-Sanity Floor 4 ending, looking toward the Priest sends you back to this choice once and then disables the option."
+      ]
+    },
+    "ChoiceRefuseHand": {
+      "name": "Leave the hand untaken",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken if the choice score is 4 or less."
+      ],
+      "reveal": [
+        "This is also available when the low-Sanity Floor 4 ending sends you back to the choice.",
+        "The choice score starts at 0. Add 1 each for calling the bread a miracle on Floor 1, opening your mouth for soup on Floor 2, and believing the Floor 3 flashback. Add 10 for abandoning the other party members on Floor 2. Subtract 1 each for striking anyway on Floor 1 and asking what the point is on Floor 2.",
+        "Sanity bonuses stack: +1 at 50 or less, +2 at 40 or less, +3 at 30 or less, and +5 at 20 or less."
+      ]
+    },
+    "ChoiceTakeHand": {
+      "name": "Take the offered hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, take the hand if the choice score is 4 or less."
+      ],
+      "reveal": [
+        "After the low-Sanity Floor 4 ending, taking the hand sends you back to this choice once and then disables the option.",
+        "The choice score starts at 0. Add 1 each for calling the bread a miracle on Floor 1, opening your mouth for soup on Floor 2, and believing the Floor 3 flashback. Add 10 for abandoning the other party members on Floor 2. Subtract 1 each for striking anyway on Floor 1 and asking what the point is on Floor 2.",
+        "Sanity bonuses stack: +1 at 50 or less, +2 at 40 or less, +3 at 30 or less, and +5 at 20 or less."
+      ]
+    },
+    "BadEnding": {
+      "name": "Floor 3 offered-hand ending",
+      "conditions": [
+        "Take the offered hand on Floor 3 before seeing the low-Sanity Floor 4 ending."
+      ]
+    },
+    "DropoutBattleAfterPriestDeny": {
+      "name": "After refusing the offered hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken. Win the ensuing fight."
+      ]
+    },
+    "DropoutBattleAfterPriestBelieve": {
+      "name": "After looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest. Win the ensuing fight."
+      ]
+    }
+  },
+  "Scenario_Priest4": {
+    "ToDungeon4SanLow": {
+      "name": "Entering Floor 4 after looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest."
+      ]
+    },
+    "ToDungeon4SanHigh": {
+      "name": "Entering Floor 4 after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "Slime1SanLow": {
+      "name": "First Floor 4 event after looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest."
+      ]
+    },
+    "Slime1SanHigh": {
+      "name": "First Floor 4 event after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "Slime2SanLow": {
+      "name": "Second Floor 4 event after looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest."
+      ]
+    },
+    "Slime2SanHigh": {
+      "name": "Second Floor 4 event after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "Elite4BattleAfterSanLow": {
+      "name": "After the Floor 4 elite after looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest."
+      ]
+    },
+    "Elite4BattleAfterSanHigh": {
+      "name": "After the Floor 4 elite after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "SlimeBattleBeforeSanLow": {
+      "name": "Before the Floor 4 boss after looking toward the Priest",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest."
+      ]
+    },
+    "SlimeBattleBeforeSanHigh": {
+      "name": "Before the Floor 4 boss after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "SlimeBattleAfterSanHigh": {
+      "name": "After the Floor 4 boss after refusing the hand",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken."
+      ]
+    },
+    "SlimeSanLowBattleAfter": {
+      "name": "Floor 4 low-Sanity ending",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, look away toward the Priest. Defeat the Floor 4 boss."
+      ],
+      "reveal": [
+        "The story returns to the Floor 3 offered-hand choice and caps Sanity recovery at 35. Refusing the hand stays available."
+      ]
+    },
+    "ChoicePriestJustLookedDown": {
+      "name": "Watch without intervening",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken. After winning the Floor 4 boss fight, choose to watch without intervening."
+      ],
+      "reveal": [
+        "After the low-Sanity Floor 4 ending, this response sends you back to the choice.",
+        "On your first visit, this choice ends the run."
+      ]
+    },
+    "ChoicePriestDontWantToDie": {
+      "name": "Intervene after the fight",
+      "conditions": [
+        "At the Floor 3 offered-hand choice, leave the hand untaken. After winning the Floor 4 boss fight, choose that you don’t want the Priest to die."
+      ]
+    }
+  },
+  "Scenario_Priest5": {
+    "ChoicePriestShakeHead": {
+      "name": "Shake your head",
+      "conditions": [
+        "At the Floor 5 decision, shake your head."
+      ],
+      "reveal": [
+        "After the low-Sanity Floor 4 ending, this response sends you back to the choice once and then disables the option."
+      ]
+    },
+    "ChoicePriestNod": {
+      "name": "Nod",
+      "conditions": [
+        "At the Floor 5 decision, nod."
+      ]
+    },
+    "PriestUnazukuEpilogue": {
+      "name": "Priest ending after nodding",
+      "conditions": [
+        "At the Floor 5 decision, nod."
+      ],
+      "reveal": [
+        "The epilogue changes if the low-Sanity Floor 4 ending sent you back earlier in the run."
+      ]
+    },
+    "PriestBattleAfterLowLoop": {
+      "name": "After the earlier-loop Priest fight",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 8 or earlier with no Hero, Mage, or Warrior clear."
+      ]
+    },
+    "DemonLordBattleBefore": {
+      "name": "Priest route final fight",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 8 or earlier with no Hero, Mage, or Warrior clear."
+      ]
+    },
+    "Epilogue": {
+      "name": "Earlier-loop Priest ending",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 8 or earlier with no Hero, Mage, or Warrior clear."
+      ],
+      "reveal": [
+        "Win both Floor 5 fights."
+      ]
+    },
+    "PriestBattleHighLoopBeforeForm4": {
+      "name": "Later-loop Priest fight phase",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 9 or later, or after clearing the Hero, Mage, or Warrior route."
+      ]
+    },
+    "PriestBattleAfterHighLoop": {
+      "name": "After the later-loop Priest fight",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 9 or later, or after clearing the Hero, Mage, or Warrior route."
+      ]
+    },
+    "PriestEpilogueHighLoop": {
+      "name": "Later-loop Priest ending",
+      "conditions": [
+        "Shake your head at the Floor 5 decision. Enter this fight on loop 9 or later, or after clearing the Hero, Mage, or Warrior route."
+      ],
+      "reveal": [
+        "Win the Floor 5 fight and answer the last prompt."
+      ]
+    }
+  }
+}

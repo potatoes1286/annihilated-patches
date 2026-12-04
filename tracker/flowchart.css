@@ -1,0 +1,107 @@
+body.flow-mode { max-width:none; height:100dvh; box-sizing:border-box; margin:0; padding:0 .65rem;
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-rows:auto auto minmax(17rem,1fr) auto;
+  column-gap:1rem; color:var(--ink); background:var(--paper) }
+.flow-mode > header { display:contents }
+.flow-mode h1 { grid-area:1/1; align-self:center; font-size:1.08rem }
+.flow-mode #refresh { grid-area:1/4; justify-self:end; align-self:center; font-size:.85rem }
+.flow-mode .view-nav { grid-area:1/2/2/4; margin:0; border:0 }
+.flow-mode .view-nav a { font-size:.9rem; padding:.45rem .7rem }
+.flow-mode #notice { grid-area:2/1/3/-1; margin:.2rem 0 }
+.flow-mode #totals,.flow-mode #saved,.flow-mode > details { margin:.1rem 0 .25rem; font-size:.78rem; align-self:center; color:var(--muted) }
+.flow-mode #totals { grid-area:4/1/5/3 }
+.flow-mode #saved { grid-area:4/3 }
+.flow-mode > details { grid-area:4/4 }
+.flow-mode > details[open] { grid-area:5/1/6/-1 }
+.flow-mode .controls { display:none }
+#flowchart-view:not([hidden]) { grid-area:3/1/4/-1; display:flex; flex-direction:column; min-width:0; min-height:0; border-block:1px solid var(--line) }
+#flowchart-view:fullscreen { box-sizing:border-box; padding:0 .5rem; color:var(--ink); background:var(--paper) }
+.flow-toolbar,.flow-zoom,.flow-toolbar label,.flow-key,.flow-key span { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem }
+.flow-toolbar { justify-content:space-between; gap:.35rem 1rem; margin:.35rem 0 }
+.flow-pickers { display:flex; flex-wrap:wrap; gap:.5rem 1rem; max-width:100% }
+.flow-pickers select { max-width:min(16rem,65vw) }
+.flow-toolbar button,.flow-toolbar select { padding:.23rem .58rem; border-radius:.35rem; border:1px solid var(--rail); background:var(--paper); color:var(--ink); font-size:.92rem }
+.flow-toolbar button:hover { background:var(--tint) }
+.flow-zoom output { min-width:3.4em; text-align:center; font: .84rem ui-monospace, monospace; color:var(--muted) }
+.flow-board { flex:1; position:relative; min-height:0; border:1px solid var(--line); border-radius:.4rem; overflow:hidden; background:var(--panel) }
+#flow-canvas { position:absolute; inset:0; display:block; width:100%; height:100%; touch-action:none; cursor:grab; user-select:none }
+#flow-canvas:active { cursor:grabbing }
+#flow-canvas:focus-visible { outline:2px solid var(--accent); outline-offset:-3px }
+#flow-status { position:absolute; inset:0; align-content:center; text-align:center; background:var(--paper) }
+.flow-lane { fill:var(--paper); stroke:var(--line) }
+.flow-lane-label,.flow-stage-label { fill:var(--ink); font:650 14px system-ui,sans-serif }
+.flow-super-label { fill:var(--muted); font:650 18px system-ui,sans-serif }
+.flow-divider { stroke:var(--line); stroke-dasharray:3 5 }
+.flow-edge { fill:none; stroke:var(--choice); stroke-width:1.65; opacity:.76 }
+.flow-edge.outcome { stroke:var(--accent); stroke-dasharray:5 3 }
+.flow-edge.floor-order { stroke:var(--rail); stroke-width:1.4; stroke-dasharray:2 5 }
+.flow-edge.highlight { stroke-width:3; opacity:1 }
+#flow-canvas.tracing .flow-edge:not(.on-path):not(.highlight) { opacity:.14 }
+#flow-canvas.tracing .flow-card:not(.on-path):not(:hover):not([aria-pressed=true]) { opacity:.45 }
+.flow-edge.on-path { stroke:var(--accent); stroke-width:3; opacity:1 }
+#flow-canvas.preview-links .flow-edge:not(.near):not(.on-path) { opacity:.15 }
+#flow-canvas.preview-links .flow-edge.near { stroke-width:2.8; opacity:1 }
+.flow-card.on-path .card { stroke:var(--accent); stroke-width:2; fill:var(--tint) }
+#flow-trace-note { color:var(--ink) }
+.flow-card { cursor:pointer; outline:none }
+.flow-card .card { fill:var(--paper); stroke:var(--rail); stroke-width:1.1 }
+.flow-card.seen .card { stroke:var(--accent) }
+.flow-card.partial .card { stroke:var(--partial) }
+.flow-card:hover .card,.flow-card:focus-visible .card,.flow-card[aria-pressed=true] .card { fill:var(--tint); stroke:var(--accent); stroke-width:2.5 }
+.flow-card text { font: 12.5px system-ui,sans-serif; fill:var(--ink) }
+.flow-card .badge { stroke:var(--rail); fill:var(--paper); stroke-width:1.6 }
+.flow-card.seen .badge { stroke:var(--accent); fill:var(--accent) }
+.flow-card.partial .badge { stroke:var(--partial); fill:url(#flow-half) }
+.flow-anchor { fill:var(--paper); stroke:var(--rail); stroke-width:1.5 }
+.distant .flow-card text,.distant .flow-stage-label { visibility:hidden }
+.overview .flow-super-label,.overview .flow-lane-label { font-size:var(--overview-type); paint-order:stroke; stroke:var(--paper); stroke-width:3px; stroke-linejoin:round }
+.overview.tracing .flow-edge.on-path { vector-effect:non-scaling-stroke; stroke-width:1.8px }
+.overview.tracing .flow-card.on-path .card { vector-effect:non-scaling-stroke; stroke-width:1.3px }
+.flow-junction { fill:var(--choice) }
+#flow-mini { position:absolute; bottom:9px; right:9px; width:clamp(6rem,13vw,11rem); height:clamp(4.4rem,9vw,7.5rem); background:var(--paper); border:1px solid var(--rail); border-radius:4px; cursor:crosshair; touch-action:none }
+#flow-mini .mini-lane { fill:var(--panel); stroke:var(--line); stroke-width:1; vector-effect:non-scaling-stroke }
+#flow-mini .mini-card { fill:var(--rail) }
+#flow-mini .mini-seen { fill:var(--accent) }
+#flow-mini.tracing [data-mini-id]:not(.on-path) { opacity:.2 }
+#flow-mini .on-path { fill:var(--accent) }
+#flow-mini .mini-window { fill:var(--accent); fill-opacity:.13; stroke:var(--accent); vector-effect:non-scaling-stroke; stroke-width:1.5 }
+.flow-guide,.flow-key { font-size:.85rem; color:var(--muted); margin:.45rem 0 }
+.flow-caption { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.2rem 1rem; padding:.25rem 0 }
+.flow-caption .flow-guide,.flow-caption .flow-key,.flow-caption .legend { margin:0; font-size:.78rem }
+.flow-key { gap:.4rem 1rem }
+.flow-key i { width:1.6rem; border-top:2px solid var(--choice) }
+.flow-key .possible { border-top:2px dashed var(--accent) }
+.flow-key .stage-line { border-top:2px dotted var(--rail) }
+#flow-inspector { position:fixed; inset:0; width:min(36rem,calc(100% - 2rem)); max-height:calc(100% - 2rem); padding:0; color:var(--ink) }
+#flow-inspector::backdrop { background:rgb(0 0 0 / .55) }
+.flow-dialog-panel { padding:.8rem 1rem 1rem }
+.flow-dialog-panel > header { align-items:center; margin-bottom:.6rem }
+.flow-dialog-panel > header h3 { margin:0 }
+.flow-checkpoints { margin:.75rem 0; border-block:1px solid var(--line); padding:.45rem 0; font-size:.9rem }
+.flow-checkpoints h4,.flow-checkpoints p,.flow-checkpoints ul { margin:0 }
+.flow-checkpoints p,.flow-checkpoint-hint { color:var(--muted) }
+.flow-checkpoints ul { list-style:none; padding:0; margin-top:.3rem }
+.flow-checkpoints li { display:grid; grid-template-columns:4.25rem minmax(0,1fr); column-gap:.4rem; margin:.2rem 0 }
+.flow-checkpoint-state { font-weight:650 }
+.flow-checkpoint-hint { grid-column:2 }
+.flow-neighbors { display:flex; flex-wrap:wrap; align-items:baseline; gap:.2rem 1rem; font-size:.9rem; margin:.6rem 0 0 }
+@media(max-width:680px) {
+  body.flow-mode { height:auto; padding:0 .35rem; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:2rem 2.25rem auto max(22rem,calc(100dvh - 4.25rem)) auto auto; column-gap:.35rem }
+  .flow-mode h1 { grid-area:1/1/2/-1; margin-right:4.5rem; font-size:1rem }
+  .flow-mode #refresh { grid-area:1/2 }
+  .flow-mode .view-nav { grid-area:2/1/3/-1 }
+  .flow-mode #notice { grid-area:3/1/4/-1 }
+  #flowchart-view:not([hidden]) { grid-area:4/1/5/-1 }
+  .flow-mode #totals { grid-area:5/1/6/-1 }
+  .flow-mode #saved { grid-area:6/1 }
+  .flow-mode > details { grid-area:6/2 }
+  .flow-mode > details[open] { grid-area:7/1/8/-1 }
+  .flow-pickers { display:grid; grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr); width:100%; gap:.45rem }
+  .flow-pickers label { display:grid; grid-template-columns:auto minmax(0,1fr); gap:.3rem }
+  .flow-pickers select { width:100%; min-width:0 }
+  .flow-toolbar { gap:.25rem .55rem }
+  .flow-toolbar label,.flow-toolbar button,.flow-toolbar select { font-size:.84rem }
+  .flow-zoom { gap:.3rem }
+  .flow-caption .flow-guide { display:none }
+  .flow-caption .flow-key { gap:.35rem .6rem; font-size:.74rem }
+  .flow-caption .flow-key i { width:1rem }
+}

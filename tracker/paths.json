@@ -1,0 +1,1296 @@
+{
+  "forks": [
+    {
+      "id": "Opening3:165",
+      "script": "Opening3",
+      "index": 109,
+      "from": "Opening3:73",
+      "options": [
+        {
+          "to": "Opening3:112",
+          "line": 165
+        },
+        {
+          "to": "Opening3:140",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "id": "Opening3:769",
+      "script": "Opening3",
+      "index": 460,
+      "from": "Opening3:281",
+      "options": [
+        {
+          "to": "Opening3:464",
+          "line": 769
+        },
+        {
+          "to": "Opening3:487",
+          "line": 770
+        }
+      ]
+    },
+    {
+      "id": "Opening3:1432",
+      "script": "Opening3",
+      "index": 827,
+      "from": null,
+      "options": [
+        {
+          "to": "Opening3:832",
+          "line": 1432
+        },
+        {
+          "to": "Opening3:923",
+          "line": 1434
+        }
+      ]
+    },
+    {
+      "id": "Opening3:2652",
+      "script": "Opening3",
+      "index": 1654,
+      "from": null,
+      "options": [
+        {
+          "to": "Opening3:1666",
+          "line": 2652
+        },
+        {
+          "to": "Opening3:1700",
+          "line": 2653
+        }
+      ]
+    },
+    {
+      "id": "Opening3:2862",
+      "script": "Opening3",
+      "index": 1814,
+      "from": null,
+      "options": [
+        {
+          "to": "Opening3:1818",
+          "line": 2862
+        },
+        {
+          "to": "Opening3:1838",
+          "line": 2863
+        }
+      ]
+    },
+    {
+      "id": "Scenario:32",
+      "script": "Scenario",
+      "index": 18,
+      "from": "Scenario:4",
+      "options": [
+        {
+          "to": "Scenario:40",
+          "line": 32
+        },
+        {
+          "to": "Scenario:63",
+          "line": 33
+        }
+      ],
+      "entry": {
+        "script": "GameOver",
+        "index": 32
+      }
+    },
+    {
+      "id": "Scenario_Hero1:732",
+      "script": "Scenario_Hero1",
+      "index": 521,
+      "from": "Scenario_Hero1.OutcastBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Hero1.OutcastChoiceBelieveHero",
+          "line": 732
+        },
+        {
+          "to": "Scenario_Hero1.OutcastChoiceCantTrustHero",
+          "line": 733
+        },
+        {
+          "to": "Scenario_Hero1.OutcastChoiceUnknown",
+          "line": 734
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero2:92",
+      "script": "Scenario_Hero2",
+      "index": 64,
+      "from": "Scenario_Hero2.ToDungeon2",
+      "options": [
+        {
+          "to": "Scenario_Hero2.ChoiceHeroKoke2Tabe",
+          "line": 92
+        },
+        {
+          "to": "Scenario_Hero2.ChoiceHeroKoke2Muri",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero2:633",
+      "script": "Scenario_Hero2",
+      "index": 464,
+      "from": "Scenario_Hero2.Villainess2",
+      "options": [
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessTeaNoru",
+          "line": 633
+        },
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessTeaEnryo",
+          "line": 634
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero2:1097",
+      "script": "Scenario_Hero2",
+      "index": 840,
+      "from": "Scenario_Hero2.VillainessAfterDealer",
+      "options": [
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessKansouSabisii",
+          "line": 1097
+        },
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessKansouOzomashii",
+          "line": 1098
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero2:1493",
+      "script": "Scenario_Hero2",
+      "index": 1176,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessLastTsurai",
+          "line": 1493
+        },
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessLastKaibutsu",
+          "line": 1494
+        },
+        {
+          "to": "Scenario_Hero2.ChoiceVillainessLastWakaranai",
+          "line": 1495
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero3:923",
+      "script": "Scenario_Hero3",
+      "index": 675,
+      "from": "Scenario_Hero3.Dropout2",
+      "options": [
+        {
+          "to": "Scenario_Hero3.Dropout2HeroChoice1Hai",
+          "line": 923
+        },
+        {
+          "to": "Scenario_Hero3.Dropout2HeroChoice1Iie",
+          "line": 924
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero3:1050",
+      "script": "Scenario_Hero3",
+      "index": 817,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Hero3.Dropout2HeroChoiceTekiHai",
+          "line": 1050
+        },
+        {
+          "to": "Scenario_Hero3.Dropout2HeroChoiceTekiIie",
+          "line": 1051
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero3:2034",
+      "script": "Scenario_Hero3",
+      "index": 1540,
+      "from": "Scenario_Hero3.DropoutBattleBefore",
+      "options": [
+        {
+          "to": "Scenario_Hero3.ChoiceDropoutWithHero",
+          "line": 2034
+        },
+        {
+          "to": "Scenario_Hero3.ChoiceDropoutWithoutHero",
+          "line": 2035
+        },
+        {
+          "to": "Scenario_Hero3.ChoiceDropoutNobody",
+          "line": 2037
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero5:98",
+      "script": "Scenario_Hero5",
+      "index": 60,
+      "from": "Scenario_Hero5.ToDungeon5",
+      "options": [
+        {
+          "to": "Scenario_Hero5.ChoiceHeroCantDefeatForWorld",
+          "line": 98
+        },
+        {
+          "to": "Scenario_Hero5.ChoiceHeroWillDefeatForWorld",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Hero5:1447",
+      "script": "Scenario_Hero5",
+      "index": 956,
+      "from": "Scenario_Hero5.PriestBattleBefore",
+      "options": [
+        {
+          "to": "Scenario_Hero5.ChoiceHeroMaybePriestRight",
+          "line": 1447
+        },
+        {
+          "to": "Scenario_Hero5.ChoiceHeroDisagreePriest",
+          "line": 1448
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior1:613",
+      "script": "Scenario_Warrior1",
+      "index": 376,
+      "from": "Scenario_Warrior1.Outcast3",
+      "options": [
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastA",
+          "line": 613
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastB",
+          "line": 614
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastC",
+          "line": 615
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior1:1540",
+      "script": "Scenario_Warrior1",
+      "index": 988,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastFinalA",
+          "line": 1540
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastFinalB",
+          "line": 1541
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastFinalC",
+          "line": 1542
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastFinalD",
+          "line": 1543
+        },
+        {
+          "to": "Scenario_Warrior1.ChoiceOutcastFinalE",
+          "line": 1544
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior2:2957",
+      "script": "Scenario_Warrior2",
+      "index": 2157,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorTeianUketomeru",
+          "line": 2957
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorTeianKotowaru",
+          "line": 2958
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorTeianMakaseru",
+          "line": 2959
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior2:2613",
+      "script": "Scenario_Warrior2",
+      "index": 1882,
+      "from": "Scenario_Warrior2.DealerBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorMamaiBelievePossibility",
+          "line": 2613
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorMamaiTellMe",
+          "line": 2615
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorMamaiMaybeRight",
+          "line": 2617
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior2:3485",
+      "script": "Scenario_Warrior2",
+      "index": 2576,
+      "from": "Scenario_Warrior2.VillainessBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterKutsugaesu",
+          "line": 3485
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranuku",
+          "line": 3486
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior2:3516",
+      "script": "Scenario_Warrior2",
+      "index": 2605,
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterKutsugaesu",
+      "options": [
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterKutsugaesuS",
+          "line": 3516
+        },
+        {
+          "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranukuS",
+          "line": 3517
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior3:772",
+      "script": "Scenario_Warrior3",
+      "index": 591,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Warrior3.WarriorChoiceUkenaiConfirmed",
+          "line": 772
+        },
+        {
+          "to": "Scenario_Warrior3.WarriorChoiceUnsaid",
+          "line": 773
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior3:1436",
+      "script": "Scenario_Warrior3",
+      "index": 1150,
+      "from": "Scenario_Warrior3.DropoutBattleBefore",
+      "options": [
+        {
+          "to": "Scenario_Warrior3.ChoiceWarriorRakudaiKotowaru",
+          "line": 1436
+        },
+        {
+          "to": "Scenario_Warrior3.ChoiceWarriorRakudaiWith",
+          "line": 1437
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Warrior5:1148",
+      "script": "Scenario_Warrior5",
+      "index": 1012,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Warrior5.WarriorTomeru2",
+          "line": 1148
+        },
+        {
+          "to": "Scenario_Warrior5.WarriorGlitchEnd",
+          "line": 1149
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage1:94",
+      "script": "Scenario_Mage1",
+      "index": 65,
+      "from": "Scenario_Mage1.Outcast1",
+      "options": [
+        {
+          "to": "Scenario_Mage1.ChoiceMageSearchFloor",
+          "line": 94
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageSearchWall",
+          "line": 95
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage1:197",
+      "script": "Scenario_Mage1",
+      "index": 131,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage1.ChoiceMageReturn",
+          "line": 197
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageProtectNext",
+          "line": 198
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageNoMorePain",
+          "line": 199
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageUnderstood",
+          "line": 201
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageQuestionTrap",
+          "line": 202
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage1:304",
+      "script": "Scenario_Mage1",
+      "index": 215,
+      "from": "Scenario_Mage1.ChoiceMageQuestionTrap",
+      "options": [
+        {
+          "to": "Scenario_Mage1.ChoiceMageQuestionTrapNotThinkSo",
+          "line": 304
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageQuestionTrapNeverAgain",
+          "line": 305
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageQuestionTrapYouAreKind",
+          "line": 306
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage1:487",
+      "script": "Scenario_Mage1",
+      "index": 343,
+      "from": "Scenario_Mage1.Outcast2",
+      "options": [
+        {
+          "to": "Scenario_Mage1.ChoiceMageRational",
+          "line": 487
+        },
+        {
+          "to": "Scenario_Mage1.ChoiceMageEmotional",
+          "line": 488
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage1:1099",
+      "script": "Scenario_Mage1",
+      "index": 797,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage1.MageChoiceRiyuuHuyou",
+          "line": 1099
+        },
+        {
+          "to": "Scenario_Mage1.MageChoiceRiyuuToku",
+          "line": 1100
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:81",
+      "script": "Scenario_Mage2",
+      "index": 66,
+      "from": "Scenario_Mage2.ToDungeon2",
+      "options": [
+        {
+          "to": "Scenario_Mage2.MageEncourage",
+          "line": 81
+        },
+        {
+          "to": "Scenario_Mage2.MageHomeland",
+          "line": 82
+        },
+        {
+          "to": "Scenario_Mage2.HoldHands",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:158",
+      "script": "Scenario_Mage2",
+      "index": 131,
+      "from": "Scenario_Mage2.HoldHands",
+      "options": [
+        {
+          "to": "Scenario_Mage2.HoldHandsMe",
+          "line": 158
+        },
+        {
+          "to": "Scenario_Mage2.HoldHandsSuggestion",
+          "line": 159
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:297",
+      "script": "Scenario_Mage2",
+      "index": 237,
+      "from": "Scenario_Mage2.Villainess1",
+      "options": [
+        {
+          "to": "Scenario_Mage2.DollComplementary",
+          "line": 297
+        },
+        {
+          "to": "Scenario_Mage2.DollNotComplementary",
+          "line": 298
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:490",
+      "script": "Scenario_Mage2",
+      "index": 385,
+      "from": "Scenario_Mage2.Villainess2",
+      "options": [
+        {
+          "to": "Scenario_Mage2.AgreedTraitor",
+          "line": 490
+        },
+        {
+          "to": "Scenario_Mage2.AlsoSuspected",
+          "line": 491
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:554",
+      "script": "Scenario_Mage2",
+      "index": 437,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage2.RefuseAbandon",
+          "line": 554
+        },
+        {
+          "to": "Scenario_Mage2.ResolveToReturn",
+          "line": 555
+        },
+        {
+          "to": "Scenario_Mage2.JokeAboutMage",
+          "line": 556
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:847",
+      "script": "Scenario_Mage2",
+      "index": 637,
+      "from": "Scenario_Mage2.Villainess3",
+      "options": [
+        {
+          "to": "Scenario_Mage2.MagePokerDraw3",
+          "line": 847
+        },
+        {
+          "to": "Scenario_Mage2.MagePokerDraw1",
+          "line": 848
+        },
+        {
+          "to": "Scenario_Mage2.MagePokerDraw5",
+          "line": 849
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:929",
+      "script": "Scenario_Mage2",
+      "index": 684,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage2.MageShowdownWin",
+          "line": 929
+        },
+        {
+          "to": "Scenario_Mage2.MagePokerFold",
+          "line": 930
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:1026",
+      "script": "Scenario_Mage2",
+      "index": 739,
+      "from": "Scenario_Mage2.MageShowdownWin",
+      "options": [
+        {
+          "to": "Scenario_Mage2.MageWishFuture",
+          "line": 1026
+        },
+        {
+          "to": "Scenario_Mage2.MageWishLapPillow",
+          "line": 1027
+        },
+        {
+          "to": "Scenario_Mage2.MageWishThinkLater",
+          "line": 1028
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:1939",
+      "script": "Scenario_Mage2",
+      "index": 1303,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage2.VChoiceAtama",
+          "line": 1939
+        },
+        {
+          "to": "Scenario_Mage2.VChoiceItizu",
+          "line": 1940
+        },
+        {
+          "to": "Scenario_Mage2.VChoiceKao",
+          "line": 1941
+        },
+        {
+          "to": "Scenario_Mage2.VChoiceNai",
+          "line": 1942
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:2047",
+      "script": "Scenario_Mage2",
+      "index": 1378,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage2.VMeChoiceSyubou",
+          "line": 2047
+        },
+        {
+          "to": "Scenario_Mage2.VMeChoiceOsoi",
+          "line": 2048
+        },
+        {
+          "to": "Scenario_Mage2.VMeChoiceNingyou",
+          "line": 2049
+        },
+        {
+          "to": "Scenario_Mage2.VMeChoiceKonomi",
+          "line": 2050
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage2:2468",
+      "script": "Scenario_Mage2",
+      "index": 1696,
+      "from": "Scenario_Mage2.VillainessBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Mage2.TokubetsuChoiceAru",
+          "line": 2468
+        },
+        {
+          "to": "Scenario_Mage2.TokubetsuChoiceNai",
+          "line": 2469
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage3:425",
+      "script": "Scenario_Mage3",
+      "index": 299,
+      "from": "Scenario_Mage3.Dropout2",
+      "options": [
+        {
+          "to": "Scenario_Mage3.MageChoiceKoukaiSita",
+          "line": 425
+        },
+        {
+          "to": "Scenario_Mage3.MageChoiceKoukaiSitenai",
+          "line": 426
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage3:1169",
+      "script": "Scenario_Mage3",
+      "index": 964,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Mage3.MageChoiceGetMaryoku",
+          "line": 1169
+        },
+        {
+          "to": "Scenario_Mage3.MageChoiceNotMaryoku",
+          "line": 1170
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage4:383",
+      "script": "Scenario_Mage4",
+      "index": 266,
+      "from": "Scenario_Mage4.Slime1NotMaryokuRoute",
+      "options": [
+        {
+          "to": "Scenario_Mage4.MageChoiceKodoku",
+          "line": 383
+        },
+        {
+          "to": "Scenario_Mage4.MageChoiceSuki",
+          "line": 384
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage4:618",
+      "script": "Scenario_Mage4",
+      "index": 443,
+      "from": "Scenario_Mage4.Slime2MaryokuRoute",
+      "options": [
+        {
+          "to": "Scenario_Mage4.MageChoiceUramiNai",
+          "line": 618
+        },
+        {
+          "to": "Scenario_Mage4.MageChoiceUramiSinda",
+          "line": 619
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage4:1573",
+      "script": "Scenario_Mage4",
+      "index": 1120,
+      "from": "Scenario_Mage4.SlimeBattleAfterNotMaryokuRoute",
+      "options": [
+        {
+          "to": "Scenario_Mage4.MageChoicekokuhakusuki",
+          "line": 1573
+        },
+        {
+          "to": "Scenario_Mage4.MageChoicekokuhakuflat",
+          "line": 1574
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Mage5:251",
+      "script": "Scenario_Mage5",
+      "index": 171,
+      "from": "Scenario_Mage5.ToDungeon5",
+      "options": [
+        {
+          "to": "Scenario_Mage5.MageChoiceYakusokuSuru",
+          "line": 251
+        },
+        {
+          "to": "Scenario_Mage5.MageChoiceYakusokuSinai",
+          "line": 253
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest1:83",
+      "script": "Scenario_Priest1",
+      "index": 76,
+      "from": "Scenario_Priest1.Outcast1",
+      "options": [
+        {
+          "to": "Scenario_Priest1.PriestChoiceNoroiNorottaka",
+          "line": 83
+        },
+        {
+          "to": "Scenario_Priest1.PriestChoiceNoroiKaerareta",
+          "line": 84
+        },
+        {
+          "to": "Scenario_Priest1.PriestChoiceNoroiArienai",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest1:349",
+      "script": "Scenario_Priest1",
+      "index": 314,
+      "from": "Scenario_Priest1.Outcast2",
+      "options": [
+        {
+          "to": "Scenario_Priest1.PriestChoicePanKiseki",
+          "line": 349
+        },
+        {
+          "to": "Scenario_Priest1.PriestChoicePanNotKiseki",
+          "line": 350
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest1:882",
+      "script": "Scenario_Priest1",
+      "index": 802,
+      "from": "Scenario_Priest1.OutcastBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Priest1.PriestChoiceSlash",
+          "line": 882
+        },
+        {
+          "to": "Scenario_Priest1.PriestChoiceNotSlash",
+          "line": 883
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest1:1158",
+      "script": "Scenario_Priest1",
+      "index": 1145,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Priest1.PriestChoiceTrust",
+          "line": 1158
+        },
+        {
+          "to": "Scenario_Priest1.PriestChoiceNotTrust",
+          "line": 1159
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:251",
+      "script": "Scenario_Priest2",
+      "index": 193,
+      "from": "Scenario_Priest2.Villainess1",
+      "options": [
+        {
+          "to": "Scenario_Priest2.ChoicePriestSoupKutiwoakeru",
+          "line": 251
+        },
+        {
+          "to": "Scenario_Priest2.ChoicePriestSoupKotowaru",
+          "line": 252
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:475",
+      "script": "Scenario_Priest2",
+      "index": 335,
+      "from": "Scenario_Priest2.Villainess2",
+      "options": [
+        {
+          "to": "Scenario_Priest2.PriestChoiceImiganai",
+          "line": 475
+        },
+        {
+          "to": "Scenario_Priest2.PriestChoiceOtonasikuKiku",
+          "line": 476
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:540",
+      "script": "Scenario_Priest2",
+      "index": 383,
+      "from": "Scenario_Priest2.PriestChoiceImiganai",
+      "options": [
+        {
+          "to": "Scenario_Priest2.PriestChoiceWakarimashita",
+          "line": 540
+        },
+        {
+          "to": "Scenario_Priest2.PriestChoiceAtamaNagerenai",
+          "line": 541
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:820",
+      "script": "Scenario_Priest2",
+      "index": 589,
+      "from": "Scenario_Priest2.PriestChoiceOtonasikuKiku",
+      "options": [
+        {
+          "to": "Scenario_Priest2.SentakusiSindahouga",
+          "line": 820
+        },
+        {
+          "to": "Scenario_Priest2.SentakusiIkiruhouga",
+          "line": 821
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:1401",
+      "script": "Scenario_Priest2",
+      "index": 1010,
+      "from": "Scenario_Priest2.VillainessBattleBefore",
+      "options": [
+        {
+          "to": "Scenario_Priest2.PriestChoiceAtamaNagerenai2",
+          "line": 1401
+        },
+        {
+          "to": "Scenario_Priest2.SentakusiMisuteru",
+          "line": 1402
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest2:1948",
+      "script": "Scenario_Priest2",
+      "index": 1412,
+      "from": "Scenario_Priest2.VillainessBattleAfter",
+      "options": [
+        {
+          "to": "Scenario_Priest2.ChoiceHeadIsOnlyObject",
+          "line": 1948
+        },
+        {
+          "to": "Scenario_Priest2.ChoiceImportantToYou",
+          "line": 1949
+        },
+        {
+          "to": "Scenario_Priest2.ChoiceSayNothing",
+          "line": 1950
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest3:261",
+      "script": "Scenario_Priest3",
+      "index": 190,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Priest3.ChoicePriestDeny",
+          "line": 261
+        },
+        {
+          "to": "Scenario_Priest3.ChoicePriestBelieve",
+          "line": 262
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest3:1164",
+      "script": "Scenario_Priest3",
+      "index": 753,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Priest3.ChoicePriestLook",
+          "line": 1164
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceRefuseHand",
+          "line": 1165
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceTakeHand",
+          "line": 1166
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest3:1430",
+      "script": "Scenario_Priest3",
+      "index": 935,
+      "from": "Scenario_Priest3.ChoiceRefuseHand",
+      "options": [
+        {
+          "to": "Scenario_Priest3.ChoiceDistrust",
+          "line": 1430
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceEllipsis",
+          "line": 1431
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest3:1531",
+      "script": "Scenario_Priest3",
+      "index": 998,
+      "from": "Scenario_Priest3.ChoiceEllipsis",
+      "options": [
+        {
+          "to": "Scenario_Priest3.ChoiceWantHero",
+          "line": 1531
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceUnderstand",
+          "line": 1532
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceDontUnderstand",
+          "line": 1533
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest3:1825",
+      "script": "Scenario_Priest3",
+      "index": 1182,
+      "from": "Scenario_Priest3.DropoutBattleAfterPriestDeny",
+      "options": [
+        {
+          "to": "Scenario_Priest3.ChoiceHeroRefuse",
+          "line": 1825
+        },
+        {
+          "to": "Scenario_Priest3.ChoiceEllipsis2",
+          "line": 1826
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest4:1656",
+      "script": "Scenario_Priest4",
+      "index": 1088,
+      "from": "Scenario_Priest4.Slime2SanHigh",
+      "options": [
+        {
+          "to": "Scenario_Priest4.ChoicePriestBladeNo",
+          "line": 1656
+        },
+        {
+          "to": "Scenario_Priest4.ChoicePriestBladeOk",
+          "line": 1657
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest4:2912",
+      "script": "Scenario_Priest4",
+      "index": 1917,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Priest4.ChoicePriestDontWantToDie",
+          "line": 2912
+        },
+        {
+          "to": "Scenario_Priest4.ChoicePriestJustLookedDown",
+          "line": 2913
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest5:51",
+      "script": "Scenario_Priest5",
+      "index": 27,
+      "from": "Scenario_Priest5.ToDungeon5",
+      "options": [
+        {
+          "to": "Scenario_Priest5.ChoicePriestUnderstand",
+          "line": 51
+        },
+        {
+          "to": "Scenario_Priest5.ChoicePriestHappy",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "id": "Scenario_Priest5:141",
+      "script": "Scenario_Priest5",
+      "index": 71,
+      "from": null,
+      "options": [
+        {
+          "to": "Scenario_Priest5.ChoicePriestShakeHead",
+          "line": 141
+        },
+        {
+          "to": "Scenario_Priest5.ChoicePriestNod",
+          "line": 142
+        }
+      ]
+    }
+  ],
+  "endings": {
+    "hero": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Hero5.HeroRoute5_End"
+      ]
+    },
+    "hero4Bad": {
+      "floor": 4,
+      "scenes": [
+        "Scenario_Hero4.SlimeBattleAfterNotBelieve"
+      ]
+    },
+    "dropout_hero": {
+      "floor": 3,
+      "scenes": [
+        "Scenario_Hero3.ChoiceDropoutWithoutHero"
+      ]
+    },
+    "warrior": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Warrior5.NotKillEnding"
+      ]
+    },
+    "warrior_hakoniwa": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Warrior5.NotKillEnding"
+      ]
+    },
+    "warriorKill": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Warrior5.KillEnding"
+      ]
+    },
+    "warriorGlitchBad": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Warrior5.WarriorGlitchEnd"
+      ]
+    },
+    "warriorAfterGlitch": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Warrior5.NotKillEnding"
+      ]
+    },
+    "warriorAfterGlitch_hakoniwa": {
+      "floor": null,
+      "scenes": []
+    },
+    "dropout_warrior": {
+      "floor": 3,
+      "scenes": [
+        "Scenario_Warrior3.ChoiceWarriorRakudaiWith"
+      ]
+    },
+    "mageMaryoku": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Mage5.PriestBattleAfter"
+      ]
+    },
+    "mage5YakusokuSinaiBad": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Mage5.PriestBattleBeforeBadRouteBunki"
+      ]
+    },
+    "mageNotMaryokuSuki": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Mage5.MageNotMaryokuSukiEnd"
+      ]
+    },
+    "mageNotMaryokuIssyo": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Mage5.MageNotMaryokuIssyoEnd"
+      ]
+    },
+    "mageNotMaryokuSpecialWin": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Mage5.NotMaryokuSpecialWin"
+      ]
+    },
+    "dropout_priest": {
+      "floor": 3,
+      "scenes": [
+        "Scenario_Priest3.ChoiceTakeHand"
+      ]
+    },
+    "priest4KilledBad": {
+      "floor": 4,
+      "scenes": [
+        "Scenario_Priest4.SlimeSanLowBattleAfter"
+      ]
+    },
+    "priest4NoReachBad": {
+      "floor": 4,
+      "scenes": [
+        "Scenario_Priest4.ChoicePriestJustLookedDown"
+      ]
+    },
+    "priestNod": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Priest5.PriestUnazukuEpilogue"
+      ]
+    },
+    "priestNodAfterLowSan": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Priest5.PriestUnazukuRollbackCoda"
+      ]
+    },
+    "priestLowLoop": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Priest5.Epilogue"
+      ]
+    },
+    "priestHighLoop": {
+      "floor": 5,
+      "scenes": [
+        "Scenario_Priest5.PriestEpilogueHighLoop"
+      ]
+    }
+  }
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Annihilated · Story tracker</title>
+<style>
+:root { color-scheme:light dark; font: 1rem/1.5 system-ui,sans-serif }
+body { max-width:54rem; margin:2rem auto; padding:0 1rem 3rem }
+h1 { font-size:1.65rem; margin:0 } h2 { font-size:1.1rem }
+p { margin:.5rem 0 } button, select { font:inherit } button, summary { cursor:pointer }
+header, .controls, .entry, .rowhead { display:flex; align-items:baseline; flex-wrap:wrap; gap:.4rem .85rem }
+header { justify-content:space-between } .controls { margin:1.25rem 0 }
+details { margin:.45rem 0 } .route { border-top:1px solid GrayText; padding:.55rem 0 }
+.route > summary { font-size:1.1rem; font-weight:650 } .inside { padding-left:1.25rem }
+.count, .meta, .state { font-size:.9rem; font-weight:400; opacity:.78 }
+.count { margin-inline-start:.75rem } .state { min-width:5.6em }
+.entries { padding-left:0; list-style:none } .entries > li { margin:.6rem 0 }
+.hints { margin-left:1.15rem } .hints ol { margin:.25rem 0; padding-left:1.5rem }
+.link { background:transparent; border:0; text-decoration:underline; color:LinkText; padding:0 }
+.warning { border-left:3px solid; padding-left:.7rem }
+</style>
+<link rel="stylesheet" href="/timeline.css">
+<link rel="stylesheet" href="/flowchart.css">
+</head>
+<body>
+<header><h1>Annihilated · Story tracker</h1><button id="refresh" type="button">Refresh</button></header>
+<p id="totals" aria-live="polite">Reading progress…</p>
+<p id="saved" class="meta"></p><p id="notice" class="warning" role="status" hidden></p>
+<nav class="view-nav" aria-label="Tracker views">
+<a href="#checklist" id="checklist-tab">Checklist</a><a href="#timeline" id="timeline-tab">Timeline</a><a href="#flowchart" id="flowchart-tab">Flowchart</a>
+</nav>
+<div class="controls">
+<label>Show <select id="kind"><option value="all">Scenes and endings</option><option value="scenes">Scenes</option><option value="endings">Endings</option></select></label>
+<label>Progress <select id="filter"><option value="all">All entries</option><option value="remaining">Still to see</option><option value="partial">Partly seen</option><option value="seen">Seen</option></select></label>
+</div>
+<main id="groups" aria-label="Routes"></main>
+<main id="timeline-view" aria-label="Story timeline" hidden>
+  <div class="map-heading"><h2>Story timeline</h2>
+    <div class="legend" aria-label="Progress key"><span><i class="symbol seen"></i>Seen</span><span><i class="symbol partial"></i>Partly seen</span><span><i class="symbol unseen"></i>Unseen</span><span><i class="symbol ending"></i>Ending</span></div>
+  </div>
+  <p class="timeline-guide">Select a stage to explore it. Counts show completed entries among those displayed.</p>
+  <div id="timeline-map"></div>
+  <div id="timeline-detail"></div>
+  <p class="chart-note">Within each stage, entries follow catalogue order. Solid branch lines connect choices. Dashed lines lead to possible endings.</p>
+</main>
+<main id="flowchart-view" aria-label="Route flowchart" hidden>
+  <div class="flow-toolbar">
+    <div class="flow-pickers"><label>Route <select id="flow-route"><option value="">All routes</option></select></label>
+      <label>Trace to <select id="flow-ending"><option value="">Any ending</option></select></label></div>
+    <div class="flow-zoom" aria-label="Map controls">
+      <button type="button" id="flow-out" aria-label="Zoom out">−</button><output id="flow-scale" aria-label="Zoom level"></output><button type="button" id="flow-in" aria-label="Zoom in">+</button>
+      <button type="button" id="flow-fit">Fit map</button><button type="button" id="flow-start">Opening</button>
+      <button type="button" id="flow-full" hidden>Full screen</button>
+    </div>
+  </div>
+  <div class="flow-board">
+    <svg id="flow-canvas" tabindex="0" aria-label="Route map. Use arrow keys to pan, plus and minus to zoom, and Home to fit the map."></svg>
+    <div id="flow-status" role="status" hidden></div>
+    <svg id="flow-mini" aria-label="Map overview. Click to move the viewport." role="img"></svg>
+  </div>
+  <div class="flow-caption">
+    <div class="legend" aria-label="Progress key"><span><i class="symbol seen"></i>Seen</span><span><i class="symbol partial"></i>Partly seen</span><span><i class="symbol unseen"></i>Unseen</span><span><i class="symbol ending"></i>Ending</span></div>
+    <div class="flow-key"><span><i></i>Linked scenes</span><span><i class="possible"></i>Possible outcome</span><span><i class="stage-line"></i>Floor order</span></div>
+    <span class="flow-guide">Drag to pan · Scroll or pinch to zoom · Select a scene for details</span>
+  </div>
+  <p id="flow-trace-note" class="flow-guide" role="status" hidden></p>
+  <dialog id="flow-inspector" class="inspector" aria-labelledby="flow-details-title">
+    <div class="flow-dialog-panel">
+      <header><h3 id="flow-details-title"></h3><button id="flow-close" type="button" autofocus>Close</button></header>
+      <div id="flow-details"></div>
+    </div>
+  </dialog>
+</main>
+<details><summary>How progress is counted</summary><p>Endings use flags in your global save. A scene counts as seen when the save contains all its story markers or an ending that requires it. Partly seen means it contains some of them. Counts cover the scenes listed here. Older saves can contain markers from earlier versions of the scripts.</p><p>The page checks for saved progress while it is open. Open “Requirements” to see how to reach an entry. For unseen content, the name stays hidden until you reveal it.</p></details>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const node = (tag, text, cls) => {
+  const el = document.createElement(tag);
+  if (text !== undefined) el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+};
+let model, tag = '', loading = false;
+const expanded = new Set(), revealed = new Set();
+const stateLabels = {seen:'Seen', partial:'Partly seen', unseen:'Unseen'};
+function section(key, label, count, cls) {
+  const d = node('details', undefined, cls), s = node('summary', label);
+  if (count) s.append(node('span', count, 'count'));
+  d.open = expanded.has(key);
+  s.addEventListener('click', () => {
+    if (!d.open) expanded.add(key); else expanded.delete(key);
+  });
+  d.append(s);
+  return d;
+}
+function hintBox(key, list, label='Requirements') {
+  if (!list.length) return null;
+  const d = section(key, label, '', 'hints'), ol = node('ol');
+  for (const line of list) ol.append(node('li', line));
+  d.append(ol);
+  return d;
+}
+function addIf(parent, child) { if (child) parent.append(child); }
+function row(entry, key, fallback) {
+  const li = node('li'), line = node('div', undefined, 'rowhead');
+  const title = node('span');
+  const known = entry.state === 'seen';
+  line.append(node('span', stateLabels[entry.state], 'state'), title);
+  const paint = () => { title.textContent = known || revealed.has(key) ? entry.name : fallback; };
+  paint();
+  if (!known) {
+    const btn = node('button', revealed.has(key) ? 'Hide name' : 'Reveal name', 'link');
+    btn.type = 'button';
+    btn.addEventListener('click', () => {
+      if (revealed.has(key)) revealed.delete(key); else revealed.add(key);
+      paint(); btn.textContent = revealed.has(key) ? 'Hide name' : 'Reveal name';
+    });
+    line.append(btn);
+  }
+  if (entry.unconfirmed) line.append(node('small','No verified path'));
+  li.append(line);
+  addIf(li, hintBox(key + '/hints', entry.hints));
+  if (entry.reveal) addIf(li, hintBox(key + '/choices', entry.reveal, 'Choice details (spoilers)'));
+  return li;
+}
+function matches(entry) {
+  const filter = get('filter').value;
+  return filter === 'all' || (filter === 'remaining' ? entry.state !== 'seen' : entry.state === filter);
+}
+function seenCount(rows) { return rows.filter(r => r.state === 'seen').length; }
+function fraction(rows) { return seenCount(rows) + ' / ' + rows.length; }
+function entries(parent,key,title,rows,type) {
+  const shown = rows.map((v,i) => [v,i]).filter(([v]) => matches(v));
+  if (!shown.length) return false;
+  const part = section(key,title,fraction(rows));
+  const ul = node('ul',undefined,'entries inside');
+  for (const [v,i] of shown) ul.append(row(v,key + '/' + i,type + ' ' + (i+1)));
+  part.append(ul); parent.append(part);
+  return true;
+}
+function render() {
+  if (!model) return;
+  const allScenes = model.groups.flatMap(g => Object.values(g.chapters).flat());
+  const allEndings = model.groups.flatMap(g => g.endings);
+  const eligible = allEndings.filter(e => !e.unconfirmed);
+  const other = allEndings.length - eligible.length;
+  get('totals').textContent = fraction(eligible) + ' endings · ' + fraction(allScenes) + ' scenes seen' +
+    (other ? ' · ' + other + ' ending' + (other===1?'':'s') + ' with no verified path' : '');
+  if (flowActive()) { renderFlowchart(); return; }
+  if (timelineActive()) { renderTimeline(); return; }
+  const frag = document.createDocumentFragment();
+  let unknown=0, groupsShown=0;
+  for (const g of model.groups) {
+    const key = g.key;
+    const known = g.seen || key==='shared';
+    const generic = known ? g.name : 'Unseen route ' + (++unknown);
+    const title = revealed.has(key) ? g.name : generic;
+    const scenes = Object.values(g.chapters).flat(), eligible = g.endings.filter(e=>!e.unconfirmed);
+    const counts = [];
+    if (eligible.length) counts.push(fraction(eligible)+' endings');
+    if (scenes.length) counts.push(fraction(scenes)+' scenes');
+    const group = section(key, title, counts.join(' · '), 'route');
+    const body = node('div',undefined,'inside');
+    if (!known) {
+      const btn=node('button', revealed.has(key)?'Hide route name':'Reveal route name','link');
+      btn.addEventListener('click',()=>{
+        if (revealed.has(key)) revealed.delete(key); else revealed.add(key);
+        render();
+      }); body.append(btn);
+    }
+    addIf(body, hintBox(key+'/entry',g.hints,'Route requirements'));
+    let any = false;
+    if (get('kind').value !== 'scenes') {
+      any = entries(body,key+'/e','Endings',eligible,'Ending');
+      any = entries(body,key+'/other','Other recorded endings',g.endings.filter(e=>e.unconfirmed),'Ending') || any;
+    }
+    if (get('kind').value !== 'endings') {
+      for (const [chapter,list] of Object.entries(g.chapters))
+        any = entries(body,key+'/c/'+chapter, /^\d+$/.test(chapter)?'Chapter '+chapter:chapter, list,'Scene') || any;
+    }
+    if (any) { group.append(body); frag.append(group); groupsShown++; }
+  }
+  if (!groupsShown) frag.append(node('p','No entries match these filters.'));
+  get('groups').replaceChildren(frag);
+}
+function notice(msg) {
+  get('notice').textContent=msg;
+  get('notice').hidden=!msg;
+}
+async function update() {
+  if (loading) return;
+  loading=true;
+  get('refresh').disabled=true;
+  try {
+    const r=await fetch('/api/progress',{headers:tag?{'If-None-Match':tag}:{}});
+    if(r.status!==304) {
+      if(!r.ok) throw Error(await r.text());
+      model=await r.json();
+      tag=r.headers.get('ETag') || '';
+      render();
+      get('saved').textContent='Global save · '+new Date(model.savedAt*1000).toLocaleString()+(model.build?' · Steam build '+model.build:'');
+    }
+    notice(model.catalogMatches===false?'The installed story scripts differ from the tracker catalog. Scene counts and requirements may be out of date.':'');
+  } catch(e) {
+    if(!model) get('totals').textContent='Progress unavailable';
+    notice((model?'Showing the last successful read. ':'')+e.message);
+  } finally {
+    loading=false; get('refresh').disabled=false;
+  }
+}
+get('kind').addEventListener('change',render);
+get('filter').addEventListener('change',render);
+get('refresh').addEventListener('click',update);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden) update()});
+window.addEventListener('focus',update);
+setInterval(()=>{if(!document.hidden) update()},10000);
+</script>
+<script src="/flow-layout.js"></script>
+<script src="/flowchart.js"></script>
+<script src="/timeline.js"></script>
+</body></html>

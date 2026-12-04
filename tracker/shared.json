@@ -1,0 +1,1356 @@
+[
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening",
+    "name": "The search party",
+    "conditions": [
+      "Start a new game and continue through the character and name choices."
+    ],
+    "indexes": [
+      35,
+      139,
+      183,
+      211
+    ],
+    "parts": [
+      {
+        "label": "Opening narration",
+        "hint": "Start a new game and read the first narration before the character choice."
+      },
+      {
+        "label": "After character selection",
+        "hint": "Choose either character and continue through the narration before the name prompt."
+      },
+      {
+        "label": "Before entering your name",
+        "hint": "Continue after the character choice until the name entry screen appears."
+      },
+      {
+        "label": "Before the slime fight",
+        "hint": "Confirm your name and advance the narration to the first battle."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening",
+    "name": "Alone in the maze",
+    "conditions": [
+      "Win the opening slime fight."
+    ],
+    "indexes": [
+      237,
+      251,
+      259
+    ],
+    "parts": [
+      {
+        "label": "After the slime fight",
+        "hint": "Win the opening slime fight and read the first narration afterward."
+      },
+      {
+        "label": "The quiet after the fight",
+        "hint": "Continue through the quiet stretch after the slime fight."
+      },
+      {
+        "label": "Leaving the opening area",
+        "hint": "Read to the end of the post-fight narration before the first item and area transition."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening2",
+    "name": "A game of cards",
+    "conditions": [
+      "Continue after the opening slime fight to find the Hero’s party."
+    ],
+    "indexes": [
+      25,
+      70,
+      153,
+      207,
+      213
+    ],
+    "parts": [
+      {
+        "label": "Finding the card table",
+        "hint": "Continue through the opening until you reach the party and see what they're playing."
+      },
+      {
+        "label": "Getting a hand of cards",
+        "hint": "Play through the introduction until you're holding cards and the Mage starts explaining the rules."
+      },
+      {
+        "label": "Middle of the table conversation",
+        "hint": "Continue the table conversation past the rules explanation."
+      },
+      {
+        "label": "Late table conversation",
+        "hint": "Continue at the table through the introductions and the next card call."
+      },
+      {
+        "label": "Last round",
+        "hint": "Keep advancing through the last round of the card game."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "After the card game",
+    "conditions": [
+      "Finish the card game and continue to the conversation menu."
+    ],
+    "indexes": [
+      30,
+      38,
+      49
+    ],
+    "parts": [
+      {
+        "label": "The card game ends",
+        "hint": "Continue past the last round and read the first narration after the game."
+      },
+      {
+        "label": "Thinking over the conversation",
+        "hint": "After the others leave the card table, continue through the player's recap."
+      },
+      {
+        "label": "Before choosing whom to talk to",
+        "hint": "Read through the end of the recap until the cave conversation menu opens."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Hero offers moss",
+    "conditions": [
+      "Talk to the Hero in the cave and ask what he is eating."
+    ],
+    "indexes": [
+      73,
+      87,
+      107
+    ],
+    "parts": [
+      {
+        "label": "Approach the Hero",
+        "hint": "Choose to talk to the Hero from the cave conversation menu."
+      },
+      {
+        "label": "Ask what he's eating",
+        "hint": "Take the food question when it appears in the Hero's introduction."
+      },
+      {
+        "label": "Before the moss choice",
+        "hint": "Continue the food conversation until the eat-or-decline prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Try the moss",
+    "conditions": [
+      "Accept the Hero’s offer and eat the moss."
+    ],
+    "indexes": [
+      112,
+      136
+    ],
+    "parts": [
+      {
+        "label": "First reply",
+        "hint": "At the Hero’s food prompt, choose the first option and read the reply."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "Continue after the first food option until the Hero’s question menu appears."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Decline the moss",
+    "conditions": [
+      "Decline the moss when the Hero offers it."
+    ],
+    "indexes": [
+      140,
+      150
+    ],
+    "parts": [
+      {
+        "label": "First reply",
+        "hint": "At the Hero’s food prompt, choose the second option and read the reply."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "Continue after the second food option until the Hero’s question menu appears."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Hero’s cave conversation",
+    "conditions": [
+      "Talk to the Hero and ask all four questions before ending the conversation.",
+      "Ask what happened, whether it is safe to stay, and what to do next. Also ask whether he understands you."
+    ],
+    "indexes": [
+      168,
+      191,
+      214,
+      244
+    ],
+    "parts": [
+      {
+        "label": "What happened here",
+        "hint": "Ask the Hero what happened here after the food exchange."
+      },
+      {
+        "label": "Whether it's safe to stay",
+        "hint": "Ask the Hero whether you can stay where you are."
+      },
+      {
+        "label": "What to do next",
+        "hint": "Ask the Hero what you should do from here."
+      },
+      {
+        "label": "Whether he understands you",
+        "hint": "Ask the Hero if he understands what you're saying."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Mage’s cave conversation",
+    "conditions": [
+      "Talk to the Mage and ask all four questions before ending the conversation.",
+      "Ask what happened, whether it is safe to stay, and what to do next. Also ask about the others."
+    ],
+    "indexes": [
+      281,
+      307,
+      368,
+      381,
+      413
+    ],
+    "parts": [
+      {
+        "label": "Approach the Mage",
+        "hint": "Choose to talk to the Mage from the cave conversation menu."
+      },
+      {
+        "label": "What happened here",
+        "hint": "Ask the Mage what happened here."
+      },
+      {
+        "label": "Whether it's safe to stay",
+        "hint": "Ask the Mage whether you can stay where you are."
+      },
+      {
+        "label": "What to do next",
+        "hint": "Ask the Mage what you should do from here."
+      },
+      {
+        "label": "The other party members",
+        "hint": "Ask the Mage about the others."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Reassure the Mage",
+    "conditions": [
+      "Ask the Mage about the others, then tell her you’re there for her."
+    ],
+    "indexes": [
+      464,
+      482
+    ],
+    "parts": [
+      {
+        "label": "First reply",
+        "hint": "Ask the Mage about the others, then choose the first reply."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "After the first reply, keep reading until the question menu returns."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Stay quiet with the Mage",
+    "conditions": [
+      "Ask the Mage about the others, then choose to say nothing."
+    ],
+    "indexes": [
+      487
+    ],
+    "parts": [
+      {
+        "label": "Second reply",
+        "hint": "Ask the Mage about the others, then choose the second reply."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Warrior’s cave conversation",
+    "conditions": [
+      "Talk to the Warrior and ask all four questions before ending the conversation.",
+      "Ask what happened, whether it is safe to stay, and what to do next. Also ask why his expression never changes."
+    ],
+    "indexes": [
+      499,
+      572,
+      616,
+      650,
+      695
+    ],
+    "parts": [
+      {
+        "label": "Approach the Warrior",
+        "hint": "Choose to talk to the Warrior from the cave conversation menu."
+      },
+      {
+        "label": "What happened here",
+        "hint": "Ask the Warrior what happened here."
+      },
+      {
+        "label": "Whether it's safe to stay",
+        "hint": "Ask the Warrior whether you can stay where you are."
+      },
+      {
+        "label": "What to do next",
+        "hint": "Ask the Warrior what you should do from here."
+      },
+      {
+        "label": "His expression",
+        "hint": "Ask the Warrior why his expression never changes."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Priest’s cave conversation",
+    "conditions": [
+      "Talk to the Priest and ask all four questions before ending the conversation.",
+      "Ask about getting out, what happened to everyone, food, and what to do next. Decline the ritual to finish the conversation."
+    ],
+    "indexes": [
+      736,
+      803,
+      951,
+      1018,
+      1055
+    ],
+    "parts": [
+      {
+        "label": "Approach the Priest",
+        "hint": "Choose to talk to the Priest from the cave conversation menu."
+      },
+      {
+        "label": "Whether escape was possible",
+        "hint": "Ask the Priest about getting out and read the start of his response."
+      },
+      {
+        "label": "What happened to everyone",
+        "hint": "Ask the Priest what happened to the others."
+      },
+      {
+        "label": "Food in the cave",
+        "hint": "Ask the Priest how everyone is getting food here."
+      },
+      {
+        "label": "What to do next",
+        "hint": "Ask the Priest what comes next and whether everyone could leave together."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Refuse the Priest’s ritual",
+    "conditions": [
+      "Ask the Priest if escape was really impossible, then refuse the ritual."
+    ],
+    "indexes": [
+      923,
+      945
+    ],
+    "parts": [
+      {
+        "label": "Declining the ritual",
+        "hint": "Ask the Priest about escape, then decline when he offers a ritual."
+      },
+      {
+        "label": "End of the refusal",
+        "hint": "Read the rest of the exchange after declining, until the Priest's questions return."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Accept the Priest’s ritual",
+    "conditions": [
+      "Ask the Priest if escape was really impossible, then agree to the ritual.",
+      "The scene returns you to the earlier save after it finishes."
+    ],
+    "indexes": [
+      832,
+      881,
+      895
+    ],
+    "parts": [
+      {
+        "label": "Agreeing to the ritual",
+        "hint": "Ask the Priest about escape, then agree when he offers a ritual."
+      },
+      {
+        "label": "Middle of the ritual scene",
+        "hint": "Continue past the ritual setup and read through the next cutscene."
+      },
+      {
+        "label": "End of the ritual scene",
+        "hint": "Stay through the Priest's closing dialogue before the scene transitions."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "The escape plan",
+    "conditions": [
+      "Finish at least one cave conversation, then choose to think about how to escape. Speak to everyone first to hear all their answers."
+    ],
+    "indexes": [
+      1148,
+      1172,
+      1197,
+      1200
+    ],
+    "parts": [
+      {
+        "label": "Weighing your options",
+        "hint": "Finish a cave conversation, then choose to think about how to escape and read the opening narration."
+      },
+      {
+        "label": "Group discussion",
+        "hint": "Continue through the first part of the planning conversation."
+      },
+      {
+        "label": "After the discussion",
+        "hint": "Read through the group conversation to the narration before partner selection."
+      },
+      {
+        "label": "Before the partner menu",
+        "hint": "Finish the player's narration after the Mage's final reply to reach partner selection."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Set out with the Hero",
+    "conditions": [
+      "Choose the Hero as your partner and confirm both prompts."
+    ],
+    "indexes": [
+      1312,
+      1342,
+      1359,
+      1445
+    ],
+    "parts": [
+      {
+        "label": "Ask the Hero to come",
+        "hint": "Select the Hero and confirm both prompts to begin the departure scene."
+      },
+      {
+        "label": "Party conversation",
+        "hint": "Continue after asking the Hero and read the party’s last exchange before leaving."
+      },
+      {
+        "label": "At the maze door",
+        "hint": "Advance past the party conversation to the doorway with the Hero."
+      },
+      {
+        "label": "End of the walk out",
+        "hint": "After crossing the doorway with the Hero, read through the last exchange before exploration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Set out with the Warrior",
+    "conditions": [
+      "Choose the Warrior as your partner and confirm both prompts."
+    ],
+    "indexes": [
+      1919,
+      1990,
+      2001,
+      2082
+    ],
+    "parts": [
+      {
+        "label": "Ask the Warrior to come",
+        "hint": "Select the Warrior and confirm both prompts to begin the departure scene."
+      },
+      {
+        "label": "Leaving the cave",
+        "hint": "Continue the Warrior's departure through the last lines before the doorway."
+      },
+      {
+        "label": "At the maze door",
+        "hint": "Advance past the party conversation to the doorway with the Warrior."
+      },
+      {
+        "label": "End of the walk out",
+        "hint": "Keep reading the Warrior's conversation past the door until exploration begins."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Set out with the Mage",
+    "conditions": [
+      "Choose the Mage as your partner, then insist on going with her at both follow-up prompts."
+    ],
+    "indexes": [
+      1475,
+      1499,
+      1546,
+      1569,
+      1741
+    ],
+    "parts": [
+      {
+        "label": "The Mage's first response",
+        "hint": "Select the Mage and confirm the two general partner prompts to reach her own follow-up questions."
+      },
+      {
+        "label": "First Mage confirmation",
+        "hint": "Insist on going with the Mage at her first follow-up prompt."
+      },
+      {
+        "label": "Second Mage confirmation",
+        "hint": "Insist again at the Mage's second follow-up prompt and continue until you reach the door together."
+      },
+      {
+        "label": "Opening the maze door",
+        "hint": "After both Mage confirmations, advance until you open the door."
+      },
+      {
+        "label": "After the staff conversation",
+        "hint": "Take either staff reply and read through the shared departure dialogue until exploration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Reconsider going with the Mage",
+    "conditions": [
+      "Choose the Mage as your partner, then back out at either of her follow-up prompts."
+    ],
+    "indexes": [
+      1552,
+      1557
+    ],
+    "parts": [
+      {
+        "label": "Backing out",
+        "hint": "Reconsider at either of the Mage’s two follow-up prompts and read her first reply before the partner menu returns."
+      },
+      {
+        "label": "Returning to the partner menu",
+        "hint": "After backing out with the Mage, finish her response and the player's narration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Call the Mage’s staff useless",
+    "conditions": [
+      "Set out with the Mage. When her staff comes up on the way out, say it’s useless too."
+    ],
+    "indexes": [
+      1666,
+      1686
+    ],
+    "parts": [
+      {
+        "label": "After the first reply",
+        "hint": "At the two-option prompt past the maze door with the Mage, choose the first reply and advance one line."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "After the first reply past the door, read through the rest of the exchange."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Defend the Mage’s staff",
+    "conditions": [
+      "Set out with the Mage. When her staff comes up on the way out, say it’s far from useless."
+    ],
+    "indexes": [
+      1700,
+      1723
+    ],
+    "parts": [
+      {
+        "label": "After the second reply",
+        "hint": "At the two-option prompt past the maze door with the Mage, choose the second reply and advance one line."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "After the second reply past the door, read through the rest of the exchange."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Set out with the Priest",
+    "conditions": [
+      "Unlock the Priest by seeing his offer after an early dungeon death. Choose him as your partner and accept his terms."
+    ],
+    "indexes": [
+      1818,
+      1836,
+      1856,
+      1885
+    ],
+    "parts": [
+      {
+        "label": "Agreeing to the Priest's terms",
+        "hint": "Choose the Priest once available, confirm the general prompts, then accept his terms."
+      },
+      {
+        "label": "Setting out after agreeing",
+        "hint": "After accepting the Priest’s terms, read through the narration on the black screen before the maze entrance appears."
+      },
+      {
+        "label": "At the maze entrance",
+        "hint": "After accepting the Priest's terms, advance to the scene at the open maze door."
+      },
+      {
+        "label": "Invitation to proceed",
+        "hint": "Keep reading through the Priest's exchange at the entrance before exploration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Opening",
+    "script": "Opening3",
+    "name": "Reconsider going with the Priest",
+    "conditions": [
+      "Choose the Priest from the regular partner menu and ask for more time when he explains his terms.",
+      "The option is unavailable if you just accepted his first-death offer."
+    ],
+    "indexes": [
+      1838,
+      1844
+    ],
+    "parts": [
+      {
+        "label": "Ask for more time",
+        "hint": "Choose the Priest from the regular partner menu, ask for more time at his own prompt, and read his first reply."
+      },
+      {
+        "label": "Returning to the partner menu",
+        "hint": "After asking for more time, finish the Priest's reply and the player's narration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Early dungeon",
+    "script": "Scenario",
+    "name": "The Priest’s offer after defeat",
+    "conditions": [
+      "Get a Game Over on Floor 1 or 2 with the Hero, Mage, or Warrior before unlocking the Priest. The opening slime fight and tutorial do not qualify."
+    ],
+    "indexes": [
+      4,
+      9,
+      15
+    ],
+    "parts": [
+      {
+        "label": "Opening of the post-defeat scene",
+        "hint": "Get an eligible Game Over on Floor 1 or 2 before unlocking the Priest and read the opening narration."
+      },
+      {
+        "label": "The Priest speaks",
+        "hint": "After the eligible Game Over, continue from the opening footsteps to the Priest's first line."
+      },
+      {
+        "label": "Before the response choice",
+        "hint": "Read the Priest's post-defeat offer through to the yes-or-no prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Early dungeon",
+    "script": "Scenario",
+    "name": "Take the Priest’s hand",
+    "conditions": [
+      "Get a Game Over on Floor 1 or 2 with the Hero, Mage, or Warrior before unlocking the Priest. The opening slime fight and tutorial do not qualify.",
+      "Accept the Priest’s offer to go straight to a Priest-only partner choice."
+    ],
+    "indexes": [
+      40
+    ],
+    "parts": [
+      {
+        "label": "Accepting the offer",
+        "hint": "Say yes to the Priest's post-defeat offer and let his reply play through the transition."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Early dungeon",
+    "script": "Scenario",
+    "name": "Refuse the Priest’s hand",
+    "conditions": [
+      "Get a Game Over on Floor 1 or 2 with the Hero, Mage, or Warrior before unlocking the Priest. The opening slime fight and tutorial do not qualify.",
+      "Decline the Priest’s offer. He still becomes available at the partner menu."
+    ],
+    "indexes": [
+      63,
+      68
+    ],
+    "parts": [
+      {
+        "label": "First reply after the prompt",
+        "hint": "At the post-defeat yes-or-no prompt, choose the second option and read the first reply."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "After the second option, continue until the post-defeat conversation ends."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Floor 1",
+    "script": "Scenario",
+    "name": "A meeting in the dark",
+    "conditions": [
+      "Defeat the Floor 1 boss on the Hero, Mage, or Warrior route and continue through the following cutscenes."
+    ],
+    "indexes": [
+      82,
+      113,
+      146
+    ],
+    "parts": [
+      {
+        "label": "Cutscene introduction",
+        "hint": "On the Hero, Mage, or Warrior route, win the Floor 1 boss fight and advance to the following cutscene."
+      },
+      {
+        "label": "Middle of the meeting",
+        "hint": "Continue the cutscene past the point where the image has fully brightened."
+      },
+      {
+        "label": "End of the meeting",
+        "hint": "Continue through the last exchange and read the final narration as the screen darkens."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Floor 1",
+    "script": "Scenario",
+    "name": "The Outcast’s memories",
+    "conditions": [
+      "Reach the Floor 1 boss with the Hero, Mage, or Priest. The text scrolls during the confrontation before the fight."
+    ],
+    "indexes": [
+      77
+    ],
+    "parts": [
+      {
+        "label": "Scrolling text before battle",
+        "hint": "On the Hero, Mage, or Priest route, play the Floor 1 boss introduction until the text starts scrolling."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Floor 3",
+    "script": "Scenario",
+    "name": "Take the Dropout’s offer",
+    "conditions": [
+      "Hero route: tell the Dropout you’ll save the world with him.",
+      "Warrior route: give up on rescuing the Hero’s party and agree to defeat the Demon Lord with the Dropout.",
+      "Priest route: take the Dropout’s hand at the first offer while the option is available, before the conversation rewinds."
+    ],
+    "indexes": [
+      286,
+      340,
+      453
+    ],
+    "parts": [
+      {
+        "label": "After the choice",
+        "hint": "Take the offer on one of the listed routes and let the first scene after the choice begin."
+      },
+      {
+        "label": "Mid-scene conversation",
+        "hint": "After taking the offer, advance through the opening narration and the conversation that follows."
+      },
+      {
+        "label": "Closing narration",
+        "hint": "Read through the whole sequence after taking the offer. Let the last image settle and the centered text appear."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "A voice in the cell",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      1604,
+      1606
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the cell event and read its first narration."
+      },
+      {
+        "label": "Before the event choice",
+        "hint": "Advance the cell event to its first choice prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "A monster asks to talk",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      1899,
+      1902
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Read the first narration when the talking monster event begins."
+      },
+      {
+        "label": "First dialogue",
+        "hint": "Read through the introduction to the first dialogue before the event choices."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The outstretched statue",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      1987,
+      1988
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the statue event and read its first narration."
+      },
+      {
+        "label": "Before the event choice",
+        "hint": "Read through the statue event’s introduction to the choice prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "A room full of comforts",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2088,
+      2092
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Read the first narration when this room event begins."
+      },
+      {
+        "label": "End of the introduction",
+        "hint": "Read the room description through the line immediately before the choice prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The reflection",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2346,
+      2348
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the mirror event and read its first narration."
+      },
+      {
+        "label": "Before the event choice",
+        "hint": "Read through the mirror event’s introduction to the choice prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The fish with legs",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2562,
+      2564
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the fish event and read its first text."
+      },
+      {
+        "label": "Before the event choice",
+        "hint": "Read past the first two lines and continue to the event menu."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "A body in the passage",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2694,
+      2695
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the body event and read its first narration."
+      },
+      {
+        "label": "Second narration line",
+        "hint": "Read the next narration line before any partner reaction."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The robed congregation",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2792,
+      2794
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the congregation event and read its first narration."
+      },
+      {
+        "label": "First dialogue",
+        "hint": "Read through the introduction to the first dialogue before the event choices."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The meat grinder",
+    "conditions": [
+      "Explore dungeon event tiles until you roll this encounter."
+    ],
+    "indexes": [
+      2968,
+      2969
+    ],
+    "parts": [
+      {
+        "label": "Event introduction",
+        "hint": "Find the grinder event and read its first narration."
+      },
+      {
+        "label": "Before the event choice",
+        "hint": "Read the machine room’s description through to the choice prompt."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "Speak to the reflection",
+    "conditions": [
+      "Ask who is there during the mirror encounter and succeed on the roulette."
+    ],
+    "indexes": [
+      2380,
+      2383
+    ],
+    "parts": [
+      {
+        "label": "First response",
+        "hint": "Ask who is there and succeed on the roulette, then read past any partner response."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "On a successful roll after asking who is there, read through the branch’s closing narration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "Join the congregation’s prayer",
+    "conditions": [
+      "Pray with the robed congregation and succeed on the roulette."
+    ],
+    "indexes": [
+      2819,
+      2822
+    ],
+    "parts": [
+      {
+        "label": "After the roll",
+        "hint": "Choose to pray, succeed on the roulette, and read past any partner response."
+      },
+      {
+        "label": "End of the exchange",
+        "hint": "On a successful prayer roll, read through the branch’s closing narration."
+      }
+    ]
+  },
+  {
+    "route": "Shared",
+    "chapter": "Dungeon encounters",
+    "script": "Dungeon",
+    "name": "The grinder’s other option",
+    "conditions": [
+      "Find the meat grinder with a living partner and 50 Sanity or less. Choose to put your partner in the grinder.",
+      "At 20 Sanity or higher, confirm when prompted."
+    ],
+    "indexes": [
+      3008,
+      3018,
+      3022
+    ],
+    "parts": [
+      {
+        "label": "After the alternate choice",
+        "hint": "The alternate grinder option needs a living partner and at most 50 Sanity. Confirm if prompted and read through the first lines."
+      },
+      {
+        "label": "Middle of the sequence",
+        "hint": "After taking the alternate option, read past the first dialogue."
+      },
+      {
+        "label": "End of the sequence",
+        "hint": "Read through the rest of the alternate branch before the event ends."
+      }
+    ]
+  },
+  {
+    "route": "Hero",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Resolve after defeat",
+    "conditions": [
+      "On the Hero route, fall in battle against the final boss. Choose Never Give Up to retry and reach later variations.",
+      "This dialogue triggers at a Self-Contradiction count of 0 or 1."
+    ],
+    "indexes": [
+      9988,
+      9991
+    ],
+    "parts": [
+      {
+        "label": "Early defeat, first line",
+        "hint": "Fall in the final battle at Self-Contradiction 0 or 1 and read the first line before the retry prompt."
+      },
+      {
+        "label": "Early defeat, second line",
+        "hint": "At the same early defeat, continue through the second line before choosing Never Give Up."
+      }
+    ]
+  },
+  {
+    "route": "Hero",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "The second return",
+    "conditions": [
+      "On the Hero route, fall in battle against the final boss. Choose Never Give Up to retry and reach later variations.",
+      "This dialogue triggers at a Self-Contradiction count of 2."
+    ],
+    "indexes": [
+      10013
+    ],
+    "parts": [
+      {
+        "label": "Defeat at 2 Self-Contradiction",
+        "hint": "Use Never Give Up and fall in the final battle at a Self-Contradiction count of 2."
+      }
+    ]
+  },
+  {
+    "route": "Hero",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Another return",
+    "conditions": [
+      "On the Hero route, fall in battle against the final boss. Choose Never Give Up to retry and reach later variations.",
+      "This dialogue triggers at a Self-Contradiction count of 3."
+    ],
+    "indexes": [
+      10017
+    ],
+    "parts": [
+      {
+        "label": "Defeat at 3 Self-Contradiction",
+        "hint": "Use Never Give Up and fall in the final battle at a Self-Contradiction count of 3."
+      }
+    ]
+  },
+  {
+    "route": "Hero",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "A silent return",
+    "conditions": [
+      "On the Hero route, fall in battle against the final boss. Choose Never Give Up to retry and reach later variations.",
+      "This dialogue triggers at a Self-Contradiction count of 4 or higher."
+    ],
+    "indexes": [
+      10021
+    ],
+    "parts": [
+      {
+        "label": "Defeat at 4+ Self-Contradiction",
+        "hint": "Use Never Give Up and fall in the final battle at a Self-Contradiction count of at least 4."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse brings you back",
+    "conditions": [
+      "Take lethal damage against the Priest while you have enough Curse to recover to 1 HP."
+    ],
+    "indexes": [
+      10674,
+      10675
+    ],
+    "parts": [
+      {
+        "label": "First successful recovery",
+        "hint": "Take lethal damage in the final battle with enough Curse to recover to 1 HP, then read the first line."
+      },
+      {
+        "label": "Reply after recovery",
+        "hint": "On your first successful Curse recovery in the final battle, continue through both lines after the recovery animation."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse runs out",
+    "conditions": [
+      "Take lethal damage against the Priest without enough Curse to recover to 1 HP."
+    ],
+    "indexes": [
+      10747,
+      10805
+    ],
+    "parts": [
+      {
+        "label": "First shortage dialogue",
+        "hint": "Take lethal damage without enough Curse to reach 1 HP and let the one-time shortage dialogue begin."
+      },
+      {
+        "label": "End of the shortage scene",
+        "hint": "Let the one-time shortage sequence play through the closing text before retrying."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse shortage — retry 2",
+    "conditions": [
+      "Run out of Curse on lethal damage against the Priest 2 times in the same final-boss sequence."
+    ],
+    "indexes": [
+      10681
+    ],
+    "parts": [
+      {
+        "label": "Shortage count 2",
+        "hint": "Keep retrying the same final-battle sequence and run short of Curse on lethal damage 2 times."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse shortage — retry 3",
+    "conditions": [
+      "Run out of Curse on lethal damage against the Priest 3 times in the same final-boss sequence."
+    ],
+    "indexes": [
+      10687
+    ],
+    "parts": [
+      {
+        "label": "Shortage count 3",
+        "hint": "Keep retrying the same final-battle sequence and run short of Curse on lethal damage 3 times."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse shortage — retry 4",
+    "conditions": [
+      "Run out of Curse on lethal damage against the Priest 4 times in the same final-boss sequence."
+    ],
+    "indexes": [
+      10691
+    ],
+    "parts": [
+      {
+        "label": "Shortage count 4",
+        "hint": "Keep retrying the same final-battle sequence and run short of Curse on lethal damage 4 times."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse shortage — retry 5",
+    "conditions": [
+      "Run out of Curse on lethal damage against the Priest 5 times in the same final-boss sequence."
+    ],
+    "indexes": [
+      10695
+    ],
+    "parts": [
+      {
+        "label": "Shortage count 5",
+        "hint": "Keep retrying the same final-battle sequence and run short of Curse on lethal damage 5 times."
+      }
+    ]
+  },
+  {
+    "route": "Priest",
+    "chapter": "Floor 5",
+    "script": "Battle",
+    "name": "Curse shortage — retry 6",
+    "conditions": [
+      "Run out of Curse on lethal damage against the Priest 6 or more times in the same final-boss sequence."
+    ],
+    "indexes": [
+      10699
+    ],
+    "parts": [
+      {
+        "label": "Shortage count 6+",
+        "hint": "Keep retrying the same final-battle sequence and run short of Curse on lethal damage at least six times."
+      }
+    ]
+  }
+]

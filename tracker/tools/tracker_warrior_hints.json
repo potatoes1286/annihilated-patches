@@ -1,0 +1,349 @@
+{
+  "Scenario_Warrior1": {
+    "ChoiceOutcastA": {
+      "name": "What Strength Means — Resentment",
+      "conditions": [
+        "Answer the Warrior's question about a world where he solves everything."
+      ],
+      "reveal": [
+        "Pick the answer meaning “I'd hate that. I'd resent you if it happened.”."
+      ]
+    },
+    "ChoiceOutcastB": {
+      "name": "What Strength Means — Acceptance",
+      "conditions": [
+        "Answer the Warrior's question about a world where he solves everything."
+      ],
+      "reveal": [
+        "Pick the answer meaning “I'd hate it, but I think it can't be helped.”."
+      ]
+    },
+    "ChoiceOutcastC": {
+      "name": "What Strength Means — Relief",
+      "conditions": [
+        "Answer the Warrior's question about a world where he solves everything."
+      ],
+      "reveal": [
+        "Pick the answer meaning “I wouldn't mind. I'd be glad to be free of danger.”."
+      ]
+    },
+    "ChoiceOutcastFinalA": {
+      "name": "Judgment — Mercy",
+      "conditions": [
+        "Make a judgment after defeating the Outcast on floor 1."
+      ],
+      "reveal": [
+        "Pick the answer meaning “I want to spare them.”."
+      ]
+    },
+    "ChoiceOutcastFinalB": {
+      "name": "Judgment — Punishment",
+      "conditions": [
+        "Make a judgment after defeating the Outcast on floor 1."
+      ],
+      "reveal": [
+        "Pick the answer meaning “They should die. I can't forgive them.”."
+      ]
+    },
+    "ChoiceOutcastFinalC": {
+      "name": "Judgment — Undecided",
+      "conditions": [
+        "Make a judgment after defeating the Outcast on floor 1."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Defer; I can't choose right now.”."
+      ]
+    },
+    "ChoiceOutcastFinalD": {
+      "name": "Judgment — Formal Trial",
+      "conditions": [
+        "Make a judgment after defeating the Outcast on floor 1."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Defer; they deserve a proper trial.”."
+      ]
+    },
+    "ChoiceOutcastFinalE": {
+      "name": "Judgment — Entrust the Warrior",
+      "conditions": [
+        "Make a judgment after defeating the Outcast on floor 1."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Leave it to the Warrior.”."
+      ]
+    }
+  },
+  "Scenario_Warrior2": {
+    "ChoiceWarriorMamaiBelievePossibility": {
+      "name": "After the Dealer — Possibility",
+      "conditions": [
+        "Respond to the Warrior after the Dealer fight."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Still, we could have believed it was possible.”."
+      ]
+    },
+    "ChoiceWarriorMamaiTellMe": {
+      "name": "After the Dealer — Trust",
+      "conditions": [
+        "Respond to the Warrior after the Dealer fight."
+      ],
+      "reveal": [
+        "Pick the answer meaning “But you could have told me.”."
+      ]
+    },
+    "ChoiceWarriorMamaiMaybeRight": {
+      "name": "After the Dealer — Agreement",
+      "conditions": [
+        "Respond to the Warrior after the Dealer fight."
+      ],
+      "reveal": [
+        "Pick the answer meaning “You may be right.”."
+      ]
+    },
+    "ChoiceWarriorTeianUketomeru": {
+      "name": "The Proposal — Accept for Now",
+      "conditions": [
+        "Answer the Villainess's offer before the floor 2 boss fight. Sanity changes the lead-in dialogue."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Accept for now; decide what to do once his body is restored.”. The Warrior rejects the offer in all three branches, and the fight proceeds."
+      ]
+    },
+    "ChoiceWarriorTeianKotowaru": {
+      "name": "The Proposal — Refuse",
+      "conditions": [
+        "Answer the Villainess's offer before the floor 2 boss fight. Sanity changes the lead-in dialogue."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Refuse the offer.”. The Warrior rejects the offer in all three branches, and the fight proceeds."
+      ]
+    },
+    "ChoiceWarriorTeianMakaseru": {
+      "name": "The Proposal — Entrust the Warrior",
+      "conditions": [
+        "Answer the Villainess's offer before the floor 2 boss fight. Sanity changes the lead-in dialogue."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Leave it to the Warrior.”. The Warrior rejects the offer in all three branches, and the fight proceeds."
+      ]
+    },
+    "ChoiceWarriorBattleAfterKutsugaesu": {
+      "name": "The Earlier Judgment — Reconsider",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Select “Overturn the decision.” A second prompt lets you confirm or back out."
+      ]
+    },
+    "ChoiceWarriorBattleAfterKutsugaesuS": {
+      "name": "The Earlier Judgment — Confirm Reversal",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Select “Overturn the decision,” then “Overturn it anyway.” This rules out the floor 5 rescue variants."
+      ]
+    },
+    "ChoiceWarriorBattleAfterTsuranukuS": {
+      "name": "The Earlier Judgment — Reconsider and Keep",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Select “Overturn the decision,” then “In that case, stick with it.” This preserves the floor 1 precedent."
+      ]
+    },
+    "ChoiceWarriorBattleAfterTsuranuku": {
+      "name": "The Earlier Judgment — Keep",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Select “Stick with the decision.”"
+      ]
+    },
+    "ChoiceWarriorBattleAfterKorosu": {
+      "name": "New Judgment — Punishment",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Choose any floor 1 judgment other than execution. On floor 2, pick “Overturn the decision,” confirm the reversal, then execute the Villainess."
+      ]
+    },
+    "ChoiceWarriorBattleAfterKorosanai": {
+      "name": "New Judgment — Mercy",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Choose execution on floor 1. On floor 2, pick “Overturn the decision,” confirm the reversal, then spare the Villainess. The floor 1 decision still determines the final epilogue."
+      ]
+    },
+    "ToKorosuPoint": {
+      "name": "Earlier Judgment Carried Out — Punishment",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Choose execution on floor 1 and keep that precedent on floor 2. Starting to reverse course and backing out also works."
+      ]
+    },
+    "KorosanaiPoint": {
+      "name": "Earlier Judgment Carried Out — Mercy",
+      "conditions": [
+        "Decide whether to follow the precedent from the floor 1 judgment after defeating the Villainess."
+      ],
+      "reveal": [
+        "Choose anything other than execution on floor 1 and keep that precedent on floor 2. Starting to reverse course and backing out also works."
+      ]
+    },
+    "VillainessBattleAfter": {
+      "name": "After the Villainess",
+      "conditions": [
+        "Defeat the Villainess on floor 2. One scene variant depends on a battle item."
+      ],
+      "reveal": [
+        "Throw the Warrior's Head during the fight on a use that breaks the item to see the broken-head version. Finish with it intact to see the other version."
+      ]
+    }
+  },
+  "Scenario_Warrior3": {
+    "ChoiceWarriorRakudaiWith": {
+      "name": "The Dropout's Offer — Accept",
+      "conditions": [
+        "Answer the Dropout's floor 3 proposal before the fight."
+      ],
+      "reveal": [
+        "Choose to abandon the rescue and defeat the Demon Lord with the Dropout. This ends the route early."
+      ]
+    },
+    "ChoiceWarriorRakudaiKotowaru": {
+      "name": "The Dropout's Offer — Refuse",
+      "conditions": [
+        "Answer the Dropout's floor 3 proposal before the fight."
+      ],
+      "reveal": [
+        "Refuse the offer to fight the Dropout and continue the route."
+      ]
+    },
+    "WarriorChoiceUkenaiConfirmed": {
+      "name": "The Earlier Offer — Speak Up",
+      "conditions": [
+        "Continue past the disabled answers in the earlier floor 3 proposal scene."
+      ],
+      "reveal": [
+        "Once the next prompt appears, choose the answer meaning “I have no intention of accepting.”"
+      ]
+    },
+    "WarriorChoiceUnsaid": {
+      "name": "The Earlier Offer — Stay Silent",
+      "conditions": [
+        "Continue past the disabled answers in the earlier floor 3 proposal scene."
+      ],
+      "reveal": [
+        "Once the next prompt appears, choose the ellipsis."
+      ]
+    }
+  },
+  "Scenario_Warrior5": {
+    "Last1BattleAfter": {
+      "name": "First Trial — After the Fight",
+      "conditions": [
+        "Help changes according to your judgments on floors 1 and 2."
+      ],
+      "reveal": [
+        "Choose anything other than execution on floor 1 and don't confirm a reversal on floor 2 to get help from an earlier opponent. Otherwise, a party member shields you. The battle event occurs before the first illusion's big attack."
+      ]
+    },
+    "Last2BattleAfter": {
+      "name": "Second Trial — After the Fight",
+      "conditions": [
+        "Help changes according to your judgments on floors 1 and 2."
+      ],
+      "reveal": [
+        "Choose anything other than execution on floor 1 and don't confirm a reversal on floor 2 to get help from an earlier opponent. Otherwise, a party member shields you. The battle event occurs before the Hydra's poison blast."
+      ]
+    },
+    "Last3BattleAfter": {
+      "name": "Third Trial — After the Fight",
+      "conditions": [
+        "Help changes according to your judgments on floors 1 and 2."
+      ],
+      "reveal": [
+        "Choose anything other than execution on floor 1 and don't confirm a reversal on floor 2 to get help from an earlier opponent. Otherwise, a party member shields you. The battle event occurs before the third illusion's big attack."
+      ]
+    },
+    "WarriorTomeru": {
+      "name": "The Final Offer — Object",
+      "conditions": [
+        "Reach the final conversation on the Warrior route."
+      ],
+      "reveal": [
+        "Pick “Stop the Warrior anyway” at the first prompt. This opens the second prompt."
+      ]
+    },
+    "WarriorTomeru2": {
+      "name": "The Final Offer — Stand Firm",
+      "conditions": [
+        "At the second prompt in the final conversation, choose to stop the Warrior."
+      ],
+      "reveal": [
+        "Pick the answer meaning “Stop him anyway.” This starts the first duel."
+      ]
+    },
+    "WarriorBattleAfter": {
+      "name": "The First Final Duel",
+      "conditions": [
+        "Fight the Warrior after rejecting the final offer."
+      ],
+      "reveal": [
+        "Reduce the Warrior to 0 HP six times, then use the new action to stop the fight. The following interruption is scripted."
+      ]
+    },
+    "AfterToLv1": {
+      "name": "The Second Final Duel",
+      "conditions": [
+        "Continue after stopping the first duel."
+      ],
+      "reveal": [
+        "Continue through the scripted game-over sequence to reach the level 1 rematch."
+      ]
+    },
+    "WarriorLv1DuelAfter": {
+      "name": "The Rematch Decided",
+      "conditions": [
+        "Win the level 1 duel after stopping the first fight."
+      ]
+    },
+    "WarriorGlitchEnd": {
+      "name": "The Final Offer — Accept",
+      "conditions": [
+        "Hear the Warrior out at the final confrontation."
+      ],
+      "reveal": [
+        "Choose to stop the Warrior at the first prompt, then pick “Actually, I'll accept” at the second. The ending returns you to that prompt with only the option to stop him."
+      ]
+    },
+    "NotKillEnding": {
+      "name": "Warrior Epilogue",
+      "conditions": [
+        "At the second prompt in the final conversation, choose to stop the Warrior. Finish both duels."
+      ],
+      "reveal": [
+        "Choose anything other than execution at the floor 1 judgment. Later choices determine which version of this epilogue you get. Reduce the Warrior to 0 HP six times in the first duel, then use the new action to stop the fight. Continue through the scripted interruption and win the level 1 duel."
+      ]
+    },
+    "KillEnding": {
+      "name": "Warrior Epilogue — The Price of Judgment",
+      "conditions": [
+        "At the second prompt in the final conversation, choose to stop the Warrior. Finish both duels."
+      ],
+      "reveal": [
+        "Choose execution at the floor 1 judgment. The result is the same even if you later spare the Villainess or initially accept the Warrior's final offer. Reduce the Warrior to 0 HP six times in the first duel, then use the new action to stop the fight. Continue through the scripted interruption and win the level 1 duel."
+      ]
+    }
+  }
+}

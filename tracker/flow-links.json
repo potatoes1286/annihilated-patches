@@ -1,0 +1,2371 @@
+{
+  "links": [
+    {
+      "from": "Opening:35",
+      "to": "Opening:237",
+      "kind": "progression",
+      "label": "Win the opening Slime fight",
+      "source": "Opening:290–330"
+    },
+    {
+      "from": "Opening:237",
+      "to": "Opening2:25",
+      "kind": "progression",
+      "label": "Continue to the Hero’s party",
+      "source": "Opening:385"
+    },
+    {
+      "from": "Opening2:25",
+      "to": "Opening3:30",
+      "kind": "progression",
+      "label": "Finish the card game",
+      "source": "Opening2:377"
+    },
+    {
+      "from": "Opening3:30",
+      "to": "Opening3:73",
+      "kind": "conditional",
+      "label": "Talk to the Hero",
+      "source": "Opening3:77"
+    },
+    {
+      "from": "Opening3:30",
+      "to": "Opening3:281",
+      "kind": "conditional",
+      "label": "Talk to the Mage",
+      "source": "Opening3:78"
+    },
+    {
+      "from": "Opening3:30",
+      "to": "Opening3:499",
+      "kind": "conditional",
+      "label": "Talk to the Warrior",
+      "source": "Opening3:79"
+    },
+    {
+      "from": "Opening3:30",
+      "to": "Opening3:736",
+      "kind": "conditional",
+      "label": "Talk to the Priest",
+      "source": "Opening3:80"
+    },
+    {
+      "from": "Opening3:112",
+      "to": "Opening3:168",
+      "kind": "progression",
+      "label": "Continue the Hero’s conversation",
+      "source": "Opening3:211, 239–265"
+    },
+    {
+      "from": "Opening3:140",
+      "to": "Opening3:168",
+      "kind": "progression",
+      "label": "Continue the Hero’s conversation",
+      "source": "Opening3:236–265"
+    },
+    {
+      "from": "Opening3:168",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish a conversation and plan the escape",
+      "source": "Opening3:81, 462"
+    },
+    {
+      "from": "Opening3:281",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish a conversation and plan the escape",
+      "source": "Opening3:81, 846"
+    },
+    {
+      "from": "Opening3:499",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish a conversation and plan the escape",
+      "source": "Opening3:81, 1294"
+    },
+    {
+      "from": "Opening3:736",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish a conversation and plan the escape",
+      "source": "Opening3:81, 1807"
+    },
+    {
+      "from": "Opening3:464",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish the conversation and plan the escape",
+      "source": "Opening3:81, 812"
+    },
+    {
+      "from": "Opening3:487",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish the conversation and plan the escape",
+      "source": "Opening3:81, 824"
+    },
+    {
+      "from": "Opening3:923",
+      "to": "Opening3:1148",
+      "kind": "conditional",
+      "label": "Finish the conversation and plan the escape",
+      "source": "Opening3:81, 1585"
+    },
+    {
+      "from": "Opening3:832",
+      "to": "Opening3:923",
+      "kind": "return",
+      "label": "Return to the ritual choice and refuse",
+      "source": "Opening3:1432–1434, 1547"
+    },
+    {
+      "from": "Opening3:736",
+      "to": "Opening3:832",
+      "kind": "conditional",
+      "label": "Ask about escape and accept the ritual",
+      "source": "Opening3:1389, 1432"
+    },
+    {
+      "from": "Opening3:736",
+      "to": "Opening3:923",
+      "kind": "conditional",
+      "label": "Ask about escape and refuse the ritual",
+      "source": "Opening3:1389, 1434"
+    },
+    {
+      "from": "Opening3:1148",
+      "to": "Opening3:1312",
+      "kind": "conditional",
+      "label": "Choose and confirm the Hero",
+      "source": "Opening3:1986, 2020–2033"
+    },
+    {
+      "from": "Opening3:1312",
+      "to": "Scenario_Hero1.Outcast1",
+      "kind": "progression",
+      "label": "Set out and finish the first section",
+      "source": "Opening3:2357; Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Opening3:1148",
+      "to": "Opening3:1919",
+      "kind": "conditional",
+      "label": "Choose and confirm the Warrior",
+      "source": "Opening3:1987, 2020–2033"
+    },
+    {
+      "from": "Opening3:1919",
+      "to": "Scenario_Warrior1.Outcast1",
+      "kind": "progression",
+      "label": "Set out and finish the first section",
+      "source": "Opening3:3268; Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Opening3:1148",
+      "to": "Opening3:1475",
+      "kind": "conditional",
+      "label": "Choose and confirm the Mage",
+      "source": "Opening3:1988, 2020–2033"
+    },
+    {
+      "from": "Opening3:1148",
+      "to": "Opening3:1818",
+      "kind": "conditional",
+      "label": "Choose and confirm the Priest after unlocking the route",
+      "source": "Opening3:1989, 2020–2033"
+    },
+    {
+      "from": "Opening3:1818",
+      "to": "Scenario_Priest1.Outcast1",
+      "kind": "progression",
+      "label": "Set out and finish the first section",
+      "source": "Opening3:2990; Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Opening3:1475",
+      "to": "Opening3:1666",
+      "kind": "conditional",
+      "label": "Call the staff useless",
+      "source": "Opening3:2652"
+    },
+    {
+      "from": "Opening3:1666",
+      "to": "Scenario_Mage1.Outcast1",
+      "kind": "progression",
+      "label": "Set out and finish the first section",
+      "source": "Opening3:2797; Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Opening3:1475",
+      "to": "Opening3:1700",
+      "kind": "conditional",
+      "label": "Defend the staff",
+      "source": "Opening3:2653"
+    },
+    {
+      "from": "Opening3:1700",
+      "to": "Scenario_Mage1.Outcast1",
+      "kind": "progression",
+      "label": "Set out and finish the first section",
+      "source": "Opening3:2797; Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Opening3:1475",
+      "to": "Opening3:1552",
+      "kind": "conditional",
+      "label": "Reconsider your choice",
+      "source": "Opening3:2471"
+    },
+    {
+      "from": "Opening3:1148",
+      "to": "Opening3:1838",
+      "kind": "conditional",
+      "label": "Reconsider your choice",
+      "source": "Opening3:2863"
+    },
+    {
+      "from": "Opening3:1552",
+      "to": "Opening3:1312",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Hero",
+      "source": "Opening3:1986, 2513"
+    },
+    {
+      "from": "Opening3:1552",
+      "to": "Opening3:1919",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Warrior",
+      "source": "Opening3:1987, 2513"
+    },
+    {
+      "from": "Opening3:1552",
+      "to": "Opening3:1475",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Mage",
+      "source": "Opening3:1988, 2513"
+    },
+    {
+      "from": "Opening3:1552",
+      "to": "Opening3:1818",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Priest",
+      "source": "Opening3:1989, 2513"
+    },
+    {
+      "from": "Opening3:1838",
+      "to": "Opening3:1312",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Hero",
+      "source": "Opening3:1986, 2903"
+    },
+    {
+      "from": "Opening3:1838",
+      "to": "Opening3:1919",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Warrior",
+      "source": "Opening3:1987, 2903"
+    },
+    {
+      "from": "Opening3:1838",
+      "to": "Opening3:1475",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Mage",
+      "source": "Opening3:1988, 2903"
+    },
+    {
+      "from": "Opening3:1838",
+      "to": "Opening3:1818",
+      "kind": "return",
+      "label": "Return to partner selection and choose the Priest",
+      "source": "Opening3:1989, 2903"
+    },
+    {
+      "from": "Scenario:40",
+      "to": "Opening3:1818",
+      "kind": "conditional",
+      "label": "Accept the Priest’s offer and confirm",
+      "source": "Scenario:85; Opening3:1989, 2862"
+    },
+    {
+      "from": "Dungeon:2346",
+      "to": "Dungeon:2380",
+      "kind": "conditional",
+      "label": "Ask who is there and succeed on the roulette",
+      "source": "Dungeon:3196–3198"
+    },
+    {
+      "from": "Dungeon:2792",
+      "to": "Dungeon:2819",
+      "kind": "conditional",
+      "label": "Pray and succeed on the roulette",
+      "source": "Dungeon:3823–3825"
+    },
+    {
+      "from": "Dungeon:2968",
+      "to": "Dungeon:3008",
+      "kind": "conditional",
+      "label": "Choose the partner option and confirm if prompted",
+      "source": "Dungeon:4029–4033, 4066–4080"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastBattleBefore",
+      "to": "Scenario:77",
+      "kind": "conditional",
+      "label": "Read the Outcast’s memories at the confrontation",
+      "source": "Scenario_Hero1:392"
+    },
+    {
+      "from": "Scenario_Mage1.OutcastBattleBefore",
+      "to": "Scenario:77",
+      "kind": "conditional",
+      "label": "Read the Outcast’s memories at the confrontation",
+      "source": "Scenario_Mage1:745"
+    },
+    {
+      "from": "Scenario_Priest1.OutcastBattleBefore",
+      "to": "Scenario:77",
+      "kind": "conditional",
+      "label": "Read the Outcast’s memories at the confrontation",
+      "source": "Scenario_Priest1:593"
+    },
+    {
+      "from": "Scenario_Hero3.ChoiceDropoutWithoutHero",
+      "to": "Scenario:286",
+      "kind": "conditional",
+      "label": "Join the Dropout",
+      "source": "Scenario_Hero3:2280"
+    },
+    {
+      "from": "Scenario_Warrior3.ChoiceWarriorRakudaiWith",
+      "to": "Scenario:286",
+      "kind": "conditional",
+      "label": "Join the Dropout",
+      "source": "Scenario_Warrior3:1580"
+    },
+    {
+      "from": "Scenario_Priest3.BadEnding",
+      "to": "Scenario:286",
+      "kind": "conditional",
+      "label": "Join the Dropout before the rollback",
+      "source": "Scenario_Priest3:1747"
+    },
+    {
+      "from": "Scenario_Hero1.Outcast1",
+      "to": "Scenario_Hero1.Outcast2",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero1.Outcast2",
+      "to": "Scenario_Hero1.OutcastBattleBefore",
+      "kind": "progression",
+      "label": "Advance to the floor boss",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastBattleBefore",
+      "to": "Scenario_Hero1.OutcastBattleAfter",
+      "kind": "progression",
+      "label": "Win the Outcast fight",
+      "source": "Scenario_Hero1:570–571"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastChoiceBelieveHero",
+      "to": "Scenario_Hero2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastChoiceCantTrustHero",
+      "to": "Scenario_Hero2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastChoiceUnknown",
+      "to": "Scenario_Hero2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero1.OutcastBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Warrior1.Outcast1",
+      "to": "Scenario_Warrior1.Outcast2",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior1.Outcast2",
+      "to": "Scenario_Warrior1.Outcast3",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior1.Outcast3",
+      "to": "Scenario_Warrior1.OutcastBattleBefore",
+      "kind": "progression",
+      "label": "Advance to the floor boss",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleBefore",
+      "to": "Scenario_Warrior1.OutcastBattleAfter",
+      "kind": "progression",
+      "label": "Win the Outcast fight",
+      "source": "Scenario_Warrior1:1297–1305"
+    },
+    {
+      "from": "Scenario_Warrior1.ChoiceOutcastFinalA",
+      "to": "Scenario_Warrior2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior1.ChoiceOutcastFinalB",
+      "to": "Scenario_Warrior2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior1.ChoiceOutcastFinalC",
+      "to": "Scenario_Warrior2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior1.ChoiceOutcastFinalD",
+      "to": "Scenario_Warrior2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior1.ChoiceOutcastFinalE",
+      "to": "Scenario_Warrior2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Mage1.Outcast1",
+      "to": "Scenario_Mage1.Outcast2",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage1.Outcast2",
+      "to": "Scenario_Mage1.OutcastBattleBefore",
+      "kind": "progression",
+      "label": "Advance to the floor boss",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage1.OutcastBattleBefore",
+      "to": "Scenario_Mage1.OutcastBattleAfter",
+      "kind": "progression",
+      "label": "Win the Outcast fight",
+      "source": "Scenario_Mage1:829–835"
+    },
+    {
+      "from": "Scenario_Mage1.MageChoiceRiyuuHuyou",
+      "to": "Scenario_Mage2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Mage1.MageChoiceRiyuuToku",
+      "to": "Scenario_Mage2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Mage1.OutcastBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Priest1.Outcast1",
+      "to": "Scenario_Priest1.Outcast2",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest1.Outcast2",
+      "to": "Scenario_Priest1.Outcast3",
+      "kind": "progression",
+      "label": "Finish the next section",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest1.Outcast3",
+      "to": "Scenario_Priest1.OutcastBattleBefore",
+      "kind": "progression",
+      "label": "Advance to the floor boss",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest1.OutcastBattleBefore",
+      "to": "Scenario_Priest1.OutcastBattleAfter",
+      "kind": "progression",
+      "label": "Win the Outcast fight",
+      "source": "Scenario_Priest1:680–686"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceTrust",
+      "to": "Scenario_Priest2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceNotTrust",
+      "to": "Scenario_Priest2.ToDungeon2",
+      "kind": "progression",
+      "label": "Clear Floor 1 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero2.ToDungeon2",
+      "to": "Scenario_Hero2.Villainess2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero2.Villainess2",
+      "to": "Scenario_Hero2.Villainess3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero2.Villainess3",
+      "to": "Scenario_Hero2.VillainessAfterDealer",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessAfterDealer",
+      "to": "Scenario_Hero2.VillainessBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior2.ToDungeon2",
+      "to": "Scenario_Warrior2.Villainess1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:457–470, 558–568"
+    },
+    {
+      "from": "Scenario_Warrior2.Villainess1",
+      "to": "Scenario_Warrior2.Villainess2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior2.Villainess2",
+      "to": "Scenario_Warrior2.Villainess3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior2.Villainess3",
+      "to": "Scenario_Warrior2.DealerBattleAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior2.DealerBattleAfter",
+      "to": "Scenario_Warrior2.VillainessBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage2.ToDungeon2",
+      "to": "Scenario_Mage2.Villainess1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage2.Villainess1",
+      "to": "Scenario_Mage2.Villainess2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage2.Villainess2",
+      "to": "Scenario_Mage2.Villainess3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage2.Villainess3",
+      "to": "Scenario_Mage2.VillainessBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest2.ToDungeon2",
+      "to": "Scenario_Priest2.Villainess1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest2.Villainess1",
+      "to": "Scenario_Priest2.Villainess2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest2.Villainess2",
+      "to": "Scenario_Priest2.Villainess3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest2.Villainess3",
+      "to": "Scenario_Priest2.EliteBattleAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest2.EliteBattleAfter",
+      "to": "Scenario_Priest2.VillainessBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero3.ToDungeon3",
+      "to": "Scenario_Hero3.Dropout1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout1",
+      "to": "Scenario_Hero3.Dropout2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2",
+      "to": "Scenario_Hero3.Dropout3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3",
+      "to": "Scenario_Hero3.Dropout3_EliteAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3_EliteAfter",
+      "to": "Scenario_Hero3.DropoutBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior3.ToDungeon3",
+      "to": "Scenario_Warrior3.Dropout1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior3.Dropout1",
+      "to": "Scenario_Warrior3.Dropout2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior3.Dropout2",
+      "to": "Scenario_Warrior3.Dropout3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior3.Dropout3",
+      "to": "Scenario_Warrior3.DropoutBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage3.ToDungeon3",
+      "to": "Scenario_Mage3.Dropout1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage3.Dropout1",
+      "to": "Scenario_Mage3.Dropout2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage3.Dropout2",
+      "to": "Scenario_Mage3.Elite3BattleAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage3.Elite3BattleAfter",
+      "to": "Scenario_Mage3.DropoutBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.ToDungeon3",
+      "to": "Scenario_Priest3.Dropout1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.Dropout1",
+      "to": "Scenario_Priest3.Dropout2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.Dropout2",
+      "to": "Scenario_Priest3.Dropout3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.Dropout3",
+      "to": "Scenario_Priest3.EliteBattle3After",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.EliteBattle3After",
+      "to": "Scenario_Priest3.DropoutBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero4.ToDungeon4",
+      "to": "Scenario_Hero4.Slime1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero4.Slime1",
+      "to": "Scenario_Hero4.Slime2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:550–568, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero4.Slime2",
+      "to": "Scenario_Hero4.Slime3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero4.Slime3",
+      "to": "Scenario_Hero4.Slime3_EliteAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero4.Slime3_EliteAfter",
+      "to": "Scenario_Hero4.SlimeBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior4.ToDungeon4",
+      "to": "Scenario_Warrior4.Slime1",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:457–470, 558–568"
+    },
+    {
+      "from": "Scenario_Warrior4.Slime1",
+      "to": "Scenario_Warrior4.Slime2",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:457–470, 558–568"
+    },
+    {
+      "from": "Scenario_Warrior4.Slime2",
+      "to": "Scenario_Warrior4.Slime3",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior4.Slime3",
+      "to": "Scenario_Warrior4.GiantBattleAfter",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:389–403, 4558–4562"
+    },
+    {
+      "from": "Scenario_Warrior4.GiantBattleAfter",
+      "to": "Scenario_Warrior4.SlimeBattleBefore",
+      "kind": "progression",
+      "label": "Advance through the floor",
+      "source": "Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessBattleBefore",
+      "to": "Scenario_Hero2.VillainessBattleAfter",
+      "kind": "progression",
+      "label": "Win the Villainess fight",
+      "source": "Scenario_Hero2:1338–1342"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Warrior2.VillainessBattleBefore",
+      "to": "Scenario_Warrior2.VillainessBattleAfter",
+      "kind": "progression",
+      "label": "Win the Villainess fight",
+      "source": "Scenario_Warrior2:3359–3366"
+    },
+    {
+      "from": "Scenario_Warrior2.VillainessBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario_Mage2.VillainessBattleAfter",
+      "kind": "progression",
+      "label": "Win the Villainess fight",
+      "source": "Scenario_Mage2:2314–2316"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario:4",
+      "kind": "failure",
+      "label": "First qualifying defeat on Floor 1 or 2",
+      "source": "GameOver:38–50"
+    },
+    {
+      "from": "Scenario_Priest2.VillainessBattleBefore",
+      "to": "Scenario_Priest2.VillainessBattleAfter",
+      "kind": "progression",
+      "label": "Win the Villainess fight",
+      "source": "Scenario_Priest2:1499–1501"
+    },
+    {
+      "from": "Scenario_Hero2.ChoiceVillainessLastTsurai",
+      "to": "Scenario_Hero3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero2.ChoiceVillainessLastKaibutsu",
+      "to": "Scenario_Hero3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero2.ChoiceVillainessLastWakaranai",
+      "to": "Scenario_Hero3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior2.ToKorosuPoint",
+      "to": "Scenario_Warrior3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior2.KorosanaiPoint",
+      "to": "Scenario_Warrior3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterKorosu",
+      "to": "Scenario_Warrior3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterKorosanai",
+      "to": "Scenario_Warrior3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleAfter",
+      "to": "Scenario_Mage3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Priest2.VillainessBattleAfter",
+      "to": "Scenario_Priest3.ToDungeon3",
+      "kind": "progression",
+      "label": "Clear Floor 2 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2HeroChoice1Hai",
+      "to": "Scenario_Hero3.Dropout2HeroChoice2",
+      "kind": "progression",
+      "label": "Continue the conversation after saying yes",
+      "source": "Scenario_Hero3:927–941"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3",
+      "to": "Scenario_Hero3.Dropout3SanSuccess",
+      "kind": "conditional",
+      "label": "Meet the Sanity threshold of 5, 20 or 40, based on earlier choices",
+      "source": "Scenario_Hero3:1560–1587"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3SanSuccess",
+      "to": "Scenario_Hero3.Dropout3_EliteAfter",
+      "kind": "progression",
+      "label": "Win the elite encounter and continue",
+      "source": "Scenario_Hero3:1632–1687"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3",
+      "to": "Scenario_Hero3.Dropout3SanFail",
+      "kind": "conditional",
+      "label": "Fall below the Sanity threshold set by earlier choices",
+      "source": "Scenario_Hero3:1560–1587"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout3SanFail",
+      "to": "Scenario_Hero3.Dropout3_EliteAfter",
+      "kind": "progression",
+      "label": "Win the elite encounter and continue",
+      "source": "Scenario_Hero3:1632–1687"
+    },
+    {
+      "from": "Scenario_Hero3.ChoiceDropoutWithHero",
+      "to": "Scenario_Hero3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Defeat the Dropout",
+      "source": "Scenario_Hero3:2220–2221"
+    },
+    {
+      "from": "Scenario_Hero3.ChoiceDropoutNobody",
+      "to": "Scenario_Hero3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Defeat the Dropout",
+      "source": "Scenario_Hero3:2356–2358"
+    },
+    {
+      "from": "Scenario_Hero3.DropoutBattleAfter",
+      "to": "Scenario_Hero4.ToDungeon4",
+      "kind": "progression",
+      "label": "Clear Floor 3 and continue to Floor 4",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero4.ToDungeon4",
+      "to": "Scenario_Hero4.ToDungeon4NotBelieve",
+      "kind": "conditional",
+      "label": "If you chose to trust no one",
+      "source": "Scenario_Hero4:3–12"
+    },
+    {
+      "from": "Scenario_Hero4.ToDungeon4NotBelieve",
+      "to": "Scenario_Hero4.SlimeBattleBeforeNotBelieveRoute",
+      "kind": "conditional",
+      "label": "Advance to the Slime on the distrust path",
+      "source": "Dungeon:483–504, 4558–4562; Scenario_Hero4:1133–1135"
+    },
+    {
+      "from": "Scenario_Hero4.SlimeBattleBeforeNotBelieveRoute",
+      "to": "Scenario_Hero4.SlimeBattleAfterNotBelieve",
+      "kind": "progression",
+      "label": "Win the Slime fight on the distrust path",
+      "source": "Scenario_Hero4:1732–1743"
+    },
+    {
+      "from": "Scenario_Hero4.SlimeBattleBefore",
+      "to": "Scenario_Hero4.SlimePastDungeonFlashback",
+      "kind": "conditional",
+      "label": "Continue through the flashback on the Hero’s side",
+      "source": "Scenario_Hero4:1194–1195"
+    },
+    {
+      "from": "Scenario_Hero4.SlimePastDungeonFlashback",
+      "to": "Scenario_Hero4.SlimeBattleAfter",
+      "kind": "conditional",
+      "label": "Continue and win the Slime fight",
+      "source": "Scenario_Hero4:1194–1195, 1434–1438"
+    },
+    {
+      "from": "Scenario_Hero4.SlimeBattleAfter",
+      "to": "Scenario_Hero5.ToDungeon5",
+      "kind": "progression",
+      "label": "Clear Floor 4 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior3.ChoiceWarriorRakudaiKotowaru",
+      "to": "Scenario_Warrior3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Refuse the Dropout and win the fight",
+      "source": "Scenario_Warrior3:1545–1550"
+    },
+    {
+      "from": "Scenario_Warrior3.DropoutBattleAfter",
+      "to": "Scenario_Warrior4.ToDungeon4",
+      "kind": "progression",
+      "label": "Clear Floor 3 and take the passage onward",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Warrior4.SlimeBattleBefore",
+      "to": "Scenario_Warrior5.ToDungeon5",
+      "kind": "progression",
+      "label": "Win the Slime fight and take the passage onward",
+      "source": "Scenario_Warrior4:1356; Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Mage3.DropoutBattleBefore",
+      "to": "Scenario_Mage3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Win the Dropout fight",
+      "source": "Scenario_Mage3:960–966"
+    },
+    {
+      "from": "Scenario_Mage3.MageChoiceGetMaryoku",
+      "to": "Scenario_Mage4.ToDungeon4MaryokuRoute",
+      "kind": "conditional",
+      "label": "Regain magic",
+      "source": "Dungeon:435–456, 541–548; Scenario_Mage4:38–39"
+    },
+    {
+      "from": "Scenario_Mage4.ToDungeon4MaryokuRoute",
+      "to": "Scenario_Mage4.Slime1MaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Regain magic",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.Slime1MaryokuRoute",
+      "to": "Scenario_Mage4.Slime2MaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Regain magic",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.Slime2MaryokuRoute",
+      "to": "Scenario_Mage4.SlimeBattleBeforeMaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Regain magic",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.SlimeBattleBeforeMaryokuRoute",
+      "to": "Scenario_Mage4.SlimeBattleAfterMaryokuRoute",
+      "kind": "conditional",
+      "label": "Win the Slime fight · Regain magic",
+      "source": "Scenario_Mage4:1319–1334"
+    },
+    {
+      "from": "Scenario_Mage3.MageChoiceNotMaryoku",
+      "to": "Scenario_Mage4.ToDungeon4NotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Leave magic behind",
+      "source": "Dungeon:435–456, 541–548; Scenario_Mage4:38–39"
+    },
+    {
+      "from": "Scenario_Mage4.ToDungeon4NotMaryokuRoute",
+      "to": "Scenario_Mage4.Slime1NotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Leave magic behind",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.Slime1NotMaryokuRoute",
+      "to": "Scenario_Mage4.Slime2NotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Leave magic behind",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.Slime2NotMaryokuRoute",
+      "to": "Scenario_Mage4.SlimeBattleBeforeNotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Leave magic behind",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Mage4.SlimeBattleBeforeNotMaryokuRoute",
+      "to": "Scenario_Mage4.SlimeBattleAfterNotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Win the Slime fight · Leave magic behind",
+      "source": "Scenario_Mage4:1319–1334"
+    },
+    {
+      "from": "Scenario_Mage4.SlimeBattleAfterMaryokuRoute",
+      "to": "Scenario_Mage5.ToDungeon5",
+      "kind": "conditional",
+      "label": "Enter Floor 5 with restored magic",
+      "source": "Dungeon:435–456, 541–548; Dungeon:1265–1271"
+    },
+    {
+      "from": "Scenario_Mage4.MageChoicekokuhakusuki",
+      "to": "Scenario_Mage5.ToDungeon5NotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Enter Floor 5 without restored magic",
+      "source": "Dungeon:435–456, 541–548; Dungeon:1265–1271; Scenario_Mage5:34"
+    },
+    {
+      "from": "Scenario_Mage4.MageChoicekokuhakuflat",
+      "to": "Scenario_Mage5.ToDungeon5NotMaryokuRoute",
+      "kind": "conditional",
+      "label": "Enter Floor 5 without restored magic",
+      "source": "Dungeon:435–456, 541–548; Dungeon:1265–1271; Scenario_Mage5:34"
+    },
+    {
+      "from": "Scenario_Priest3.ChoiceTakeHand",
+      "to": "Scenario_Priest3.BadEnding",
+      "kind": "conditional",
+      "label": "Take the Dropout’s hand before the rollback",
+      "source": "Scenario_Priest3:1700–1704, 1735–1747"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleAfter",
+      "to": "Scenario_Priest3.DropoutBattleAfterPriestDeny",
+      "kind": "conditional",
+      "label": "After refusing the Dropout’s hand",
+      "source": "Scenario_Priest3:1752–1764"
+    },
+    {
+      "from": "Scenario_Priest3.ChoicePriestLook",
+      "to": "Scenario_Priest3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Win the Dropout fight",
+      "source": "Scenario_Priest3:1382–1384"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleAfter",
+      "to": "Scenario_Priest4.ToDungeon4SanLow",
+      "kind": "conditional",
+      "label": "Look toward the Priest",
+      "source": "Dungeon:435–456, 541–548; Scenario_Priest4:21–26"
+    },
+    {
+      "from": "Scenario_Priest4.ToDungeon4SanLow",
+      "to": "Scenario_Priest4.Slime1SanLow",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Look toward the Priest",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Slime1SanLow",
+      "to": "Scenario_Priest4.Slime2SanLow",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Look toward the Priest",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Slime2SanLow",
+      "to": "Scenario_Priest4.Elite4BattleAfterSanLow",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Look toward the Priest",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Elite4BattleAfterSanLow",
+      "to": "Scenario_Priest4.SlimeBattleBeforeSanLow",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Look toward the Priest",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest3.ChoiceRefuseHand",
+      "to": "Scenario_Priest3.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Win the Dropout fight",
+      "source": "Scenario_Priest3:1691–1693"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleAfter",
+      "to": "Scenario_Priest4.ToDungeon4SanHigh",
+      "kind": "conditional",
+      "label": "Refuse the Dropout’s hand",
+      "source": "Dungeon:435–456, 541–548; Scenario_Priest4:21–26"
+    },
+    {
+      "from": "Scenario_Priest4.ToDungeon4SanHigh",
+      "to": "Scenario_Priest4.Slime1SanHigh",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Refuse the Dropout’s hand",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Slime1SanHigh",
+      "to": "Scenario_Priest4.Slime2SanHigh",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Refuse the Dropout’s hand",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Slime2SanHigh",
+      "to": "Scenario_Priest4.Elite4BattleAfterSanHigh",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Refuse the Dropout’s hand",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.Elite4BattleAfterSanHigh",
+      "to": "Scenario_Priest4.SlimeBattleBeforeSanHigh",
+      "kind": "conditional",
+      "label": "Advance through Floor 4 · Refuse the Dropout’s hand",
+      "source": "Dungeon:550–568, 4558–4562; Dungeon:389–403, 4558–4562; Dungeon:483–504, 4558–4562"
+    },
+    {
+      "from": "Scenario_Priest4.SlimeBattleBeforeSanLow",
+      "to": "Scenario_Priest4.SlimeSanLowBattleAfter",
+      "kind": "conditional",
+      "label": "Reach the low-Sanity aftermath",
+      "source": "Scenario_Priest4:2116–2119, 2242–2255"
+    },
+    {
+      "from": "Scenario_Priest4.SlimeBattleBeforeSanHigh",
+      "to": "Scenario_Priest4.SlimeBattleAfterSanHigh",
+      "kind": "conditional",
+      "label": "Win the Slime fight on the other branch",
+      "source": "Scenario_Priest4:2232, 2242–2250"
+    },
+    {
+      "from": "Scenario_Priest4.SlimeSanLowBattleAfter",
+      "to": "Scenario_Priest3.DropoutBattleBefore",
+      "kind": "return",
+      "label": "Story rolls back to the Floor 3 choice",
+      "source": "Scenario_Priest4:2642–2644, 2670–2686"
+    },
+    {
+      "from": "Scenario_Priest4.ChoicePriestDontWantToDie",
+      "to": "Scenario_Priest5.ToDungeon5",
+      "kind": "conditional",
+      "label": "Choose to keep the Priest alive and continue",
+      "source": "Dungeon:435–456, 541–548"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessBattleAfter",
+      "to": "Scenario_Hero2.ChoiceVillainessLastTsurai",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero2:1493"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessBattleAfter",
+      "to": "Scenario_Hero2.ChoiceVillainessLastKaibutsu",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero2:1494"
+    },
+    {
+      "from": "Scenario_Hero2.VillainessBattleAfter",
+      "to": "Scenario_Hero2.ChoiceVillainessLastWakaranai",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero2:1495"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2HeroChoice1Hai",
+      "to": "Scenario_Hero3.Dropout2HeroChoiceTekiHai",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero3:1050"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2HeroChoice1Hai",
+      "to": "Scenario_Hero3.Dropout2HeroChoiceTekiIie",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero3:1051"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2HeroChoice1Iie",
+      "to": "Scenario_Hero3.Dropout2HeroChoiceTekiHai",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero3:1050"
+    },
+    {
+      "from": "Scenario_Hero3.Dropout2HeroChoice1Iie",
+      "to": "Scenario_Hero3.Dropout2HeroChoiceTekiIie",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Hero3:1051"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleAfter",
+      "to": "Scenario_Warrior1.ChoiceOutcastFinalA",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior1:1540"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleAfter",
+      "to": "Scenario_Warrior1.ChoiceOutcastFinalB",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior1:1541"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleAfter",
+      "to": "Scenario_Warrior1.ChoiceOutcastFinalC",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior1:1542"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleAfter",
+      "to": "Scenario_Warrior1.ChoiceOutcastFinalD",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior1:1543"
+    },
+    {
+      "from": "Scenario_Warrior1.OutcastBattleAfter",
+      "to": "Scenario_Warrior1.ChoiceOutcastFinalE",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior1:1544"
+    },
+    {
+      "from": "Scenario_Warrior2.VillainessBattleBefore",
+      "to": "Scenario_Warrior2.ChoiceWarriorTeianUketomeru",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior2:2957"
+    },
+    {
+      "from": "Scenario_Warrior2.VillainessBattleBefore",
+      "to": "Scenario_Warrior2.ChoiceWarriorTeianKotowaru",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior2:2958"
+    },
+    {
+      "from": "Scenario_Warrior2.VillainessBattleBefore",
+      "to": "Scenario_Warrior2.ChoiceWarriorTeianMakaseru",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior2:2959"
+    },
+    {
+      "from": "Scenario_Warrior3.Dropout2",
+      "to": "Scenario_Warrior3.WarriorChoiceUkenaiConfirmed",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior3:772"
+    },
+    {
+      "from": "Scenario_Warrior3.Dropout2",
+      "to": "Scenario_Warrior3.WarriorChoiceUnsaid",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior3:773"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorTomeru",
+      "to": "Scenario_Warrior5.WarriorTomeru2",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior5:1148"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorTomeru",
+      "to": "Scenario_Warrior5.WarriorGlitchEnd",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Warrior5:1149"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchFloor",
+      "to": "Scenario_Mage1.ChoiceMageReturn",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:197"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchFloor",
+      "to": "Scenario_Mage1.ChoiceMageProtectNext",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:198"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchFloor",
+      "to": "Scenario_Mage1.ChoiceMageNoMorePain",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:199"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchFloor",
+      "to": "Scenario_Mage1.ChoiceMageUnderstood",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:201"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchFloor",
+      "to": "Scenario_Mage1.ChoiceMageQuestionTrap",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:202"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchWall",
+      "to": "Scenario_Mage1.ChoiceMageReturn",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:197"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchWall",
+      "to": "Scenario_Mage1.ChoiceMageProtectNext",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:198"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchWall",
+      "to": "Scenario_Mage1.ChoiceMageNoMorePain",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:199"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchWall",
+      "to": "Scenario_Mage1.ChoiceMageUnderstood",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:201"
+    },
+    {
+      "from": "Scenario_Mage1.ChoiceMageSearchWall",
+      "to": "Scenario_Mage1.ChoiceMageQuestionTrap",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:202"
+    },
+    {
+      "from": "Scenario_Mage1.OutcastBattleAfter",
+      "to": "Scenario_Mage1.MageChoiceRiyuuHuyou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:1099"
+    },
+    {
+      "from": "Scenario_Mage1.OutcastBattleAfter",
+      "to": "Scenario_Mage1.MageChoiceRiyuuToku",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage1:1100"
+    },
+    {
+      "from": "Scenario_Mage2.AgreedTraitor",
+      "to": "Scenario_Mage2.RefuseAbandon",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:554"
+    },
+    {
+      "from": "Scenario_Mage2.AgreedTraitor",
+      "to": "Scenario_Mage2.ResolveToReturn",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:555"
+    },
+    {
+      "from": "Scenario_Mage2.AgreedTraitor",
+      "to": "Scenario_Mage2.JokeAboutMage",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:556"
+    },
+    {
+      "from": "Scenario_Mage2.AlsoSuspected",
+      "to": "Scenario_Mage2.RefuseAbandon",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:554"
+    },
+    {
+      "from": "Scenario_Mage2.AlsoSuspected",
+      "to": "Scenario_Mage2.ResolveToReturn",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:555"
+    },
+    {
+      "from": "Scenario_Mage2.AlsoSuspected",
+      "to": "Scenario_Mage2.JokeAboutMage",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:556"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw3",
+      "to": "Scenario_Mage2.MageShowdownWin",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:929"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw3",
+      "to": "Scenario_Mage2.MagePokerFold",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:930"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw1",
+      "to": "Scenario_Mage2.MageShowdownWin",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:929"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw1",
+      "to": "Scenario_Mage2.MagePokerFold",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:930"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw5",
+      "to": "Scenario_Mage2.MageShowdownWin",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:929"
+    },
+    {
+      "from": "Scenario_Mage2.MagePokerDraw5",
+      "to": "Scenario_Mage2.MagePokerFold",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:930"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario_Mage2.VChoiceAtama",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:1939"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario_Mage2.VChoiceItizu",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:1940"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario_Mage2.VChoiceKao",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:1941"
+    },
+    {
+      "from": "Scenario_Mage2.VillainessBattleBefore",
+      "to": "Scenario_Mage2.VChoiceNai",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:1942"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceAtama",
+      "to": "Scenario_Mage2.VMeChoiceSyubou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2047"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceAtama",
+      "to": "Scenario_Mage2.VMeChoiceOsoi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2048"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceAtama",
+      "to": "Scenario_Mage2.VMeChoiceNingyou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2049"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceAtama",
+      "to": "Scenario_Mage2.VMeChoiceKonomi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2050"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceItizu",
+      "to": "Scenario_Mage2.VMeChoiceSyubou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2047"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceItizu",
+      "to": "Scenario_Mage2.VMeChoiceOsoi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2048"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceItizu",
+      "to": "Scenario_Mage2.VMeChoiceNingyou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2049"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceItizu",
+      "to": "Scenario_Mage2.VMeChoiceKonomi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2050"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceKao",
+      "to": "Scenario_Mage2.VMeChoiceSyubou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2047"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceKao",
+      "to": "Scenario_Mage2.VMeChoiceOsoi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2048"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceKao",
+      "to": "Scenario_Mage2.VMeChoiceNingyou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2049"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceKao",
+      "to": "Scenario_Mage2.VMeChoiceKonomi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2050"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceNai",
+      "to": "Scenario_Mage2.VMeChoiceSyubou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2047"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceNai",
+      "to": "Scenario_Mage2.VMeChoiceOsoi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2048"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceNai",
+      "to": "Scenario_Mage2.VMeChoiceNingyou",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2049"
+    },
+    {
+      "from": "Scenario_Mage2.VChoiceNai",
+      "to": "Scenario_Mage2.VMeChoiceKonomi",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage2:2050"
+    },
+    {
+      "from": "Scenario_Mage3.DropoutBattleAfter",
+      "to": "Scenario_Mage3.MageChoiceGetMaryoku",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage3:1169"
+    },
+    {
+      "from": "Scenario_Mage3.DropoutBattleAfter",
+      "to": "Scenario_Mage3.MageChoiceNotMaryoku",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Mage3:1170"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceSlash",
+      "to": "Scenario_Priest1.PriestChoiceTrust",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest1:1158"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceSlash",
+      "to": "Scenario_Priest1.PriestChoiceNotTrust",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest1:1159"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceNotSlash",
+      "to": "Scenario_Priest1.PriestChoiceTrust",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest1:1158"
+    },
+    {
+      "from": "Scenario_Priest1.PriestChoiceNotSlash",
+      "to": "Scenario_Priest1.PriestChoiceNotTrust",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest1:1159"
+    },
+    {
+      "from": "Scenario_Priest3.ToDungeon3",
+      "to": "Scenario_Priest3.ChoicePriestDeny",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest3:261"
+    },
+    {
+      "from": "Scenario_Priest3.ToDungeon3",
+      "to": "Scenario_Priest3.ChoicePriestBelieve",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest3:262"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleBefore",
+      "to": "Scenario_Priest3.ChoicePriestLook",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest3:1164"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleBefore",
+      "to": "Scenario_Priest3.ChoiceRefuseHand",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest3:1165"
+    },
+    {
+      "from": "Scenario_Priest3.DropoutBattleBefore",
+      "to": "Scenario_Priest3.ChoiceTakeHand",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest3:1166"
+    },
+    {
+      "from": "Scenario_Priest4.SlimeBattleAfterSanHigh",
+      "to": "Scenario_Priest4.ChoicePriestDontWantToDie",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest4:2912"
+    },
+    {
+      "from": "Scenario_Priest4.SlimeBattleAfterSanHigh",
+      "to": "Scenario_Priest4.ChoicePriestJustLookedDown",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest4:2913"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestUnderstand",
+      "to": "Scenario_Priest5.ChoicePriestShakeHead",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest5:141"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestUnderstand",
+      "to": "Scenario_Priest5.ChoicePriestNod",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest5:142"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestHappy",
+      "to": "Scenario_Priest5.ChoicePriestShakeHead",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest5:141"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestHappy",
+      "to": "Scenario_Priest5.ChoicePriestNod",
+      "kind": "conditional",
+      "label": "Choose at the dialogue prompt",
+      "source": "Scenario_Priest5:142"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterKutsugaesuS",
+      "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterKorosu",
+      "kind": "conditional",
+      "label": "Reverse the decision and execute the Villainess if you spared the Outcast",
+      "source": "Scenario_Warrior2:3544–3545"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterKutsugaesuS",
+      "to": "Scenario_Warrior2.ChoiceWarriorBattleAfterKorosanai",
+      "kind": "conditional",
+      "label": "Reverse the decision and spare the Villainess if you executed the Outcast",
+      "source": "Scenario_Warrior2:3546–3547"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranuku",
+      "to": "Scenario_Warrior2.ToKorosuPoint",
+      "kind": "conditional",
+      "label": "Keep the decision to execute the Outcast",
+      "source": "Scenario_Warrior2:3706–3720"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranuku",
+      "to": "Scenario_Warrior2.KorosanaiPoint",
+      "kind": "conditional",
+      "label": "Keep the decision to spare or defer judgment on the Outcast",
+      "source": "Scenario_Warrior2:3709–3715"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranukuS",
+      "to": "Scenario_Warrior2.ToKorosuPoint",
+      "kind": "conditional",
+      "label": "Keep the decision to execute the Outcast",
+      "source": "Scenario_Warrior2:3706–3720"
+    },
+    {
+      "from": "Scenario_Warrior2.ChoiceWarriorBattleAfterTsuranukuS",
+      "to": "Scenario_Warrior2.KorosanaiPoint",
+      "kind": "conditional",
+      "label": "Keep the decision to spare or defer judgment on the Outcast",
+      "source": "Scenario_Warrior2:3709–3715"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroCantDefeatForWorld",
+      "to": "Scenario_Hero5.Floor5",
+      "kind": "progression",
+      "label": "Enter the final floor",
+      "source": "Dungeon:1357–1360"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroWillDefeatForWorld",
+      "to": "Scenario_Hero5.Floor5",
+      "kind": "progression",
+      "label": "Enter the final floor",
+      "source": "Dungeon:1357–1360"
+    },
+    {
+      "from": "Scenario_Hero5.Floor5",
+      "to": "Scenario_Hero5.OutcastEvent",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1360–1365"
+    },
+    {
+      "from": "Scenario_Hero5.OutcastEvent",
+      "to": "Scenario_Hero5.OutcastMemory",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1365"
+    },
+    {
+      "from": "Scenario_Hero5.OutcastBattleAfter",
+      "to": "Scenario_Hero5.VillainessMemory",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1365–1370"
+    },
+    {
+      "from": "Scenario_Hero5.VillainnessBattleAfter",
+      "to": "Scenario_Hero5.DropoutMemory",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1370–1375"
+    },
+    {
+      "from": "Scenario_Hero5.DropoutBattleAfter",
+      "to": "Scenario_Hero5.PriestBattleBefore",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1375–1381"
+    },
+    {
+      "from": "Scenario_Hero5.OutcastMemory",
+      "to": "Scenario_Hero5.OutcastBattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Hero5:581–604, 898–929, 1243–1245"
+    },
+    {
+      "from": "Scenario_Hero5.VillainessMemory",
+      "to": "Scenario_Hero5.VillainnessBattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Hero5:581–604, 898–929, 1243–1245"
+    },
+    {
+      "from": "Scenario_Hero5.DropoutMemory",
+      "to": "Scenario_Hero5.DropoutBattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Hero5:581–604, 898–929, 1243–1245"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroMaybePriestRight",
+      "to": "Scenario_Hero5.HeroRoute5_Hit",
+      "kind": "conditional",
+      "label": "Succeed at the final timing check",
+      "source": "Scenario_Hero5:1577, 1582–1589, 1955–1957"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroDisagreePriest",
+      "to": "Scenario_Hero5.HeroRoute5_Hit",
+      "kind": "conditional",
+      "label": "Succeed at the final timing check",
+      "source": "Scenario_Hero5:1577, 1582–1589, 1955–1957"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroMaybePriestRight",
+      "to": "Scenario_Hero5.HeroRoute5_Miss",
+      "kind": "conditional",
+      "label": "Miss the final timing check",
+      "source": "Scenario_Hero5:1577, 1582–1589, 1955–1957"
+    },
+    {
+      "from": "Scenario_Hero5.ChoiceHeroDisagreePriest",
+      "to": "Scenario_Hero5.HeroRoute5_Miss",
+      "kind": "conditional",
+      "label": "Miss the final timing check",
+      "source": "Scenario_Hero5:1577, 1582–1589, 1955–1957"
+    },
+    {
+      "from": "Scenario_Hero5.HeroRoute5_Hit",
+      "to": "Scenario_Hero5.HeroRoute5_End",
+      "kind": "progression",
+      "label": "Continue after the successful strike",
+      "source": "Scenario_Hero5:1718–1800"
+    },
+    {
+      "from": "Scenario_Hero5.PriestBattleBefore",
+      "to": "Battle:9988",
+      "kind": "failure",
+      "label": "Fall with Self-Contradiction 0 or 1",
+      "source": "GameOver:402"
+    },
+    {
+      "from": "Scenario_Hero5.PriestBattleBefore",
+      "to": "Battle:10013",
+      "kind": "failure",
+      "label": "Fall with Self-Contradiction 2",
+      "source": "GameOver:403"
+    },
+    {
+      "from": "Scenario_Hero5.PriestBattleBefore",
+      "to": "Battle:10017",
+      "kind": "failure",
+      "label": "Fall with Self-Contradiction 3",
+      "source": "GameOver:404"
+    },
+    {
+      "from": "Scenario_Hero5.PriestBattleBefore",
+      "to": "Battle:10021",
+      "kind": "failure",
+      "label": "Fall with Self-Contradiction 4 or higher",
+      "source": "GameOver:405"
+    },
+    {
+      "from": "Scenario_Warrior5.ToDungeon5",
+      "to": "Scenario_Warrior5.Floor5",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1386"
+    },
+    {
+      "from": "Scenario_Warrior5.Floor5",
+      "to": "Scenario_Warrior5.Last1",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1386–1391"
+    },
+    {
+      "from": "Scenario_Warrior5.Last1BattleAfter",
+      "to": "Scenario_Warrior5.Last2",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1391–1396"
+    },
+    {
+      "from": "Scenario_Warrior5.Last2BattleAfter",
+      "to": "Scenario_Warrior5.Last3",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1396–1401"
+    },
+    {
+      "from": "Scenario_Warrior5.Last3BattleAfter",
+      "to": "Scenario_Warrior5.WarriorBattleBefore",
+      "kind": "progression",
+      "label": "Advance through Floor 5",
+      "source": "Dungeon:1401–1407"
+    },
+    {
+      "from": "Scenario_Warrior5.Last1",
+      "to": "Scenario_Warrior5.Last1BattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Warrior5:263–292"
+    },
+    {
+      "from": "Scenario_Warrior5.Last2",
+      "to": "Scenario_Warrior5.Last2BattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Warrior5:456–474"
+    },
+    {
+      "from": "Scenario_Warrior5.Last3",
+      "to": "Scenario_Warrior5.Last3BattleAfter",
+      "kind": "progression",
+      "label": "Win the encounter",
+      "source": "Scenario_Warrior5:567–615"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorBattleBefore",
+      "to": "Scenario_Warrior5.WarriorTomeru",
+      "kind": "conditional",
+      "label": "Try to stop the Warrior",
+      "source": "Scenario_Warrior5:1101–1105"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorTomeru2",
+      "to": "Scenario_Warrior5.WarriorBattleAfter",
+      "kind": "progression",
+      "label": "Stop the Warrior and resolve the fight",
+      "source": "Scenario_Warrior5:1294–1308"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorGlitchEnd",
+      "to": "Scenario_Warrior5.WarriorBattleBefore",
+      "kind": "return",
+      "label": "Return after the Glitch Interlude",
+      "source": "Scenario_Warrior5:2203–2217"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorBattleAfter",
+      "to": "Scenario_Warrior5.AfterToLv1",
+      "kind": "progression",
+      "label": "Continue to the level-one duel",
+      "source": "Scenario_Warrior5:1441"
+    },
+    {
+      "from": "Scenario_Warrior5.AfterToLv1",
+      "to": "Scenario_Warrior5.WarriorLv1DuelAfter",
+      "kind": "progression",
+      "label": "Resolve the level-one duel",
+      "source": "Scenario_Warrior5:1544–1546"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorLv1DuelAfter",
+      "to": "Scenario_Warrior5.NotKillEnding",
+      "kind": "conditional",
+      "label": "If you did not execute the Outcast",
+      "source": "Scenario_Warrior5:1598–1602, 1962–1970"
+    },
+    {
+      "from": "Scenario_Warrior5.WarriorLv1DuelAfter",
+      "to": "Scenario_Warrior5.KillEnding",
+      "kind": "conditional",
+      "label": "If you chose to execute the Outcast",
+      "source": "Scenario_Warrior5:1598–1602, 1962–1970"
+    },
+    {
+      "from": "Scenario_Mage5.MageChoiceYakusokuSuru",
+      "to": "Scenario_Mage5.PriestBattleBefore",
+      "kind": "conditional",
+      "label": "Make the promise and reach the Priest",
+      "source": "Scenario_Mage5:251, 318, 398"
+    },
+    {
+      "from": "Scenario_Mage5.MageChoiceYakusokuSinai",
+      "to": "Scenario_Mage5.PriestBattleBeforeBadRouteBunki",
+      "kind": "conditional",
+      "label": "Stay silent and reach the Priest",
+      "source": "Scenario_Mage5:253, 371, 488"
+    },
+    {
+      "from": "Scenario_Mage5.PriestBattleBefore",
+      "to": "Scenario_Mage5.PriestBattleAfter",
+      "kind": "conditional",
+      "label": "Win the fight after making the promise",
+      "source": "Scenario_Mage5:488, 624–627"
+    },
+    {
+      "from": "Scenario_Mage5.PriestBattleBeforeBadRouteBunki",
+      "to": "Scenario_Mage5.PriestBattleBadRouteBattleFinale",
+      "kind": "conditional",
+      "label": "Continue through the broken-promise fight",
+      "source": "Scenario_Mage5:958–1038"
+    },
+    {
+      "from": "Scenario_Mage5.WakimitiRoute",
+      "to": "Scenario_Mage5.PriestBattleAfterNige",
+      "kind": "conditional",
+      "label": "Resolve the side path’s first battle",
+      "source": "Scenario_Mage5:1637–1829"
+    },
+    {
+      "from": "Scenario_Mage5.PriestBattleAfterNige",
+      "to": "Scenario_Mage5.WakimitiRoute_AfterBattle2",
+      "kind": "conditional",
+      "label": "Continue through the side path",
+      "source": "Scenario_Mage5:1829–1978"
+    },
+    {
+      "from": "Scenario_Mage5.WakimitiRoute_AfterBattle2",
+      "to": "Scenario_Mage5.NotMaryokuEpilogue",
+      "kind": "conditional",
+      "label": "Finish the side path",
+      "source": "Scenario_Mage5:1978–2542"
+    },
+    {
+      "from": "Scenario_Mage5.NotMaryokuEpilogue",
+      "to": "Scenario_Mage5.MageNotMaryokuSukiEnd",
+      "kind": "conditional",
+      "label": "If you confessed on Floor 4",
+      "source": "Scenario_Mage5:2688"
+    },
+    {
+      "from": "Scenario_Mage5.NotMaryokuEpilogue",
+      "to": "Scenario_Mage5.MageNotMaryokuIssyoEnd",
+      "kind": "conditional",
+      "label": "If you called the Mage important on Floor 4",
+      "source": "Scenario_Mage5:2689"
+    },
+    {
+      "from": "Scenario_Mage5.NotWakimitiRoute",
+      "to": "Scenario_Mage5.NotMaryokuSpecialWin",
+      "kind": "conditional",
+      "label": "Win the direct fight",
+      "source": "Scenario_Mage5:2909–2967"
+    },
+    {
+      "from": "Scenario_Mage5.ToDungeon5NotMaryokuRoute",
+      "to": "Scenario_Mage5.WakimitiRoute",
+      "kind": "conditional",
+      "label": "Take the side path",
+      "source": "Dungeon:1444–1445"
+    },
+    {
+      "from": "Scenario_Mage5.ToDungeon5NotMaryokuRoute",
+      "to": "Scenario_Mage5.NotWakimitiRoute",
+      "kind": "conditional",
+      "label": "Take the direct fight",
+      "source": "Dungeon:484–487, 1438–1439"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestShakeHead",
+      "to": "Scenario_Priest5.PriestBattleBefore",
+      "kind": "conditional",
+      "label": "Shake your head and continue to the Priest fight before any rollback",
+      "source": "Scenario_Priest5:145–161, 244"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestShakeHead",
+      "to": "Scenario_Priest5.ChoicePriestNod",
+      "kind": "return",
+      "label": "After the rollback, return to the dialogue prompt",
+      "source": "Scenario_Priest5:139–161"
+    },
+    {
+      "from": "Scenario_Priest5.ChoicePriestNod",
+      "to": "Scenario_Priest5.PriestUnazukuEpilogue",
+      "kind": "conditional",
+      "label": "Nod and continue to the epilogue",
+      "source": "Scenario_Priest5:1379–1616"
+    },
+    {
+      "from": "Scenario_Priest5.PriestUnazukuEpilogue",
+      "to": "Scenario_Priest5.PriestUnazukuRollbackCoda",
+      "kind": "conditional",
+      "label": "If the low-Sanity rollback occurred",
+      "source": "Scenario_Priest5:1611–1687"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleBefore",
+      "to": "Scenario_Priest5.PriestBattleAfterLowLoop",
+      "kind": "conditional",
+      "label": "Win at loop 8 or earlier with zero qualifying clears",
+      "source": "Scenario_Priest5:299–309"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleAfterLowLoop",
+      "to": "Scenario_Priest5.DemonLordBattleBefore",
+      "kind": "progression",
+      "label": "Continue to the Demon Lord",
+      "source": "Scenario_Priest5:381–392"
+    },
+    {
+      "from": "Scenario_Priest5.DemonLordBattleBefore",
+      "to": "Scenario_Priest5.Epilogue",
+      "kind": "progression",
+      "label": "Resolve the Demon Lord fight",
+      "source": "Scenario_Priest5:390–414"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleBefore",
+      "to": "Scenario_Priest5.PriestBattleHighLoopBeforeForm4",
+      "kind": "conditional",
+      "label": "Reach the later-loop fight at loop 9+ or after a qualifying clear",
+      "source": "Scenario_Priest5:299–309, 630"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleHighLoopBeforeForm4",
+      "to": "Scenario_Priest5.PriestBattleHighLoopFinisher",
+      "kind": "progression",
+      "label": "Advance to the finisher",
+      "source": "Scenario_Priest5:770–794"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleHighLoopFinisher",
+      "to": "Scenario_Priest5.PriestBattleAfterHighLoop",
+      "kind": "progression",
+      "label": "Resolve the fight",
+      "source": "Scenario_Priest5:911–964"
+    },
+    {
+      "from": "Scenario_Priest5.PriestBattleAfterHighLoop",
+      "to": "Scenario_Priest5.PriestEpilogueHighLoop",
+      "kind": "progression",
+      "label": "Continue to the epilogue",
+      "source": "Scenario_Priest5:1220–1224"
+    }
+  ],
+  "endingWaypoints": {
+    "hero": [
+      "Scenario_Hero3.ChoiceDropoutWithHero"
+    ],
+    "hero4Bad": [
+      "Scenario_Hero3.ChoiceDropoutNobody"
+    ],
+    "warrior": [
+      "Scenario_Warrior2.KorosanaiPoint"
+    ],
+    "warrior_hakoniwa": [
+      "Scenario_Warrior2.ChoiceWarriorBattleAfterKorosu"
+    ],
+    "warriorKill": [
+      "Scenario_Warrior1.ChoiceOutcastFinalB"
+    ],
+    "warriorAfterGlitch": [
+      "Scenario_Warrior5.WarriorGlitchEnd"
+    ],
+    "mageMaryoku": [
+      "Scenario_Mage5.MageChoiceYakusokuSuru"
+    ],
+    "mage5YakusokuSinaiBad": [
+      "Scenario_Mage5.MageChoiceYakusokuSinai"
+    ],
+    "mageNotMaryokuSuki": [
+      "Scenario_Mage4.MageChoicekokuhakusuki"
+    ],
+    "mageNotMaryokuIssyo": [
+      "Scenario_Mage4.MageChoicekokuhakuflat"
+    ],
+    "priestNodAfterLowSan": [
+      "Scenario_Priest4.SlimeSanLowBattleAfter",
+      "Scenario_Priest3.ChoiceRefuseHand"
+    ]
+  }
+}
