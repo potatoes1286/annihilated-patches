@@ -1,0 +1,891 @@
+{
+  "chunk_name": "scenario_priest5_02",
+  "entries": [
+    {
+      "id": "22e1b9f0#1",
+      "segments": [
+        "The sound of blade and spell crossing rings out, then falls silent."
+      ]
+    },
+    {
+      "id": "2ab1a291#1",
+      "segments": [
+        "A hushed silence lingers for a beat; only when I let out a breath does time begin to move again."
+      ]
+    },
+    {
+      "id": "b7c25a8",
+      "segments": [
+        "Even collapsed and spent, his form remains that of the warped, twisted \"Reincarnated One.\""
+      ]
+    },
+    {
+      "id": "49892dba",
+      "segments": [
+        "It is proof that the Priest refuses to accept his defeat―that he is drowning in the sea of infinity."
+      ]
+    },
+    {
+      "id": "dd76b4a0",
+      "segments": [
+        null,
+        "Heh, ",
+        "hehehehe... ",
+        null
+      ]
+    },
+    {
+      "id": "2b906e73",
+      "segments": [
+        "\"It's pointless. ",
+        "I will simply 'start from the beginning' once more. ",
+        "That is all.\""
+      ],
+      "note": "JP uses hiragana (\"start from the beginning\"), echoing a classic RPG New Game menu prompt."
+    },
+    {
+      "id": "d17c9434",
+      "segments": [
+        "\"If it fails, I need only repeat it as many times as it takes―",
+        "no matter how many times someone dies, ",
+        "or who sinks into the sea of misfortune.\""
+      ]
+    },
+    {
+      "id": "41149384",
+      "segments": [
+        "\"Yes, indeed―why must I",
+        " be killed by {TranslateCharacterName(\"player\")}?\""
+      ]
+    },
+    {
+      "id": "e93eb835",
+      "segments": [
+        null,
+        " should not even exist.\""
+      ]
+    },
+    {
+      "id": "15735617",
+      "segments": [
+        "\"Yes, ",
+        "this attempt failed too. ",
+        "No matter―once more, ",
+        "next time it will surely go right.\""
+      ]
+    },
+    {
+      "id": "aa965f25",
+      "segments": [
+        "\"And if not next time, ",
+        "then the time after that.\""
+      ]
+    },
+    {
+      "id": "c6ce5fa",
+      "segments": [
+        "\"And the one after that.\""
+      ]
+    },
+    {
+      "id": "859dfce1",
+      "segments": [
+        null,
+        "the one after that.\""
+      ]
+    },
+    {
+      "id": "7e6bb9cb",
+      "segments": [
+        "\"Repeat it, ",
+        "and repeat it, ",
+        "and keep repeating it―someday it will go right, surely.\""
+      ]
+    },
+    {
+      "id": "1f602695",
+      "segments": [
+        "\"Someday, somehow, it must work out.",
+        " No matter how many times I fail, someday―surely.\""
+      ]
+    },
+    {
+      "id": "18bc1734",
+      "segments": [
+        "Wearing a warped smile, he mutters like a man lost in delirium."
+      ]
+    },
+    {
+      "id": "f432c645",
+      "segments": [
+        "That eerily wavering voice makes my heart recoil―proof of someone broken beyond repair."
+      ]
+    },
+    {
+      "id": "a1a66635",
+      "segments": [
+        "I pour my wish to end this into the sword in my hand."
+      ]
+    },
+    {
+      "id": "bb75c666",
+      "segments": [
+        "To put an end to the Priest―bound fast by his curse―right here."
+      ]
+    },
+    {
+      "id": "6dc1a7d3",
+      "segments": [
+        "\"The moment you start telling yourself you can redo things as many times as you like, you'll never get it right.\""
+      ]
+    },
+    {
+      "id": "8683effd",
+      "segments": [
+        "\"Anyone who thinks that way gives up all the sooner―abandoning a future they could have reached with just a little more effort.\""
+      ]
+    },
+    {
+      "id": "9d6c43b8",
+      "segments": [
+        "\"Once you reach that point, it's already too late.\""
+      ]
+    },
+    {
+      "id": "2cbb32a2",
+      "segments": [
+        "I look down at him. If only I had reached this place just a little sooner―",
+        "could I have rescued the Priest's heart before he was completely consumed by madness?"
+      ]
+    },
+    {
+      "id": "4af21961",
+      "segments": [
+        "Could there have been a chance to meet him not as an \"Evil God\" who gave up on the world and harmed others, but as the Priest who still sought the future the right way?"
+      ]
+    },
+    {
+      "id": "28c3b671",
+      "segments": [
+        "Even if I wonder, it was already too late."
+      ]
+    },
+    {
+      "id": "97a44dd3",
+      "segments": [
+        "If anything could ever make that come true, it could only be the \"curse\" of a real god."
+      ]
+    },
+    {
+      "id": "4f16956c",
+      "segments": [
+        "Not that I even know whether such a thing exists."
+      ]
+    },
+    {
+      "id": "cab578d5",
+      "segments": [
+        "\"...It was too late.\""
+      ]
+    },
+    {
+      "id": "c3ea303d",
+      "segments": [
+        null,
+        "Even so...\""
+      ]
+    },
+    {
+      "id": "a0feb62f",
+      "segments": [
+        "<B>\"After coming this far, ",
+        null
+      ]
+    },
+    {
+      "id": "5c3db739",
+      "segments": [
+        "<shake a=0.3 d=5><B>\"How many of you ",
+        "do you think I have watched die?\"</B></shake>"
+      ],
+      "note": "JP uses the counter the Japanese wording (\"how many people\") rather than the source wording underscoring that the Priest counts each loop's protagonist as a separate person he watched die."
+    },
+    {
+      "id": "2028fcea",
+      "segments": [
+        "<shake a=0.4 d=5><B>\"How many worlds ",
+        "have I destroyed because they led to a future I did not want?\"</B></shake>"
+      ]
+    },
+    {
+      "id": "fef96583",
+      "segments": [
+        "<shake a=0.55 d=5><B>\"How many times ",
+        "have I betrayed my own comrades?\"</B></shake>"
+      ]
+    },
+    {
+      "id": "d1719100",
+      "segments": [
+        "<shake a=0.65 d=5><B>\"How many things have I kept throwing away, ",
+        "things I never wanted to lose?\"</B></shake>"
+      ]
+    },
+    {
+      "id": "66cb61",
+      "segments": [
+        "<shake a=0.75 d=5><B>\"How many searing gazes ",
+        "have pierced straight through me?\"</B></shake>"
+      ]
+    },
+    {
+      "id": "783a26",
+      "segments": [
+        "<shake a=1 d=5><B>\"How many curses have been spat at me ",
+        "by the very people I was meant to save?\"</B></shake>"
+      ]
+    },
+    {
+      "id": "3bfb8718",
+      "segments": [
+        "The cursed power shrouding his body flares up once more; the ghastly presence lashing against my skin makes the pit of my stomach knot."
+      ]
+    },
+    {
+      "id": "d4dfe647",
+      "segments": [
+        "The Priest is about to \"repeat\" it all again―engulfing the world in his own curse, dragging it down with him to start from the beginning once more."
+      ]
+    },
+    {
+      "id": "1e1dd202",
+      "segments": [
+        "...A hand stretches out toward me, grasping as if desperate for something to cling to."
+      ]
+    },
+    {
+      "id": "b8a29b83",
+      "segments": [
+        "\"...Let's end this. If a curse can shatter someone's ending...\""
+      ]
+    },
+    {
+      "id": "d8077162",
+      "segments": [
+        "\"...then a curse can shatter someone's 'beginning,' too.\""
+      ],
+      "note": "JP contrasts the Japanese wording (\"ending\") with hiragana (\"from the beginning,\" echoing the RPG New Game prompt)."
+    },
+    {
+      "id": "30b36eed",
+      "segments": [
+        "I decided long ago that I would not take that hand. So now, I grip my sword."
+      ]
+    },
+    {
+      "id": "6d4fef29",
+      "segments": [
+        "Pouring every ounce of my curse into this hand, I choose my final words for him―even if they will never reach."
+      ]
+    },
+    {
+      "id": "d1d7a5d2",
+      "note": "The Japanese wording can express either deep fondness or romantic love."
+    },
+    {
+      "id": "5579dc58",
+      "segments": [
+        "Rather than stay by the Priest's side as just one ordinary person, I chose to save the world."
+      ]
+    },
+    {
+      "id": "6cda6d9e",
+      "segments": [
+        "So I rush in and drive the sword gripped tight in my hands straight into him."
+      ]
+    },
+    {
+      "id": "3fde7b28",
+      "segments": [
+        "Even twisted into so grotesque a shape, his blood is still red."
+      ]
+    },
+    {
+      "id": "b07cca0f",
+      "segments": [
+        "Pulse by pulse, it pools across the ground in vain."
+      ]
+    },
+    {
+      "id": "70b26e94",
+      "segments": [
+        "Before long, his body bursts apart, shattering into green light that vanishes into the Labyrinth."
+      ]
+    },
+    {
+      "id": "94c09f7b",
+      "segments": [
+        "With blood still clinging all over my body, I step back outside for the first time in what feels like ages."
+      ]
+    },
+    {
+      "id": "6fc63e2e",
+      "segments": [
+        "Into the place the two of us were supposed to leave for together―now completely alone."
+      ]
+    },
+    {
+      "id": "7f94956c",
+      "segments": [
+        "\"...This was... the right thing to do... wasn't it?\""
+      ]
+    },
+    {
+      "id": "b3f99d7",
+      "segments": [
+        "The words spill from my lips before I can stop them."
+      ]
+    },
+    {
+      "id": "3cab7d95",
+      "segments": [
+        "Right after, I bury my burning face in my hands and crumple to the ground."
+      ]
+    },
+    {
+      "id": "f1081279",
+      "segments": [
+        "Better to kill him now than leave him wandering a miserable future forever―that was what I had decided, and yet."
+      ]
+    },
+    {
+      "id": "30c8e72a",
+      "segments": [
+        "I had chosen to walk forward and save the world, not stay by the Priest's side―and yet."
+      ]
+    },
+    {
+      "id": "c7449e50",
+      "segments": [
+        "Only now, too late, regret races through me―maybe there was something else I could have done."
+      ]
+    },
+    {
+      "id": "84319932",
+      "segments": [
+        "Even so, I wipe my eyes."
+      ]
+    },
+    {
+      "id": "e878dd0e",
+      "segments": [
+        "The sky overhead is bright and clear. From here on, surely―"
+      ]
+    },
+    {
+      "id": "99d22620",
+      "segments": [
+        "A world without the \"Evil God\" will surely be able to choose a better fate."
+      ]
+    },
+    {
+      "id": "6867172b",
+      "segments": [
+        "That is the choice I made."
+      ]
+    },
+    {
+      "id": "fe973b5d",
+      "segments": [
+        "Even if it meant cutting down someone I once saved, all to save this world."
+      ]
+    },
+    {
+      "id": "b11f9351",
+      "segments": [
+        "Ah, I am hopelessly, utterly alone. ",
+        "Even so, that's exactly why I have to keep moving forward."
+      ]
+    },
+    {
+      "id": "1d654d35",
+      "segments": [
+        "First, I'll head to town and gather supplies for the journey. ",
+        "There's no one left to conjure food with a curse, or tend to my wounds anymore."
+      ]
+    },
+    {
+      "id": "d4642c5c",
+      "segments": [
+        "And then, this time for sure, I'll find the Hero's Party ",
+        "and rescue them. One step at a time, in order."
+      ]
+    },
+    {
+      "id": "1b6f4396",
+      "segments": [
+        "Yes―precisely because this world is what it is, ",
+        "I have to find the world's one and only hope: the Hero."
+      ]
+    },
+    {
+      "id": "edb0dd11",
+      "segments": [
+        "\"...That might be nice, actually.\""
+      ]
+    },
+    {
+      "id": "96bac40f",
+      "segments": [
+        "Faced with those desperate, clinging eyes, I found myself nodding. ",
+        "The Priest looked one breath away from falling into madness."
+      ]
+    },
+    {
+      "id": "9657f194",
+      "segments": [
+        "Maybe I was simply swept up by his desperation."
+      ]
+    },
+    {
+      "id": "d6a42d08",
+      "segments": [
+        "I just couldn't bring myself to hate the Priest anymore. Those clouded eyes, that clinging hand―somewhere deep down, I must have found them endearing."
+      ]
+    },
+    {
+      "id": "2c39c7cd",
+      "segments": [
+        "\"Ah, thank goodness. At long last, I can finally save you.\""
+      ]
+    },
+    {
+      "id": "371d52a0",
+      "segments": [
+        "Maybe someday, he'll realize I'm not that person."
+      ]
+    },
+    {
+      "id": "8c1d90c1",
+      "segments": [
+        "Because that person never seemed like the type to throw away the world for someone else's sake."
+      ]
+    },
+    {
+      "id": "9267e7a3",
+      "segments": [
+        "When that happens, the Priest will surely go searching for the one he truly longs for all over again."
+      ]
+    },
+    {
+      "id": "3e73af42",
+      "segments": [
+        "Still, until then―no matter how brief the time―"
+      ]
+    },
+    {
+      "id": "e990abe5",
+      "segments": [
+        "if I can become a warm memory for the Priest, that is enough. That's how deeply I feel."
+      ]
+    },
+    {
+      "id": "dd290708",
+      "segments": [
+        "\"I'll stay with you, Priest―even if the world is destroyed.\""
+      ]
+    },
+    {
+      "id": "fd91b80c",
+      "segments": [
+        "The look of relief on his face was more than enough to warp my own heart."
+      ]
+    },
+    {
+      "id": "d726f40a",
+      "segments": [
+        "In the distance, the Labyrinth's entrance gleamed in the moonlight, waiting for us as we walked toward the end of our story."
+      ]
+    },
+    {
+      "id": "1c6fadc2",
+      "segments": [
+        "Hardly minding my fatigue, I fix my eyes on the dim light of the Labyrinth's exit."
+      ]
+    },
+    {
+      "id": "6d5ae373",
+      "segments": [
+        "\"After this...\""
+      ]
+    },
+    {
+      "id": "623ddaec",
+      "segments": [
+        "By then, I wasn't thinking about the crisis facing the world, or rescuing the Hero's Party anymore."
+      ]
+    },
+    {
+      "id": "4772f484",
+      "segments": [
+        "If the two of us could just go somewhere far away, to some peaceful village, and pass our days over warm stew, that would be enough."
+      ]
+    },
+    {
+      "id": "c682e21a",
+      "segments": [
+        "If those peaceful days could bring even a little salvation to the Priest's heart."
+      ]
+    },
+    {
+      "id": "e9a44c0e",
+      "segments": [
+        "\"...Priest, let's go to some distant village. Somewhere the Demon King's threat hasn't reached yet, where gentle winds blow.\""
+      ]
+    },
+    {
+      "id": "d531711b",
+      "segments": [
+        "\"I won't have to die there. The Hero and the others will simply stay here. The world might slowly fall to ruin, though.\""
+      ]
+    },
+    {
+      "id": "2e236db5",
+      "segments": [
+        "Slowly, I reach out my hand."
+      ]
+    },
+    {
+      "id": "f0a48320",
+      "segments": [
+        "It was always the Priest who reached out first―this time, I offer mine."
+      ]
+    },
+    {
+      "id": "be6ccef9",
+      "segments": [
+        "The real me that the Priest longs for must have died back then."
+      ]
+    },
+    {
+      "id": "e17fb568",
+      "segments": [
+        "A mirrored fate, warped as time flowed on―in that very moment when I was shoved out of the way."
+      ]
+    },
+    {
+      "id": "6c3f5e94",
+      "segments": [
+        "The Priest takes my outstretched hand."
+      ]
+    },
+    {
+      "id": "e1b9960d",
+      "segments": [
+        "Feeling in the touch of that hand a happiness beyond compare with the common run of misfortune, I―"
+      ]
+    },
+    {
+      "id": "5c92083e",
+      "segments": [
+        "―am not that lofty platinum the Priest speaks of, able to choose everyone's happiness over my own death or the misfortune of someone close to me."
+      ]
+    },
+    {
+      "id": "9ab94343",
+      "segments": [
+        "I'm just a weak counterfeit―like a common lump of stone you could find anywhere, ready to crumble at the slightest kick."
+      ]
+    },
+    {
+      "id": "42be4737",
+      "segments": [
+        "So the one who shoved me out of the way back then―that person must have been the real me."
+      ]
+    },
+    {
+      "id": "668f69b0",
+      "segments": [
+        "Suddenly, the words of the Dropout who stepped aside for me cross my mind."
+      ]
+    },
+    {
+      "id": "3da9296e",
+      "segments": [
+        "\"Please become the Hero.\" Here and now, I suppose I've given my answer."
+      ]
+    },
+    {
+      "id": "daf6abfe",
+      "segments": [
+        "\"I can't become the Hero after all.\""
+      ]
+    },
+    {
+      "id": "c8f01a97",
+      "segments": [
+        "\"If a Hero is someone who can choose the many, even if it means casting aside the ones closest to them...\""
+      ]
+    },
+    {
+      "id": "17c110b7",
+      "segments": [
+        "\"If a Hero is someone who can choose to kill another person for the sake of this world...\""
+      ]
+    },
+    {
+      "id": "a53b0467",
+      "segments": [
+        "\"...I...\""
+      ]
+    },
+    {
+      "id": "517cb944",
+      "segments": [
+        "The piled-up deaths of my comrades, the wishes entrusted to me―I make the choice to trample over all of them."
+      ]
+    },
+    {
+      "id": "fc4929e6",
+      "segments": [
+        "All for the sake of the one precious person standing right before my eyes."
+      ]
+    },
+    {
+      "id": "245a0f8d",
+      "segments": [
+        "Hand in hand, our footsteps carry us out beneath a sky of fragile moonlight."
+      ]
+    },
+    {
+      "id": "d7d032a1",
+      "segments": [
+        "Dawn will surely never break on this world's night again."
+      ]
+    },
+    {
+      "id": "235309b4",
+      "segments": [
+        "The Hero's Party was annihilated here, and the outliers who were meant to inherit their will have had their own wills utterly broken."
+      ],
+      "note": "JP uses hiragana (\"annihilated,\" echoing the game's title the Japanese wording) and the Japanese wording (\"those who deviated from the Hero's scenario,\" rendered \"outliers\")."
+    },
+    {
+      "id": "a85fa3d1",
+      "segments": [
+        "So this world now continues solely for the sake of an epilogue for the two of us."
+      ]
+    },
+    {
+      "id": "8bd1ba95",
+      "segments": [
+        "I lay a hand on the curtains of the moonlit window."
+      ]
+    },
+    {
+      "id": "730332ce",
+      "segments": [
+        "The village the Priest and I reached after traveling far from the Demon King's threat somehow resembled my hometown."
+      ]
+    },
+    {
+      "id": "b775c2ae",
+      "segments": [
+        "The moon hanging overhead marks the close of another day. One day closer to the end of this world―that is what crosses my mind."
+      ]
+    },
+    {
+      "id": "43e57cba",
+      "segments": [
+        "In a world where the Hero's Party has been annihilated, the eyes of the people outside the window have clouded over completely―they are simply waiting for the end."
+      ]
+    },
+    {
+      "id": "65ad144",
+      "segments": [
+        "Beyond the horizon, fires rage in silence; out there, countless despairs must lie strewn across the ground."
+      ]
+    },
+    {
+      "id": "a7433e03",
+      "segments": [
+        "Instead of looking away, I draw the curtains shut."
+      ]
+    },
+    {
+      "id": "e10e1d84",
+      "segments": [
+        "\"Is wishing to stop time really such a terrible thing?\""
+      ]
+    },
+    {
+      "id": "b8d1f5d0",
+      "segments": [
+        "\"Shutting the doors, closing my eyes to the outside world, drawing the curtains, and holding only what is precious to me in the dark.\""
+      ]
+    },
+    {
+      "id": "7edb3cf0",
+      "segments": [
+        "\"So long as I live like that, time stays completely still.\""
+      ]
+    },
+    {
+      "id": "8364c99a",
+      "segments": [
+        "The words the Villainess spoke during our journey through the Labyrinth echo in my mind."
+      ]
+    },
+    {
+      "id": "de76e027",
+      "segments": [
+        "That feeling I once thought I might understand someday―now I understand it with painful clarity."
+      ]
+    },
+    {
+      "id": "b404c37b",
+      "segments": [
+        "Perhaps they, too, are still keeping time frozen deep at the bottom of the Labyrinth."
+      ]
+    },
+    {
+      "id": "e65d91ca",
+      "segments": [
+        "The plain wooden floorboards give a soft creak, welcoming me as I walk toward the bed."
+      ]
+    },
+    {
+      "id": "ad0bb1ca",
+      "segments": [
+        "Flickering candlelight illuminates hair like flame and pale, utterly clouded eyes."
+      ]
+    },
+    {
+      "id": "7bb34b9e",
+      "segments": [
+        "\"Today as well, please let me make sure.\""
+      ]
+    },
+    {
+      "id": "96fd349f",
+      "segments": [
+        "The Priest I chose to live alongside slowly raises a hand to my cheek."
+      ]
+    },
+    {
+      "id": "f0a3ab6d",
+      "segments": [
+        "As his hand strokes my cheek as if making sure I'm really here, I lay my own hand over his."
+      ]
+    },
+    {
+      "id": "5d893e5a",
+      "segments": [
+        "That alone isn't enough to fill the unease between us, so without either of us having to ask, we wrap our arms around each other."
+      ]
+    },
+    {
+      "id": "f8010ea7",
+      "segments": [
+        "\"...You are alive today as well.\""
+      ]
+    },
+    {
+      "id": "b7230aa9",
+      "segments": [
+        "Having forsaken everything, the two of us will keep reassuring each other through these frozen days."
+      ]
+    },
+    {
+      "id": "bb1888de",
+      "segments": [
+        "Surely, until the very day the world ends."
+      ]
+    },
+    {
+      "id": "a46c9655",
+      "segments": [
+        "―I kept making the right choices, without a single mistake."
+      ]
+    },
+    {
+      "id": "1caab580",
+      "segments": [
+        "Until the moment this world perishes, I'll live together with the Priest."
+      ]
+    },
+    {
+      "id": "7c257ae6",
+      "segments": [
+        "I can grant that wish for him."
+      ]
+    },
+    {
+      "id": "5605eb8b",
+      "segments": [
+        "And once this world falls and the Priest moves on to the next, I'll lead him right back to this very same ending again."
+      ]
+    },
+    {
+      "id": "ec26fa0",
+      "segments": [
+        "After all, this is the happiest ending for the Priest―it's only natural."
+      ]
+    },
+    {
+      "id": "b1ddc5c6",
+      "segments": [
+        "Still, after repeating this a few times, maybe the Priest will realize someday."
+      ]
+    },
+    {
+      "id": "b598be6a",
+      "segments": [
+        "That everything is already too late―that you can never get back the first me you wanted to save."
+      ],
+      "note": "JP narration abruptly shifts from third-person the Japanese wording (\"the Priest\") to intimate second-person the Japanese wording (\"you\"), and in the following lines adopts the Priest's own polite, soft-spoken register."
+    },
+    {
+      "id": "cdd8420e",
+      "segments": [
+        "When that day comes, will the Priest finally give up and let go of his curse, I wonder?"
+      ]
+    },
+    {
+      "id": "1c6cb81",
+      "segments": [
+        "Or will he break completely? Either way, how pitiful―and how precious."
+      ]
+    },
+    {
+      "id": "f2e3ab73",
+      "segments": [
+        "Still, every bit of it is for the Priest's sake."
+      ]
+    },
+    {
+      "id": "338aaf6b",
+      "segments": [
+        "When you are sad, I will soothe you with a gentle hand. When you are uneasy, I will hold you close."
+      ]
+    },
+    {
+      "id": "bf1d8c39",
+      "segments": [
+        "A me who would die and leave you behind is simply wrong."
+      ]
+    },
+    {
+      "id": "3f020472",
+      "segments": [
+        "My god, and mine alone. My Priest, and mine alone."
+      ]
+    },
+    {
+      "id": "db9898e6",
+      "segments": [
+        "Let us keep dreaming of this happy ending, forever."
+      ]
+    }
+  ]
+}

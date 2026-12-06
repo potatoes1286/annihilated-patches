@@ -1,17 +1,23 @@
 """Install or restore the gameplay patches with Annihilated closed."""
 import argparse
-import hashlib
 import os
 from pathlib import Path
 import shutil
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
-from build import CATALOG, INPUT_HASHES, OUTPUT_HASHES, PATCHED_STORY, STARTUP, STORY, verify_file
+from .build import (
+    AA_PATH, BACKUP_DIR, CATALOG, CATALOG_HASHES, INPUT_HASHES, STARTUP, STORY,
+    STORY_HASHES, checksum, current_hash, game_file, output_hashes, verified_backup,
+    verify_file,
+)
 
 
-def checksum(path):
-    with path.open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
+def staged_hashes(stage):
+    catalog_hash = checksum(stage / CATALOG)
+    for (story_name, sword), expected in CATALOG_HASHES.items():
+        if catalog_hash == expected:
+            return output_hashes(story_name, sword)
+    raise ValueError(f"Unknown gameplay build: {stage / CATALOG}")
 
 
 def publish(source, target, expected):
@@ -26,8 +32,8 @@ def publish(source, target, expected):
 
 
 def apply(game, stage):
-    aa = game / "Annihilated_Data" / "StreamingAssets" / "aa"
-    backup = aa / ".gameplay-patches-26845264"
+    aa = game / AA_PATH
+    backup = aa / BACKUP_DIR
     backup.mkdir(exist_ok=True)
     with (backup / "install.lock").open("a+b") as lock:
         if os.name == "nt":
@@ -41,42 +47,41 @@ def apply(game, stage):
 
 
 def apply_locked(aa, backup, stage):
-    bundles = aa / "StandaloneWindows64"
-    files = {STARTUP: bundles / STARTUP, CATALOG: aa / CATALOG}
-    sidecar = bundles / PATCHED_STORY
-    verify_file(bundles / STORY, INPUT_HASHES[STORY])
-    current = {name: checksum(path) for name, path in files.items()}
-    for name, digest in current.items():
-        if digest not in (INPUT_HASHES[name], OUTPUT_HASHES[name]):
-            raise ValueError(f"Unknown game file: {files[name]}")
-    if sidecar.exists():
-        verify_file(sidecar, OUTPUT_HASHES[PATCHED_STORY])
+    files = {name: game_file(aa, name) for name in (STARTUP, CATALOG)}
+    verify_file(game_file(aa, STORY), INPUT_HASHES[STORY])
+    current = {name: current_hash(path, name) for name, path in files.items()}
+    sidecars = {
+        name: path
+        for name in STORY_HASHES
+        if (path := game_file(aa, name)).exists()
+    }
+    for name, path in sidecars.items():
+        verify_file(path, STORY_HASHES[name])
 
     if stage is not None:
-        for name, expected in OUTPUT_HASHES.items():
+        source, desired = stage, staged_hashes(stage)
+        for name, expected in desired.items():
             verify_file(stage / name, expected)
-        if all(current[n] == OUTPUT_HASHES[n] for n in files) and sidecar.is_file():
-            print("Already installed.")
-            return
         for name, path in files.items():
             saved = backup / name
             if not saved.exists() and current[name] == INPUT_HASHES[name]:
                 publish(path, saved, INPUT_HASHES[name])
-            verify_file(saved, INPUT_HASHES[name])
-        if not sidecar.exists():
-            publish(stage / PATCHED_STORY, sidecar, OUTPUT_HASHES[PATCHED_STORY])
-        source, desired = stage, OUTPUT_HASHES
+            verified_backup(aa, name)
     else:
-        source, desired = backup, INPUT_HASHES
+        source, desired = backup, {name: INPUT_HASHES[name] for name in files}
         for name in files:
             if current[name] != desired[name]:
-                verify_file(backup / name, desired[name])
+                verified_backup(aa, name)
 
-    # Only these two small stock files are replaced. Keep their current versions
-    # until the entire switch has succeeded; a hard interruption is retryable.
+    # Keep previous files until the catalog switches. An interrupted install is retryable.
     with TemporaryDirectory(dir=aa) as transaction:
         changed = []
+        added = None
         try:
+            for name in desired.keys() - files.keys() - sidecars.keys():
+                path = game_file(aa, name)
+                publish(source / name, path, desired[name])
+                added = path
             for name, target in files.items():
                 if current[name] == desired[name]:
                     continue
@@ -88,10 +93,12 @@ def apply_locked(aa, backup, stage):
         except BaseException:
             for name in reversed(changed):
                 publish(Path(transaction) / name, files[name], current[name])
+            if added is not None:
+                added.unlink()
             raise
-    if stage is None and sidecar.exists():
-        verify_file(sidecar, OUTPUT_HASHES[PATCHED_STORY])
-        sidecar.unlink()
+    for name in sidecars.keys() - desired.keys():
+        verify_file(sidecars[name], STORY_HASHES[name])
+        sidecars[name].unlink()
     print("Installed." if stage is not None else "Restored stock files.")
 
 

@@ -1,0 +1,723 @@
+{
+  "chunk_name": "utility_scripts_01",
+  "entries": [
+    {
+      "id": "6b885703",
+      "en_text": "Invalid action target format: {actionTarget}",
+      "script_name": "action"
+    },
+    {
+      "id": "2637a2f6",
+      "en_text": "Unsupported action type: {actionType}",
+      "script_name": "action"
+    },
+    {
+      "id": "52e7e502",
+      "en_text": "{damageBeforeText}{TranslateName(actionTargetId)} took {actionValue} damage! ",
+      "script_name": "action"
+    },
+    {
+      "id": "c919a575",
+      "en_text": "{TranslateName(actionTargetId)} deflected the attack!!",
+      "script_name": "action"
+    },
+    {
+      "id": "c919a575#1",
+      "en_text": "{TranslateName(actionTargetId)} deflected the attack!!",
+      "script_name": "action"
+    },
+    {
+      "id": "52e7e502#1",
+      "en_text": "{damageBeforeText}{TranslateName(actionTargetId)} took {actionValue} damage! ",
+      "script_name": "action"
+    },
+    {
+      "id": "1d5d1eb3",
+      "segments": [
+        "Against normal enemies, a Weapon Seizure attack also triggers a Critical Strike. A Critical Strike adds the enemy's max HP to the damage dealt."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "52e7e502#2",
+      "en_text": "{damageBeforeText}{TranslateName(actionTargetId)} took {actionValue} damage! ",
+      "script_name": "action"
+    },
+    {
+      "id": "38ac19bc",
+      "segments": [
+        "Against an \"Elite Enemy\" or \"BOSS\", seizing its weapon puts it into CHANCE state for that turn―leaving it unable to act and doubling the damage it takes from attacks until its next turn begins."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "c413a5b",
+      "segments": [
+        "I rip the weapon free and kick the foe back."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "64cbae8b",
+      "segments": [
+        "Torn from deep within those shapeless entrails, the blade comes free―and a foul sound like a shriek echoes endlessly into the darkness."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "8fc8d11e",
+      "segments": [
+        null,
+        "The long road here, ",
+        "all the fighting―",
+        "my strength is all but spent."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "630b2f65",
+      "segments": [
+        "So, ",
+        "find the will. ",
+        "I want to live. ",
+        "I don't want to die."
+      ],
+      "script_name": "action"
+    },
+    {
+      "id": "aafcd753",
+      "en_text": "{removeItemName} was stolen!",
+      "script_name": "action"
+    },
+    {
+      "id": "f9507a3b",
+      "en_text": "From {TranslateName(spikeOwnerId)}'s Thorns, ",
+      "script_name": "action"
+    },
+    {
+      "id": "a43a06d6",
+      "en_text": "{TranslateName(actionUserId)} summons something!",
+      "script_name": "action"
+    },
+    {
+      "id": "d7dae2c3",
+      "en_text": "{TranslateName(actionUserId)} swings with reckless abandon...!",
+      "script_name": "action"
+    },
+    {
+      "id": "50e67038",
+      "en_text": "The soul explodes! ",
+      "script_name": "action"
+    },
+    {
+      "id": "be4cd424",
+      "en_text": "{tempItemName} was used up!",
+      "script_name": "breakitem"
+    },
+    {
+      "id": "696c8d8b",
+      "en_text": "{GetItemNameBySlotNumber(onBreakItemTemp)} was upgraded!",
+      "script_name": "breakitem"
+    },
+    {
+      "id": "772c2196",
+      "segments": [
+        "Your Curse, which was at 0, has increased because an item broke."
+      ],
+      "script_name": "breakitem"
+    },
+    {
+      "id": "3227eda7",
+      "segments": [
+        "The amount of Curse gained when an item breaks increases with how many times it was used and how many times it was upgraded."
+      ],
+      "script_name": "breakitem"
+    },
+    {
+      "id": "74911c6d",
+      "en_text": "Sensing it, I tried to dodge to the left.",
+      "script_name": "choiceme1"
+    },
+    {
+      "id": "8297a49e",
+      "en_text": "Sensing it, I tried to dodge to the right.",
+      "script_name": "choiceme2"
+    },
+    {
+      "id": "d3e6527b",
+      "en_text": "You can't carry any more items. Select an item to discard ({nowItemCount}/{maxItemSlots}).",
+      "script_name": "func"
+    },
+    {
+      "id": "6369e92a",
+      "note": "The Japanese Game Over text is written in spaced all-hiragana, an unmistakable homage to classic Famicom/Dragon Quest party-wipe screens.",
+      "script_name": "gameover"
+    },
+    {
+      "id": "2dc05f8c",
+      "en_text": "{cifTextStatus}Allocate Stats",
+      "script_name": "gameover"
+    },
+    {
+      "id": "a370e04e",
+      "en_text": "{cifTextBuy}Convert Curse into Items",
+      "script_name": "gameover"
+    },
+    {
+      "id": "b1a65dc7",
+      "en_text": "Obtain {temp} in exchange for <sprite name=\"curse\">{price} Curse.",
+      "script_name": "gameover"
+    },
+    {
+      "id": "bcc1246",
+      "en_text": "Back",
+      "script_name": "gameover"
+    },
+    {
+      "id": "253218b1",
+      "segments": [
+        "With nowhere left to go, the curse drifts beyond death... (Gained {tempGainExp} EXP)"
+      ],
+      "script_name": "gameover"
+    },
+    {
+      "id": "253218b1#1",
+      "segments": [
+        "With nowhere left to go, the curse drifts beyond death... (Gained {tempGainExp} EXP)"
+      ],
+      "script_name": "gameover"
+    },
+    {
+      "id": "d06523fb",
+      "en_text": "[cif=curse>=reduceCurse]Reroll (Costs <sprite name=\"curse\">{reduceCurse} Curse)",
+      "script_name": "reinforce"
+    },
+    {
+      "id": "c5bd5882",
+      "en_text": "Choose Again",
+      "script_name": "reinforce"
+    },
+    {
+      "id": "6a9dc208",
+      "en_text": "Swap Weapons",
+      "script_name": "sortweapon"
+    },
+    {
+      "id": "484ca2ac",
+      "en_text": "{TranslateName(tempCharacter)} reached Lv.{temp}!",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "863456a4",
+      "en_text": "*Unspecified: {tempCharacter}",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "484ca2ac#1",
+      "en_text": "{TranslateName(tempCharacter)} reached Lv.{temp}!",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "484ca2ac#2",
+      "en_text": "{TranslateName(tempCharacter)} reached Lv.{temp}!",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "484ca2ac#3",
+      "en_text": "{TranslateName(tempCharacter)} reached Lv.{temp}!",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "484ca2ac#4",
+      "en_text": "{TranslateName(tempCharacter)} reached Lv.{temp}!",
+      "script_name": "statusfunc"
+    },
+    {
+      "id": "2502dda",
+      "segments": [
+        "The Black Knight collapses, and I gaze into the darkness still stretching ahead. ",
+        "Stairs climbing upward, winding passages, footsteps and growls echoing from somewhere."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "ad31f790",
+      "segments": [
+        "\"Let's take a short rest here.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "c275c5fc",
+      "segments": [
+        "The Labyrinth still stretches endlessly ahead, impeding our steps."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "95a41b12",
+      "segments": [
+        "If I hadn't spoken up, the Hero would probably have kept walking at that exact same pace forever."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "e419cef6",
+      "segments": [
+        "Up stairs, down stairs, across rough ground―"
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "9d5186f4",
+      "segments": [
+        "Even over ground that would make anyone hesitate to step, the Hero simply walked on, impassively, at the exact same pace."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "e21a4ca7",
+      "segments": [
+        "Someone called the Hero really must be special after all. I can't help thinking so."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "40c4914",
+      "segments": [
+        "Turning back to me, the Hero wears a smile untouched by fatigue, fear, or anything else. ",
+        "For now, I'll shut my eyes to the eeriness creeping in at the edge of my mind."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "15c83421",
+      "segments": [
+        "With a formidable foe defeated, we stop for another brief rest."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "63e0d84a",
+      "segments": [
+        "A slow journey alongside a prickly Mage who has lost her magic. ",
+        "More hardships may still lie in wait ahead."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "403d21ba",
+      "segments": [
+        "Even so, I have to see this adventure through. ",
+        "Protect the Hero's Party, and bring them back to the surface."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "6bc3e2e7",
+      "segments": [
+        "After all, that's the role entrusted to me by the hundreds of others who perished."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "28cb2b62",
+      "segments": [
+        "\"...What? Why are you staring at me with that grim look?\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "d4f1d7bb",
+      "segments": [
+        "\"'I really shouldn't have brought dead weight like her along after all'\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "b36f202f",
+      "segments": [
+        "\"―or something like that. That's what you're thinking anyway, isn't it?\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "676aa14c",
+      "segments": [
+        "\"I wasn't thinking anything like that.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "616f04a2",
+      "segments": [
+        "Though I do find myself hoping we can get along at least a little better."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "bb1299b0",
+      "segments": [
+        "Hearing the hollow clatter of the Black Iron Knight that barred our way, I finally let out a breath."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "a82b6d3c",
+      "segments": [
+        "The road ahead is still long. Staring into the endless darkness―like some monster waiting to swallow me whole―I feel my heart cloud over."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "3145a9e7",
+      "segments": [
+        "\"Are you alright? ",
+        "If you've been wounded, allow me to heal you.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "33473f4c",
+      "segments": [
+        "His gentle voice echoes, pulling my mind back as it nearly surrenders to the dark."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "80ee0c0c",
+      "segments": [
+        "From dim darkness into blinding madness―swaying from dark to dark, my mind is nothing more than a scrap of wood at the mercy of the waves."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "45d60876",
+      "segments": [
+        "\"If you are uneasy, let me hold you close.",
+        " If you are weary, let me gently stroke your head.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "d10bbc4a",
+      "segments": [
+        null,
+        null,
+        "am here for your sake, after all.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "c8d36fbb",
+      "segments": [
+        "As my vision sways, ",
+        "a gentle invitation echoes from madness itself."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "6bfdb51b",
+      "segments": [
+        "If I surrendered myself to him, ",
+        "how much easier would this brutal journey become?"
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "911e9a24",
+      "segments": [
+        null,
+        "embrace my own unease."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "2cdd474",
+      "segments": [
+        "In this endless darkness,",
+        " how much longer can I keep walking without trusting the Priest?"
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "d629133e",
+      "segments": [
+        "The Black Knight blocking our path collapses in a clattering heap."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "23f2807b",
+      "segments": [
+        "Even with a formidable foe down, darkness still stretches out ahead. We're only at the beginning of the Labyrinth―facing the fathomless dark of the road back."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "5dce7ec0",
+      "segments": [
+        "\"Man, wish I were built like that guy―everywhere except the face.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "919ecc27",
+      "segments": [
+        "Without his breezy remark beside me, I wonder if my mood would have sunk even heavier."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "f0e37d2c",
+      "segments": [
+        "\"Does that still count as 'cute' by your standards?\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "b56b5f31",
+      "segments": [
+        "\"Long as the face looks good, it counts!\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "a62b9a63",
+      "segments": [
+        "Does it, though?"
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "727be041",
+      "segments": [
+        "...Even as we talk, the Warrior is already setting things up for us to rest."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "e97f77d",
+      "segments": [
+        "\"C'mon, time to rest―time to reeest!\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "a6ae4ba9",
+      "segments": [
+        "\"Rest, fight, repeat―keep that up and things usually work out somehow.\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "44a2b37e",
+      "segments": [
+        "\"...Will they, though?\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "bf5ab8f0",
+      "segments": [
+        "\"They WILL!\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "edfe7adb",
+      "segments": [
+        "Such conviction."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "66ea458f",
+      "segments": [
+        "\"So hit the hay already! C'mon, sleep―go to sleep, right now, THIS second!!!\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "6b998977",
+      "segments": [
+        "Half-pushed into it, I settle down to rest."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "14dcc5c5",
+      "segments": [
+        "\"The rest can wait till we wake up! Alright then, goooood night!!\""
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "6cbf17c1",
+      "segments": [
+        "I've never heard a louder way to say goodnight. Yet strangely, it didn't feel noisy at all."
+      ],
+      "script_name": "trialend"
+    },
+    {
+      "id": "c2c13c8c",
+      "segments": [
+        "If you save on this screen, you can carry your save data over to the full version. (Save via the menu in the top-left corner.)"
+      ],
+      "script_name": "trialhikitsugi"
+    },
+    {
+      "id": "c1e98242",
+      "segments": [
+        "Welcome to the Tutorial!"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "66693d32",
+      "en_text": "About Party Wipes",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "1b14c2ff",
+      "en_text": "How to Land Attacks",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "6c1ca941",
+      "en_text": "Main Ways to Obtain Items",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "954108a7",
+      "en_text": "Sharing Damage (Formation)",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "c367a197",
+      "en_text": "Exploring the Dungeon",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "89c4484c",
+      "en_text": "<sprite name=\"curse\">About Curse",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "3a8a8357",
+      "en_text": "Advanced: How to Use <sprite name=\"curse\">Curse",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "8914a44",
+      "en_text": "Return to Game",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "46f4ede3",
+      "segments": [
+        "If the protagonist's HP drops to 0 from enemy attacks or event damage, your party is wiped out (Game Over)."
+      ],
+      "note": "Japanese the Japanese wording ('total annihilation / party wipe') is written in hiragana throughout the tutorial as a retro-JRPG touch echoing the game's title, *Annihilated*.",
+      "script_name": "tutorial"
+    },
+    {
+      "id": "43b02f04",
+      "segments": [
+        "Even if your partner still has HP remaining, it still counts as a party wipe."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "9d34cea5",
+      "segments": [
+        "Conversely, even if your partner's HP drops to 0, as long as you still have HP left, it is not a party wipe."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "14ec2e9e",
+      "segments": [
+        "When your party wipes, any items you are carrying are reset. However, your EXP and levels carry over."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "caa317",
+      "segments": [
+        "Your exploration progress resets to the beginning of the current floor's section."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "a5167a2",
+      "segments": [
+        "While exploring the dungeon, you may see an icon like <sprite name=\"curse\" color=\"#FFFFFF\"> and a number appear in the top-left corner of the screen."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "1c954f0b",
+      "segments": [
+        "This is a consumable resource called \"Curse.\" (Simply put, it acts like a currency within the game's systems.)"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "4a097f6c",
+      "segments": [
+        "Curse is primarily gained when the items you use break."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "749a46d6",
+      "segments": [
+        "If your party wipes while you are still carrying items, those items are converted into Curse at half their normal value."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "a12b7c1a",
+      "segments": [
+        "Curse can be used in a variety of situations:"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "8ebc8008",
+      "segments": [
+        "- Turn a failed exploration check into a success<BR>- Reroll items or item upgrades obtained during exploration"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "e7f480ab",
+      "segments": [
+        "- After a party wipe, convert it into items for your next run<BR>(Any unused Curse after a wipe is converted into EXP)<BR>...and more."
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "89f86c6",
+      "segments": [
+        "- Reroll items obtained during exploration"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "995e7d7f",
+      "segments": [
+        "- Reroll item upgrade options during exploration"
+      ],
+      "script_name": "tutorial"
+    },
+    {
+      "id": "67ca851b",
+      "segments": [
+        "- After a party wipe, convert it into items for your next run"
+      ],
+      "script_name": "tutorial"
+    }
+  ]
+}

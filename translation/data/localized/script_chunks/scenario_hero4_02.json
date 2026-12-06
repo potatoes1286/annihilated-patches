@@ -1,0 +1,920 @@
+{
+  "chunk_name": "scenario_hero4_02",
+  "entries": [
+    {
+      "id": "b60b8b9",
+      "segments": [
+        "\"Listen, if you want to be the Hero, you've got to actually understand language.\""
+      ]
+    },
+    {
+      "id": "659b07c5",
+      "segments": [
+        "\"I'm the one who got chosen. Especially high intelligence, even among slimes―an elite Red Slime.\""
+      ],
+      "note": "The Japanese wording (lit. 'high in Wisdom/Intelligence') playfully evokes classic JRPG monster stat sheets."
+    },
+    {
+      "id": "31f45e39",
+      "segments": [
+        "\"A small-fry slime like you is just gonna get kicked aside somewhere and turned into a scrap of experience and gold.\""
+      ]
+    },
+    {
+      "id": "bdbd283f",
+      "segments": [
+        "\"Just like those soldiers who buy a few moments for the Hero's entrance and die like garbage.\""
+      ]
+    },
+    {
+      "id": "3aaade27",
+      "segments": [
+        "\"I'll impersonate them, and with the Hero's body, I'll become...\""
+      ]
+    },
+    {
+      "id": "ec16c2fa",
+      "segments": [
+        "\"Committing every atrocity imaginable, slaughtering humans as I please―I'll become the Demon King!\""
+      ]
+    },
+    {
+      "id": "8c8b27e6",
+      "segments": [
+        "\"...The Hero's on the side of justice... on humanity's side. Monsters... no... ",
+        null
+      ]
+    },
+    {
+      "id": "b9ab167",
+      "segments": [
+        null,
+        "Realizing that, I want to see a little―just a little―further ahead. ",
+        "Yet against my will, my consciousness drifts further away."
+      ]
+    },
+    {
+      "id": "fe650576",
+      "segments": [
+        "\"Gah―haaaah!!!!!!\""
+      ]
+    },
+    {
+      "id": "2252cff",
+      "segments": [
+        "Whatever was sealing my mouth is pulled away."
+      ]
+    },
+    {
+      "id": "3a111af8",
+      "segments": [
+        "Desperate for air, my head frantically makes me gulp down far too much at once. ",
+        "Unable to keep up, I choke and cough pathetically."
+      ]
+    },
+    {
+      "id": "cfd1047c",
+      "segments": [
+        "Having probably just spat me out of their mouth, the Hero tilts their head with a satisfied air."
+      ]
+    },
+    {
+      "id": "57b563f9",
+      "segments": [
+        "It probably means something like, \"How was that?\" ",
+        "With a soft plurp, a bit of slime still sticking out of my ear wobbles."
+      ]
+    },
+    {
+      "id": "11fb4561",
+      "segments": [
+        "\"Um, ",
+        "what went into my ear was a piece of you, and after it wrapped around part of my brain, I temporarily became one with you.\""
+      ]
+    },
+    {
+      "id": "a5b4b1c",
+      "segments": [
+        "\"...Or, ",
+        "uh, ",
+        "something along those lines?\""
+      ]
+    },
+    {
+      "id": "a7eb99f1",
+      "segments": [
+        "<size=125%>\"Yes!!!!!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "d603d12a",
+      "segments": [
+        "<size=125%>\"Don't 'Yes' me! Are you trying to kill me?!?!\"</size>"
+      ]
+    },
+    {
+      "id": "d23bcc82",
+      "en_text": " N-no...\""
+    },
+    {
+      "id": "6d61a563",
+      "segments": [
+        "They shake their head back and forth."
+      ]
+    },
+    {
+      "id": "f35edad5",
+      "segments": [
+        "...Well, maybe they really didn't mean to kill me."
+      ]
+    },
+    {
+      "id": "8c68fa46",
+      "segments": [
+        "The Hero probably has no sense of how much suffocation it takes to kill a human."
+      ]
+    },
+    {
+      "id": "758fddfa",
+      "segments": [
+        "It might be a groundbreaking way to learn about them, sure, but I only got lucky this time."
+      ]
+    },
+    {
+      "id": "f46eafb7",
+      "segments": [
+        "Keep doing that and I'll probably die sooner or later. ",
+        "...Besides, I can't imagine having the edge of my brain absorbed like that comes with zero side effects."
+      ]
+    },
+    {
+      "id": "ccc6cff0",
+      "segments": [
+        null,
+        "I appreciate the thought... for what it's worth.\""
+      ]
+    },
+    {
+      "id": "355e14ce",
+      "segments": [
+        "Seeing the Hero look dejected, I offer a word of reassurance at least."
+      ]
+    },
+    {
+      "id": "38cbcf1f",
+      "segments": [
+        "They perk up and they get downhearted, just like any other person. ...Still."
+      ],
+      "note": "JP writes the Japanese wording (person) in katakana rather than the Japanese wording or the Japanese wording, subtly affirming the Hero's personhood despite not being biologically human."
+    },
+    {
+      "id": "1ffdab18",
+      "segments": [
+        "\"But ",
+        "please, never do that again.\""
+      ]
+    },
+    {
+      "id": "cbe48302",
+      "segments": [
+        "I never expected to brush past death at an ally's hands, but it seems that's who the Hero had in mind for the \"Demon King.\""
+      ]
+    },
+    {
+      "id": "d2706857",
+      "segments": [
+        "And it was someone I recognized, too."
+      ]
+    },
+    {
+      "id": "c11c908b",
+      "segments": [
+        "Hell as far as the eye could see, and walking right beside me, my last surviving comrade."
+      ]
+    },
+    {
+      "id": "1a50fab3",
+      "segments": [
+        "I still remember it clearly―the shimmering thing that glowed red and stole their life."
+      ]
+    },
+    {
+      "id": "1cb7956",
+      "segments": [
+        null,
+        "Was that a companion of yours?\""
+      ]
+    },
+    {
+      "id": "a476cb68",
+      "segments": [
+        "I cut that thing down just to survive. ",
+        null
+      ]
+    },
+    {
+      "id": "983497eb",
+      "segments": [
+        "That's one less worry, yet an indescribable feeling pools at the bottom of my chest."
+      ]
+    },
+    {
+      "id": "950ce0d3",
+      "segments": [
+        "I swore to strive to become a Hero, so even this indescribable feeling pooling inside me... ",
+        "Someday, I'll have to drink it all down."
+      ]
+    },
+    {
+      "id": "e815002b",
+      "segments": [
+        "Seeing my face cloud over, the Hero unceremoniously scrubs it clean with their cloak―hard."
+      ]
+    },
+    {
+      "id": "5729347e",
+      "segments": [
+        "...Once my face is clean, let's move on."
+      ]
+    },
+    {
+      "id": "5fabe5cc",
+      "segments": [
+        "Even dyed a blazing red, it's still stone and earth―hardly out of the ordinary as far as dungeons go."
+      ]
+    },
+    {
+      "id": "678ec290",
+      "segments": [
+        "If the Priest shaped this place, what could possibly be inside his heart?"
+      ]
+    },
+    {
+      "id": "45ff964b",
+      "segments": [
+        "I think on it for a moment, and a doubt surfaces."
+      ]
+    },
+    {
+      "id": "8b570068",
+      "segments": [
+        "Somehow, I can't reconcile the Priest who said he didn't want to kill us with the feel of this Labyrinth."
+      ]
+    },
+    {
+      "id": "35ec9e43",
+      "segments": [
+        "Does this scorching rage really belong to the Priest?"
+      ]
+    },
+    {
+      "id": "a8de8be4",
+      "segments": [
+        "Right now, it feels like someone else's fangs are hanging at my throat."
+      ]
+    },
+    {
+      "id": "8ef63645",
+      "segments": [
+        "Maybe I let myself get a little too lost in thought."
+      ]
+    },
+    {
+      "id": "34ad5244",
+      "segments": [
+        "Nearby, the Hero is striking some bizarre pose. ",
+        "They seem to be trying to tell me something, but \"yes\" and \"no\" aren't going to cut it."
+      ]
+    },
+    {
+      "id": "93a03554",
+      "segments": [
+        "...I'd rather not get swallowed whole again, though I did tell them never to do it again, so I'm probably safe... right?"
+      ]
+    },
+    {
+      "id": "5d417ebb",
+      "segments": [
+        null,
+        "Yes!! Yes, yes, yes!!!\""
+      ]
+    },
+    {
+      "id": "3918ba6a",
+      "segments": [
+        "While my mind is wandering, the Hero starts making a commotion. ",
+        "Still, I don't sense anything lurking nearby."
+      ]
+    },
+    {
+      "id": "90bb5510",
+      "segments": [
+        "I tilt my head, and the Hero draws their sword. ",
+        "Only they sensed whatever's coming. ",
+        "Before I can even finish the thought, they slam straight into me."
+      ]
+    },
+    {
+      "id": "749494fb",
+      "segments": [
+        "<size=200%><shake>THOOM!!!!!!!!!!!</shake></size>"
+      ]
+    },
+    {
+      "id": "53fa025",
+      "segments": [
+        "A shockwave heavy enough to rattle me even in midair."
+      ]
+    },
+    {
+      "id": "8292bacc",
+      "segments": [
+        "A colossal foot slams down on the exact spot I was standing."
+      ]
+    },
+    {
+      "id": "c133efa8",
+      "segments": [
+        "No wonder I didn't sense anything―it was so enormous I couldn't even register it as an enemy."
+      ]
+    },
+    {
+      "id": "562a5450",
+      "segments": [
+        "Monsters have an upper limit to how big they can get."
+      ]
+    },
+    {
+      "id": "8b97440e",
+      "segments": [
+        "They're living creatures, after all. Even a ferocious dragon ",
+        "hardly ever grows so huge you can't make out its face."
+      ]
+    },
+    {
+      "id": "1dde2fec",
+      "segments": [
+        "So this might be a threat forged by the curse―born from the will of this Labyrinth's master. ",
+        "Not even knowing if we stand a chance, I draw my sword."
+      ]
+    },
+    {
+      "id": "c1268d8a",
+      "segments": [
+        "We barely manage to drive the giant back, and I sheathe my sword."
+      ]
+    },
+    {
+      "id": "3c5ae464",
+      "segments": [
+        "A colossal frame that could shatter us with a single kick. ",
+        "It was such a blunt, unmistakable brush with death that once it withdraws, relief washes over me so deeply I forget the Labyrinth's scorching heat."
+      ]
+    },
+    {
+      "id": "36916bed",
+      "segments": [
+        "\"Still, it's impressive that you noticed an enemy like that.\""
+      ]
+    },
+    {
+      "id": "6f478c03",
+      "segments": [
+        "All at once, I remember what it felt like just now, in the Hero's original body... when I was a slime."
+      ]
+    },
+    {
+      "id": "678ae75c",
+      "segments": [
+        "That body was tiny, and every single threat bearing down on it was enormous."
+      ]
+    },
+    {
+      "id": "e61ecf4c",
+      "segments": [
+        "Beasts, monsters, even passing humans. ",
+        "Because they managed not to be killed by threats that huge, the Hero is standing here today."
+      ]
+    },
+    {
+      "id": "5651d681",
+      "segments": [
+        "\"...You looked up to a Hero who protects the weak because you were weaker than anyone else, didn't you?\""
+      ]
+    },
+    {
+      "id": "61251123",
+      "segments": [
+        "The Hero swings their sword vigorously through the air and strikes a cool pose."
+      ]
+    },
+    {
+      "id": "97fca471",
+      "segments": [
+        "Getting killed by something you don't even understand, without ever knowing why―it's no different for nameless soldiers like us."
+      ]
+    },
+    {
+      "id": "55f181af",
+      "segments": [
+        "That's why we look to the Hero―why we find hope in them. ",
+        "Maybe it was the exact same for the Hero, back when they were just a weak monster."
+      ]
+    },
+    {
+      "id": "9dc0b310",
+      "segments": [
+        "Even with different roles, we're weak, powerless against senseless cruelty."
+      ]
+    },
+    {
+      "id": "bf02db92",
+      "segments": [
+        "Anyone who can only huddle out of sight behind a rock, trembling just to stay alive, is bound to wish for the exact same thing."
+      ],
+      "note": "JP uses the Japanese wording ('trembling/wobbling'), echoing the slime's the Japanese wording onomatopoeia while linking the helplessness of weak monsters and ordinary soldiers."
+    },
+    {
+      "id": "db3f4247",
+      "segments": [
+        "\"Do you remember how, after we fought the Outcast, I said I understood longing for something 'special'?\""
+      ]
+    },
+    {
+      "id": "bcf1711f",
+      "segments": [
+        "\"Back then, I was speaking to you as someone different from me... someone special.\""
+      ]
+    },
+    {
+      "id": "ba8f3c9d",
+      "segments": [
+        "\"But really, you're just like me―not special at all.\""
+      ]
+    },
+    {
+      "id": "162080b",
+      "segments": [
+        "\"If that's true, then maybe...\""
+      ]
+    },
+    {
+      "id": "bf338f38",
+      "segments": [
+        "\"Maybe you and I already understood each other, even back then.\""
+      ]
+    },
+    {
+      "id": "30136599",
+      "segments": [
+        "\"'...If I'm going to be special, I want to be the kind of special everyone loves.'\""
+      ]
+    },
+    {
+      "id": "69637d86",
+      "segments": [
+        "\"Ever since you answered 'yes' to those words.\""
+      ]
+    },
+    {
+      "id": "33a159d1",
+      "segments": [
+        "Back then, I was only voicing my own admiration for the Hero."
+      ]
+    },
+    {
+      "id": "ed01170e",
+      "segments": [
+        "Yet the truth is, the two of us were sharing our goal. Already, in that very moment."
+      ]
+    },
+    {
+      "id": "b1362568",
+      "segments": [
+        "\"In that case, I'm glad I believed in you.\""
+      ]
+    },
+    {
+      "id": "8ce732c2",
+      "segments": [
+        "\"Let's do it together―let's become special for everyone's sake.\""
+      ]
+    },
+    {
+      "id": "ca6a1ae8",
+      "segments": [
+        "\"Yes!! Yes!!!!\""
+      ]
+    },
+    {
+      "id": "47357c2f",
+      "segments": [
+        "I hold out my fist. After a brief beat, the Hero taps theirs lightly against mine."
+      ]
+    },
+    {
+      "id": "3cf6b23",
+      "segments": [
+        "What lay inside the Hero's heart―the thing I'd wanted so badly to understand―was far closer to home than I ever realized."
+      ]
+    },
+    {
+      "id": "860b487d",
+      "segments": [
+        "Whether I thought of them as a Hero wholly unlike me, or later learned they were a monster wholly unlike me..."
+      ]
+    },
+    {
+      "id": "dcb1e3d1",
+      "segments": [
+        "Even so, the Hero and I can still be comrades fighting side by side. We can understand each other."
+      ]
+    },
+    {
+      "id": "a6c521f2",
+      "segments": [
+        "\"Now all that's left is to hurl that whole 'trusting each other' thing straight at the great evil.\""
+      ]
+    },
+    {
+      "id": "65895265",
+      "segments": [
+        "\"...Doesn't that make us feel pretty much like the Hero's Party?\""
+      ]
+    },
+    {
+      "id": "35465bea",
+      "segments": [
+        "\"Yeees!!!\""
+      ]
+    },
+    {
+      "id": "1832a847",
+      "segments": [
+        "The Hero heads cheerfully deeper into the Labyrinth, and I hurry after them."
+      ]
+    },
+    {
+      "id": "6bcdfcf0",
+      "segments": [
+        "The Hero stops dead in their tracks. ",
+        "A beat later, I feel it too―unmistakable killing intent, aimed solely at me."
+      ]
+    },
+    {
+      "id": "22aa3430",
+      "segments": [
+        "\"Yes!!!!!!!\""
+      ]
+    },
+    {
+      "id": "b151494a",
+      "segments": [
+        "A flash. A shrill clash of metal."
+      ]
+    },
+    {
+      "id": "25a0d165",
+      "segments": [
+        "The Hero slashes aside a flying red spear of pure killing intent with their sword."
+      ]
+    },
+    {
+      "id": "a37c6dc8",
+      "segments": [
+        "\"Hahaha! Even a failure of a blue slime is a whole different story when it's got a good body.\""
+      ]
+    },
+    {
+      "id": "e79643c",
+      "segments": [
+        "The voice rings out first. The darkness warps, and its figure emerges right after."
+      ]
+    },
+    {
+      "id": "147eebbc",
+      "segments": [
+        "Dull, sunken eyes. From its body... from its head and the torn-off stump of its arm, red liquid pours without end."
+      ]
+    },
+    {
+      "id": "df85e6b2",
+      "segments": [
+        "No wonder my first thought was undead. Because that figure..."
+      ]
+    },
+    {
+      "id": "11121dc6",
+      "segments": [
+        "<shake d=5>\"Why... you?\"</shake>"
+      ]
+    },
+    {
+      "id": "7248c9d6",
+      "segments": [
+        "My thoughts spin in circles. I think back to the end of my first journey... and the beginning of the next."
+      ]
+    },
+    {
+      "id": "68f8d2b5",
+      "segments": [
+        "<shake d=1><size=150%>\"You're supposed to be dead!\"</size></shake>"
+      ]
+    },
+    {
+      "id": "5309dd4f",
+      "segments": [
+        "\"Yeah, this one's dead. Just like that fake Hero over there.\""
+      ]
+    },
+    {
+      "id": "c6ec30bd",
+      "segments": [
+        null,
+        "And me, too.\""
+      ]
+    },
+    {
+      "id": "12f92d05",
+      "segments": [
+        "\"That's right. In the end, you're the one who killed us―both of us.\""
+      ]
+    },
+    {
+      "id": "68ec195c",
+      "segments": [
+        "A voice like an instrument forced to make sound spills those revolting words."
+      ]
+    },
+    {
+      "id": "bfb19125",
+      "segments": [
+        "Strangely enough, my words carried a double meaning."
+      ]
+    },
+    {
+      "id": "e53a5bd4",
+      "segments": [
+        "Standing in our way was the red slime―and the body of the one who saved my life. ",
+        "A pitiful corpse that fate never chose."
+      ]
+    },
+    {
+      "id": "453a1884",
+      "segments": [
+        "\"Man, give me a break.\""
+      ]
+    },
+    {
+      "id": "c5fedd13",
+      "segments": [
+        "\"That dumb, slow small-fry slime over there goes and runs off with the Hero's body I was supposed to use.\""
+      ]
+    },
+    {
+      "id": "ac467c96",
+      "segments": [
+        "\"Locked out of the Hero's body, I head back―only for you to slash me down like nothing.\""
+      ]
+    },
+    {
+      "id": "47cebaf2",
+      "segments": [
+        "\"Well, ",
+        "hey―",
+        "I can just take it back right now, can't I?\""
+      ]
+    },
+    {
+      "id": "a3c06de7",
+      "segments": [
+        "\"There was plenty of food to go around, after all. Right along the road you took―all I could ever eat.\""
+      ]
+    },
+    {
+      "id": "a05f1f32",
+      "segments": [
+        "At those words, I think back along the path we walked."
+      ]
+    },
+    {
+      "id": "beae594",
+      "segments": [
+        "Because the curse had reshaped this place, I thought they'd simply vanished along with it."
+      ]
+    },
+    {
+      "id": "b3b8316a",
+      "segments": [
+        "I even wondered if they'd all been turned into the undead."
+      ]
+    },
+    {
+      "id": "7cb8480f",
+      "segments": [
+        "But every last one of my comrades is right here now."
+      ]
+    },
+    {
+      "id": "2990af0f",
+      "segments": [
+        "Heat flares through my body. Even before the Priest who started all this, there's someone I have to settle things with first. ",
+        "This slime―the thing that devoured my comrades' corpses and made a toy of them."
+      ]
+    },
+    {
+      "id": "4a8aff6e",
+      "segments": [
+        "\"You're giving them back―everyone's bodies, and that body too.\""
+      ]
+    },
+    {
+      "id": "a5190d62",
+      "segments": [
+        "\"Can't give 'em back―they're all inside me already. Khehe...!\""
+      ]
+    },
+    {
+      "id": "19074a7",
+      "segments": [
+        "With a mocking laugh, its hollow eyes roll over to fix on the Hero."
+      ]
+    },
+    {
+      "id": "bd6ef85c",
+      "segments": [
+        "\"How long are you gonna keep playing buddies with that human?\""
+      ]
+    },
+    {
+      "id": "47cceaff",
+      "segments": [
+        "\"You're a slime, aren't you? A monster! Come with me―with the one who's meant to be the Demon King.\""
+      ]
+    },
+    {
+      "id": "6c15dace",
+      "segments": [
+        "\"Sure, you're just a small-fry slime, but I'll let you trail along behind me.\""
+      ]
+    },
+    {
+      "id": "7941ebb6",
+      "segments": [
+        null,
+        "Just like old times.\""
+      ]
+    },
+    {
+      "id": "bd6f66cd",
+      "segments": [
+        "For a single moment, the heat in the cavern seems to go still. ",
+        "The Hero's blue eyes stop wavering and lock straight ahead."
+      ]
+    },
+    {
+      "id": "7a1dadf6",
+      "segments": [
+        "<B>\"No!!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "95a63d41",
+      "segments": [
+        "The Hero takes a step in front of me."
+      ]
+    },
+    {
+      "id": "f04b3697",
+      "segments": [
+        "The sword in their grip still trembles, yet their shout rings sharply through the cavern."
+      ]
+    },
+    {
+      "id": "a94a1b37",
+      "segments": [
+        "That must have been the Hero's choice."
+      ]
+    },
+    {
+      "id": "35c75be8",
+      "segments": [
+        "Whether to stay true to what they admired, and strive to become a Hero alongside me."
+      ]
+    },
+    {
+      "id": "b703e32f",
+      "segments": [
+        "<size=150%>\"No!!! No!!! No, no, no, no, no, no, </size><size=175%>No――!!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "9b067311",
+      "segments": [
+        "Their eyes gleam blue, locked onto the overflowing, flickering red. ",
+        "The sword no longer trembles. Just like always... it's pointed quietly at the enemy."
+      ]
+    },
+    {
+      "id": "ddd3a585",
+      "segments": [
+        "\"...Of course. The Hero is, without a doubt, the Hero.\""
+      ]
+    },
+    {
+      "id": "b3750bfc",
+      "segments": [
+        "\"They're on {TranslateCharacterName(\"player\")}'s side―on all of ours.\""
+      ],
+      "note": "JP repeats {TranslateCharacterName(\"player\")} twice ('{player}'s, {player}s' ally'), widening from the protagonist personally to all soldiers/ordinary people; English uses the placeholder once to match the engine's variable count while keeping the shift to 'all of ours.'"
+    },
+    {
+      "id": "b48841e6",
+      "segments": [
+        null,
+        "Standing level with the Hero, our swords align cleanly as we face the same enemy. ",
+        "Now, at last, our hearts have truly become one."
+      ]
+    },
+    {
+      "id": "b97ee9cf",
+      "segments": [
+        "<shake d=5>\"You―",
+        "why... ",
+        null
+      ]
+    },
+    {
+      "id": "5454fc8e",
+      "segments": [
+        "\"...You really mean to make a hopeless dream like that come true... and actually become the Hero?\""
+      ]
+    },
+    {
+      "id": "23bb0be4",
+      "segments": [
+        "<B>\"You―a hopeless small-fry slime, a monster―\"</B>"
+      ]
+    },
+    {
+      "id": "515942a9",
+      "segments": [
+        "<B>\"You're going to save people and set out on a journey?\"</B>"
+      ]
+    },
+    {
+      "id": "7cc0b46b",
+      "segments": [
+        "<size=150%><B>\"Yes!!!!!!!!!!!!!!\"</B></size>"
+      ]
+    },
+    {
+      "id": "ef381b93",
+      "segments": [
+        "<size=175%><B>\"You―when all you can even say is 'yes' and 'no'――?!?!\"</B></size>"
+      ]
+    },
+    {
+      "id": "e8d511e8",
+      "segments": [
+        "<size=175%><B>\"Yes!!!!!!!!!!!!!!!! !!!!!!!!!!!!!!!\"</B></size>"
+      ]
+    },
+    {
+      "id": "b851c2a0",
+      "segments": [
+        "At the Hero's desperate shout... I give a quiet nod by their side."
+      ]
+    },
+    {
+      "id": "ece7569d",
+      "segments": [
+        "\"The Hero might still be just a slime in the Hero's shape for now.\""
+      ]
+    },
+    {
+      "id": "8632beb6",
+      "segments": [
+        "\"Still, the Hero and I are going to save this world.\""
+      ]
+    },
+    {
+      "id": "881161d4",
+      "segments": [
+        "\"Someday, they really will save the world―and become a true Hero.\""
+      ]
+    },
+    {
+      "id": "431e32f",
+      "segments": [
+        "\"I believe that.\""
+      ]
+    },
+    {
+      "id": "3f69e09a",
+      "segments": [
+        "<size=150%><B><shake>\"Hahaha!!!! What a joke!!!!\"</shake></B></size>"
+      ]
+    }
+  ]
+}

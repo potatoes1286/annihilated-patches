@@ -1,0 +1,764 @@
+{
+  "chunk_name": "scenario_hero1_01",
+  "entries": [
+    {
+      "id": "f83abb30",
+      "segments": [
+        "<size=150%>\"Herooooo?!?!\"</size>"
+      ]
+    },
+    {
+      "id": "20074380",
+      "segments": [
+        "A classic arrow trap."
+      ]
+    },
+    {
+      "id": "6f24bcbd",
+      "segments": [
+        "When I flinched at the whistle cutting through the air, the Hero shielded me―and now an arrow is buried deep in their head."
+      ]
+    },
+    {
+      "id": "a81977c1",
+      "segments": [
+        "Don't 'Yes!' me―that clearly looks fatal!"
+      ]
+    },
+    {
+      "id": "91c035a6",
+      "segments": [
+        "Is this another effect of the Hero's Blessing? ",
+        "It seems that as long as the Hero isn't outright killed, their movements don't falter in the slightest."
+      ]
+    },
+    {
+      "id": "c1b1a99b",
+      "segments": [
+        "With a pop, the Hero yanks out the arrow, tosses it aside, and slaps a moss ball right onto their head."
+      ],
+      "note": "JP uses 'kokedama' (moss ball), a traditional Japanese ornamental ball of soil and moss, here treated absurdly as dungeon medicine/food by the Hero."
+    },
+    {
+      "id": "7f502813",
+      "segments": [
+        "\"... ",
+        "Are you really okay with just that...?\""
+      ]
+    },
+    {
+      "id": "9f999c4c",
+      "segments": [
+        "They're already hopping up and down. ",
+        "Just applying medicine heals even a critical wound in an instant. ",
+        null
+      ]
+    },
+    {
+      "id": "36a9ece0",
+      "segments": [
+        "\"... ",
+        null
+      ]
+    },
+    {
+      "id": "bb55763f",
+      "segments": [
+        "Before I overthink things, I make sure to thank them properly."
+      ]
+    },
+    {
+      "id": "1013bc75",
+      "segments": [
+        "No matter how extraordinary the Hero is, the fact remains that they put their own body on the line to shield me."
+      ]
+    },
+    {
+      "id": "92931441",
+      "segments": [
+        "Seemingly pleased by my thanks, the Hero bounces around with a bright smile."
+      ]
+    },
+    {
+      "id": "9ca5f701",
+      "segments": [
+        "Is it really okay for them to hop around like that right after taking an arrow to the head? ",
+        null,
+        "Probably. Because they're the Hero."
+      ]
+    },
+    {
+      "id": "9b37068a",
+      "segments": [
+        "Or maybe this is the Hero's own way of being considerate?"
+      ]
+    },
+    {
+      "id": "8837921e",
+      "segments": [
+        "Naturally, anyone who gets shielded feels indebted―so maybe they're putting on an exaggerated show of cheer and pretending they feel no pain at all, just to keep me from feeling guilty."
+      ]
+    },
+    {
+      "id": "ec13028c",
+      "segments": [
+        "Always smiling, always saving people as if it were nothing at all."
+      ]
+    },
+    {
+      "id": "302d28fe",
+      "segments": [
+        "That's the Hero's role, so they can't afford to show weakness. If that's what it means to be the Hero..."
+      ]
+    },
+    {
+      "id": "46b1df20",
+      "segments": [
+        "\"... ",
+        "It sounds tough, being the Hero.\""
+      ]
+    },
+    {
+      "id": "5b9e193",
+      "segments": [
+        "The words slip out before I can stop them as I gaze deeper into the Labyrinth. Whatever lies in the heart of a \"Hero\" who never speaks is left for onlookers to decide."
+      ]
+    },
+    {
+      "id": "f9a37ed5",
+      "segments": [
+        "What does someone who becomes a Hero think and feel as they go through life? ",
+        "Over the course of this adventure, will I ever come to understand even a small part of what's inside their heart?"
+      ]
+    },
+    {
+      "id": "ad66caaa",
+      "segments": [
+        "Up ahead, the Hero is bouncing about while I'm lost in thought."
+      ]
+    },
+    {
+      "id": "108c6a5a",
+      "segments": [
+        "\"The adventure's only just begun,\" or \"Let's go,\" or \"It'll be fine\"―something along those lines, probably."
+      ]
+    },
+    {
+      "id": "174e3766",
+      "segments": [
+        "\"Even if I can't understand your words, I'm sure we can still understand each other, right?\""
+      ]
+    },
+    {
+      "id": "e6bdf1d9",
+      "segments": [
+        "For now, all I can do is believe that and keep walking."
+      ]
+    },
+    {
+      "id": "8fa6fdd4",
+      "segments": [
+        "\"I'm going to look around nearby for a bit.\""
+      ]
+    },
+    {
+      "id": "f948dfe",
+      "segments": [
+        "In the middle of our break, I get to my feet."
+      ]
+    },
+    {
+      "id": "13894256",
+      "segments": [
+        "The Hero seems completely fine just gnawing on moss balls, but I'm not."
+      ]
+    },
+    {
+      "id": "556b5b0a",
+      "segments": [
+        "I need water, and I have to find something―anything―I can actually eat."
+      ]
+    },
+    {
+      "id": "78901e09",
+      "segments": [
+        "\"If I leave it to the Hero, all they'll bring back is moss balls.\""
+      ]
+    },
+    {
+      "id": "dd2f0ebe",
+      "segments": [
+        "I let out a sigh."
+      ]
+    },
+    {
+      "id": "c8a2dcbb",
+      "segments": [
+        "Maybe the Hero judges everything solely by whether they can eat it themselves. Leave food and water to them, and they'll only ever come back with moss balls."
+      ]
+    },
+    {
+      "id": "56fe03d9",
+      "segments": [
+        "Everyone has their own tastes, sure, but I definitely can't live off moss balls. ",
+        "...Probably."
+      ]
+    },
+    {
+      "id": "92d9d6ba",
+      "segments": [
+        "Red or green, whatever the color, moss is still moss. ",
+        "I've heard it's sometimes used in medicine, sure, but medicine is still just medicine. And good medicine tastes bitter."
+      ]
+    },
+    {
+      "id": "7b46ffcf",
+      "segments": [
+        "As I reach into the shadows, groping around for a bug or a rat or two, I suddenly hear it."
+      ]
+    },
+    {
+      "id": "2df47e6f",
+      "segments": [
+        "\"Looking for food, aren't you?\""
+      ]
+    },
+    {
+      "id": "77095f20",
+      "segments": [
+        "The voice echoing from behind me has a peculiar ring to it―familiar, as if I've heard it somewhere before, yet completely unfamiliar all the same."
+      ]
+    },
+    {
+      "id": "81689924",
+      "segments": [
+        "Answer a phantom voice like this―or turn around to look―and nothing good ever comes of it. That's an iron rule of adventuring."
+      ]
+    },
+    {
+      "id": "2e06f0b9",
+      "segments": [
+        "I clamp a hand over my mouth, squeeze my eyes shut, and stay completely still, waiting for the voice to pass."
+      ]
+    },
+    {
+      "id": "7d686bea",
+      "segments": [
+        "\"... ",
+        null
+      ]
+    },
+    {
+      "id": "f44c177d",
+      "segments": [
+        "\"Ah,",
+        null
+      ]
+    },
+    {
+      "id": "8bf45f7f",
+      "segments": [
+        "Please just go away already. If I'm gone too long, the Hero will start to worry."
+      ]
+    },
+    {
+      "id": "f0d54f6d",
+      "segments": [
+        "Whether they'd actually worry or not is pure guesswork on my part, of course―still, maybe. Surely."
+      ]
+    },
+    {
+      "id": "6486ea20",
+      "segments": [
+        "\"I'll leave this here.\""
+      ]
+    },
+    {
+      "id": "79a19314",
+      "segments": [
+        "With no reply forthcoming, whoever spoke finally seems to give up. ",
+        "After those parting words, the sound of their breathing fades into the distance."
+      ]
+    },
+    {
+      "id": "d9d72f33",
+      "en_text": "The presence vanishes completely."
+    },
+    {
+      "id": "ba3acd91",
+      "en_text": " Even then, I wait a little longer."
+    },
+    {
+      "id": "3b37621",
+      "en_text": " Finally, I take my hand off my mouth and let out a long breath."
+    },
+    {
+      "id": "210e0877",
+      "segments": [
+        null,
+        null,
+        null,
+        " Hah...\""
+      ]
+    },
+    {
+      "id": "b772ca99",
+      "segments": [
+        "The Labyrinth's traps are as varied as ever. ",
+        "As that thought crosses my mind, I turn around―and find a bag sitting right in front of me."
+      ]
+    },
+    {
+      "id": "ae395d12",
+      "segments": [
+        "Dried meat, hardtack, and other food peek out from its open mouth. ",
+        "...There's a smear of blood on them. Are these things left behind by our comrades who died here? Even that thought crosses my mind."
+      ]
+    },
+    {
+      "id": "b6128c19",
+      "segments": [
+        null,
+        null,
+        null,
+        " Wait―was that really a ghost...?\""
+      ]
+    },
+    {
+      "id": "ddf6cae8",
+      "segments": [
+        "Ghost-type monsters exist, after all, so maybe it really is possible. ",
+        "It could still be some kind of trap, sure―but hunger wins out."
+      ]
+    },
+    {
+      "id": "c99d0d02",
+      "segments": [
+        "Bag in hand, I head back to the campfire where the Hero is waiting."
+      ]
+    },
+    {
+      "id": "a2c3430",
+      "segments": [
+        "...Its solid weight is no hallucination."
+      ]
+    },
+    {
+      "id": "f941b33",
+      "segments": [
+        "\"Hero, believe it or not, a ghost actually brought us food. I wonder if everyone is cheering my adventure on...?\""
+      ]
+    },
+    {
+      "id": "fd003060",
+      "segments": [
+        "Lit by the campfire, the Hero has their eyes closed, apparently resting. ",
+        "Their limp, motionless silhouette looks almost like a corpse... though I suppose that's hardly surprising."
+      ]
+    },
+    {
+      "id": "39c9b749",
+      "segments": [
+        "They did take an arrow straight to the head, after all. Maybe they really were pushing themselves too hard."
+      ]
+    },
+    {
+      "id": "77c924b",
+      "segments": [
+        "Beside the campfire, neither a yes nor a no comes back―only silence. Quietly thanking my comrades, I fill my stomach with my first proper meal in a long time."
+      ]
+    },
+    {
+      "id": "5bd558f8",
+      "segments": [
+        "I think I can keep going a little longer. Even someone like me."
+      ]
+    },
+    {
+      "id": "6ee2a5b3",
+      "segments": [
+        "All at once, my feet stop dead."
+      ]
+    },
+    {
+      "id": "64d0cac2",
+      "segments": [
+        "Exhaustion, and all the fear that has piled up along the way. Between the two, my legs simply refuse to move forward."
+      ]
+    },
+    {
+      "id": "bcd9df2e",
+      "segments": [
+        "It's so dark."
+      ]
+    },
+    {
+      "id": "85c83901",
+      "segments": [
+        "A bead of sweat drips down, leaving a tiny stain on the floor."
+      ]
+    },
+    {
+      "id": "8476600f",
+      "segments": [
+        "Straining to keep my focus every time I swing my sword, pressing deeper into this brutal, unforgiving Labyrinth. Mental exhaustion is bad enough, of course, but the toll on my body is far worse."
+      ]
+    },
+    {
+      "id": "de6d9351",
+      "segments": [
+        "It's not like I'm lacking in stamina. I'm a soldier, after all. Fighting is what I do for a living."
+      ]
+    },
+    {
+      "id": "826a7667",
+      "segments": [
+        "And yet."
+      ]
+    },
+    {
+      "id": "8abbd8ee",
+      "segments": [
+        "Not once, all this way, has the Hero changed their pace."
+      ]
+    },
+    {
+      "id": "f9f3eb53",
+      "segments": [
+        "No matter how far we walk, whether up slopes or climbing stairs―",
+        "they never speed up, and naturally, they never slow down."
+      ]
+    },
+    {
+      "id": "d007c62d",
+      "segments": [
+        "Even when grievously wounded, the tip of their sword never wavers by a hair."
+      ]
+    },
+    {
+      "id": "873e3e27",
+      "segments": [
+        "Even in the most staggering situations, not a flicker of emotion ever crosses their face."
+      ]
+    },
+    {
+      "id": "dbc747b7",
+      "segments": [
+        "They barely speak to begin with. ",
+        "There's only a flat, detached rhythm―one action piled mechanically onto the next."
+      ]
+    },
+    {
+      "id": "45efbbaf",
+      "segments": [
+        "Those shimmering, glowing blue eyes turn back toward me."
+      ]
+    },
+    {
+      "id": "17e72039",
+      "segments": [
+        "Stop, walk, or run. Those are the only three states their feet ever know."
+      ]
+    },
+    {
+      "id": "4d1dabde",
+      "segments": [
+        "Like music playing on an endless loop, their footsteps beat out a steady, mechanical rhythm."
+      ]
+    },
+    {
+      "id": "b336fd95",
+      "segments": [
+        null,
+        null,
+        null,
+        " Hero... just what kind of person are you?\""
+      ]
+    },
+    {
+      "id": "551b156",
+      "segments": [
+        "Wiping away the sweat, I let the words slip out before I can stop myself."
+      ]
+    },
+    {
+      "id": "358b2699",
+      "segments": [
+        "The Hero never answers open-ended questions. The only answers they ever give are \"Yes\" and \"No.\""
+      ]
+    },
+    {
+      "id": "2b9f3e3c",
+      "segments": [
+        "And so."
+      ]
+    },
+    {
+      "id": "78236eda",
+      "segments": [
+        "The one who answered my question was someone else."
+      ]
+    },
+    {
+      "id": "ddcbcca0",
+      "segments": [
+        "<B>\"If you wanna know so bad, I'll tell you... what kind of bastard they really are...\"</B>"
+      ]
+    },
+    {
+      "id": "94c5094d",
+      "segments": [
+        "<B>\"I'll tell you what they put ME through...!\"</B>"
+      ]
+    },
+    {
+      "id": "a783b63f",
+      "segments": [
+        "He looks like just an ordinary person you'd pass anywhere."
+      ]
+    },
+    {
+      "id": "6e28007f",
+      "segments": [
+        "Yet the sword in his hand―and those swirling eyes of his―radiate an unnatural killing intent."
+      ]
+    },
+    {
+      "id": "94c0d031",
+      "segments": [
+        "<size=120%><B>\"You remember me, don't you, Hero?!\"</B></size>"
+      ]
+    },
+    {
+      "id": "e299555f",
+      "segments": [
+        "Blank-faced and detached, the Hero merely shakes their head, cold blue eyes unblinking. The wielder of the crazed blade closes in on them with a fury too genuine to be a lie."
+      ]
+    },
+    {
+      "id": "973958fa",
+      "segments": [
+        "Bewildered, my gaze darts back and forth between their faces, finding nowhere to settle."
+      ]
+    },
+    {
+      "id": "1097c4b0",
+      "segments": [
+        "Who am I supposed to believe―the Hero, or this stranger?"
+      ]
+    },
+    {
+      "id": "7daaa097",
+      "segments": [
+        "\"Don't play dumb with me! Don't you dare tell me you forgot!\""
+      ]
+    },
+    {
+      "id": "9ead188e",
+      "segments": [
+        "What spills out after his denial is nothing but a long torrent of resentment."
+      ]
+    },
+    {
+      "id": "408a19d5",
+      "segments": [
+        "To sum it up roughly: the Hero called him useless and kicked him out of the party, and because he'd been cast out of the Hero's Party, everyone else abandoned him too..."
+      ]
+    },
+    {
+      "id": "acb5d00b",
+      "segments": [
+        "\"And you still forgot? ",
+        "I was the one who was there first.\""
+      ]
+    },
+    {
+      "id": "3d21d24",
+      "segments": [
+        "\"I was... ",
+        "more than anyone... ",
+        "with you.\""
+      ]
+    },
+    {
+      "id": "ba4dc3e0",
+      "segments": [
+        "\"I was... ",
+        "with you.\""
+      ]
+    },
+    {
+      "id": "5c2093dd",
+      "segments": [
+        "\"I'm not useless.\""
+      ]
+    },
+    {
+      "id": "dc383a30",
+      "en_text": "\"Why..."
+    },
+    {
+      "id": "e116370",
+      "en_text": " why?!"
+    },
+    {
+      "id": "58a832ee",
+      "en_text": " Damn it, damn iiiiiiiiiit!!!!\""
+    },
+    {
+      "id": "f97c8c0d",
+      "segments": [
+        "Unraveling, he was never able to form a party with anyone again. Stripped of all purpose, his feet carried him straight into madness."
+      ]
+    },
+    {
+      "id": "d3e8b979",
+      "segments": [
+        "\"My deep despair and hatred―this rage, this wish―it finally got through. ",
+        "To the 'Evil God' who grieves for this world. To the 'Great God.'\""
+      ]
+    },
+    {
+      "id": "6e202ab3",
+      "segments": [
+        "\"'You've laid a finger on a miracle.'\""
+      ],
+      "note": "JP omits the subject (literally '[you've] laid a finger on a miracle'), quoting the Evil God/Great God's words to Outcast as confirmed by the Japanese wording ('That's what it told me') in the following line."
+    },
+    {
+      "id": "1d8003d2",
+      "segments": [
+        "\"That's what it told me... and then... ",
+        "I was granted this―the strongest magic blade.\""
+      ]
+    },
+    {
+      "id": "3caa63f6",
+      "segments": [
+        "\"In this whole world, ",
+        "it was the only one ",
+        "that believed... ",
+        "believed what I had to say.\""
+      ]
+    },
+    {
+      "id": "a1330542",
+      "segments": [
+        "\"Wanting revenge on all of you―",
+        "it validated that feeling.\""
+      ]
+    },
+    {
+      "id": "7aa281c0",
+      "segments": [
+        "\"It took... ",
+        "my side. ",
+        null
+      ]
+    },
+    {
+      "id": "8ade0b86",
+      "segments": [
+        "His words come out in jagged fragments―nothing a sane man would say."
+      ]
+    },
+    {
+      "id": "ea1ec366",
+      "segments": [
+        "Just looking at that blade makes something deep inside me lurch―like peering over the edge of a bottomless cliff."
+      ]
+    },
+    {
+      "id": "ce94d292",
+      "en_text": "Wait―yes, I think I felt something just like this when I looked into the Priest's eyes."
+    },
+    {
+      "id": "41337f08",
+      "segments": [
+        "\"Hero... what he just said...\""
+      ]
+    },
+    {
+      "id": "43159a48",
+      "segments": [
+        "Like softly rippling water, the Hero's eyes brim with a quiet blue. Answering neither yes nor no, they simply reflect the enemy in silence."
+      ]
+    },
+    {
+      "id": "37067860",
+      "segments": [
+        "I've learned one thing from talking with them so far: the Hero is utterly candid and honest. ",
+        "When asked a yes-or-no question, they never lie."
+      ]
+    },
+    {
+      "id": "4d092ff2",
+      "segments": [
+        "Sometimes, when I ask them for a favor, they'll playfully answer \"No\"―but ask a few more times, and they always come back with \"Yes.\""
+      ],
+      "note": "Subtle meta-reference to classic JRPG 'But thou must!' dialogue loops, where choosing 'No' simply repeats the prompt until the player chooses 'Yes.'"
+    },
+    {
+      "id": "a7b54527",
+      "segments": [
+        "Then what does their silence mean?"
+      ]
+    },
+    {
+      "id": "6c348d4c",
+      "segments": [
+        "Think. Think."
+      ]
+    },
+    {
+      "id": "ad58b937",
+      "segments": [
+        "\"The Hero says they don't know anything about that.\""
+      ]
+    },
+    {
+      "id": "695c7e8f",
+      "segments": [
+        "I look away from their profile."
+      ]
+    },
+    {
+      "id": "4e25b93",
+      "segments": [
+        "They really don't know a thing. They can't confirm it or deny it―they simply don't know."
+      ]
+    },
+    {
+      "id": "c2753664",
+      "segments": [
+        "That's why they won't answer. For now, that's all I can tell myself."
+      ]
+    },
+    {
+      "id": "8b530e31",
+      "segments": [
+        "\"You bastard... you too?\""
+      ]
+    },
+    {
+      "id": "d91ad690",
+      "segments": [
+        "\"You don't believe me either. ",
+        "Taking the side of a scumbag like them.\""
+      ]
+    },
+    {
+      "id": "17e1c2d6",
+      "segments": [
+        "\"A world like this...\""
+      ]
+    },
+    {
+      "id": "a83ec6",
+      "segments": [
+        null,
+        "I'll never― "
+      ]
+    }
+  ]
+}

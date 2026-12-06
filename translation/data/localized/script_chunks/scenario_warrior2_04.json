@@ -1,0 +1,857 @@
+{
+  "chunk_name": "scenario_warrior2_04",
+  "entries": [
+    {
+      "id": "1cef1e3c",
+      "segments": [
+        null,
+        "Looks like she took off. ",
+        "Good thing we don't have to fight back-to-back, at least.\""
+      ]
+    },
+    {
+      "id": "52191ce7",
+      "segments": [
+        "\"Then again, she might just be off rounding up reinforcements... ",
+        "Better grab some rest now so we're ready to meet her head-on when she does.\""
+      ]
+    },
+    {
+      "id": "94e8d563",
+      "segments": [
+        null,
+        null,
+        "...Warrior, why didn't you tell the Villainess it was all a misunderstanding?\""
+      ]
+    },
+    {
+      "id": "1e37e942",
+      "segments": [
+        "\"I know it still came to this in the end, but there had to be a chance to avoid a fight.\""
+      ]
+    },
+    {
+      "id": "9a65ff0b",
+      "segments": [
+        null,
+        null,
+        "I figured it'd end up like this even if I told her.\""
+      ]
+    },
+    {
+      "id": "7c29aba9",
+      "segments": [
+        "\"How she can't forgive the broken engagement, how she's the one in the right.",
+        " She throws out reasons like that, sure, but that ain't the heart of it.\""
+      ]
+    },
+    {
+      "id": "91cd567",
+      "segments": [
+        "\"She's carrying around something way more selfish than that―she just holds all that other stuff up as a front.\""
+      ]
+    },
+    {
+      "id": "cb5dbc16",
+      "segments": [
+        "\"So no matter how much you tell her what she's doing is wrong,",
+        " she can't stop now anyway, ",
+        "and she'd only end up suffering for it.\""
+      ]
+    },
+    {
+      "id": "247c1d92",
+      "segments": [
+        "\"I'm no good at making excuses.\""
+      ]
+    },
+    {
+      "id": "9d2a7e9e",
+      "en_text": "Even so... we could have believed in the possibility."
+    },
+    {
+      "id": "94eac302",
+      "en_text": "But... you could have at least told me."
+    },
+    {
+      "id": "274763c1",
+      "en_text": "...You might be right."
+    },
+    {
+      "id": "54e80982",
+      "segments": [
+        null,
+        "I still think we could have believed in the possibility.\""
+      ]
+    },
+    {
+      "id": "9863b5f1",
+      "segments": [
+        "\"Telling her the truth would've given her the chance to choose a different future.\""
+      ]
+    },
+    {
+      "id": "1ce16e8e",
+      "segments": [
+        "\"And even if it didn't work out...",
+        " wouldn't trying to tell her the truth have meant something on its own?\""
+      ]
+    },
+    {
+      "id": "528d0d25",
+      "segments": [
+        null,
+        "Even if we didn't fight, she's already a criminal. ",
+        null
+      ]
+    },
+    {
+      "id": "54bc7260",
+      "segments": [
+        "\"Like I told you before, ",
+        "she already made her move. ",
+        "...In the end, she killed your comrades.\""
+      ]
+    },
+    {
+      "id": "87b2ddce",
+      "segments": [
+        null,
+        "Even so?\""
+      ]
+    },
+    {
+      "id": "301a5dba",
+      "segments": [
+        "The Warrior doesn't move. Showing no real reaction, only his inorganic eyes remain fixed on me."
+      ]
+    },
+    {
+      "id": "ef3bd506",
+      "segments": [
+        "As I watch my own reflection in those eyes for a moment, his voice abruptly reaches me―his mouth still completely unmoving."
+      ]
+    },
+    {
+      "id": "9a84fd1b",
+      "segments": [
+        "\"Maybe ",
+        "I should've tried believing in that, huh.\""
+      ]
+    },
+    {
+      "id": "6ed67ad5",
+      "segments": [
+        "\"Not some oracle, not myself―",
+        "that...\""
+      ],
+      "note": "JP 'soitsu' here refers back to 'that possibility', though it carries a slight ambiguity that could also touch on trusting her."
+    },
+    {
+      "id": "a2a96b52",
+      "segments": [
+        "\"But... I think you could have at least told me.\""
+      ]
+    },
+    {
+      "id": "20e14402",
+      "segments": [
+        "\"I might have kept going thinking you were just a ridiculously selfish person, you know?\""
+      ]
+    },
+    {
+      "id": "f622d02f",
+      "segments": [
+        "\"Gahaha! Damn right I'm selfish!! ",
+        "Ask a hundred people and all hundred'll tell ya I'm selfish―I'm Mr. Selfish himself!!!\""
+      ],
+      "note": "JP 'Zathe Japanese wordingKatte' (lit. 'The Selfish') uses a playful katakana 'the' as an intensifier; rendered as 'Mr. Selfish himself'."
+    },
+    {
+      "id": "94597685",
+      "segments": [
+        null,
+        "You can knock that down to ninety-nine, at least.\""
+      ]
+    },
+    {
+      "id": "502288d9",
+      "segments": [
+        null,
+        "Look, even if you say that...\""
+      ]
+    },
+    {
+      "id": "b5c364e5",
+      "segments": [
+        "\"Calling off an engagement―no matter how you spin it, the one who breaks it off is always in the wrong.\""
+      ]
+    },
+    {
+      "id": "e55ffb54",
+      "segments": [
+        "\"Going, 'Actually, I had my own reasons, and that's that!'―wouldn't that just be an excuse?\""
+      ],
+      "note": "JP 'chan-chan' is a traditional Japanese storytelling/comedic punchline sound effect signaling a tidy wrap-up; rendered as 'and that's that!'."
+    },
+    {
+      "id": "2b909840",
+      "segments": [
+        "\"Even if it is an excuse, what's wrong with that?\""
+      ]
+    },
+    {
+      "id": "37fab7d1",
+      "segments": [
+        "\"If you have a reason, I want you to tell me. ",
+        "I want to know so I don't misunderstand you. We're comrades, after all.\""
+      ]
+    },
+    {
+      "id": "21bd9608",
+      "segments": [
+        "Saying it out loud makes me realize something. ",
+        "It isn't that I minded the Warrior keeping it from me."
+      ]
+    },
+    {
+      "id": "af39f46a",
+      "segments": [
+        "Maybe it was myself I couldn't stand―the thought that I might have gone on misunderstanding him."
+      ]
+    },
+    {
+      "id": "171c403f",
+      "segments": [
+        "Even though he's already shown me more than enough by now to prove he's someone worth trusting."
+      ]
+    },
+    {
+      "id": "2d15ac86",
+      "segments": [
+        "\"Hearing 'comrade'... ",
+        "I've always been weak to that word. ",
+        null
+      ]
+    },
+    {
+      "id": "c96a07d9",
+      "segments": [
+        null,
+        "Alright.\""
+      ]
+    },
+    {
+      "id": "a636db6c",
+      "segments": [
+        "\"Not that I think there's gonna be much left to talk about from here on, though... ",
+        "Oh, wait―I still wanna check under this skirt!!!\""
+      ]
+    },
+    {
+      "id": "775e8555",
+      "segments": [
+        null,
+        "You might be right...\""
+      ]
+    },
+    {
+      "id": "36d61d4f",
+      "segments": [
+        "Maybe it had been decided long ago, and nothing could ever have changed it."
+      ]
+    },
+    {
+      "id": "9cb87619",
+      "segments": [
+        "Otherwise, she never would have committed atrocities like imprisoning the Hero's Party and turning people into dolls."
+      ]
+    },
+    {
+      "id": "95aad763",
+      "segments": [
+        "No matter where the distortion began, everything has already passed the point of no return."
+      ]
+    },
+    {
+      "id": "467ad849",
+      "segments": [
+        "So all I can do now is carve a bloodstained path forward with this blade. ",
+        "Every other path is nothing but pretty words."
+      ]
+    },
+    {
+      "id": "b4a01c8f",
+      "segments": [
+        null,
+        "Weeeell―\""
+      ]
+    },
+    {
+      "id": "97fed3e0",
+      "segments": [
+        "\"What we gotta do is simple either way. ",
+        null
+      ]
+    },
+    {
+      "id": "715aa3d",
+      "segments": [
+        "\"And what we gotta do right now to make that happen is...\""
+      ]
+    },
+    {
+      "id": "88cb8e3a",
+      "segments": [
+        "\"Get some rest... right?\""
+      ]
+    },
+    {
+      "id": "8ce916fb",
+      "segments": [
+        "\"Damn right!\""
+      ]
+    },
+    {
+      "id": "75e0a48e",
+      "segments": [
+        "\"I suppose so...\""
+      ]
+    },
+    {
+      "id": "468542ea",
+      "segments": [
+        "...The crackling of the fireplace echoes through the cold darkness."
+      ]
+    },
+    {
+      "id": "5041193c",
+      "segments": [
+        "Even lit by this meager fire, the landscape of her heart is still this cold, endlessly lonely."
+      ]
+    },
+    {
+      "id": "7be68496",
+      "segments": [
+        "It startled me a little when the Warrior used the defeated dolls as firewood, though they seem to be dried out just right."
+      ]
+    },
+    {
+      "id": "5701d1e6",
+      "segments": [
+        "Maybe they were oiled for upkeep. They burn remarkably well."
+      ]
+    },
+    {
+      "id": "b3643",
+      "segments": [
+        "If that's how it has to be, I should get whatever rest I can before the fight."
+      ]
+    },
+    {
+      "id": "fba9e788",
+      "segments": [
+        null,
+        "Just as I thought...\""
+      ]
+    },
+    {
+      "id": "5ada565",
+      "segments": [
+        "\"You neither fell to the traps along the way, nor were you bested by the monsters or my dear dolls. You truly made it all the way here.\""
+      ],
+      "note": "Villainess refers to her dolls with the respectful/affectionate plural honorific 'ningyō-san-gata', rendered as 'my dear dolls'."
+    },
+    {
+      "id": "72c15432",
+      "segments": [
+        "Scores of dolls stare our way, smiling."
+      ]
+    },
+    {
+      "id": "8ead8cbe",
+      "segments": [
+        "Standing at the far end of the table, she looks every bit the mistress of this manor. ",
+        "Yet surely she never wished to become its mistress."
+      ]
+    },
+    {
+      "id": "20823094",
+      "segments": [
+        "Now that I know everything, that's what I think."
+      ]
+    },
+    {
+      "id": "1ad725bd",
+      "segments": [
+        "\"Well, of course we did. ",
+        "It's me, and someone I actually respect, after all.\""
+      ]
+    },
+    {
+      "id": "8a7d247e",
+      "segments": [
+        "\"My, you're making me jealous.\""
+      ]
+    },
+    {
+      "id": "bb458515",
+      "segments": [
+        "\"...Wait, you actually respect me?\""
+      ]
+    },
+    {
+      "id": "2357542e",
+      "segments": [
+        "\"Goes without saying, doesn't it―?!\""
+      ]
+    },
+    {
+      "id": "3e4df6ff",
+      "segments": [
+        null,
+        "I... did a little thinking since earlier.\""
+      ]
+    },
+    {
+      "id": "d6783783",
+      "segments": [
+        "\"I believe there may be a solution we can all accept.\""
+      ]
+    },
+    {
+      "id": "d90f2b34",
+      "segments": [
+        "\"Yes, {TranslateCharacterName(\"player\")}. I won't kill you either.\""
+      ]
+    },
+    {
+      "id": "f693d14d",
+      "segments": [
+        "\"Even if you manage to defeat me, there's no guarantee you'll keep winning if you press on ahead.\""
+      ]
+    },
+    {
+      "id": "ae215e44",
+      "segments": [
+        "\"After all, isn't that so? You don't possess the Blessing of Resurrection, {TranslateCharacterName(\"player\")}.\""
+      ]
+    },
+    {
+      "id": "6d210688",
+      "segments": [
+        "\"You've only made it this far by happening not to die even once.\""
+      ]
+    },
+    {
+      "id": "ebb56530",
+      "segments": [
+        "\"Therefore, I have a proposal for you.\""
+      ]
+    },
+    {
+      "id": "b205088",
+      "segments": [
+        "<B>\"From now on, let us spend our days holding tea parties forever.\"</B>"
+      ]
+    },
+    {
+      "id": "7fd9b9d1",
+      "segments": [
+        "\"Look! ",
+        "If I use my power...\""
+      ]
+    },
+    {
+      "id": "9a39e4a8",
+      "segments": [
+        "The handkerchief and hand mirror resting on the table transform in the blink of an eye into a filled teacup and a cake."
+      ]
+    },
+    {
+      "id": "2429d49c",
+      "segments": [
+        "Not a projection, but solid reality―warm steam, the rich fragrance of tea leaves. There's no mistaking it."
+      ]
+    },
+    {
+      "id": "372c5ac7",
+      "segments": [
+        "\"I can conjure as much tea and cake as you desire. And other things as well, of course.\""
+      ]
+    },
+    {
+      "id": "e680869b",
+      "segments": [
+        "\"I will even have tandoori chicken delivered to everyone remaining underground.\""
+      ],
+      "note": "JP specifically names 'tandoori chicken' amid her aristocratic tea-party offer, preserved verbatim."
+    },
+    {
+      "id": "31bf828d",
+      "segments": [
+        "\"You need never go hungry again; you can live out your days in peace.\""
+      ]
+    },
+    {
+      "id": "a098f7fb",
+      "segments": [
+        "Living at the bottom of the Labyrinth, doing nothing but waiting for rescue―that was the very first option we had to rule out."
+      ]
+    },
+    {
+      "id": "c49127f",
+      "segments": [
+        null,
+        "our enemy is offering it to us ",
+        "all over again."
+      ]
+    },
+    {
+      "id": "59562dc8",
+      "segments": [
+        "\"I might even consider returning the Warrior to his original form.\""
+      ]
+    },
+    {
+      "id": "dd1e622b",
+      "segments": [
+        null,
+        "What...?\""
+      ]
+    },
+    {
+      "id": "fddca7c0",
+      "segments": [
+        "\"Not right away, I'm afraid...\""
+      ]
+    },
+    {
+      "id": "f5c04d7c",
+      "segments": [
+        "\"I have preserved the rest of his body as well, not just the head.\""
+      ]
+    },
+    {
+      "id": "285e69b2",
+      "segments": [
+        "\"Yes, I do... ",
+        "hate the thought of it. I despise it... from the bottom of my heart. ",
+        "Even so, I am willing to make that concession...\""
+      ]
+    },
+    {
+      "id": "89b873d6",
+      "segments": [
+        null,
+        "Wouldn't that be just fine?\""
+      ]
+    },
+    {
+      "id": "5afc3f9d",
+      "segments": [
+        "\"This adventure has been a grueling one, hasn't it?\""
+      ]
+    },
+    {
+      "id": "21c01171",
+      "segments": [
+        "\"It must have been agonizing, bearing the malice of this Labyrinth all this time.\""
+      ]
+    },
+    {
+      "id": "68de9aef",
+      "segments": [
+        "\"Surely eternal peace is preferable to a future of nothing but suffering.\""
+      ]
+    },
+    {
+      "id": "42e38ff6",
+      "segments": [
+        "...Maybe she really is right."
+      ]
+    },
+    {
+      "id": "75fe893d",
+      "segments": [
+        "Rather than trying to push through any more of the Labyrinth's trials... ",
+        "Rather than fighting even more battles with no guarantee of victory... ",
+        "Wouldn't it be better to live a quiet life where food is guaranteed?"
+      ]
+    },
+    {
+      "id": "df0f0b0e",
+      "segments": [
+        "My exhausted body and mind waver at the sweet water suddenly offered before me."
+      ]
+    },
+    {
+      "id": "948c7a23",
+      "segments": [
+        "...Maybe it really is true. ",
+        "I've only survived this far by sheer luck; the Labyrinth's malice knows no mercy."
+      ]
+    },
+    {
+      "id": "5fb0ffb",
+      "segments": [
+        "No matter how well I prepare, this is a place where one wrong step can mean instant death."
+      ]
+    },
+    {
+      "id": "733a2c28",
+      "segments": [
+        "Even setting that aside, the Warrior getting his body back―that isn't something I can ignore."
+      ]
+    },
+    {
+      "id": "d65df2",
+      "segments": [
+        "If the Warrior―shoved into a doll's body against his will, stripped even of his strength―could go back to how he was..."
+      ]
+    },
+    {
+      "id": "ffb0dfa2",
+      "segments": [
+        "Even if I have to check with the Warrior first, ",
+        "my own ",
+        "decision is..."
+      ]
+    },
+    {
+      "id": "6aa83487",
+      "en_text": "Accept her offer for now. Once the Warrior gets his body back, we can decide whether to turn on her."
+    },
+    {
+      "id": "cd6d68b5",
+      "en_text": "Refuse. I won't accept it."
+    },
+    {
+      "id": "9c24b3c4",
+      "en_text": "Leave it to the Warrior."
+    },
+    {
+      "id": "e10ca29",
+      "segments": [
+        null,
+        "I'll accept it, for now."
+      ]
+    },
+    {
+      "id": "37dd395",
+      "segments": [
+        "In a Labyrinth where a decent meal is impossible to come by, if that food is real, how precious would it be?"
+      ]
+    },
+    {
+      "id": "e25a7ae3",
+      "segments": [
+        "Warm tea, cake. I want to taste even just a bite."
+      ]
+    },
+    {
+      "id": "78004d67",
+      "segments": [
+        "I'm worried about everyone still at the bottom of the Labyrinth, too. If escaping takes much longer, they're going to need food."
+      ]
+    },
+    {
+      "id": "d2a673fb",
+      "segments": [
+        "Besides, if the Warrior can get his body back... ",
+        "If what was stolen from him can be returned, that's for the best."
+      ]
+    },
+    {
+      "id": "83c8a97d",
+      "segments": [
+        "If we accept her offer for now, once we've rested and recovered our strength, we can always betray her and press on."
+      ]
+    },
+    {
+      "id": "b107c741",
+      "segments": [
+        "That's right, ",
+        null,
+        "the right thing to do. ",
+        "I'm definitely not... giving in to temptation."
+      ]
+    },
+    {
+      "id": "1812e98",
+      "segments": [
+        null,
+        "I turn to the Warrior, silently looking for his agreement―or maybe clinging to him for it."
+      ]
+    },
+    {
+      "id": "8795c08d",
+      "segments": [
+        "<size=150%>\"TAKE THIS―!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "5cba744",
+      "segments": [
+        "<size=150%>\"Mmph―?!?!?!\"</size>"
+      ]
+    },
+    {
+      "id": "864048bc",
+      "en_text": "Out of nowhere, something gets shoved into my mouth!"
+    },
+    {
+      "id": "ba055d7b",
+      "en_text": " Soft! Huge! And sweet?!"
+    },
+    {
+      "id": "45ee0bda",
+      "en_text": " What―what on earth just happened?!"
+    },
+    {
+      "id": "b7afbd19",
+      "segments": [
+        "<B>\"It's bread!!!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "8b7ec1f3",
+      "segments": [
+        "Oh, I see. ",
+        "It's bread. ",
+        "Whoa―what a surprise!!"
+      ]
+    },
+    {
+      "id": "9d22f296",
+      "segments": [
+        "Where did you even get bread, and why did you shove it into my mouth?"
+      ]
+    },
+    {
+      "id": "d2fa5d02",
+      "segments": [
+        "All those questions are swallowed up by the fluffy bread before they can turn into words."
+      ]
+    },
+    {
+      "id": "47131c40",
+      "segments": [
+        "\"Didn't sit right with me having my memories play out on their own like that. So I've been messing around to see if I could use that power too.\""
+      ]
+    },
+    {
+      "id": "b2fbe5e4",
+      "segments": [
+        "\"Started getting the hang of it a bit, so I thought, hey, maybe I can turn my hand mirror into bread too. Tried it, and it worked.\""
+      ]
+    },
+    {
+      "id": "ac53c014",
+      "segments": [
+        "\"And you looked hungry, ",
+        "so I stuck it in there.",
+        " How's it taste!?\""
+      ]
+    },
+    {
+      "id": "a2f090f2",
+      "segments": [
+        "'Tried it, and it worked,' 'stuck it in there'―none of this makes any sense."
+      ]
+    },
+    {
+      "id": "9be42e58",
+      "segments": [
+        "How does it taste? Well... ",
+        "Oh, it's good. Tastes like butter... No, wait."
+      ]
+    },
+    {
+      "id": "a239b5f4",
+      "segments": [
+        null,
+        null,
+        "Surely this isn't the time for that!?\""
+      ]
+    },
+    {
+      "id": "20846fe7",
+      "segments": [
+        "\"Now's the exact right time for it.\""
+      ]
+    },
+    {
+      "id": "4d29b95c",
+      "segments": [
+        "\"If we can conjure up food and actually eat it ourselves,",
+        " there's no point listening to her deal.\""
+      ]
+    },
+    {
+      "id": "d8bd21a6",
+      "segments": [
+        "\"We've got food to eat! ",
+        "And I'm just fine with this body as it is―!\""
+      ]
+    },
+    {
+      "id": "5b8423fd",
+      "segments": [
+        null,
+        "Could he have seen right through what I was thinking?"
+      ]
+    },
+    {
+      "id": "100c0288",
+      "segments": [
+        "Was that his way of stopping me? ...Or was I fated to get bread stuffed in my mouth either way?"
+      ]
+    },
+    {
+      "id": "2c835c9",
+      "segments": [
+        "Even ridiculous thoughts like that swirl through my head."
+      ]
+    },
+    {
+      "id": "423886a",
+      "segments": [
+        "Still, somehow, ",
+        "it feels a little nostalgic."
+      ]
+    },
+    {
+      "id": "301d43aa",
+      "segments": [
+        "The whole time we've been walking through this Labyrinth, the Warrior had always seemed a little distracted."
+      ]
+    },
+    {
+      "id": "2b85a66c",
+      "segments": [
+        "Now that it's all out in the open, there's no helping it―maybe he's just made peace with it like that."
+      ]
+    },
+    {
+      "id": "f4602423",
+      "segments": [
+        "The Warrior seems to have found his usual rhythm again."
+      ]
+    },
+    {
+      "id": "9ed62916",
+      "segments": [
+        "Wild and chaotic, yet somehow kind. ",
+        "This really is the Warrior."
+      ]
+    },
+    {
+      "id": "b96947d6",
+      "segments": [
+        "\"...Well... ",
+        "leaving the food issue aside for now.\""
+      ]
+    }
+  ]
+}

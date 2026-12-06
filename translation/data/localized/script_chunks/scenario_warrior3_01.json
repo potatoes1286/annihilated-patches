@@ -1,0 +1,843 @@
+{
+  "chunk_name": "scenario_warrior3_01",
+  "entries": [
+    {
+      "id": "c1e68e3c",
+      "segments": [
+        "What stretches out at the top of the stairs is a sight stranger still than the mansion."
+      ]
+    },
+    {
+      "id": "c3bc5300",
+      "segments": [
+        "Everything in sight is steeped in a dreamlike deep blue. ",
+        "Deep in the shadows of the rocks, I catch sight of fish drifting lazily past."
+      ]
+    },
+    {
+      "id": "169c9a9b",
+      "segments": [
+        "Bubbles rise from my lips, glinting in the pale light. ",
+        "...That's right. We're underwater."
+      ]
+    },
+    {
+      "id": "59114545",
+      "segments": [
+        "Some part of me had already expected the surreal scenery to keep going. ",
+        "Because of that, I'm barely shaken―I even have the presence of mind to find it beautiful."
+      ]
+    },
+    {
+      "id": "95f26457",
+      "segments": [
+        "Beyond the rising bubbles, above the distant shimmering surface of the water, ",
+        "I gaze absently up at a glow like sunlight..."
+      ]
+    },
+    {
+      "id": "e230303",
+      "segments": [
+        "\"Whoa!\""
+      ]
+    },
+    {
+      "id": "25733b47",
+      "segments": [
+        "―at least until ",
+        "my balance suddenly gives out, pitching me backward."
+      ],
+      "note": "JP splits the verb 'miagete iru to' mid-conjugation across the protagonist's startled exclamation ('miage...' / 'Wha!' / '...te, iru to'), reproduced with an interrupted dash."
+    },
+    {
+      "id": "e20906ec",
+      "segments": [
+        "For a second I think it's an enemy, but it turns out the Warrior was the one who pulled me."
+      ]
+    },
+    {
+      "id": "bcdb7e22",
+      "segments": [
+        "When I turn around, it's only the Warrior standing there."
+      ]
+    },
+    {
+      "id": "7ecaaebc",
+      "segments": [
+        "\"Please don't yank me out of nowhere like that―you nearly knocked me off my feet.\""
+      ]
+    },
+    {
+      "id": "c31ba6c2",
+      "segments": [
+        "\"With the strength I've got now, I gotta pull with all my might just to budge ya.\""
+      ]
+    },
+    {
+      "id": "37fbba42",
+      "segments": [
+        null,
+        "Figured you wouldn't be able to breathe underwater, yet here you are talkin' just fine...\""
+      ]
+    },
+    {
+      "id": "a9d7870c",
+      "segments": [
+        "\"Huh? Oh, ",
+        "now that you mention it... yeah, you're right...\""
+      ]
+    },
+    {
+      "id": "9ffe599a",
+      "segments": [
+        "\"After all, you don't even need to breathe, do you?\""
+      ]
+    },
+    {
+      "id": "46dd01e3",
+      "segments": [
+        "Come to think of it, I seem to recall the Warrior walking straight through poison gas without a care."
+      ]
+    },
+    {
+      "id": "d0d7aa24",
+      "segments": [
+        "Since we'd suddenly emerged underwater, he must've worried I'd suffocate and tried to pull me back toward the previous floor."
+      ]
+    },
+    {
+      "id": "1ccc8289",
+      "segments": [
+        "\"I seem to be alright. Thank you for worrying about me.\""
+      ]
+    },
+    {
+      "id": "94cfecd",
+      "segments": [
+        "\"Good, then. ",
+        "We can move around smooth enough too, so it's all just for show, huh...\""
+      ]
+    },
+    {
+      "id": "7956b3d6",
+      "segments": [
+        null,
+        "You said there were three people who attacked you, right?\""
+      ]
+    },
+    {
+      "id": "5ba0a29c",
+      "segments": [
+        null,
+        "And I only knew two of 'em―just like the ones we've run into so far.\""
+      ]
+    },
+    {
+      "id": "bfd0b5ff",
+      "segments": [
+        "\"Then whoever's on this floor must be the last one...",
+        " the one you don't know, right?\""
+      ]
+    },
+    {
+      "id": "d1c2a581",
+      "segments": [
+        "\"Yeah. Probably somebody the Mage rubbed the wrong way somewhere. They're the one who stabbed her, after all.\""
+      ]
+    },
+    {
+      "id": "c957d119",
+      "segments": [
+        "\"If the Mage hadn't been so down in the dumps, I might've asked her about 'em.\""
+      ]
+    },
+    {
+      "id": "d3962d15",
+      "segments": [
+        "The last one is a complete unknown, and that's a tough reality to face. ",
+        "Who are they, what grudge do they carry, and what kind of threat do they pose?"
+      ]
+    },
+    {
+      "id": "7380eb56",
+      "segments": [
+        "Without knowing any of that, we still have to press on through this landscape."
+      ]
+    },
+    {
+      "id": "f66272bd",
+      "segments": [
+        "Still, we've managed to make it this far―even settling the Warrior's own unfinished business along the way."
+      ]
+    },
+    {
+      "id": "485ba82f",
+      "segments": [
+        null,
+        "I hope once we get past here, there won't be any more danger waiting for us.\""
+      ]
+    },
+    {
+      "id": "84062f5c",
+      "segments": [
+        "\"Goin' by how long this dungeon is... ",
+        "we've still got a long way back.\""
+      ]
+    },
+    {
+      "id": "d50c570d",
+      "segments": [
+        "\"Eh, what we gotta do is simple. ",
+        "Keep our feet movin' and we'll make it home!\""
+      ]
+    },
+    {
+      "id": "5c6750d7",
+      "segments": [
+        null,
+        "...Alright, let's keep them moving, then.\""
+      ]
+    },
+    {
+      "id": "5b7e0a1d",
+      "segments": [
+        "\"Nah, make sure you stop 'em and get some proper rest too.\""
+      ]
+    },
+    {
+      "id": "2e303b34",
+      "segments": [
+        "\"Please don't pull the rug out from under me like that.\""
+      ],
+      "note": "JP uses the idiom 'hashigo o hazusu' ('to pull the ladder away'), rendered naturally as 'pull the rug out from under me.'"
+    },
+    {
+      "id": "c6ead76e",
+      "segments": [
+        "Even as I peer into the distance, only dark, silent gloom stretches out ahead."
+      ]
+    },
+    {
+      "id": "b3d36641",
+      "segments": [
+        "Through this ocean-floor landscape, the Warrior and I set off."
+      ]
+    },
+    {
+      "id": "66e57737",
+      "segments": [
+        "\"Ya know, I've been thinkin'―\""
+      ]
+    },
+    {
+      "id": "bd3bc4a4",
+      "segments": [
+        "...Whenever the Warrior opens with that line, whatever comes next is almost never anything good."
+      ]
+    },
+    {
+      "id": "c4dc3031",
+      "segments": [
+        "I've picked up on that pattern along the way, so I brace myself a little. ",
+        "He's not about to blurt out, \"Hey, why don't we strip naked and go for a swim?!\" or something, is he?"
+      ]
+    },
+    {
+      "id": "6c43571b",
+      "segments": [
+        "\"If the one who lived in a mansion turned the dungeon into a mansion...\""
+      ]
+    },
+    {
+      "id": "b3806122",
+      "segments": [
+        "\"Does that mean whoever made this place used to live in the sea?\""
+      ]
+    },
+    {
+      "id": "23f07d76",
+      "segments": [
+        "\"Hold on―ya think they're a mermaid?\""
+      ]
+    },
+    {
+      "id": "8846475e",
+      "segments": [
+        null,
+        "I don't think it's necessarily somewhere they used to live.\""
+      ]
+    },
+    {
+      "id": "6379920d",
+      "segments": [
+        "\"More like, maybe... ",
+        "somewhere that puts them at ease?\""
+      ]
+    },
+    {
+      "id": "4307edd8",
+      "segments": [
+        "That thought slips out mostly because, compared to the Villainess's mansion, this underwater Labyrinth somehow feels calming."
+      ]
+    },
+    {
+      "id": "e903d75f",
+      "segments": [
+        "\"I actually rather like it down at the bottom of the water.\""
+      ]
+    },
+    {
+      "id": "9b1a29ba",
+      "segments": [
+        "\"You'd die if you sank to the bottom of the water, ya know.\""
+      ]
+    },
+    {
+      "id": "9cb53299",
+      "segments": [
+        "\"Well, yes, but...\""
+      ]
+    },
+    {
+      "id": "fa38bb32",
+      "segments": [
+        "...Still, there's no forgetting we're in the Labyrinth, where we can't afford to let our guard down. Every so often, I catch sight of a massive fish's silhouette."
+      ]
+    },
+    {
+      "id": "faae3ee8",
+      "segments": [
+        "The thought of letting my guard slip and getting eaten headfirst makes my whole body tense up."
+      ]
+    },
+    {
+      "id": "cbe2b92f",
+      "segments": [
+        null,
+        "Spot on. ",
+        "Looks like you and I have similar tastes, too.\""
+      ]
+    },
+    {
+      "id": "35549eb7",
+      "segments": [
+        "The voice reverberating through the water belongs to neither me nor the Warrior."
+      ]
+    },
+    {
+      "id": "35fb366d",
+      "segments": [
+        "\"Whoa there, makin' an entrance already?\""
+      ]
+    },
+    {
+      "id": "6421ee20",
+      "segments": [
+        "The Warrior already has his sword drawn. Where his gaze locks, a figure has appeared out of nowhere, standing there with a breezy little wave."
+      ]
+    },
+    {
+      "id": "2c425f35",
+      "segments": [
+        "By the third time, I know right away. Standing before us is the one who created this scenery. ",
+        "The last of the three who brought down the Hero's Party."
+      ]
+    },
+    {
+      "id": "68cdbbd2",
+      "segments": [
+        "\"No need to be so on guard. I mean you no harm.\""
+      ]
+    },
+    {
+      "id": "a1bd9def",
+      "segments": [
+        "\"As for me... ",
+        "hmm, I suppose I'll call myself the <B>'Dropout'</B>. ",
+        "You've caught my interest, so I came by to say hello.\""
+      ]
+    },
+    {
+      "id": "82995d9f",
+      "segments": [
+        "\"'You'... ",
+        "wait...\""
+      ]
+    },
+    {
+      "id": "e07e46f",
+      "segments": [
+        "Their gaze isn't on the Warrior at all―it's fixed squarely on me."
+      ],
+      "note": "JP refers to the Dropout with gender-neutral terms ('aite', etc.) throughout; canonical 'they/them' is used rather than the previous English text's 'she/her'."
+    },
+    {
+      "id": "17bfd3b3",
+      "segments": [
+        null,
+        "You mean me...",
+        null
+      ]
+    },
+    {
+      "id": "216889bf",
+      "segments": [
+        "\"That's right―you. I'm talking about you.\""
+      ]
+    },
+    {
+      "id": "3f77eea2",
+      "segments": [
+        "\"Talking on our feet feels a bit awkward. Why don't we sit down over there and chat?\""
+      ]
+    },
+    {
+      "id": "58abf546",
+      "segments": [
+        "The Dropout gestures toward an open space, inviting me over."
+      ]
+    },
+    {
+      "id": "47ecb87f",
+      "segments": [
+        "For a split second, my rational mind suspects a trap, yet strangely enough, my gut tells me it isn't."
+      ]
+    },
+    {
+      "id": "9c218a9",
+      "segments": [
+        "It's probably because their demeanor carries the same quiet calm as this undersea scenery."
+      ]
+    },
+    {
+      "id": "1619be2c",
+      "segments": [
+        "\"I ain't sittin' down.\""
+      ]
+    },
+    {
+      "id": "ce880f9e",
+      "en_text": "The Warrior stays right beside me, his hand never leaving the hilt of his sword."
+    },
+    {
+      "id": "c3d5e592",
+      "en_text": " If this does turn out to be a trap, the Warrior will cut right through it."
+    },
+    {
+      "id": "17820f8",
+      "en_text": " With that reassurance behind me, I take the seat the Dropout offers."
+    },
+    {
+      "id": "d515300e",
+      "segments": [
+        "\"Fair enough―caution is only natural. By all means, Warrior, stay standing if you like.\""
+      ],
+      "note": "JP uses the familiar suffix '-kun' ('Senshi-kun'), conveying the Dropout's breezy, lightly detached familiarity toward the Warrior."
+    },
+    {
+      "id": "62da7ad6",
+      "segments": [
+        "\"You'll feel more at ease that way too, won't you?\""
+      ]
+    },
+    {
+      "id": "9483581d",
+      "segments": [
+        "They give an easy smile and lean forward on their elbows, adopting a casual air―as though chatting with a friend."
+      ]
+    },
+    {
+      "id": "bfa28de2",
+      "segments": [
+        "\"Well then, let's cut straight to the chase.\""
+      ]
+    },
+    {
+      "id": "20104ce9",
+      "segments": [
+        "\"I want you to join us... ",
+        "No―more than anyone, I want you to become this world's protagonist.\""
+      ]
+    },
+    {
+      "id": "cc33e35e",
+      "segments": [
+        "That's what they launch straight into, without any warning."
+      ]
+    },
+    {
+      "id": "b5396e46",
+      "segments": [
+        "Left dumbfounded, I can only wait for whatever comes next."
+      ]
+    },
+    {
+      "id": "821b971c",
+      "segments": [
+        "\"You're probably wondering what on earth I'm talking about, so let me tell you how I see things.\""
+      ]
+    },
+    {
+      "id": "9a860da6",
+      "segments": [
+        "\"'The world has always been cruel to those who have nothing.' ",
+        "...Strength, magic, or both―a person's aptitude for them is decided the moment they're born.\""
+      ]
+    },
+    {
+      "id": "bc51a008",
+      "segments": [
+        "\"'If you lack strength, just cultivate it'―that blind faith in hard work",
+        " is only kind to those who manage to keep going and actually see results.\""
+      ]
+    },
+    {
+      "id": "2e852660",
+      "segments": [
+        "\"Those who fall short halfway, those who see no results no matter how hard they try,",
+        " or even those who simply lack the talent to enjoy hard work―",
+        " all they ever get is the brand of a dropout.\""
+      ]
+    },
+    {
+      "id": "b33fc5ca",
+      "segments": [
+        "\"There are even those who do have talent, only to be cast aside as unneeded because someone more gifted exists.\""
+      ]
+    },
+    {
+      "id": "ec49a79b",
+      "segments": [
+        "\"And there were those who, lacking power, had no choice but to spend their lives tossed about by everyone around them.\""
+      ]
+    },
+    {
+      "id": "adb18d30",
+      "segments": [
+        "\"...Yet even for people like them, ",
+        "a power they could wield was found. ",
+        "That power is a <B>'curse'</B>.\""
+      ]
+    },
+    {
+      "id": "73ce5ce2",
+      "segments": [
+        "\"The power of a curse.\" With that, could it really come true?"
+      ]
+    },
+    {
+      "id": "d3a2602d",
+      "segments": [
+        "...Even a pipe dream like an ordinary person like me defeating the Demon King?"
+      ]
+    },
+    {
+      "id": "85cde553",
+      "segments": [
+        "\"Yes, it really can―far-fetched as it might sound.\""
+      ]
+    },
+    {
+      "id": "858083dd",
+      "segments": [
+        "\"It can forge the strongest magic blade, and even house power beyond mortal bounds within a human body. ",
+        "You've seen it with your own eyes, haven't you?\""
+      ]
+    },
+    {
+      "id": "19e97a75",
+      "segments": [
+        "Every opponent we've fought up to now is proof enough that their words are true."
+      ]
+    },
+    {
+      "id": "ae31df11",
+      "segments": [
+        "Me―becoming the Hero's Party, defeating the Demon King, and saving the world."
+      ]
+    },
+    {
+      "id": "93b3125d",
+      "segments": [
+        "It's far too much to swallow in one breath―not the kind of thing I can just nod along to and take on faith."
+      ]
+    },
+    {
+      "id": "b61555be",
+      "segments": [
+        "Yet it feels far too earnest to be a trap. Their words carry a weight and fervor that could only come from what they've lived through."
+      ]
+    },
+    {
+      "id": "b1e077c",
+      "segments": [
+        null,
+        "That said, ",
+        "I understand.\""
+      ]
+    },
+    {
+      "id": "9e14f484",
+      "segments": [
+        "\"It's not something you can decide on the spot. So give me your answer the next time we meet.\""
+      ]
+    },
+    {
+      "id": "fda7a133",
+      "segments": [
+        "\"Will you become the Hero who defeats the Demon King and saves the world, or walk a different path altogether?\""
+      ]
+    },
+    {
+      "id": "8f88037d",
+      "segments": [
+        "\"I want you to choose whatever it is you truly wish for.\""
+      ]
+    },
+    {
+      "id": "fb791ff3",
+      "segments": [
+        "\"Still, ",
+        "I can use it too, ya know.\""
+      ]
+    },
+    {
+      "id": "87095778",
+      "segments": [
+        "\"Hey, I can use that curse power no problem too, ya know!",
+        " Ahh! Use it real good, too! ",
+        "Even made bread pop outta nowhere! Ahh!\""
+      ]
+    },
+    {
+      "id": "ead80662",
+      "segments": [
+        "Hearing the Warrior spout nonsense like that reminds me I'm still firmly in reality."
+      ]
+    },
+    {
+      "id": "cee6205b",
+      "segments": [
+        "My mind had wandered off to a future I'd never even imagined, yet right now, I'm still right here. ",
+        "With a wry smile, the tension inside me begins to unwind."
+      ]
+    },
+    {
+      "id": "8d886a0",
+      "segments": [
+        "\"That's fine, though. ",
+        "I've already said what I needed to say.\""
+      ]
+    },
+    {
+      "id": "ca8c0e14",
+      "segments": [
+        "Letting out an exasperated sigh, the Dropout turns their gaze toward the Warrior."
+      ]
+    },
+    {
+      "id": "ff92882f",
+      "segments": [
+        null,
+        "That body of yours, and the transfer of your soul into it, were both the work of a curse.\""
+      ]
+    },
+    {
+      "id": "c64134b6",
+      "segments": [
+        "\"You're an anomaly.\""
+      ]
+    },
+    {
+      "id": "115480e2",
+      "segments": [
+        "\"It's strange to begin with―you're a bit 'too strong.'\""
+      ]
+    },
+    {
+      "id": "1ea12b1f",
+      "segments": [
+        "\"It's a doll's body―and one made purely for display. ",
+        "Joints that tear apart with ease, soft materials built for beauty.\""
+      ]
+    },
+    {
+      "id": "36a6dbe7",
+      "segments": [
+        "\"It wasn't designed for real combat in the slightest.\""
+      ]
+    },
+    {
+      "id": "c7b4129",
+      "segments": [
+        "\"Even seeing you up close like this, that fact hasn't changed―",
+        "it's all I can see.\""
+      ]
+    },
+    {
+      "id": "5c24f935",
+      "segments": [
+        "\"And yet, you're still ",
+        "fighting as a 'Warrior.'\""
+      ]
+    },
+    {
+      "id": "ca0cb05b",
+      "segments": [
+        "\"Through some powerful wish, ",
+        "you're growing stronger in that very body.\""
+      ]
+    },
+    {
+      "id": "fec031e7",
+      "segments": [
+        "\"Without straying an inch from the curse that turned you into a cute little doll.\""
+      ]
+    },
+    {
+      "id": "54f8ad4e",
+      "segments": [
+        "The Warrior's wish―what's truly in his heart. I have no way of knowing that right now, yet..."
+      ]
+    },
+    {
+      "id": "e68e0717",
+      "segments": [
+        "\"Haha, a wish, huh―\""
+      ]
+    },
+    {
+      "id": "3890433",
+      "segments": [
+        null,
+        "well, listen...\""
+      ]
+    },
+    {
+      "id": "6b56198a",
+      "segments": [
+        "<size=150%>\"I wanna be a pop idol!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "d7f260d8",
+      "segments": [
+        "\"Since I ended up this cute,",
+        " it'd be a total waste not to become a pop idol, right―!!!\""
+      ]
+    },
+    {
+      "id": "9ffb4cc0",
+      "segments": [
+        "When I first heard him say it, I figured he might be joking, but... could he actually be serious? No, surely not."
+      ]
+    },
+    {
+      "id": "afc4ff1",
+      "segments": [
+        null,
+        "In short... ",
+        "you've... ",
+        "completely accepted ending up in that body.\""
+      ]
+    },
+    {
+      "id": "93a07347",
+      "segments": [
+        "\"Yeah, pretty much.",
+        " Just goes to show I'm stronger than you expected―!!!\""
+      ]
+    },
+    {
+      "id": "2f97aa69",
+      "segments": [
+        null,
+        "I've wasted time on idle chatter.\""
+      ]
+    },
+    {
+      "id": "965f633b",
+      "segments": [
+        null,
+        "I'll be waiting deeper in. I'll hear your answer when we meet there.\""
+      ]
+    },
+    {
+      "id": "186f8c18",
+      "segments": [
+        "Their figure slips away beyond the rippling water."
+      ]
+    },
+    {
+      "id": "65d1f061",
+      "segments": [
+        "A shadow seemed to linger in their expression, out of step with the way they'd been speaking until moments ago."
+      ]
+    },
+    {
+      "id": "6be83a53",
+      "segments": [
+        "\"Ah, damn it. They took off.\""
+      ]
+    },
+    {
+      "id": "6a12479e",
+      "segments": [
+        "\"I still had more I wanted to say, too. Got so much I wanna tell 'em it's all jumbled up in my head, though.\""
+      ]
+    },
+    {
+      "id": "67f118e4",
+      "segments": [
+        "\"Right. Let's rest a little longer, sort out our thoughts, and then move on.\""
+      ]
+    },
+    {
+      "id": "b8122e30",
+      "segments": [
+        "It was only a brief encounter, yet it felt thick with weight. ",
+        "The talk of me becoming the Hero, and the secret behind the Warrior's body."
+      ]
+    },
+    {
+      "id": "e03a80bb",
+      "segments": [
+        "What wish is driving the Warrior as he wields the power of a curse? ",
+        "And if I could wield that power too, could I really defeat the Demon King?"
+      ]
+    },
+    {
+      "id": "ed5345dc",
+      "segments": [
+        "All kinds of thoughts race through my head, but thankfully, we have time right now."
+      ]
+    },
+    {
+      "id": "9f05bc88",
+      "segments": [
+        "\"Thanks to you, I didn't get swallowed up by the atmosphere.\""
+      ]
+    },
+    {
+      "id": "ccdf559f",
+      "segments": [
+        "\"Yep. ",
+        "Like they say―drink the atmosphere, don't let it drink you.\""
+      ],
+      "note": "Wordplay on the Japanese drinking proverb 'sake wa nondemo nomareru na' ('drink alcohol, don't let alcohol drink you'), swapping 'alcohol' for 'atmosphere' via the homophone 'nomareru' ('to be drunk' / 'to be overwhelmed or swallowed up')."
+    },
+    {
+      "id": "d67a2ed5",
+      "segments": [
+        "\"I couldn't drink it even if I wanted to...\""
+      ]
+    },
+    {
+      "id": "489dcd02",
+      "segments": [
+        "After this brief rest, we'll surely set off again―",
+        "deeper into this endless ocean-floor landscape."
+      ]
+    }
+  ]
+}

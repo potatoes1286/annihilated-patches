@@ -1,0 +1,751 @@
+{
+  "chunk_name": "scenario_warrior1_03",
+  "entries": [
+    {
+      "id": "9acf0abc",
+      "segments": [
+        null,
+        "can't win... ",
+        "can I...?\""
+      ]
+    },
+    {
+      "id": "d8aadbf",
+      "segments": [
+        "\"Even winning back then... ",
+        "in the end... ",
+        "was it only thanks to the trap?\""
+      ]
+    },
+    {
+      "id": "ee24c2fe",
+      "segments": [
+        "\"The Hero and the others... ",
+        "I just can't reach them, ",
+        "can I...?\""
+      ]
+    },
+    {
+      "id": "6ee36678",
+      "segments": [
+        "\"Ah... ",
+        "aaaaaaah...\""
+      ]
+    },
+    {
+      "id": "fae7eb16",
+      "en_text": "Watching him collapse in tears, I hesitate, unsure of what to do."
+    },
+    {
+      "id": "fa50d982",
+      "en_text": " Even if we were trying to kill each other moments ago, as one human being to another―"
+    },
+    {
+      "id": "1841406e",
+      "en_text": "The one I want to ask 'What should we do?' had been knocked down, though he's already pushing himself back up."
+    },
+    {
+      "id": "5a567663",
+      "en_text": " Once he's finally standing again, my eyes turn toward the Warrior."
+    },
+    {
+      "id": "a1355b36",
+      "en_text": "Without thinking, I glance at the Warrior, searching for an answer."
+    },
+    {
+      "id": "2a24b3db",
+      "en_text": " Surely he knows better than I do what to say at a time like this."
+    },
+    {
+      "id": "7ecda55f",
+      "en_text": "Just as I'd hoped, the Warrior steps up to the Outcast."
+    },
+    {
+      "id": "5c679dde",
+      "segments": [
+        "\"Nah, you were strong.\""
+      ]
+    },
+    {
+      "id": "ee7a4474",
+      "segments": [
+        "\"... ",
+        "...Huh...?\""
+      ]
+    },
+    {
+      "id": "9d8f146d",
+      "segments": [
+        "\"Sure, you don't handle that sword all that well. ",
+        "Still, hand it to some random goblin and no way it'd give us half the trouble you did.\""
+      ]
+    },
+    {
+      "id": "9bd19285",
+      "segments": [
+        "\"...He's right.\""
+      ]
+    },
+    {
+      "id": "51d66732",
+      "segments": [
+        "\"You were plenty dangerous, and more than strong enough.\""
+      ]
+    },
+    {
+      "id": "8c47c96",
+      "segments": [
+        "\"If it were just me, no way in hell I'd have beaten you. ",
+        "Only reason we won is mostly thanks to my partner here.\""
+      ]
+    },
+    {
+      "id": "cc9b855",
+      "en_text": "In stark contrast to my own hesitation, the Warrior comes right out and says it."
+    },
+    {
+      "id": "71a9cccf",
+      "en_text": "A fight to the death is a fight to the death―and even so, he pays respect to the bout itself and how it was fought."
+    },
+    {
+      "id": "a75299ad",
+      "en_text": "So for now, I decide to follow his lead."
+    },
+    {
+      "id": "58958f9d",
+      "en_text": " What needs to be said has to be said properly."
+    },
+    {
+      "id": "3332b1f",
+      "segments": [
+        null,
+        "The Warrior, too...\""
+      ]
+    },
+    {
+      "id": "6bff6be1",
+      "segments": [
+        "\"When they cast you... ",
+        "even when they drove you out of the party, it wasn't simply because they hated you, was it?\""
+      ],
+      "note": "In JP, the protagonist shifts mid-sentence from 'anata' ('you') to the polite title 'Tsuihousha-san' ('Outcast-san'), showing deference even toward a defeated foe."
+    },
+    {
+      "id": "82a52738",
+      "segments": [
+        "\"If I hated you, I'd have killed you myself!\""
+      ]
+    },
+    {
+      "id": "1ba667bb",
+      "segments": [
+        null,
+        "...",
+        "...",
+        "\""
+      ]
+    },
+    {
+      "id": "bfbee439",
+      "segments": [
+        "\"In other words, they did cast you out―but on the flip side, it wasn't like they didn't care whether you lived or died.\""
+      ]
+    },
+    {
+      "id": "50c38f81",
+      "segments": [
+        "\"Yeah, that's true enough―!\""
+      ]
+    },
+    {
+      "id": "275a0af3",
+      "segments": [
+        "\"Wasn't it also because they were worried for your safety?\""
+      ]
+    },
+    {
+      "id": "94b4e34",
+      "segments": [
+        "\"Adventuring's mostly brutal as hell, you know? Figured it was better for you to bow out early than end up dead along the way.\""
+      ]
+    },
+    {
+      "id": "729e1545",
+      "segments": [
+        "\"Course... maybe we got that wrong, too. ",
+        "You really did get stronger, after all.\""
+      ]
+    },
+    {
+      "id": "575f54f6",
+      "segments": [
+        "\"...",
+        "You really worked hard, huh.\""
+      ]
+    },
+    {
+      "id": "7e3f3e9f",
+      "en_text": "He crouches down beside the Outcast, who lies crumpled on the floor."
+    },
+    {
+      "id": "b073aac8",
+      "en_text": " Speaking his mind with nothing but blunt honesty, his words ring straight and true―"
+    },
+    {
+      "id": "1716042c",
+      "en_text": " light enough, surely, to melt away madness."
+    },
+    {
+      "id": "ca10b12f",
+      "segments": [
+        "\"...",
+        null
+      ]
+    },
+    {
+      "id": "e7c60dd9",
+      "segments": [
+        "\"...I see... ",
+        null
+      ]
+    },
+    {
+      "id": "63b91e2c",
+      "segments": [
+        "\"...But... ",
+        "I... ",
+        null
+      ]
+    },
+    {
+      "id": "1f5df25",
+      "segments": [
+        null,
+        "...",
+        "...",
+        "...",
+        "...",
+        null
+      ]
+    },
+    {
+      "id": "c46d6a52",
+      "en_text": "No trace of that blazing hatred or madness remains in the Outcast's eyes."
+    },
+    {
+      "id": "ed233674",
+      "en_text": "Seeing him like that, my heart wavers with tangled emotions."
+    },
+    {
+      "id": "87cf8627",
+      "segments": [
+        "\"All right, then.\""
+      ]
+    },
+    {
+      "id": "17066fa0",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}. Do we kill him?\""
+      ]
+    },
+    {
+      "id": "d25c8fd5",
+      "segments": [
+        "\"... ",
+        null
+      ]
+    },
+    {
+      "id": "53d822e6",
+      "segments": [
+        "\"The guy was strong. ",
+        "Had real strength you gotta respect. And he used to be one of us.\""
+      ]
+    },
+    {
+      "id": "43427ee4",
+      "segments": [
+        "\"If we'd talked things out half-decently, he might still be with us right now.\""
+      ]
+    },
+    {
+      "id": "ad603269",
+      "segments": [
+        "\"Even so, to you, he's still a blood enemy, right? ",
+        "Sure, we got annihilated partly 'cause I lost, but they're still the reason it happened.\""
+      ]
+    },
+    {
+      "id": "8ac11714",
+      "segments": [
+        "\"The rescue squad only came looking for us 'cause we got annihilated. ",
+        "And those hundreds of people besides you who ended up dead...\""
+      ]
+    },
+    {
+      "id": "c193c3c",
+      "segments": [
+        "\"Trace it all back to the root, and it leads straight to them.\""
+      ]
+    },
+    {
+      "id": "ab62d005",
+      "segments": [
+        "\"Even if they didn't do the killing with their own hands, that's way too many dead. ",
+        "It ain't my call to just let that slide...\""
+      ]
+    },
+    {
+      "id": "b4489743",
+      "segments": [
+        "\"I gotta run it by you first, right?\""
+      ]
+    },
+    {
+      "id": "a585c861",
+      "en_text": "...Ah. He really is a 'Warrior.' Years of counting lives on the battlefield must be what drew those words out of him."
+    },
+    {
+      "id": "a3189520",
+      "en_text": "When someone takes a life, someone has to answer for it."
+    },
+    {
+      "id": "aad51277",
+      "en_text": " When someone starts a cycle of vengeance, someone has to choose to put a stop to it."
+    },
+    {
+      "id": "358bd423",
+      "en_text": "Even if he looks like a cute little doll."
+    },
+    {
+      "id": "77217b65",
+      "en_text": " Even if he stays upbeat after losing his own strength."
+    },
+    {
+      "id": "c172d6e6",
+      "en_text": "He hasn't forgotten. This was already a fight to the death from the moment it began."
+    },
+    {
+      "id": "cf5b0e9a",
+      "segments": [
+        "\"When people end up dead, that's just it―people died.\""
+      ]
+    },
+    {
+      "id": "5a9860a0",
+      "segments": [
+        "\"And there's no escaping the responsibility that comes with that.\""
+      ]
+    },
+    {
+      "id": "12245d5d",
+      "en_text": "He's right. Even if it wasn't by his own hand―"
+    },
+    {
+      "id": "2e3f38da",
+      "en_text": " to my comrades, he's an enemy to be hated."
+    },
+    {
+      "id": "1b683ed8",
+      "en_text": "I'd thought there was nothing left I could do for them."
+    },
+    {
+      "id": "dda6bf9c",
+      "en_text": " Yet on this journey, I can avenge their bitter regrets."
+    },
+    {
+      "id": "47fc1f9e",
+      "en_text": "Still... is that really the right thing?"
+    },
+    {
+      "id": "614503b4",
+      "en_text": " Is that what they would want?"
+    },
+    {
+      "id": "7f1b0a0a",
+      "segments": [
+        "\"...I―I, I...\""
+      ]
+    },
+    {
+      "id": "2aa20063",
+      "en_text": "Still crumpled on the floor, the Outcast has gone completely pale, awaiting his sentence."
+    },
+    {
+      "id": "ffba524a",
+      "en_text": " Everything he'd lost sight of inside that maelstrom of madness has suddenly been shoved right in his face."
+    },
+    {
+      "id": "b60ce1aa",
+      "en_text": " The turmoil inside his mind must be in far greater chaos than my own."
+    },
+    {
+      "id": "aa9b2a5a",
+      "segments": [
+        "\"If you can't choose, that's fine too. I know I'm putting you on the spot here, and I don't expect you to just have an answer ready.\""
+      ]
+    },
+    {
+      "id": "d82452f7",
+      "segments": [
+        "\"Still, I stand by what I said―asking you is something that needed to be done.\""
+      ]
+    },
+    {
+      "id": "935401ea",
+      "segments": [
+        "\"So... what'll it be?\""
+      ]
+    },
+    {
+      "id": "4bc358d0",
+      "en_text": "...What should I do with the Outcast...?"
+    },
+    {
+      "id": "b1d1585f",
+      "en_text": "I want to spare his life."
+    },
+    {
+      "id": "4a429723",
+      "en_text": "He should die. I can't forgive him."
+    },
+    {
+      "id": "c74c1d8c",
+      "en_text": "Put it on hold. I can't decide right now."
+    },
+    {
+      "id": "2f638071",
+      "en_text": "Put it on hold. He should face a proper trial."
+    },
+    {
+      "id": "b385ca4b",
+      "en_text": "Leave it to the Warrior."
+    },
+    {
+      "id": "6ea7c4ba",
+      "segments": [
+        "\"I'd rather spare his life.\""
+      ]
+    },
+    {
+      "id": "f896ee39",
+      "en_text": "After agonizing over it, my answer is to let him live."
+    },
+    {
+      "id": "25b6a347",
+      "segments": [
+        "\"Hearing what you said made me think hard about it, too.\""
+      ]
+    },
+    {
+      "id": "aa0f4753",
+      "segments": [
+        "\"Even so, I don't want to answer that by killing him.\""
+      ]
+    },
+    {
+      "id": "79be9a19",
+      "segments": [
+        "\"...Because I don't think that will change anything.\""
+      ]
+    },
+    {
+      "id": "33cdb0af",
+      "en_text": "Surely, this is for the best."
+    },
+    {
+      "id": "9ab0d043",
+      "en_text": " If we had killed him in the heat of battle, that would have been unavoidable."
+    },
+    {
+      "id": "b3348f6c",
+      "en_text": " But there's no need to execute someone who has already lost the will to fight. "
+    },
+    {
+      "id": "c1555b27",
+      "en_text": "...Maybe that's naive of me, though."
+    },
+    {
+      "id": "be3fbf19",
+      "segments": [
+        "\"Part of it is probably that I've learned who he really is. ",
+        "I just couldn't bring myself to see him as truly evil.\""
+      ]
+    },
+    {
+      "id": "71f40b3a",
+      "en_text": "Looking at the Outcast now, all the fierce drive he had before the battle is gone."
+    },
+    {
+      "id": "a9c429ea",
+      "en_text": "He isn't just a perpetrator who wronged us―he's a victim, too."
+    },
+    {
+      "id": "1c9a8d0c",
+      "en_text": " I simply couldn't see any need to kill him."
+    },
+    {
+      "id": "20eb90de",
+      "segments": [
+        "\"Yeah? Kinda relieved to hear that. ",
+        "Not like I was itching to kill him or anything.\""
+      ]
+    },
+    {
+      "id": "885e42a5",
+      "segments": [
+        "\"So that's how you felt.\""
+      ]
+    },
+    {
+      "id": "769c9689",
+      "en_text": "Hearing that puts me a little more at ease."
+    },
+    {
+      "id": "f5754cdd",
+      "en_text": " Even the Warrior still hates the thought of killing someone who was once his comrade―"
+    },
+    {
+      "id": "828a8a26",
+      "en_text": " he still has enough heart left to feel that much."
+    },
+    {
+      "id": "97a6a0c8",
+      "segments": [
+        "\"Still makes things kinda awkward, though. Gahaha!\""
+      ]
+    },
+    {
+      "id": "6b3540b6",
+      "segments": [
+        "\"...",
+        "...I, ",
+        "I...\""
+      ]
+    },
+    {
+      "id": "552528cc",
+      "segments": [
+        "\"All this time, I've been chasing after the Hero of the Hero's Party. ",
+        "I thought nothing else mattered.\""
+      ]
+    },
+    {
+      "id": "240fbf7f",
+      "segments": [
+        "\"Other people, even myself... little by little, none of it mattered anymore...\""
+      ]
+    },
+    {
+      "id": "4316f31",
+      "segments": [
+        "\"So...\""
+      ]
+    },
+    {
+      "id": "cbf2abad",
+      "segments": [
+        "\"Right here and now, I finally understand.\""
+      ]
+    },
+    {
+      "id": "c6c6af35",
+      "segments": [
+        null,
+        "...",
+        "...",
+        " I see. Hundreds of people died. Your comrades.\""
+      ]
+    },
+    {
+      "id": "c81b5f25",
+      "segments": [
+        null,
+        "...",
+        "...",
+        " I'm sorry.\""
+      ]
+    },
+    {
+      "id": "aae29864",
+      "segments": [
+        null,
+        null,
+        "saying sorry fixes any of this. ",
+        "If someone just apologized to me, I wouldn't be able to let it go either.\""
+      ]
+    },
+    {
+      "id": "226c3ad8",
+      "segments": [
+        "\"It's just... I thought it was only me. I thought I was the only one suffering. ",
+        "Even the Warrior said getting hundreds of people killed was worse than me trying to kill the Hero―and it hadn't even crossed my mind.\""
+      ]
+    },
+    {
+      "id": "2f6e4b5d",
+      "segments": [
+        null,
+        "...",
+        " I'm sorry...\""
+      ]
+    },
+    {
+      "id": "4f2efa65",
+      "segments": [
+        "\"I can't forgive him.\""
+      ]
+    },
+    {
+      "id": "462f6be0",
+      "segments": [
+        "\"They died right before my eyes. ",
+        "Shielding me. ",
+        "And everyone else, too... the captain, every last one of them died.\""
+      ]
+    },
+    {
+      "id": "e7f1d4d",
+      "en_text": "Even now, if I close my eyes, I can still see the hell we marched through."
+    },
+    {
+      "id": "371bbbca",
+      "en_text": " My comrades writhing in agony, gasping in terror, yet refusing to let go of hope―"
+    },
+    {
+      "id": "8e12cc06",
+      "en_text": " entrusting what remained to the next person before they died."
+    },
+    {
+      "id": "d5d70c6f",
+      "en_text": "Arms torn away, entrails spilling out."
+    },
+    {
+      "id": "a02b23a4",
+      "en_text": " Faces draining of color in their final moments. Bloodshot eyes staring straight at me."
+    },
+    {
+      "id": "cbf90abc",
+      "segments": [
+        "\"I walked all this way searching, hoping maybe someone survived, or at least that a body was left behind. ",
+        "I found nothing.\""
+      ]
+    },
+    {
+      "id": "2208e0bf",
+      "segments": [
+        "\"All that was left were unidentifiable lumps of blood and flesh.\""
+      ]
+    },
+    {
+      "id": "1a7d2349",
+      "segments": [
+        "\"I sympathize with his situation―I can understand how he felt. ",
+        "If someone had offered me a hand while I was gasping under my own helplessness, I might have taken it too.\""
+      ]
+    },
+    {
+      "id": "108271d0",
+      "segments": [
+        "\"Even so, speaking from my own heart, I still can't forgive him.\""
+      ]
+    },
+    {
+      "id": "52e1aa18",
+      "segments": [
+        "\"Even if he has no intention of doing any more harm.\""
+      ]
+    },
+    {
+      "id": "56bfe985",
+      "en_text": "As I let that feeling guide my hand and point the cold blade at him, the Warrior lays his hand over mine."
+    },
+    {
+      "id": "f55661bd",
+      "en_text": " I look over at him, and his words come back plain and matter-of-fact."
+    },
+    {
+      "id": "f279bded",
+      "segments": [
+        "\"... ",
+        "No. I'll do it.\""
+      ]
+    },
+    {
+      "id": "33dc3dba",
+      "segments": [
+        null,
+        "So long, Thief. I'm sorry.\""
+      ],
+      "note": "Warrior calls Outcast 'Thief' (his original party role before banishment) rather than 'Outcast', acknowledging him as a former comrade at the end."
+    },
+    {
+      "id": "729118d2",
+      "segments": [
+        "\"...",
+        "...\""
+      ]
+    },
+    {
+      "id": "94116334",
+      "en_text": "...At the very last moment."
+    },
+    {
+      "id": "76d4e9f",
+      "en_text": "For just a split second, the Outcast looks up toward the Warrior."
+    },
+    {
+      "id": "b0c7b4d8",
+      "en_text": "Was it just my imagination that his lips moved to form these words?"
+    },
+    {
+      "id": "c13a9328",
+      "segments": [
+        "\"... ",
+        "I'm sorry.\""
+      ]
+    },
+    {
+      "id": "3b72df1f",
+      "en_text": "Even if they did, it's all too late now."
+    },
+    {
+      "id": "55d4c1b5",
+      "en_text": "What's already happened can never be taken back."
+    },
+    {
+      "id": "18dba724",
+      "segments": [
+        "\"...Are you really okay with that? He used to be your comrade.\""
+      ]
+    },
+    {
+      "id": "c7e68d34",
+      "segments": [
+        "\"After I'm the one who threw that question at you, I can't just dump the ugly part of it on you, can I?\""
+      ]
+    },
+    {
+      "id": "deb25141",
+      "segments": [
+        "\"Ever since you picked me, we share the same fate.\""
+      ],
+      "note": "JP uses the Buddhist four-character idiom 'ichiren-takushou' (literally 'reborn together on the same lotus leaf'), meaning sharing the exact same fate for better or worse. Echoed by the protagonist in 56c30534."
+    },
+    {
+      "id": "ac260ada",
+      "en_text": "I burn the sight of the pool of blood spreading across the floor into my eyes."
+    },
+    {
+      "id": "56c30534",
+      "segments": [
+        null,
+        "Yes... we share the same fate.\""
+      ]
+    },
+    {
+      "id": "75f34b31",
+      "en_text": "The pool of blood spreading across the floor no longer speaks."
+    }
+  ]
+}

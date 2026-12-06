@@ -1,0 +1,839 @@
+{
+  "chunk_name": "battle_06",
+  "entries": [
+    {
+      "id": "e667e83f",
+      "segments": [
+        "\"Tch, so much for the appetizer.\""
+      ]
+    },
+    {
+      "id": "782d60f2",
+      "segments": [
+        "\"Still, I've worn you down plenty by now, haven't I?",
+        " Now all that's left is to take my time killing you.\""
+      ]
+    },
+    {
+      "id": "fe4686e2",
+      "segments": [
+        "\"I shielded you, ",
+        "saved your life―",
+        " <size=110%>and now I'm the one who's gonna kill you―――!!!!</size>\""
+      ]
+    },
+    {
+      "id": "30d80739",
+      "segments": [
+        "\"I won't let you do that.\""
+      ]
+    },
+    {
+      "id": "4769dfcf",
+      "segments": [
+        null,
+        null,
+        "I'll―",
+        "{partnerName} and I will defeat you.\""
+      ]
+    },
+    {
+      "id": "549dc561",
+      "segments": [
+        "\"Yeah. ",
+        "All right then, ",
+        "let's do this.\""
+      ]
+    },
+    {
+      "id": "28cdc5aa",
+      "segments": [
+        "\"Right. Let's give it our best.\""
+      ]
+    },
+    {
+      "id": "da873bd2",
+      "segments": [
+        "\"Right here, ",
+        "right now... ",
+        "I will defeat you.\""
+      ]
+    },
+    {
+      "id": "b34ebcf9",
+      "segments": [
+        "The mud beneath my feet keeps making sickening sounds."
+      ]
+    },
+    {
+      "id": "eba3e933",
+      "segments": [
+        "Each time I run my sword through one former comrade's face after another."
+      ]
+    },
+    {
+      "id": "335e5c6c",
+      "segments": [
+        "Memories of the time we spent together. ",
+        "And memories of them dying flash behind my eyes."
+      ]
+    },
+    {
+      "id": "eadbb316",
+      "segments": [
+        "No matter how clearly I understand it in my head, no matter how fiercely hatred boils in my heart for the enemy before me."
+      ]
+    },
+    {
+      "id": "31f68497",
+      "segments": [
+        "...It turned into real hesitation, holding my sword back."
+      ]
+    },
+    {
+      "id": "4bd7d462",
+      "segments": [
+        "Even so."
+      ]
+    },
+    {
+      "id": "ff086bdb",
+      "segments": [
+        "\"You got no reason to hesitate.\""
+      ]
+    },
+    {
+      "id": "77306627",
+      "segments": [
+        "\"You've walked all the way here already.",
+        " Ever since you said you wanted to lay 'em to rest.\""
+      ]
+    },
+    {
+      "id": "d8c0e6e",
+      "segments": [
+        "\"And what's blocking the way ahead is a plain-as-day bastard.",
+        " Lucky for us, it's a straight road with no detours.",
+        " Beating it into the dirt and laying 'em to rest are one and the same.\""
+      ]
+    },
+    {
+      "id": "8019aafb",
+      "segments": [
+        "\"So all that's left is to do it. ",
+        "Whatever you want to do... ",
+        "just see it through.\""
+      ]
+    },
+    {
+      "id": "2bbedf7f",
+      "segments": [
+        "\"You're ",
+        null
+      ]
+    },
+    {
+      "id": "953a580e",
+      "segments": [
+        "\"You bet.\""
+      ]
+    },
+    {
+      "id": "4411c491",
+      "segments": [
+        "\"I ended up pushing you too hard after all.\""
+      ]
+    },
+    {
+      "id": "ea5fd37d",
+      "segments": [
+        "\"Like I told you before the fight, don't let it eat at you.\""
+      ]
+    },
+    {
+      "id": "e7d03559",
+      "segments": [
+        "\"They're already dead―",
+        "nothing more than shadows reaching out from the past.\""
+      ]
+    },
+    {
+      "id": "c9b60258",
+      "segments": [
+        "\"I know. ",
+        "I know that, but...\""
+      ]
+    },
+    {
+      "id": "33de60c5",
+      "segments": [
+        null,
+        "All right. Go ahead and wrestle with it for now.\""
+      ]
+    },
+    {
+      "id": "e3fbbcd3",
+      "segments": [
+        "\"I'll support you in the meantime.\""
+      ]
+    },
+    {
+      "id": "fb675382",
+      "segments": [
+        "\"To hesitate over where to turn your blade, even now―that, too, is so very like you.\""
+      ]
+    },
+    {
+      "id": "5ec9faef",
+      "segments": [
+        "\"So I won't deny you that.",
+        " ...If you need to waver, I'll simply give you the time to do so.\""
+      ]
+    },
+    {
+      "id": "24211e94",
+      "segments": [
+        "<B>\"Gaaah!!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "9220ab90",
+      "segments": [
+        "I grip the sword I wrenched from the enemy."
+      ]
+    },
+    {
+      "id": "c5ed5341",
+      "segments": [
+        "...The sword I held back then, when I defeated the foe before me―Red. ",
+        "That sword and this one are nothing alike. This is just a fake."
+      ]
+    },
+    {
+      "id": "baa9e17c",
+      "segments": [
+        "Of course it is.",
+        " That sword shattered to nothing back then."
+      ]
+    },
+    {
+      "id": "499ab496",
+      "segments": [
+        "This person who saved me is just like that sword."
+      ]
+    },
+    {
+      "id": "f1c89de0",
+      "segments": [
+        null,
+        "Already lost."
+      ]
+    },
+    {
+      "id": "ee5a920e",
+      "segments": [
+        null,
+        "I won't ",
+        "hesitate anymore.\""
+      ]
+    },
+    {
+      "id": "27238a38",
+      "segments": [
+        null,
+        "Yes...!\""
+      ]
+    },
+    {
+      "id": "ee5a920e#1",
+      "segments": [
+        null,
+        "I won't ",
+        "hesitate anymore.\""
+      ]
+    },
+    {
+      "id": "b3289f13",
+      "segments": [
+        "\"Found your resolve? ",
+        "Then ",
+        "all that's left is to finish this.\""
+      ]
+    },
+    {
+      "id": "6fac2ec9",
+      "segments": [
+        "\"I'm all right now, ",
+        null
+      ]
+    },
+    {
+      "id": "9703848e",
+      "segments": [
+        null,
+        "My resolve ",
+        "is set.\""
+      ]
+    },
+    {
+      "id": "13edc827",
+      "segments": [
+        "\"I will never forgive you.\""
+      ]
+    },
+    {
+      "id": "240f0374",
+      "segments": [
+        "\"If you say your reason for attacking me is revenge...\""
+      ]
+    },
+    {
+      "id": "9e986a0a",
+      "segments": [
+        "\"Then my reason for raising my sword against you must be revenge, too.\""
+      ]
+    },
+    {
+      "id": "2811548c",
+      "segments": [
+        null,
+        "Yes.\""
+      ]
+    },
+    {
+      "id": "cbdaf71f",
+      "segments": [
+        "\"...Yeah, damn right. Some bastard pisses you off, you deck 'em. End of story.\""
+      ]
+    },
+    {
+      "id": "aa8cbbe5",
+      "segments": [
+        "\"Keep a cool head. Lose your composure, and a stupid mistake will get you killed.\""
+      ]
+    },
+    {
+      "id": "cef40a9f",
+      "segments": [
+        "\"You don't have to forgive that thing.",
+        " Just take a deep breath before you grip your sword.\""
+      ]
+    },
+    {
+      "id": "7249aa65",
+      "segments": [
+        "\"Impos...",
+        null,
+        "I bear the mark of an elite... ",
+        "Me, Red...\""
+      ]
+    },
+    {
+      "id": "ed81bbf1",
+      "segments": [
+        "\"Me... ",
+        "beaten by scum like you?\""
+      ]
+    },
+    {
+      "id": "cb124ead",
+      "segments": [
+        "\"There's ",
+        "no ",
+        "way...\""
+      ]
+    },
+    {
+      "id": "8cecc6bf",
+      "segments": [
+        "\"I am! ",
+        "I'm an elite...\""
+      ]
+    },
+    {
+      "id": "963b0a02",
+      "segments": [
+        null,
+        null,
+        "damn it!!!!!",
+        " Why, ",
+        "why can you attack without even hesitating!!!!!!!!\""
+      ]
+    },
+    {
+      "id": "74263f99",
+      "segments": [
+        "\"I'm, ",
+        "I'm...!!!!\""
+      ]
+    },
+    {
+      "id": "6de0db98",
+      "segments": [
+        null,
+        "not yet, ",
+        "it's not over yet...",
+        null,
+        "won't die down this easily!!\"</B>"
+      ]
+    },
+    {
+      "id": "26a0e07e",
+      "segments": [
+        "<size=110%>\"It'll swell endlessly, ",
+        null,
+        " </size><size=125%>until it buries you―",
+        "until it smothers the entire world!!\"</size>"
+      ]
+    },
+    {
+      "id": "1401395",
+      "segments": [
+        null,
+        "You're right.\""
+      ]
+    },
+    {
+      "id": "9573b7fe",
+      "segments": [
+        "\"This opening act's dragged on way too long already. ",
+        "High time we wrapped this up.\""
+      ]
+    },
+    {
+      "id": "38af42f2",
+      "segments": [
+        "\"Something's definitely off about it―",
+        "still,",
+        " there's no doubt we're almost done.\""
+      ]
+    },
+    {
+      "id": "11adbcf8",
+      "segments": [
+        "\"...You're right. ",
+        "I will take back that person's body.\""
+      ]
+    },
+    {
+      "id": "c38a38c2",
+      "segments": [
+        "\"Your struggles are pointless. The world already belongs to the Priest and me alone.\""
+      ]
+    },
+    {
+      "id": "73cb4f45",
+      "segments": [
+        "\"Perhaps, if I got to know you better, there might be something about you worth pitying.\""
+      ]
+    },
+    {
+      "id": "d1a12869",
+      "segments": [
+        "\"But ",
+        "right now...\""
+      ]
+    },
+    {
+      "id": "e2dbc118",
+      "segments": [
+        "\"What you stole―",
+        "now it's my turn to take it back.\""
+      ]
+    },
+    {
+      "id": "1d6cb5bc",
+      "segments": [
+        "<shake a=0.75 d=4>\"...No... ",
+        "Am I really going to be ",
+        null
+      ]
+    },
+    {
+      "id": "4635d0df",
+      "segments": [
+        "<shake a=0.75 d=3>\"Weak, ",
+        "insignificant, ",
+        "just a slime kicked aside in passing.\"</shake>"
+      ]
+    },
+    {
+      "id": "328fb254",
+      "segments": [
+        null,
+        "Stay back... ",
+        "Don't come any closer.\"</shake>"
+      ]
+    },
+    {
+      "id": "7249aa65#1",
+      "segments": [
+        "\"Impos...",
+        null,
+        "I bear the mark of an elite... ",
+        "Me, Red...\""
+      ]
+    },
+    {
+      "id": "ed81bbf1#1",
+      "segments": [
+        "\"Me... ",
+        "beaten by scum like you?\""
+      ]
+    },
+    {
+      "id": "cb124ead#1",
+      "segments": [
+        "\"There's ",
+        "no ",
+        "way...\""
+      ]
+    },
+    {
+      "id": "8cecc6bf#1",
+      "segments": [
+        "\"I am! ",
+        "I'm an elite...\""
+      ]
+    },
+    {
+      "id": "ed5817c7",
+      "segments": [
+        "\"―――Ghh!!! Me...?",
+        " <size=125%><shake a=1 d=1>There's no way in hell I'd lose―――!!!!\"</shake></size>"
+      ]
+    },
+    {
+      "id": "df6274d2",
+      "segments": [
+        "<size=150%><shake a=1.5 d=1>\"This 'outcome' is all wrong―――!!!\"</shake></size>"
+      ]
+    },
+    {
+      "id": "f8fa6de1",
+      "segments": [
+        "\"...How?! ",
+        "That had to be a fatal blow...!\""
+      ]
+    },
+    {
+      "id": "3993dbb8",
+      "segments": [
+        "<B>\"Ha, hahahahahahaha!!!\"</B>"
+      ]
+    },
+    {
+      "id": "804c314e",
+      "segments": [
+        "\"Looks like your finishing blow was <B>'too shallow'</B>!! Too bad for you!!!!\""
+      ]
+    },
+    {
+      "id": "57cf3e0",
+      "segments": [
+        "<size=125%>\"Didn't I tell you it's useless―――!!\"</size>"
+      ]
+    },
+    {
+      "id": "306f791e",
+      "segments": [
+        "\"Warrior! This is...\""
+      ]
+    },
+    {
+      "id": "19fd3a03",
+      "segments": [
+        "This is the power of a curse. ",
+        "The power that saved us―and mocked us―time and again as we pushed through the Labyrinth. The power to warp and shatter fate itself."
+      ]
+    },
+    {
+      "id": "d0895c0c",
+      "segments": [
+        "\"Hahaha, that's right!!\""
+      ]
+    },
+    {
+      "id": "bcd2646e",
+      "segments": [
+        "\"I could already see it through the eyes I stole from the Priest, sure...\""
+      ]
+    },
+    {
+      "id": "b3bfe090",
+      "segments": [
+        "\"You're the one who taught me how to use it! Much obliged, Warrior―you useless wooden dummy!!!\""
+      ],
+      "note": "The Japanese wording (deku-no-bō) doubles as 'useless blockhead/dummy' and a literal mockery of the Warrior's wooden doll body."
+    },
+    {
+      "id": "a73b29d4",
+      "segments": [
+        null,
+        "This bastard's power ain't endless. It's got a limit.\""
+      ]
+    },
+    {
+      "id": "af4fa9ad",
+      "segments": [
+        "\"So if we just keep hammering it until that power runs dry, ",
+        "sooner or later...\""
+      ]
+    },
+    {
+      "id": "50999c11",
+      "segments": [
+        "He shoots a quick glance my way."
+      ]
+    },
+    {
+      "id": "4024b32c",
+      "segments": [
+        "I'm unhurt for now. ",
+        "Still... ",
+        "can I really keep this up forever?"
+      ]
+    },
+    {
+      "id": "1ea02c5",
+      "segments": [
+        "My wounds are still manageable enough to endure."
+      ]
+    },
+    {
+      "id": "dc14d6d1",
+      "segments": [
+        "...I can still keep going. Any longer than this, though..."
+      ]
+    },
+    {
+      "id": "38b15e0b",
+      "segments": [
+        "I'm in a bad way myself―he must have judged we can't push this any further."
+      ]
+    },
+    {
+      "id": "5da032c7",
+      "segments": [
+        "The Warrior faces forward again. Even without a word or an expression on that face, I can tell.",
+        " He's steeled himself... for something."
+      ]
+    },
+    {
+      "id": "4cfe0542",
+      "segments": [
+        "\"...If wearing you down won't cut it, I'll just beat you with sheer force. ",
+        "Simple as that.\""
+      ]
+    },
+    {
+      "id": "e50377c2",
+      "segments": [
+        "<B>\"Hahahahaha! What a joke!!!!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "d48bcbb5",
+      "segments": [
+        "\"And just where do you plan on scraping up that kind of curse power――??\""
+      ]
+    },
+    {
+      "id": "dea29e46",
+      "segments": [
+        "\"When you've barely got any weapons left as it is―――!!\""
+      ]
+    },
+    {
+      "id": "b79fd12a",
+      "segments": [
+        "\"Think smashing every last weapon you've got left will be enough? ",
+        "Hey, hey, hey―you really think you'll live long enough to pull that off――!?!?\""
+      ]
+    },
+    {
+      "id": "d09cc9fc",
+      "segments": [
+        "\"Nah―",
+        "I've got a <B>'way'</B> all right.\""
+      ]
+    },
+    {
+      "id": "37dc370",
+      "segments": [
+        "\"I've got a <B>'weapon'</B> right here that's packed to the brim with curse.\""
+      ]
+    },
+    {
+      "id": "2069ef02",
+      "segments": [
+        "\"Hahahaha, don't tell me you mean those flimsy twin blades?! Not enough―not even close! ",
+        "Not against me, Red, with a hundred weapons claimed from all your dead soldier friends―――!!!!\""
+      ]
+    },
+    {
+      "id": "fae96d70",
+      "segments": [
+        "\"Nah, something packed with way more...\""
+      ]
+    },
+    {
+      "id": "5d7739b0",
+      "segments": [
+        "<size=125%>\"is RIGHT HEEERE―――!!!\"</size>"
+      ]
+    },
+    {
+      "id": "26d1ce4b",
+      "segments": [
+        "<B>\"Warrior, please wait―that's...!!\"</B>"
+      ]
+    },
+    {
+      "id": "f8afd1ad",
+      "segments": [
+        "<size=150%>\"THIS ONE―――!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "5bd4c6fa",
+      "segments": [
+        "<shake a=2 d=4><size=125%>\"Gah― ",
+        "y-",
+        "you... ",
+        null
+      ]
+    },
+    {
+      "id": "8fd0d6e0",
+      "segments": [
+        null,
+        "damn it... ",
+        "damn it...! ",
+        "Not like... ",
+        "not like this... ",
+        "Not yet... ",
+        "not yet, ",
+        "I haven't even become... ",
+        "the Demon King―\""
+      ]
+    },
+    {
+      "id": "e75ef012",
+      "segments": [
+        "\"This body of mine's a custom piece she poured a whole load of curse into―――!!!\""
+      ]
+    },
+    {
+      "id": "e7a71d30",
+      "segments": [
+        "\"If I don't deck you for her sake too, with these fists she made...\""
+      ]
+    },
+    {
+      "id": "29c28812",
+      "segments": [
+        "<size=125%>\"I just won't ",
+        "rest easy―――!!!\"</size>"
+      ]
+    },
+    {
+      "id": "c57a725f",
+      "segments": [
+        "\"C'mon, {TranslateCharacterName(\"player\")}, you use this one too.\""
+      ]
+    },
+    {
+      "id": "4690f6ae",
+      "segments": [
+        "\"Let's send this piece of shit flying already.\""
+      ]
+    },
+    {
+      "id": "1ca38a5a",
+      "segments": [
+        null,
+        "Are you sure about this?\""
+      ]
+    },
+    {
+      "id": "856f7853",
+      "segments": [
+        "\"Yeah, I don't go back on my word.\""
+      ]
+    },
+    {
+      "id": "e2f0494",
+      "segments": [
+        "\"Well, since we're doing this, at least match my style for the battle cry.\""
+      ]
+    },
+    {
+      "id": "fd139a3d",
+      "segments": [
+        "<size=125%>\"'Cause it's our very first combo attack―――!!!\"</size>"
+      ]
+    },
+    {
+      "id": "b3d9959c",
+      "segments": [
+        "<size=125%>\"Aaaaaaaaaaaaaah!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "abea5290",
+      "segments": [
+        "I give a curt nod and ready the arm he handed me."
+      ]
+    },
+    {
+      "id": "6c03be19",
+      "segments": [
+        "<shake a=2 d=5><size=150%>\"A A A A A A A A A A A A A ! ! ! ",
+        "</size>―――...\"</shake>"
+      ]
+    },
+    {
+      "id": "25bafcb8",
+      "segments": [
+        null,
+        "And probably our last combo attack, too. ",
+        "So long.\""
+      ]
+    },
+    {
+      "id": "fbeb848d",
+      "segments": [
+        "\"...Learning the truth ",
+        "is a terrifying thing, isn't it?\""
+      ]
+    },
+    {
+      "id": "59ff0784",
+      "segments": [
+        "\"Rather than stepping outside, ",
+        "only to discover along the journey that you are nothing special at all...\""
+      ]
+    },
+    {
+      "id": "80c3f8ab",
+      "segments": [
+        "\"Surely you should be allowed to simply draw the curtains, ",
+        "stay forever in a dimly lit room,",
+        " and keep only the company of dolls who are kind to you.\""
+      ]
+    },
+    {
+      "id": "cf96894",
+      "en_text": "\"Yes, indeed,"
+    },
+    {
+      "id": "5b15b592",
+      "en_text": " we don't have to become 'the Hero' at all."
+    },
+    {
+      "id": "70fa5f34",
+      "en_text": " Don't you think so?\""
+    }
+  ]
+}

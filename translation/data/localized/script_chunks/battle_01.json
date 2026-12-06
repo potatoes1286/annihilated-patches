@@ -1,0 +1,849 @@
+{
+  "chunk_name": "battle_01",
+  "entries": [
+    {
+      "id": "bf7e9eee",
+      "segments": [
+        "A living corpse... High durability and heavy attacks, sure, but slow to match. ",
+        "If we create an opening and drive a full-force strike into its weak spot..."
+      ]
+    },
+    {
+      "id": "81c17400",
+      "segments": [
+        "\"Hero, please create an opening!\""
+      ]
+    },
+    {
+      "id": "5bb4e124",
+      "segments": [
+        "\"You know how to handle a living corpse. Throwing out pointless attacks will only wear us down―let's finish it in one strike.\""
+      ]
+    },
+    {
+      "id": "733e64bf",
+      "segments": [
+        "\"...Yes, I know.\""
+      ]
+    },
+    {
+      "id": "deae515a",
+      "segments": [
+        "\"Once there's an opening, I'll finish it off for yaa―!!\""
+      ]
+    },
+    {
+      "id": "96c492",
+      "segments": [
+        "\"You're welcome to make the opening yourself, Warrior.\""
+      ]
+    },
+    {
+      "id": "e5f4265d",
+      "segments": [
+        "\"We hardly need to rely on technique, though. So long as I am here, all will be well.\""
+      ]
+    },
+    {
+      "id": "89328f",
+      "segments": [
+        "\"...I'd rather not take unnecessary injuries.\""
+      ]
+    },
+    {
+      "id": "65ed0766",
+      "segments": [
+        "<B><shake a=2 d=0.5><size=200%>\"AAARGHHHHH!!!!!\"</size></shake></B>"
+      ]
+    },
+    {
+      "id": "55c7264d",
+      "segments": [
+        "<size=120%>\"Ready your blade, Hero!\"</size>"
+      ]
+    },
+    {
+      "id": "7dd8a21",
+      "segments": [
+        "<size=120%>\"I'm stronger now.\"</size>"
+      ]
+    },
+    {
+      "id": "b4818d1a",
+      "segments": [
+        "<size=120%>\"Stronger than the Mage, ",
+        "than the Warrior, ",
+        "than the Priest...\"</size>"
+      ]
+    },
+    {
+      "id": "e3536bdf",
+      "segments": [
+        "<size=120%>\"Yeah―even stronger than you, Hero!!!\"</size>"
+      ]
+    },
+    {
+      "id": "63d2083d",
+      "segments": [
+        "<size=120%>\"I'll make you admit it, ",
+        "right here, ",
+        "I'll make you admit it!!\"</size>"
+      ]
+    },
+    {
+      "id": "529a2be3",
+      "segments": [
+        "<B><size=150%>\"Right now, I'm the strongest swordsman in the world!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "7de342d6",
+      "en_text": "{outcastName} blocks your path!"
+    },
+    {
+      "id": "f1948ccc",
+      "en_text": "{temp} appeared!"
+    },
+    {
+      "id": "83e7f900",
+      "segments": [
+        "\"Same plan as before―strike an opening and sever the strings.\""
+      ]
+    },
+    {
+      "id": "36ec8494",
+      "segments": [
+        "\"If those dolls are her weapons, then let's take them from her.\""
+      ]
+    },
+    {
+      "id": "3d8870c4",
+      "en_text": "{villainessName} blocks your path!"
+    },
+    {
+      "id": "7568b235",
+      "segments": [
+        "\"Dammit, what a sick trick...!\""
+      ]
+    },
+    {
+      "id": "3a62d0d1",
+      "segments": [
+        "\"You were always my doll, after all. ",
+        "Fight for me, ",
+        "protect me.\""
+      ]
+    },
+    {
+      "id": "90ba0b84",
+      "segments": [
+        null,
+        "You'd even kill your precious companions without hesitation―yes, <B>all for my sake!!</B>\""
+      ]
+    },
+    {
+      "id": "8ab503ec",
+      "segments": [
+        "\"And then, once again, you'll tell me stories of your adventures. ",
+        "Memories of your battles.\""
+      ]
+    },
+    {
+      "id": "ab18e172",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}, I can be fixed and I can't feel pain anyway! Don't hold back―do it!!\""
+      ]
+    },
+    {
+      "id": "14118f9c",
+      "segments": [
+        "\"I can't just do that...\""
+      ]
+    },
+    {
+      "id": "cccbb20b",
+      "segments": [
+        "\"I'm a Dropout. And yet.\""
+      ]
+    },
+    {
+      "id": "14459afc",
+      "segments": [
+        "\"Raw strength alone, the destructive power of magic alone... ",
+        "I'll teach you that isn't the only kind of strength.\""
+      ]
+    },
+    {
+      "id": "11209d41",
+      "segments": [
+        "<B>\"Raw strength alone, the destructive power of magic alone... ",
+        "I'll teach you that isn't the only kind of strength!!!\"</B>"
+      ]
+    },
+    {
+      "id": "db88b496",
+      "en_text": "{dropoutName} blocks your path!"
+    },
+    {
+      "id": "e91176d9",
+      "segments": [
+        "<B>\"Some nameless grunt who only came looking for the Hero's Party, and a hopeless bottom-feeder of a blue slime...\"</B>"
+      ],
+      "note": "The Japanese wording ('mob soldier') uses Japanese RPG/anime slang for a nameless, disposable background extra/NPC."
+    },
+    {
+      "id": "db169c60",
+      "segments": [
+        "<B>\"There's no way the likes of you could ever set out on a quest to save the world!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "a86ddbe1",
+      "segments": [
+        "\"So just shut up and...\""
+      ]
+    },
+    {
+      "id": "6db31e3f",
+      "segments": [
+        "<size=150%>\"Hand that seat over to me, 'Red'―!!!!!\"</size>"
+      ],
+      "note": "The Japanese wordingthe Japanese wordingthe Japanese wording explicitly names Slime as 'Red' and demands the protagonist and Blue Slime surrender their seat in the party."
+    },
+    {
+      "id": "f8d412b",
+      "segments": [
+        "\"Get back a scrap of magic and you're already getting cocky―looks like you haven't changed a bit!!\""
+      ]
+    },
+    {
+      "id": "a1ddf7a1",
+      "segments": [
+        "<size=120%>\"Just shut up and get out of the way!!\"</size>"
+      ]
+    },
+    {
+      "id": "c2b7f026",
+      "segments": [
+        "<size=150%>\"Let me cut down that wretched coward―!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "f3e5d6a5",
+      "en_text": "{slimeName} blocks your path!"
+    },
+    {
+      "id": "4444c406",
+      "en_text": "{temp} blocks your path!"
+    },
+    {
+      "id": "4444c406#1",
+      "en_text": "{temp} blocks your path!"
+    },
+    {
+      "id": "f1948ccc#1",
+      "en_text": "{temp} appeared!"
+    },
+    {
+      "id": "f1948ccc#2",
+      "en_text": "{temp} appeared!"
+    },
+    {
+      "id": "4fde4ee8",
+      "segments": [
+        "\"...Partners, ",
+        "is that it...?\""
+      ]
+    },
+    {
+      "id": "f7df74d6",
+      "segments": [
+        "\"Sure, all I ever did was carry the bags, pick the locks―that kind of thing. ",
+        "I couldn't protect you like that.\""
+      ]
+    },
+    {
+      "id": "d6d375ca",
+      "segments": [
+        "\"Wasn't I... adventuring alongside you?\""
+      ]
+    },
+    {
+      "id": "280f2b7e",
+      "segments": [
+        "\"Is that why I became an 'Outcast'?\""
+      ]
+    },
+    {
+      "id": "7d81be69",
+      "segments": [
+        null,
+        "damn it, ",
+        "<B>damn it!!!</B>\""
+      ]
+    },
+    {
+      "id": "27dd4d0",
+      "segments": [
+        "\"You're an eyesore―get out of my sight! ",
+        "Give up that spot to me! That's where I belong!!\""
+      ]
+    },
+    {
+      "id": "a5881cb8",
+      "segments": [
+        "\"Hahaha, all you can do is hide in the back and tremble? Well, well―look how humble the great, arrogant Mage has become!\""
+      ],
+      "note": "The Japanese wording uses the honorific -sama sarcastically to mock the Mage's former pride."
+    },
+    {
+      "id": "f68dbb44",
+      "segments": [
+        "\"How does it feel, Mage, being the 'useless' one yourself? ",
+        "Starting to understand how I felt?\""
+      ]
+    },
+    {
+      "id": "73f37283",
+      "segments": [
+        "\"Yeah, I understand one thing―that I don't understand you at all. ",
+        "Even if I were cast out for this, I'd just figure it's 'only fair.' ",
+        "That's all I am, in the end.\""
+      ]
+    },
+    {
+      "id": "a0250a9b",
+      "segments": [
+        "\"Damn it... ",
+        "damn it... ",
+        "you...\""
+      ]
+    },
+    {
+      "id": "abe17b7f",
+      "segments": [
+        "\"You're the one I hate second-most in the party.\""
+      ]
+    },
+    {
+      "id": "243dd1e5",
+      "segments": [
+        "\"When I took your power, I just left you behind―but now it's different.\""
+      ]
+    },
+    {
+      "id": "a1ced561",
+      "segments": [
+        "<B><size=150%>\"Die and go back to that underground prison, Mage!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "b8156157",
+      "segments": [
+        null,
+        "give it back, ",
+        "without it, ",
+        null
+      ]
+    },
+    {
+      "id": "4476e7a6",
+      "segments": [
+        "\"I... ",
+        "I'd gain power, ",
+        "and then with all of you, ",
+        "again...\""
+      ]
+    },
+    {
+      "id": "3485a4cc",
+      "segments": [
+        "The Outcast collapses, strength drained, and reaches out a trembling hand."
+      ]
+    },
+    {
+      "id": "9dcfb14",
+      "segments": [
+        "\"I have a proposal for you.\""
+      ]
+    },
+    {
+      "id": "8346e4e",
+      "segments": [
+        "\"That 'head' she's holding―once we break her stance, take it from her first.\""
+      ]
+    },
+    {
+      "id": "a0fa1b92",
+      "segments": [
+        "\"Do you sense magic coming from it?\""
+      ]
+    },
+    {
+      "id": "b3b6cc5a",
+      "segments": [
+        "\"No, I just figure it's probably something precious to her.\""
+      ]
+    },
+    {
+      "id": "e87e668d",
+      "segments": [
+        "\"You're better off not knowing what it is. At least for now.\""
+      ]
+    },
+    {
+      "id": "981bf5dc",
+      "segments": [
+        "\"...Understood. I'll give it a try.\""
+      ]
+    },
+    {
+      "id": "9981045c",
+      "segments": [
+        "\"...Just as I thought―simply slashing at it doesn't seem very effective.\""
+      ]
+    },
+    {
+      "id": "ee2cbfbd",
+      "segments": [
+        "The Hero points at the strings on the doll. ",
+        "They might be made of magic, yet if they're tied to the doll, there has to be a reason."
+      ]
+    },
+    {
+      "id": "ac733a6",
+      "segments": [
+        "...Sever those, and take away the Villainess's weapon―the doll."
+      ]
+    },
+    {
+      "id": "69992f4a",
+      "segments": [
+        "\"If these people used to be human too, it's better not to destroy them if we can avoid it.\""
+      ]
+    },
+    {
+      "id": "34184065",
+      "segments": [
+        "\"Let's save them no matter what, Hero.\""
+      ]
+    },
+    {
+      "id": "edc8abac",
+      "segments": [
+        "\"With such meager strength, do you truly believe you can protect that helpless Mage?\""
+      ]
+    },
+    {
+      "id": "322dfc82",
+      "segments": [
+        "\"Yes―I lacked the strength, and so I lost everything.\""
+      ]
+    },
+    {
+      "id": "5dcbfc96",
+      "segments": [
+        "\"My beloved, ",
+        "Father, ",
+        "Mother. ",
+        "My standing, ",
+        "everything, ",
+        "everything.\""
+      ]
+    },
+    {
+      "id": "4964f612",
+      "segments": [
+        "\"I will protect her―if only so I never end up like you.\""
+      ]
+    },
+    {
+      "id": "92518312",
+      "segments": [
+        "\"All of those dolls were once her servants, I imagine.\""
+      ]
+    },
+    {
+      "id": "b749eca0",
+      "segments": [
+        "\"Even so, they are nothing more than her 'weapons' now.\""
+      ]
+    },
+    {
+      "id": "51833042",
+      "segments": [
+        "\"Strike a fatal opening, and we should be able to wrest them from her.\""
+      ]
+    },
+    {
+      "id": "db307f56",
+      "segments": [
+        "\"The thing beside you is merely a doll―it isn't even worth protecting.\""
+      ]
+    },
+    {
+      "id": "d538693",
+      "segments": [
+        "\"No―he's my partner. We're going to keep traveling together.\""
+      ]
+    },
+    {
+      "id": "538efae7",
+      "segments": [
+        "\"And we will make it back to the surface, no matter what.\""
+      ]
+    },
+    {
+      "id": "1c761986",
+      "segments": [
+        "\"...How lovely. I do admire those who protect someone dear to them.\""
+      ]
+    },
+    {
+      "id": "9d62136c",
+      "segments": [
+        "\"I, too, shall surely protect him.\""
+      ]
+    },
+    {
+      "id": "775c3348",
+      "segments": [
+        "\"...It's not like I'm doing this because I want to, though.\""
+      ]
+    },
+    {
+      "id": "b5e7e40c",
+      "segments": [
+        "\"Please don't say such things. You'll make me feel lonely.\""
+      ]
+    },
+    {
+      "id": "e6593b5d",
+      "segments": [
+        "\"...In the end, you're still nothing but an obstacle―that hasn't changed at all.\""
+      ]
+    },
+    {
+      "id": "f75e4a64",
+      "segments": [
+        "\"Kindly step aside. This time, I have no intention of letting you take what is mine.\""
+      ]
+    },
+    {
+      "id": "269e1db7",
+      "segments": [
+        "\"So you'll protect that person... ",
+        "Why won't you protect me?\""
+      ],
+      "note": "Villainess drops her formal ojou-sama speech into plain feminine speech, exposing raw vulnerability beneath her aristocratic composure."
+    },
+    {
+      "id": "8256020b",
+      "segments": [
+        "\"I've always looked out for the folks I like. ",
+        null
+      ]
+    },
+    {
+      "id": "5aeff0b0",
+      "segments": [
+        "Wincing through the pain, I rummage through my bag―looks like this is the last bottle of healing potion. ",
+        "I don't even want to imagine what comes after it's gone."
+      ]
+    },
+    {
+      "id": "ca808469",
+      "segments": [
+        "Still, if I don't want to die..."
+      ]
+    },
+    {
+      "id": "6054e941",
+      "segments": [
+        "\"...Big attack's coming―watch out...!\""
+      ]
+    },
+    {
+      "id": "3a47860b",
+      "segments": [
+        "In battle, your party fights in formation: one character in the frontline and one in the backline."
+      ]
+    },
+    {
+      "id": "b1a0618b",
+      "segments": [
+        "Enemy attacks normally hit the frontline, so your frontline character's HP will steadily drop if left there. (Excluding <sprite name=\"target_all\"> and <sprite name=\"rangeAttack\"> attacks.)"
+      ]
+    },
+    {
+      "id": "77df8316",
+      "segments": [
+        "When your frontline character's HP runs low and the next hit would knock them out, you can swap formations to change who takes the attack."
+      ]
+    },
+    {
+      "id": "ffb014ce",
+      "en_text": "Click the highlighted button to swap your frontline and backline characters, changing who takes the next attack."
+    },
+    {
+      "id": "37f702c8",
+      "segments": [
+        "By swapping formations, the protagonist avoided being knocked out."
+      ]
+    },
+    {
+      "id": "27b96c06",
+      "segments": [
+        "In battle, characters act in order from frontline → backline, so swapping formations also changes your turn order."
+      ]
+    },
+    {
+      "id": "d06aff0b",
+      "segments": [
+        "To attack, select an item card with a red background from the bottom of the screen."
+      ]
+    },
+    {
+      "id": "fb064494",
+      "segments": [
+        "In this game, you fight by choosing items from your inventory to use each turn."
+      ]
+    },
+    {
+      "id": "31744c8d",
+      "segments": [
+        "However, each item has a limited number of Uses and will break if used repeatedly. ",
+        "Because of that, you'll need to keep acquiring new items as you go."
+      ]
+    },
+    {
+      "id": "235df0b8",
+      "segments": [
+        "The main way to get new items is by seizing them from enemies."
+      ]
+    },
+    {
+      "id": "e082c8dd",
+      "segments": [
+        "There are two conditions for seizing an item from an enemy."
+      ]
+    },
+    {
+      "id": "fc2a6c5b",
+      "segments": [
+        "First, you must reduce the enemy's Break Gauge to 0 beforehand. (You cannot seize items from enemies without a Break Gauge.)"
+      ]
+    },
+    {
+      "id": "ed38394e",
+      "segments": [
+        "An enemy's Break Gauge decreases mainly when it takes damage. For now, we've already lowered this enemy's Break Gauge to 0."
+      ]
+    },
+    {
+      "id": "6b7f92fd",
+      "segments": [
+        "Second, the weapon you attack with must be either \"about to break on its next use\" or \"marked as able to seize an enemy's item.\""
+      ]
+    },
+    {
+      "id": "cedf52df",
+      "segments": [
+        "When the enemy is an \"Elite Enemy\" or \"BOSS,\" a Weapon Seizure attack will not deal a fatal blow."
+      ]
+    },
+    {
+      "id": "a4f6bbc8",
+      "segments": [
+        "You have an item on the verge of breaking―try using it."
+      ]
+    },
+    {
+      "id": "41d78ab8",
+      "segments": [
+        "I pour an emotion akin to a curse into this sword. There's no other choice. ",
+        "The blade may shatter, yet right now..."
+      ]
+    },
+    {
+      "id": "9277daee",
+      "segments": [
+        "...I wind up to hurl it with all my strength... ",
+        "only to stop and think."
+      ]
+    },
+    {
+      "id": "a550163c",
+      "segments": [
+        "Seriously, is it really alright to hurl a person's head hard enough to shatter it?"
+      ]
+    },
+    {
+      "id": "70107764",
+      "segments": [
+        "\"It's fine―do it.\""
+      ]
+    },
+    {
+      "id": "c07c8589",
+      "segments": [
+        "\"Are you sure about this?!\""
+      ]
+    },
+    {
+      "id": "b129622c",
+      "segments": [
+        "<B>\"I don't need that thing―! ",
+        "Go for it―!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "4997b467",
+      "segments": [
+        "At its cold touch, I hesitate."
+      ]
+    },
+    {
+      "id": "54fe54ae",
+      "segments": [
+        "Should I really destroy this?"
+      ]
+    },
+    {
+      "id": "bd9fe6ab",
+      "segments": [
+        "\"I don't think Warrior would mind at all.\""
+      ]
+    },
+    {
+      "id": "fca27560",
+      "segments": [
+        "\"If anything, he'd probably yell 'Do it―!' or 'Smash it to bits―!'\""
+      ]
+    },
+    {
+      "id": "7018d9d3",
+      "segments": [
+        "\"Haha, that sounds just like Warrior.\""
+      ]
+    },
+    {
+      "id": "9371cb19",
+      "segments": [
+        "...Steeling myself, I put my strength into it."
+      ]
+    },
+    {
+      "id": "f26492c4",
+      "segments": [
+        "\"Is something the matter? Surely there is no need to hesitate now.\""
+      ]
+    },
+    {
+      "id": "58ad01ee",
+      "segments": [
+        "\"...You're right. If we don't destroy this, her curse will never end.\""
+      ]
+    },
+    {
+      "id": "9371cb19#1",
+      "segments": [
+        "...Steeling myself, I put my strength into it."
+      ]
+    },
+    {
+      "id": "a4080990",
+      "segments": [
+        "\"Are you quite sure you wish to entrust such an important role to me?\""
+      ]
+    },
+    {
+      "id": "1311ccd9",
+      "segments": [
+        "\"Very well, then―if you insist on asking me to destroy it.\""
+      ]
+    },
+    {
+      "id": "7677e880",
+      "segments": [
+        "\"Then I shall do it in your stead.\""
+      ]
+    },
+    {
+      "id": "6376e444",
+      "segments": [
+        "\"...Warrior, um... ",
+        "that looks like it's going to break, you know?\""
+      ]
+    },
+    {
+      "id": "74acdc16",
+      "segments": [
+        "\"Yeah, that's right.\""
+      ]
+    },
+    {
+      "id": "159c98",
+      "segments": [
+        "<B><size=125%>\"I'm gonna smash it―!!!!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "38350efc",
+      "segments": [
+        "\"Well, I figured someone like you would hesitate.\""
+      ]
+    },
+    {
+      "id": "4e72a53a",
+      "segments": [
+        "\"Normally, nobody can just smash a stranger's severed head to bits.\""
+      ]
+    },
+    {
+      "id": "ed722846",
+      "segments": [
+        "\"Thing is, I know him. ",
+        "Warrior would probably want us to do this.\""
+      ]
+    },
+    {
+      "id": "5616ccb2",
+      "segments": [
+        "\"He might seem like an idiot, sure, but he's the type who's got his own way of thinking things through.\""
+      ]
+    },
+    {
+      "id": "695eb4e7",
+      "segments": [
+        "While I hesitate, the Hero snatches it from beside me and winds up. ",
+        "For some reason, it reminds me of when we first entered the Labyrinth."
+      ]
+    },
+    {
+      "id": "49de4abc",
+      "segments": [
+        "...Back then, too, they hurled that pot before I even had time to stop them."
+      ]
+    },
+    {
+      "id": "a351a8c0",
+      "segments": [
+        "\"Hero, are you really sure it's alright to break that?!\""
+      ]
+    },
+    {
+      "id": "2106170d",
+      "segments": [
+        "Without the slightest hesitation, the Hero hefts the head at the ready. ",
+        "For some reason, it reminds me of when we first entered the Labyrinth."
+      ]
+    },
+    {
+      "id": "49de4abc#1",
+      "segments": [
+        "...Back then, too, they hurled that pot before I even had time to stop them."
+      ]
+    }
+  ]
+}

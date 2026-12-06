@@ -1,0 +1,750 @@
+{
+  "chunk_name": "scenario_hero5_03",
+  "entries": [
+    {
+      "id": "4245f37f",
+      "segments": [
+        "\"Even those you killed truly had friendship between them.\""
+      ]
+    },
+    {
+      "id": "61a05c4f",
+      "segments": [
+        "\"They had a future they wished for.\""
+      ]
+    },
+    {
+      "id": "30e4914d",
+      "segments": [
+        "\"And you cut it all down without mercy.\""
+      ]
+    },
+    {
+      "id": "a41e05bd",
+      "segments": [
+        "\"What a hopeless bunch of party members they were.\""
+      ]
+    },
+    {
+      "id": "6be03508",
+      "segments": [
+        "\"The Outcast was always going on about his days adventuring with the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "4f27cf7f",
+      "segments": [
+        "\"Though there was always a bitter grudge tacked on at the end.\""
+      ]
+    },
+    {
+      "id": "d2642219",
+      "segments": [
+        "\"...To him, those days spent with the Hero and the others must have meant that much.\""
+      ]
+    },
+    {
+      "id": "3f9f9305",
+      "segments": [
+        "\"The Villainess was always gushing about the Warrior.\""
+      ]
+    },
+    {
+      "id": "fd26fb7b",
+      "segments": [
+        "\"Whenever the Outcast badmouthed the Warrior, she'd always shoot him down and pick a fight.\""
+      ]
+    },
+    {
+      "id": "779dd51c",
+      "segments": [
+        "\"Though in the end, she'd usually just bulldoze the argument by saying, 'Well, he's handsome.'\""
+      ]
+    },
+    {
+      "id": "f8f49a11",
+      "segments": [
+        "\"Watching them, all I could ever do was smile wryly. ",
+        "Just muttering 'What a bunch of idiots' in exasperation.\""
+      ]
+    },
+    {
+      "id": "c7da895b",
+      "segments": [
+        "\"What we wished for... was it the Little Mermaid's legs?\""
+      ]
+    },
+    {
+      "id": "3dbca6cf",
+      "segments": [
+        "\"Never knowing the happiness beneath the sea, longing for the land and an immortal soul... we reached for a radiant future.\""
+      ]
+    },
+    {
+      "id": "3ee47949",
+      "segments": [
+        "Hidden in the Dropout's dying breath were memories of their companions―I couldn't hear them back then."
+      ]
+    },
+    {
+      "id": "6692c74e",
+      "segments": [
+        "But now that I know, I can carry that weight."
+      ]
+    },
+    {
+      "id": "597f7026",
+      "segments": [
+        "I raise my sword, brimming with green light..."
+      ]
+    },
+    {
+      "id": "5980ed8e",
+      "segments": [
+        "The Hero catches my hand just as I'm about to swing. Back then, they still didn't know the sorrow of losing a friend."
+      ]
+    },
+    {
+      "id": "9fc0f320",
+      "segments": [
+        "But now, the Hero knows it."
+      ]
+    },
+    {
+      "id": "8ac31c12",
+      "segments": [
+        "That's why they can bear the Dropout's sorrow."
+      ]
+    },
+    {
+      "id": "a9989dde",
+      "segments": [
+        "The Hero's sword severs the phantom's head. Just like mine, green light gathers along their blade."
+      ]
+    },
+    {
+      "id": "f872689f",
+      "segments": [
+        "\"I thought I'd already made peace with my death from the start.\""
+      ]
+    },
+    {
+      "id": "f79ada20",
+      "segments": [
+        "\"Looks like I still regretted not being able to avenge those two, after all.\""
+      ]
+    },
+    {
+      "id": "cdb7395f",
+      "segments": [
+        "\"...If those two have found even a little closure, then I can finally rest in peace too.\""
+      ]
+    },
+    {
+      "id": "495b0259",
+      "segments": [
+        "\"Still, exploiting the feelings left behind like that―it's utterly unforgivable.\""
+      ]
+    },
+    {
+      "id": "5854792",
+      "segments": [
+        "\"Just as I told you back then―that Priest... ",
+        "the 'Evil God' we clung to. ",
+        null
+      ]
+    },
+    {
+      "id": "9cae0f83",
+      "segments": [
+        "\"You should have taken the Dropout's hand.\""
+      ]
+    },
+    {
+      "id": "5ce59596",
+      "segments": [
+        "\"Rather than striving to be the Hero or seeking some proper salvation, you should have shrouded this world completely in curses.\""
+      ]
+    },
+    {
+      "id": "3460e161",
+      "segments": [
+        "\"...Because even if you go that far, fate will only keep chasing you forever.\""
+      ]
+    },
+    {
+      "id": "c3a8f591",
+      "segments": [
+        "The scenery shifts once more. Carrying the \"curses\" and wishes of others as we press on, before we know it we've reached the innermost sanctum of the temple."
+      ]
+    },
+    {
+      "id": "8697faf8",
+      "segments": [
+        "Without letting my guard down, I fix my gaze on that figure standing motionless, wavering in midair."
+      ]
+    },
+    {
+      "id": "4b5249fc",
+      "segments": [
+        "\"Well? How was it―seeing how filled with sorrow this world is?\""
+      ]
+    },
+    {
+      "id": "965f6410",
+      "segments": [
+        "\"How lonely it is. How thoroughly it is painted in despair... Have you come to understand it now?\""
+      ]
+    },
+    {
+      "id": "e7e5f08",
+      "segments": [
+        "\"Only madness can save such people. Utterly shatter this world, shroud it in curses, twist everything out of shape―only then can we finally triumph over fate.\""
+      ]
+    },
+    {
+      "id": "693a65ca",
+      "segments": [
+        "\"I merely went around preaching that truth. What, precisely, is wrong with that?\""
+      ]
+    },
+    {
+      "id": "57b7d0c2",
+      "segments": [
+        "Within the <ruby=\"darkness\">despair</ruby>, eyes of madness gleam with a fierce light."
+      ],
+      "note": "JP uses ateji glossing the Japanese wording (\"despair\") with the reading the Japanese wording (\"darkness\"); preserved in English via <ruby=\"darkness\">despair</ruby>."
+    },
+    {
+      "id": "eb816c00",
+      "segments": [
+        "Those swirling eyes beckon us toward bottomless madness. Even so."
+      ]
+    },
+    {
+      "id": "b336e5bd",
+      "segments": [
+        "That's right. They never truly gave their hearts over to madness. They were only caught by the edges of their hearts and toyed with."
+      ]
+    },
+    {
+      "id": "a1cf0ba2",
+      "segments": [
+        "...By this Evil God standing right before us."
+      ]
+    },
+    {
+      "id": "4d991eb2",
+      "segments": [
+        "\"I only wish to save those who are being killed by fate.\""
+      ]
+    },
+    {
+      "id": "dd6310c6",
+      "segments": [
+        "\"This time, I failed. In the end, I could not save them. They all died.\""
+      ]
+    },
+    {
+      "id": "11faa594",
+      "segments": [
+        "\"If you hadn't put those ideas into their heads, no one would have died in the first place.\""
+      ]
+    },
+    {
+      "id": "54a9b209",
+      "segments": [
+        "\"...Truly, ignorance is a terrifying thing.\""
+      ]
+    },
+    {
+      "id": "e5ba48a5",
+      "segments": [
+        "\"The Hero's journey always comes with many sacrifices.\""
+      ]
+    },
+    {
+      "id": "dbf39054",
+      "segments": [
+        "\"Don't you think it would be better never to make such a journey at all?\""
+      ]
+    },
+    {
+      "id": "37bdfc64",
+      "segments": [
+        "\"If moving forward means someone has to die, why not simply spend your days happily in that first cave forever?\""
+      ]
+    },
+    {
+      "id": "9106cbcc",
+      "segments": [
+        "\"And if those happy times must come to an end, then let it all end right there, just as it is.\""
+      ]
+    },
+    {
+      "id": "ae1098a",
+      "segments": [
+        "\"I realized that this truly is the best way.\""
+      ]
+    },
+    {
+      "id": "38fc1017",
+      "en_text": "Maybe that's true."
+    },
+    {
+      "id": "2e7c446e",
+      "segments": [
+        "\"Maybe... that's true.\""
+      ]
+    },
+    {
+      "id": "6dde1044",
+      "segments": [
+        "I think back to the bottom of this Labyrinth, the moment I rescued the Hero and decided to set out. ",
+        "Looking back, it was already sealed then that the three left behind would be sacrificed. ",
+        "And on the journey that followed, person after person died."
+      ]
+    },
+    {
+      "id": "c47ff95f",
+      "segments": [
+        "For that matter, over a hundred people died simply because we entered this Labyrinth to save the Hero."
+      ]
+    },
+    {
+      "id": "4e06f957",
+      "segments": [
+        "If moving the story forward means people die, then it doesn't need to move forward at all."
+      ]
+    },
+    {
+      "id": "996d5daa",
+      "segments": [
+        "If we just stand still, no one has to be sacrificed."
+      ]
+    },
+    {
+      "id": "2d06b315",
+      "segments": [
+        "When the end of the world eventually comes, we'll all just die together at once. ",
+        "Maybe there really is a kind of happiness in that."
+      ]
+    },
+    {
+      "id": "19a36042",
+      "segments": [
+        "Standing still with only despair for company, simply waiting for ruin―I can't do that."
+      ]
+    },
+    {
+      "id": "2b9f3e3c",
+      "segments": [
+        "That's why."
+      ]
+    },
+    {
+      "id": "98533d2c",
+      "segments": [
+        "The Hero looks straight at the Priest and raises the Hero's Sword."
+      ]
+    },
+    {
+      "id": "2a4f2369",
+      "segments": [
+        "We didn't just sit still down at the bottom of the underground."
+      ]
+    },
+    {
+      "id": "2982db81",
+      "segments": [
+        "We chose just one person and set our sights on the surface."
+      ]
+    },
+    {
+      "id": "9ad9a0a2",
+      "segments": [
+        "Or stepped into the Labyrinth in search of hope."
+      ]
+    },
+    {
+      "id": "fdc0eef6",
+      "segments": [
+        "So many people died that way."
+      ]
+    },
+    {
+      "id": "dff5f759",
+      "segments": [
+        "If there is any way to repay them, it's to grant their wish and save this world."
+      ]
+    },
+    {
+      "id": "2493caf1",
+      "segments": [
+        "\"We'll shoulder all of it.\""
+      ]
+    },
+    {
+      "id": "e3a4abd4",
+      "segments": [
+        "\"No matter who dies―even if it's me... If that's what it takes to save this world...\""
+      ]
+    },
+    {
+      "id": "60ae30db",
+      "segments": [
+        "\"I accept it.\""
+      ]
+    },
+    {
+      "id": "ad90a5c",
+      "segments": [
+        "\"...Honestly, you really are a handful.\""
+      ]
+    },
+    {
+      "id": "a7a03137",
+      "segments": [
+        "\"Very well. If you insist on going that far, then I shall stand in the way of your journey.\""
+      ]
+    },
+    {
+      "id": "ea7e2ad2",
+      "segments": [
+        "\"Even if it means I have to kill you.\""
+      ]
+    },
+    {
+      "id": "65be731c",
+      "segments": [
+        "Looking utterly exasperated, the Priest sweeps his hand through the air. Light bursts forth along its path―the light of a curse, intense feeling given form."
+      ]
+    },
+    {
+      "id": "20bc5c9",
+      "segments": [
+        "Yet somehow, that light is faded, and utterly warped."
+      ]
+    },
+    {
+      "id": "eacfd63",
+      "segments": [
+        "\"Hero, let's do this.\""
+      ]
+    },
+    {
+      "id": "bcdf78e4",
+      "segments": [
+        null,
+        "As long as this man is still here, peace will surely never come to this world.\""
+      ]
+    },
+    {
+      "id": "e7d85a66",
+      "segments": [
+        "Standing side by side, our two blades point without hesitation at the lone figure before us."
+      ]
+    },
+    {
+      "id": "94018767",
+      "segments": [
+        "A glance, a nod, and we lunge forward. Our two blades cross, slashing through his staggered form."
+      ]
+    },
+    {
+      "id": "62659f2d",
+      "segments": [
+        "Because of the Priest's plan, in a world filled with despair, we were forced to search for that faint gleam of hope called the Hero."
+      ]
+    },
+    {
+      "id": "25b01f2",
+      "segments": [
+        "Because of it, so many people died. ",
+        "A hundred or so whose names I never even knew... and the ones we met inside this Labyrinth."
+      ]
+    },
+    {
+      "id": "1a10d529",
+      "segments": [
+        "\"...The Hero and I will find a way to save the world.\""
+      ]
+    },
+    {
+      "id": "561abb75",
+      "segments": [
+        "Hearing my words, the Priest looks as though he's smiling―or perhaps crying. His expression quickly warps like a box, then fades away."
+      ]
+    },
+    {
+      "id": "481194dc",
+      "segments": [
+        "Somehow, it looks just like the Labyrinth returning to normal after being warped by a curse."
+      ]
+    },
+    {
+      "id": "498b9d7c",
+      "segments": [
+        "In the end, I never did understand what the Priest had been carrying."
+      ]
+    },
+    {
+      "id": "64469c1e",
+      "segments": [
+        "Apparently, the Priest had the power to foresee the future."
+      ]
+    },
+    {
+      "id": "e1e89e95",
+      "segments": [
+        "There was a future waiting ahead that he had to prevent, even if it meant going that far."
+      ]
+    },
+    {
+      "id": "61165adc",
+      "segments": [
+        "Now, I can only guess as much."
+      ]
+    },
+    {
+      "id": "4b518b1c",
+      "segments": [
+        "...Even the Priest's madness, we take onto our blades."
+      ]
+    },
+    {
+      "id": "5c33db88",
+      "segments": [
+        "\"If we work together, we'll find a way, won't we?\""
+      ]
+    },
+    {
+      "id": "117717f",
+      "segments": [
+        "The moment the Hero and I exchange a nod, the sealed gate opens."
+      ]
+    },
+    {
+      "id": "c44ce7bb",
+      "segments": [
+        "A pleasant breeze heralding a new journey blows into the Labyrinth."
+      ]
+    },
+    {
+      "id": "82ad7255",
+      "segments": [
+        "This time, I'm the one shoving them out of the way. Come to think of it, what a foolish thing I've done."
+      ]
+    },
+    {
+      "id": "28cfa684",
+      "segments": [
+        "Even if the Hero had taken this hit, they might have come back through the Hero's Blessing."
+      ]
+    },
+    {
+      "id": "ed3e9d35",
+      "segments": [
+        "Me, though? I'll just be swallowed by the murky torrent and sent flying like a tattered rag."
+      ]
+    },
+    {
+      "id": "5086ef5",
+      "segments": [
+        "Did the Hero really mean that much to me?"
+      ]
+    },
+    {
+      "id": "106f4b15",
+      "segments": [
+        "Or maybe, somewhere deep down, I still couldn't believe I had any worth."
+      ]
+    },
+    {
+      "id": "24f42e5f",
+      "segments": [
+        "When it came down to weighing someone else's life against my own, what made me leap without hesitation was surely the belief that the Hero deserved to live more than I did."
+      ]
+    },
+    {
+      "id": "2fa926d7",
+      "segments": [
+        "Maybe it was just a defeatist reason like that."
+      ]
+    },
+    {
+      "id": "4737cdd2",
+      "segments": [
+        "Or yes―the thought that I killed a hundred people, killed so many."
+      ]
+    },
+    {
+      "id": "5c5768ae",
+      "segments": [
+        "Maybe that guilt cornered my heart, just like it once did to the Hero."
+      ]
+    },
+    {
+      "id": "4e10cd96",
+      "segments": [
+        "Thinking all of that, I close my eyes as the presence of death bears down on me."
+      ]
+    },
+    {
+      "id": "41ff2a62",
+      "segments": [
+        "The Hero spins right back around and charges in, throwing themselves at me and wrapping their arms around me tight."
+      ]
+    },
+    {
+      "id": "eac48e78",
+      "segments": [
+        "\"Wait, if you do that...\""
+      ]
+    },
+    {
+      "id": "8cd169cf",
+      "segments": [
+        "Holding me tight, the Hero smiles. Even without a single word, I know what they're telling me."
+      ]
+    },
+    {
+      "id": "dadccda",
+      "segments": [
+        "People don't risk their lives for a reason like that."
+      ]
+    },
+    {
+      "id": "a585c312",
+      "segments": [
+        "With death closing in around us, I finally begin to understand the weight of a life."
+      ]
+    },
+    {
+      "id": "d3428303",
+      "segments": [
+        "And more than anything, I feel as though I finally understand the true feelings of the one who saved me."
+      ]
+    },
+    {
+      "id": "c88a474c",
+      "segments": [
+        "Even in a world slowly being swallowed by darkness, the surface is still brighter than that dark underground Labyrinth."
+      ]
+    },
+    {
+      "id": "bf3cf4eb",
+      "segments": [
+        "I take a deep breath, and the scent of grass puts my heart at ease."
+      ]
+    },
+    {
+      "id": "f0f5d124",
+      "segments": [
+        "We lost far too much. Yet when I look beside me, there is the Hero who climbed all this way with me."
+      ]
+    },
+    {
+      "id": "aa910446",
+      "segments": [
+        "They are quietly gazing up at the sky with shining blue eyes."
+      ]
+    },
+    {
+      "id": "d7eeddf9",
+      "segments": [
+        "\"We made it outside.\""
+      ]
+    },
+    {
+      "id": "3f51f9db",
+      "segments": [
+        "\"We did it\"―maybe that's what they're trying to say. The Hero turns to me, smiling just as they always have."
+      ]
+    },
+    {
+      "id": "bde186be",
+      "segments": [
+        "I hold my hand out to the Hero."
+      ]
+    },
+    {
+      "id": "23efb69",
+      "segments": [
+        "In those shining blue eyes, I saw hope. Watching them press forward gave me courage. That smile they never lost, even in the worst of it, saved me."
+      ]
+    },
+    {
+      "id": "2384c62e",
+      "segments": [
+        "If that doesn't make someone a Hero, then what possibly could?"
+      ]
+    },
+    {
+      "id": "4077e454",
+      "segments": [
+        "Even if what's inside is a fake, the heart held in these hands is unmistakably real."
+      ]
+    },
+    {
+      "id": "37142025",
+      "segments": [
+        "\"You are, without a doubt, the Hero.\""
+      ]
+    },
+    {
+      "id": "d3c5ddd5",
+      "segments": [
+        "\"The only one left in this world. The last hope.\""
+      ]
+    },
+    {
+      "id": "53a708a2",
+      "segments": [
+        "\"So the adventure to save the world begins right here.\""
+      ]
+    },
+    {
+      "id": "b484ae18",
+      "segments": [
+        "\"Will you become the Hero with me?\""
+      ]
+    },
+    {
+      "id": "d3ea5f4d",
+      "segments": [
+        "Stepping out of that dark Labyrinth of despair to face real hope at last, the words spilling out of me are jumbled and unthinking―gone from my mind almost as soon as I say them."
+      ]
+    },
+    {
+      "id": "a9a6fc65",
+      "segments": [
+        "Even so, having listened to it all, the Hero―"
+      ]
+    },
+    {
+      "id": "2d4def30",
+      "segments": [
+        "With just that single word in reply, they took my hand."
+      ]
+    },
+    {
+      "id": "e0b337da",
+      "segments": [
+        "There is a Hero in this world. They are a slime, and beside them stands an ordinary soldier you could find anywhere."
+      ]
+    },
+    {
+      "id": "b3de520f",
+      "segments": [
+        "Even so, seeing the unmistakable light of hope in those shining blue eyes―"
+      ]
+    },
+    {
+      "id": "4c76c3d",
+      "segments": [
+        "Out into the wide, wide world, the two of them stepped forward."
+      ]
+    }
+  ]
+}

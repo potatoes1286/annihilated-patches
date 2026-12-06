@@ -1,0 +1,1184 @@
+{
+  "chunk_name": "scenario_warrior2_03",
+  "entries": [
+    {
+      "id": "6d10864a",
+      "segments": [
+        null,
+        "Yeah.\""
+      ]
+    },
+    {
+      "id": "3a99b3c4",
+      "segments": [
+        "No more words are needed. ",
+        "As we press on through the Labyrinth, she stands ahead of us for the third time, like a noblewoman awaiting her guests."
+      ]
+    },
+    {
+      "id": "890e3276",
+      "segments": [
+        "\"Good day. I have been expecting you. That makes three times now.\""
+      ],
+      "note": "Villainess uses 'gokigenyou' and '-desu wa', classic refined ojou-sama (noblewoman) speech."
+    },
+    {
+      "id": "e60da3a3",
+      "segments": [
+        "\"If you're gonna wait for us, ya could've gone a little easier on us, y'know.\""
+      ]
+    },
+    {
+      "id": "2ed2b6f5",
+      "segments": [
+        "\"What if we'd bit it on the way and never showed? Were you just gonna stand there forever?\""
+      ]
+    },
+    {
+      "id": "4cdfbc19",
+      "segments": [
+        "\"I would gladly wait forever. And if you still did not come, I would simply come after you. That is what love is.\""
+      ]
+    },
+    {
+      "id": "71dacf04",
+      "segments": [
+        "\"...Besides, the man I know would never give up. ...Isn't that right?\""
+      ]
+    },
+    {
+      "id": "8d9c8282",
+      "segments": [
+        "Her eyes take on a damp, heavy gleam, like a spider watching its prey. ",
+        "Spinning her web, tangling them up. Just that kind of spider."
+      ]
+    },
+    {
+      "id": "666bc395",
+      "segments": [
+        "\"Now then, shall we move on to the next scene you've all been waiting for?\""
+      ]
+    },
+    {
+      "id": "de2e463d",
+      "segments": [
+        "\"<B>'The Young Lady Whose Engagement Was Broken―Condemned for Her Love and Banished to the Frontier, She Gains Power and Resolves to Become a Villainess―Throwing All Caution Aside, I Succeed in Claiming My Beloved for Myself―'</B> And so it begins.\""
+      ],
+      "note": "Parody of ultra-long Japanese web-novel (narou-kei) 'villainess' (akuyaku reijou) titles."
+    },
+    {
+      "id": "f7756c75",
+      "segments": [
+        "\"You haven't succeeded, though?!\""
+      ]
+    },
+    {
+      "id": "3ca3f0a7",
+      "segments": [
+        "\"Ever since the Hero's Party began staying in town, you stopped coming to see me as often.\""
+      ]
+    },
+    {
+      "id": "cd772bc7",
+      "segments": [
+        "\"Looking back, partings never arrive out of nowhere. The cracks must have started forming little by little even back then.\""
+      ]
+    },
+    {
+      "id": "98d44183",
+      "segments": [
+        "\"And then, one day, as the Hero's Party's departure drew near―\""
+      ]
+    },
+    {
+      "id": "c1373e17",
+      "segments": [
+        "As if my voice doesn't even reach her, she launches into her story in the same tone as always. ",
+        "Of course. In this tale, I'm nothing but a nuisance―I'm not even supposed to be here in the first place."
+      ]
+    },
+    {
+      "id": "ddeb79c4",
+      "segments": [
+        "If anyone's words could ever reach her, they would have to be the Warrior's."
+      ]
+    },
+    {
+      "id": "580ab3c0",
+      "segments": [
+        "...Yet ever since we got here, the Warrior has barely said a word, just standing there in silence. ",
+        "Normally he'd butt in without waiting to be asked, yet he doesn't even do that. ",
+        "He keeps acting strangely distant, almost as if his mind is somewhere else."
+      ]
+    },
+    {
+      "id": "e51b5f9a",
+      "segments": [
+        null,
+        "I'm going with them.\""
+      ],
+      "note": "JP uses 'koitsu' ('this one'), referring to the Hero; rendered as 'them' to preserve the Hero's gender-unspecified status."
+    },
+    {
+      "id": "ca682ef9",
+      "segments": [
+        "\"......Very well.\""
+      ]
+    },
+    {
+      "id": "2ef68625",
+      "segments": [
+        "\"You said that without even looking at my face.\""
+      ]
+    },
+    {
+      "id": "2347f8ce",
+      "segments": [
+        "\"Thinking back now, I suppose I should have said anything else back then besides accepting it.\""
+      ]
+    },
+    {
+      "id": "e315c38d",
+      "segments": [
+        "\"So this is goodbye. Consider the engagement called off, like it never happened.\""
+      ]
+    },
+    {
+      "id": "562c020c",
+      "segments": [
+        "\"I already talked it over with our parents.",
+        " ...I'm gonna live however I want, so you live however you want too.\""
+      ]
+    },
+    {
+      "id": "3e6241c8",
+      "segments": [
+        "\"......",
+        "Yes.\""
+      ]
+    },
+    {
+      "id": "660ff212",
+      "segments": [
+        "\"If you had only told me you were leaving, I surely could have accepted it.\""
+      ]
+    },
+    {
+      "id": "f32d9e51",
+      "segments": [
+        "\"I might even have been able to cheer you on and see you off.\""
+      ]
+    },
+    {
+      "id": "404e0d54",
+      "segments": [
+        "\"Yet you chose to sever the last tie between us and walk away.\""
+      ]
+    },
+    {
+      "id": "2c8b4dcd",
+      "segments": [
+        "\"Next to your dazzling adventures out in the world, our quiet days together and the memories we built here must have seemed worthless to you.\""
+      ]
+    },
+    {
+      "id": "ab02aaaa",
+      "segments": [
+        "\"Yes, you were always a wild, untamed sort. A free spirit, never bound by anything.\""
+      ]
+    },
+    {
+      "id": "3f1cff53",
+      "segments": [
+        "\"Even so, I could never bring myself to accept it.\""
+      ]
+    },
+    {
+      "id": "88086ce7",
+      "segments": [
+        "\"One may nod along in the moment... only for one's feelings to catch up later.\""
+      ]
+    },
+    {
+      "id": "e3acf07b",
+      "segments": [
+        "\"And the days that followed did not end with mere regret.\""
+      ]
+    },
+    {
+      "id": "de148fc7",
+      "segments": [
+        "\"When an engagement between two noble houses is broken off, rumors are bound to spread.\""
+      ]
+    },
+    {
+      "id": "62741394",
+      "segments": [
+        "\"After you left, the scandal snowballed out of control, and even the feelings I had once poured out to you became public gossip.\""
+      ]
+    },
+    {
+      "id": "149292d2",
+      "segments": [
+        "\"Letter after letter was laid bare for all to see. They whispered that I had clung to you relentlessly, all one-sided. Yes... nothing but prying, contemptuous stares...\""
+      ]
+    },
+    {
+      "id": "bfebd761",
+      "segments": [
+        "\"I could no longer stay in my own hometown, so I had to leave. For some remote frontier I'd never even heard of.\""
+      ]
+    },
+    {
+      "id": "bfbbf634",
+      "segments": [
+        "\"My peaceful days were gone, leaving behind nothing but humiliation and despair. What happened after―how I came by the power I wield today―",
+        "allow me to tell you",
+        null
+      ]
+    },
+    {
+      "id": "44fa8c34",
+      "segments": [
+        "Only a sharp intake of breath echoes through the gloom; the rest of her words never come. ",
+        "The story she meant to cut short is still playing on by itself."
+      ]
+    },
+    {
+      "id": "f99ca1fb",
+      "segments": [
+        "What appears there is a dimly lit room, with the Hero, the Priest, and figures who look like the Outcast and the Warrior gathered around a table."
+      ]
+    },
+    {
+      "id": "6e94d2aa",
+      "segments": [
+        null,
+        "How very strange.\""
+      ]
+    },
+    {
+      "id": "1eb37432",
+      "segments": [
+        "\"I... ",
+        "I don't know this scene at all.\""
+      ]
+    },
+    {
+      "id": "566573e5",
+      "segments": [
+        "\"It's projecting a sight I've never seen before. It has happened a few times already, but... ",
+        "is that simply how this works?\""
+      ]
+    },
+    {
+      "id": "ccf05983",
+      "segments": [
+        null,
+        "Ah, well―it would be unfair if I were the only one showing my side, wouldn't it?\""
+      ]
+    },
+    {
+      "id": "b53da62a",
+      "segments": [
+        "\"Did you feel the same way, and is that why it's responding like this?\""
+      ]
+    },
+    {
+      "id": "d99e57f1",
+      "segments": [
+        "...So these are the Warrior's memories. ",
+        "By someone's wish, the wavering \"curse\" takes shape, ",
+        "projecting a story the Villainess doesn't know―the inside of the Warrior's mind."
+      ]
+    },
+    {
+      "id": "e1c4054b",
+      "segments": [
+        "Did my own wish make the Labyrinth waver and project this? Or is the Warrior unconsciously mulling over what to say to her?"
+      ]
+    },
+    {
+      "id": "9fec6bb8",
+      "segments": [
+        "Or is someone else entirely playing the part of a tasteless stage director?"
+      ]
+    },
+    {
+      "id": "e4b0d358",
+      "segments": [
+        "Either way, there's no point wondering about it now. ...Still."
+      ]
+    },
+    {
+      "id": "f10f02df",
+      "segments": [
+        null,
+        "Nah, I sure as hell wasn't trying to show this.\""
+      ]
+    },
+    {
+      "id": "aadc41b7",
+      "segments": [
+        "\"Hey, ain't there some way to shut this off? Watching this crap's just a bore.\""
+      ]
+    },
+    {
+      "id": "e8f30032",
+      "segments": [
+        "\"Oh my, so it wasn't your doing after all. That is a pity, ",
+        "yet if these are your memories, surely I have every right to see them.\""
+      ]
+    },
+    {
+      "id": "2c7a2851",
+      "segments": [
+        "\"Ah, perhaps it's the memories inside your head influencing the spell? If so, I'm afraid there's no stopping it...\""
+      ]
+    },
+    {
+      "id": "6e376f99",
+      "segments": [
+        "The Warrior's face doesn't change, yet I can tell from his tone and posture. ",
+        "This is a past he never wanted anyone to know."
+      ]
+    },
+    {
+      "id": "d45d897d",
+      "segments": [
+        "Maybe I don't have any right to know, either―still, if it lets me understand the Warrior even a little better... ",
+        "That curiosity stays the hand resting on my sword."
+      ]
+    },
+    {
+      "id": "2eb6b478",
+      "segments": [
+        "Beside me, the Warrior stands as still as a doll. ",
+        "Only the story conjured by the curse plays quietly on."
+      ]
+    },
+    {
+      "id": "b5c3f08a",
+      "segments": [
+        null,
+        "Hey, are you serious about that?\""
+      ]
+    },
+    {
+      "id": "7d3e0c3e",
+      "segments": [
+        "\"I am.\""
+      ]
+    },
+    {
+      "id": "76b1536d",
+      "segments": [
+        "\"A divine revelation does not change. You ought to understand that much by now.\""
+      ]
+    },
+    {
+      "id": "49dfb449",
+      "segments": [
+        "\"...Sure, a kid nearly got caught in that overturned carriage, and there really were tunnels dug by monsters. Still, this is on a whole different level, ain't it?\""
+      ]
+    },
+    {
+      "id": "4896549e",
+      "segments": [
+        null,
+        "And yet... if things continue as they are, it will come to pass without fail.\""
+      ]
+    },
+    {
+      "id": "1db6742e",
+      "segments": [
+        null,
+        null,
+        "and your noble fiancée, ",
+        "will die.\""
+      ]
+    },
+    {
+      "id": "d67078b",
+      "segments": [
+        "\"By the enemy's scheming, she will be taken hostage. When the demons order you to die if you wish to spare her life, you will obey them. ",
+        "And then, as if following after you, she will die as well.\""
+      ]
+    },
+    {
+      "id": "5a4dce14",
+      "segments": [
+        "\"Like hell I'm buying that―.\""
+      ]
+    },
+    {
+      "id": "538539a6",
+      "segments": [
+        "\"Do I look like the kind of guy who'd just roll over and die for nothin'―?!\""
+      ]
+    },
+    {
+      "id": "c6cfcd72",
+      "segments": [
+        "\"At the very least, I'd grab the hostage back and take the bastards down with me!!!!\""
+      ]
+    },
+    {
+      "id": "ab0b8d19",
+      "segments": [
+        "\"I am well aware of your strength, Warrior, yet this is what God has declared.\""
+      ]
+    },
+    {
+      "id": "ddadaee3",
+      "segments": [
+        "\"God, huh...\""
+      ]
+    },
+    {
+      "id": "3f3e1d82",
+      "segments": [
+        "\"Come on, Warrior―the Priest's revelations have never missed once. It's almost creepy how spot-on they are.\""
+      ],
+      "note": "In this flashback memory of the old Hero's Party, the Hero speaks casually in full sentences, contrasting with their silent Yes/No presence in the Labyrinth."
+    },
+    {
+      "id": "14ae36c7",
+      "segments": [
+        "\"It must be a blessing our God bestowed upon us in answer to the Demon King's movements.\""
+      ]
+    },
+    {
+      "id": "fbf000e4",
+      "segments": [
+        "\"Well, knowing what's coming ahead of time doesn't always mean things go smoothly, though―\""
+      ]
+    },
+    {
+      "id": "6d0aff45",
+      "segments": [
+        "\"Like that time the revelation said a Man-Eater would pop out of a field we passed and devour the Thief? We kept him from getting eaten, sure, only for him to trip straight into a manure pit...\""
+      ]
+    },
+    {
+      "id": "328792bd",
+      "segments": [
+        "\"Sorry, sorry! Man, cleaning up after that was a nightmare, though―\""
+      ]
+    },
+    {
+      "id": "fe3887e1",
+      "segments": [
+        "\"I tossed my pack clear at the last second, so lay off...\""
+      ]
+    },
+    {
+      "id": "21f06712",
+      "segments": [
+        "\"I know it must sound absurd. I understand how difficult it is to believe.\""
+      ]
+    },
+    {
+      "id": "f544e646",
+      "segments": [
+        "\"Precisely because I am a devotee who believes in God, I know all too well how hard it is to keep believing.\""
+      ]
+    },
+    {
+      "id": "5e1b4207",
+      "segments": [
+        "\"...Yet if things go on like this, the two of you will surely lose your lives. ",
+        "Please―won't you believe me?\""
+      ]
+    },
+    {
+      "id": "14834bf6",
+      "segments": [
+        null,
+        "Ugh... ",
+        "all right, all right. ",
+        "I don't believe in any god, but I believe in you. ",
+        "...We're comrades, after all.\""
+      ]
+    },
+    {
+      "id": "29468b8a",
+      "segments": [
+        "\"...Thank you.\""
+      ]
+    },
+    {
+      "id": "2bdcf207",
+      "segments": [
+        "\"So what am I supposed to do?\""
+      ]
+    },
+    {
+      "id": "6a5e73d1",
+      "segments": [
+        "\"Unfortunately, I have not yet been granted knowledge of where this scheming demon hides, nor how to defeat it.\""
+      ]
+    },
+    {
+      "id": "f882d566",
+      "segments": [
+        "\"All I know is that they are watching towns everywhere, keeping tabs on the Hero's Party's movements, and that they have the means to do so.",
+        " Oh, we are safe in here―I have put up a barrier.\""
+      ]
+    },
+    {
+      "id": "10098e22",
+      "segments": [
+        "\"Therefore, first we must 'make that demon believe taking a hostage won't work.' ...You understand, don't you?\""
+      ]
+    },
+    {
+      "id": "c3ab0fea",
+      "segments": [
+        null,
+        "Cut ties cleanly so anyone can see it. Meaning... ",
+        "call off the engagement...\""
+      ]
+    },
+    {
+      "id": "a83efbd6",
+      "segments": [
+        "\"Can't we just tell her beforehand?\""
+      ]
+    },
+    {
+      "id": "78fd6c8b",
+      "segments": [
+        "\"Lying to her makes my skin crawl. No way I can pull it off, either. Everything shows right on my faaace―!\""
+      ]
+    },
+    {
+      "id": "b3c0c815",
+      "segments": [
+        "\"You're terrible at poker, too.\""
+      ]
+    },
+    {
+      "id": "24973a29",
+      "segments": [
+        "\"It was way too obvious whenever you drew the joker.\""
+      ]
+    },
+    {
+      "id": "9a5d2a9e",
+      "segments": [
+        "\"Shut it, shut it.\""
+      ]
+    },
+    {
+      "id": "9c3e9e2d",
+      "segments": [
+        null,
+        "Simply telling people the truth does not make them act as you wish. More often than not, they won't believe you―and even if they do... things rarely go as planned.\""
+      ]
+    },
+    {
+      "id": "a4f28c45",
+      "segments": [
+        "\"In fact, if you were to tell her the truth, wouldn't she say something like this?\""
+      ]
+    },
+    {
+      "id": "6eff7b2e",
+      "segments": [
+        "\"'You mean to tell me you believe some shady stranger you only just met?'\""
+      ]
+    },
+    {
+      "id": "46112133",
+      "segments": [
+        "\"Or even if she kept quiet, she might let her distrust drive her to act.\""
+      ]
+    },
+    {
+      "id": "3aba569d",
+      "segments": [
+        "\"...For instance―yes. ",
+        "Chasing after the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "89f2b46f",
+      "segments": [
+        "\"She wouldn't go that far, would she?\""
+      ]
+    },
+    {
+      "id": "3f6c3c29",
+      "segments": [
+        "\"Nah, she totally would.\""
+      ]
+    },
+    {
+      "id": "d48b3ba7",
+      "segments": [
+        "\"Seriously...?\""
+      ]
+    },
+    {
+      "id": "23d9c986",
+      "segments": [
+        null,
+        "At least let me fill in her parents and mine.\""
+      ]
+    },
+    {
+      "id": "2dfa53e7",
+      "segments": [
+        "\"They ain't gonna pull anything reckless like she would. Even after a broken engagement, I still want her to live a happy life.\""
+      ]
+    },
+    {
+      "id": "2dd45d62",
+      "segments": [
+        "\"......",
+        "By rights I ought to stop you, yet... unfortunately, it's written all over your face that you won't budge on this.\""
+      ]
+    },
+    {
+      "id": "cc00ede6",
+      "segments": [
+        "\"Yeah, well. I'm stubborn like that.\""
+      ]
+    },
+    {
+      "id": "1a4b591",
+      "segments": [
+        "\"...Honestly, a quieter place suits her constitution way better than a town like this.\""
+      ]
+    },
+    {
+      "id": "5ca65424",
+      "segments": [
+        "\"And the only reason you two―caring about your daughter as much as you do―never packed up and moved somewhere peaceful... is 'cause you were tied down by this engagement, right?\""
+      ]
+    },
+    {
+      "id": "e24c8387",
+      "segments": [
+        "\"Now's the time to do it.\""
+      ]
+    },
+    {
+      "id": "60dd0a14",
+      "segments": [
+        "\"Breaking off an engagement stains a house's honor and standing.\""
+      ]
+    },
+    {
+      "id": "467a6a9d",
+      "segments": [
+        "\"For her peace of mind too, it's better to go somewhere nobody knows you.\""
+      ]
+    },
+    {
+      "id": "1b32232c",
+      "segments": [
+        "\"Yeah... I know without you even having to say it. ",
+        "Once we beat the Demon King, I'll take full responsibility.\""
+      ]
+    },
+    {
+      "id": "d55725cb",
+      "segments": [
+        null,
+        "Gotta beat ",
+        "the Demon King, huh.\""
+      ]
+    },
+    {
+      "id": "873b4b56",
+      "segments": [
+        null,
+        "Th-",
+        null
+      ]
+    },
+    {
+      "id": "c2cc8c71",
+      "segments": [
+        "<shake a=0.5 d=3.75>\"Wh-",
+        "what is this...\"</shake>"
+      ]
+    },
+    {
+      "id": "1f7fb558",
+      "segments": [
+        "<shake a=0.5 d=3.5>\"What... ",
+        null
+      ]
+    },
+    {
+      "id": "2a58c58",
+      "segments": [
+        "<shake a=0.5 d=3.0>\"I didn't know...! ",
+        "I never knew any of this...!\"</shake>"
+      ]
+    },
+    {
+      "id": "2336ef43",
+      "segments": [
+        "<shake a=0.5 d=2.75>\"Nothing... ",
+        "<size=125%>NOT A SINGLE THING!!\"</size></shake>"
+      ]
+    },
+    {
+      "id": "463eacdc",
+      "segments": [
+        "<shake a=1 d=2.5><size=150%>\"Not one word, ",
+        "not one soul, ",
+        "EVER TOLD ME!\"</size></shake>"
+      ]
+    },
+    {
+      "id": "9304cf61",
+      "segments": [
+        "She's completely rattled. The spell projecting the past showed a side of the story only the Warrior knew. ",
+        "He did it to shield the Villainess from a plot by the Demon King's minions. ",
+        "That was why he \"broke off the engagement.\""
+      ]
+    },
+    {
+      "id": "980e6156",
+      "segments": [
+        "It was all what the Priest―having received the \"revelation\"―had asked for."
+      ]
+    },
+    {
+      "id": "18396f26",
+      "segments": [
+        "And it proves the Warrior never cast the Villainess aside out of selfishness."
+      ]
+    },
+    {
+      "id": "c09cd3b6",
+      "segments": [
+        "Realizing that must be why the Villainess is panicking, screaming out like this. ",
+        "In stark contrast to the Warrior, who stays silent the whole time."
+      ]
+    },
+    {
+      "id": "24ed80cf",
+      "segments": [
+        "<B>\"Mother and Father, who always loved me―!\"</B>"
+      ]
+    },
+    {
+      "id": "ac998a9",
+      "segments": [
+        "<B>\"Why they never saw their protests through to the end!",
+        " Why I was packed off to the frontier!\"</B>"
+      ]
+    },
+    {
+      "id": "962df3d5",
+      "segments": [
+        "<B>\"...And why you walked out on me!",
+        " Every last bit of it,",
+        " every single, ",
+        "single thing... I didn't know, ",
+        "</B>and I came all this way... all this way...\""
+      ]
+    },
+    {
+      "id": "d92d089d",
+      "segments": [
+        "Leaving her screaming behind, the theater in the dark moves on to the next scene. ",
+        "It shifts to the Warrior seizing the Priest by the collar, shouting at the top of his lungs."
+      ]
+    },
+    {
+      "id": "b4c99255",
+      "segments": [
+        null,
+        "what the hell do you mean monsters attacked that town?!\""
+      ]
+    },
+    {
+      "id": "f8385adc",
+      "segments": [
+        "\"Weren't we supposed to have changed the future from your revelation?!\""
+      ]
+    },
+    {
+      "id": "8a5bbc9f",
+      "segments": [
+        null,
+        null,
+        "I believe... ",
+        "I believe it truly did change.\""
+      ]
+    },
+    {
+      "id": "2fd13074",
+      "segments": [
+        "\"It is simply that what comes after does not always turn out for the better.\""
+      ]
+    },
+    {
+      "id": "9147328",
+      "segments": [
+        "\"Then why didn't your revelation show monsters attacking that town?!\""
+      ]
+    },
+    {
+      "id": "21605405",
+      "segments": [
+        "\"Try to defy a revelation, and countless shifts ripple outward. It seems even I cannot control those changes.\""
+      ]
+    },
+    {
+      "id": "34ae689a",
+      "segments": [
+        "\"Forgive me, Warrior. ",
+        "I failed to live up to your trust. ",
+        null,
+        "I only...\""
+      ]
+    },
+    {
+      "id": "7883906b",
+      "segments": [
+        "\"Yet there is no need to fret... ",
+        "All of this is the guidance of the Great God.\""
+      ]
+    },
+    {
+      "id": "14782a22",
+      "segments": [
+        "\"She will surely be unharmed.",
+        " One day, she is bound to appear before you again.\""
+      ]
+    },
+    {
+      "id": "9c0870c4",
+      "segments": [
+        "\"What was meant to be has simply come to pass. ",
+        "Isn't that all right?\""
+      ]
+    },
+    {
+      "id": "ba3d9ad5",
+      "segments": [
+        "When it's all over, the Villainess collapses, choking out sounds that aren't quite a voice."
+      ]
+    },
+    {
+      "id": "5e7d6da3",
+      "segments": [
+        "This sudden \"truth\" caught me off guard too, and I don't even know what I ought to say."
+      ]
+    },
+    {
+      "id": "b6898a7b",
+      "segments": [
+        "Somehow steadying my faltering breath, ",
+        "I string my words together."
+      ]
+    },
+    {
+      "id": "bd4088d6",
+      "segments": [
+        "Maybe I can talk her down now. Maybe we can end this without fighting."
+      ]
+    },
+    {
+      "id": "9f3116ff",
+      "segments": [
+        "If there's any chance of that, I want to take it. ",
+        "...So we don't pile any more tragedy onto this."
+      ]
+    },
+    {
+      "id": "e1999c2f",
+      "segments": [
+        null,
+        "Now you see, don't you? The Warrior didn't cast you aside out of selfishness.\""
+      ]
+    },
+    {
+      "id": "129716c3",
+      "segments": [
+        "\"He had no other choice if he wanted to keep you away from the danger closing in. Isn't that right?\""
+      ]
+    },
+    {
+      "id": "20591e72",
+      "segments": [
+        null,
+        null,
+        "Guess ",
+        "you could ",
+        "put it ",
+        "like that...\""
+      ]
+    },
+    {
+      "id": "348d933c",
+      "segments": [
+        "\"Then ",
+        "there's no reason to fight anymore.\""
+      ]
+    },
+    {
+      "id": "29fa68af",
+      "segments": [
+        "\"You stood in our way all this time",
+        " out of resentment over the broken engagement―",
+        "and even that came from how much you cared for the Warrior.\""
+      ]
+    },
+    {
+      "id": "cef81d49",
+      "segments": [
+        "\"The Warrior ",
+        "will surely keep his promise to you someday... ",
+        "Won't you please let the two of us pass?\""
+      ]
+    },
+    {
+      "id": "f0b8b140",
+      "segments": [
+        "Maybe it's a selfish thing to ask. ",
+        "Even if their feelings never truly missed each other."
+      ]
+    },
+    {
+      "id": "353a311d",
+      "segments": [
+        "The years the Villainess lived through―all those hours spent drowning in tears―will never become a lie."
+      ]
+    },
+    {
+      "id": "53948fc9",
+      "segments": [
+        "Even when the facts were different, a person's heart still gets wounded, and words alone might never be able to stitch it back together."
+      ]
+    },
+    {
+      "id": "3a94aa",
+      "segments": [
+        "Even so, I choose my words carefully, hoping against hope to reach her."
+      ]
+    },
+    {
+      "id": "a7b725c5",
+      "segments": [
+        null,
+        "Perhaps you are right.\""
+      ]
+    },
+    {
+      "id": "37b86828",
+      "segments": [
+        "\"All the hatred and resentment I clung to―",
+        "perhaps it really was all a misunderstanding.\""
+      ]
+    },
+    {
+      "id": "5714d0ed",
+      "segments": [
+        "\"Perhaps I aimed my anger at the wrong target all along,",
+        " and came all this way without ever knowing.\""
+      ]
+    },
+    {
+      "id": "54eadf1f",
+      "en_text": "\"Then...\""
+    },
+    {
+      "id": "fe3e774f",
+      "segments": [
+        "<shake a=1 d=2.5><size=150%>\"EVEN SO!!!!!!!!\"</size></shake>"
+      ]
+    },
+    {
+      "id": "1bd0a4e4",
+      "segments": [
+        "<shake a=0.5 d=4.0>\"What good would it do me ",
+        "to let you pass now?!\"</shake>"
+      ]
+    },
+    {
+      "id": "510e6aa1",
+      "segments": [
+        "<shake a=1 d=3.5>\"Trust some sweet promise, ",
+        "stay all alone in that dark mansion again―",
+        "and in the end, I'm left with nothing in my hands!\"</shake>"
+      ]
+    },
+    {
+      "id": "c861d1b2",
+      "segments": [
+        "<shake a=0.5 d=4.0>\"My path, my feelings, the very foundation of it all―no matter how wrong I was,\"</shake>"
+      ]
+    },
+    {
+      "id": "6ee1436a",
+      "segments": [
+        "<shake a=0.5 d=4.0>\"I refuse to give up the one thing I want most in my entire life...\"</shake>"
+      ]
+    },
+    {
+      "id": "7f92151f",
+      "segments": [
+        null,
+        "Yes, that's right. ",
+        null,
+        "Nothing changes that...\""
+      ]
+    },
+    {
+      "id": "cc838ff1",
+      "en_text": "\"Hehe, hehehehehe, aha, ahaha,"
+    },
+    {
+      "id": "7286b543",
+      "en_text": " <size=125%>AHAHAHAHAHAHAHAHA!!!!\"</size>"
+    },
+    {
+      "id": "6f5382eb",
+      "segments": [
+        "Soon, wild laughter rings out―so violent it sounds as if it might tear her throat apart. ",
+        "Trying to talk her down really was just my own selfishness."
+      ]
+    },
+    {
+      "id": "970b9171",
+      "segments": [
+        "Just because what you say is right doesn't mean it aligns with someone's heart."
+      ]
+    },
+    {
+      "id": "a21b35c2",
+      "segments": [
+        "Swallowing that bitter truth, I scramble to raise my sword."
+      ]
+    },
+    {
+      "id": "bb16650d",
+      "segments": [
+        "Yet in that instant, the Warrior has already drawn his blade and stepped forward to face her."
+      ]
+    },
+    {
+      "id": "5afb895",
+      "segments": [
+        null,
+        "That's fine by me, ",
+        "if that's what you want.\""
+      ]
+    },
+    {
+      "id": "ba3af632",
+      "segments": [
+        null,
+        null,
+        "yes... ",
+        "<B>I won't stop! Because I am evil!!!</B>\""
+      ]
+    },
+    {
+      "id": "4b495bde",
+      "segments": [
+        "\"Even knowing how completely wrong I've been...\""
+      ]
+    },
+    {
+      "id": "1281b6d3",
+      "segments": [
+        "<size=125%>\"IT'S FAR TOO LATE FOR ALL OF THAT!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "c95e73a9",
+      "segments": [
+        null,
+        "I swore an oath.\""
+      ]
+    },
+    {
+      "id": "eb4b6a3e",
+      "segments": [
+        "<B>\"If enduring, ",
+        "obeying, ",
+        "and accepting everything led me to this―!\"</B>"
+      ]
+    },
+    {
+      "id": "42d36e27",
+      "segments": [
+        "<B>\"Then I would endure nothing, ",
+        "bend everyone around me to my will,",
+        " and force them all to accept what I do!!\"</B>"
+      ]
+    },
+    {
+      "id": "fdee12cd",
+      "segments": [
+        "<B>\"Rather than die without ever holding the one thing I wanted most,",
+        " I'd become evil―become anything!\"</B>"
+      ]
+    },
+    {
+      "id": "fe348227",
+      "segments": [
+        "\"Even if you say nothing can bind you, ",
+        "I will bind you.\""
+      ]
+    },
+    {
+      "id": "e8202283",
+      "segments": [
+        "\"If there is nowhere to tie the strings, ",
+        "I will simply turn you into a doll.\""
+      ]
+    },
+    {
+      "id": "65d2dd2d",
+      "segments": [
+        "\"If there is no thread to bind you with, ",
+        "I will simply become the spider that spins it.\""
+      ]
+    },
+    {
+      "id": "8fee9150",
+      "segments": [
+        "\"I warped all of reality with a 'curse' ",
+        "just to reach this point.\""
+      ]
+    },
+    {
+      "id": "19c7bca2",
+      "segments": [
+        "<size=150%>\"SO―!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "19d2cd32",
+      "segments": [
+        "<B>\"Stay locked away. ",
+        "Down here underground. ",
+        "As my dolls.\"</B>"
+      ]
+    },
+    {
+      "id": "34de3b13",
+      "segments": [
+        "Her dolls step between us, hiding her expression as she retreats."
+      ]
+    },
+    {
+      "id": "9380e511",
+      "segments": [
+        "Right now, ",
+        "all we can do is fend off the danger closing in."
+      ]
+    }
+  ]
+}

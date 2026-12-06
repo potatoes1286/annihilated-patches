@@ -1,0 +1,846 @@
+{
+  "chunk_name": "dungeon_03",
+  "entries": [
+    {
+      "id": "daa4d74c",
+      "en_text": "Push forward anyway"
+    },
+    {
+      "id": "cea19a4",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Turn back"
+    },
+    {
+      "id": "909e2f97",
+      "segments": [
+        "With every single breath, my throat burns raw and blisters."
+      ]
+    },
+    {
+      "id": "29f37d84",
+      "segments": [
+        "Each agonized groan that slips out grows more breathless, dissolving into a hollow, whistling wheeze."
+      ]
+    },
+    {
+      "id": "4057551b",
+      "segments": [
+        "<B>\"WHOOOAAA―!!! Move it while I'm clearing this mist―!!\"</B>"
+      ]
+    },
+    {
+      "id": "d7505f83",
+      "segments": [
+        "...Even if what he did didn't seem to work, maybe it made getting through a little easier after all."
+      ]
+    },
+    {
+      "id": "cadfaf06",
+      "segments": [
+        "\"To walk through suffering together―surely there is no better path to deepening our bond. ...Shall we hold hands?\""
+      ]
+    },
+    {
+      "id": "6c46d16d",
+      "segments": [
+        "...I need to get out of here fast, if only so I can actually answer the Priest back. Strangely enough, the thought gives me the strength to push on."
+      ]
+    },
+    {
+      "id": "aca6f104",
+      "segments": [
+        "\"Yes, yes, y-yes, yeees!\""
+      ]
+    },
+    {
+      "id": "e7bba2cb",
+      "segments": [
+        "...The Hero seems oddly unfazed. I suppose that's to be expected of them."
+      ]
+    },
+    {
+      "id": "4bd8a6b8",
+      "segments": [
+        "The Mage narrows her eyes in pain, yet grits her teeth and endures it. Seeing her like that, I refuse to give in and force myself another step forward."
+      ]
+    },
+    {
+      "id": "6313410a",
+      "segments": [
+        "A stretch of just a few dozen steps feels like a thousand-mile journey."
+      ]
+    },
+    {
+      "id": "85d86c8d",
+      "segments": [
+        "Only when I break through the mist and draw a breath does this place finally feel real again."
+      ]
+    },
+    {
+      "id": "5c9a28d0",
+      "segments": [
+        "There's no need to tear my own body apart just to hurry ahead. I turn on my heel and look for another way."
+      ]
+    },
+    {
+      "id": "b04778c0",
+      "segments": [
+        "A shadow silently bars my way. ",
+        "It looks like fear itself given shape, and even in the dark, the scythe in its hand gleams as if dripping with blood."
+      ]
+    },
+    {
+      "id": "433d38bf",
+      "en_text": "Advance without fear[brave][sanity:50;success:2/failure:2]"
+    },
+    {
+      "id": "6a710ed8",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Turn away"
+    },
+    {
+      "id": "fa88629f",
+      "segments": [
+        "I walk straight through the Reaper's form."
+      ]
+    },
+    {
+      "id": "150b4cca",
+      "en_text": "Even if such a thing really exists, if it's the one blessing the Hero's Party, then it's far more on our side than any god or angel."
+    },
+    {
+      "id": "996fd307",
+      "en_text": "There's no way such a thing exists. If it did, my soul would have been dragged off long ago."
+    },
+    {
+      "id": "28943550",
+      "segments": [
+        "When I pass through and look back, the figure is nowhere to be seen."
+      ]
+    },
+    {
+      "id": "cdb0d254",
+      "segments": [
+        "Its form ensnares me. ",
+        "All I can do is stare down at my own palm."
+      ]
+    },
+    {
+      "id": "7e5e53ec",
+      "segments": [
+        "Am I really even here? ",
+        "Dark red insects crawl from my palm, slowly gnawing away at me."
+      ]
+    },
+    {
+      "id": "87af63ea",
+      "segments": [
+        "My body sinks down into them, and every sound fades away into the distance."
+      ]
+    },
+    {
+      "id": "273b6ec9",
+      "segments": [
+        "Yet that single shout cuts through with unmistakable clarity."
+      ]
+    },
+    {
+      "id": "1dd8d95e",
+      "segments": [
+        "The Hero brings their raised sword down, cleaving straight through the air where the Reaper stood."
+      ]
+    },
+    {
+      "id": "ebffefd4",
+      "segments": [
+        "\"...YES!!!!\""
+      ]
+    },
+    {
+      "id": "ce99207c",
+      "segments": [
+        "...So what? My mind is already made up, and nothing can shake it."
+      ]
+    },
+    {
+      "id": "fd52989",
+      "segments": [
+        "...In the end, was that Reaper even real? ",
+        "And if it was, did the Hero actually cut it down?"
+      ]
+    },
+    {
+      "id": "2fc6c47",
+      "segments": [
+        "I never learn the answer. ",
+        "The only undeniable truth is the figure standing before me, sword raised high."
+      ]
+    },
+    {
+      "id": "c7cd303c",
+      "segments": [
+        "\"Do you wish to be saved? I can deliver you from that suffering... Come now, let us pray.\""
+      ]
+    },
+    {
+      "id": "77a1dc46",
+      "segments": [
+        "...The Priest's creeping words echo strangely loud in my ears. Before I know it, I'm obeying his voice."
+      ]
+    },
+    {
+      "id": "9ec3b8c0",
+      "segments": [
+        "\"...Snap out of it...! Hey...!\""
+      ]
+    },
+    {
+      "id": "c3cffbfe",
+      "segments": [
+        "...Through the hazy darkness, a voice full of worry keeps calling out to me, refusing to fade."
+      ]
+    },
+    {
+      "id": "7e86b6ac",
+      "segments": [
+        "\"...Hey. First things first, get your body moving...\""
+      ]
+    },
+    {
+      "id": "72f89fde",
+      "segments": [
+        "After clenching and unclenching my hands a few times, the hallucination drains from my body. ",
+        "A sickening sensation rolls across the back of my teeth, like I'd chewed through raw entrails, and every breath I exhale is freezing cold."
+      ]
+    },
+    {
+      "id": "98fcd7e8",
+      "segments": [
+        "It's a hallucination. Nothing like that is really here."
+      ]
+    },
+    {
+      "id": "525e86b",
+      "segments": [
+        "I don't try to confront it. ",
+        "I simply turn my back and follow another path."
+      ]
+    },
+    {
+      "id": "9c9b3f56",
+      "segments": [
+        "There shouldn't be any need to face madness head-on."
+      ]
+    },
+    {
+      "id": "252dc39d",
+      "segments": [
+        "A sharp whistle cuts the air. ",
+        "Something lands with a dry clatter at my feet―an arrow."
+      ]
+    },
+    {
+      "id": "a381c3bc",
+      "segments": [
+        "The sound multiplies, overlapping upon itself. ",
+        "In moments, it becomes a rain of arrows."
+      ]
+    },
+    {
+      "id": "1e453af5",
+      "en_text": "Weave through the arrows[dodge][agi:5;success:2/failure:2]"
+    },
+    {
+      "id": "283dd840",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Find another way"
+    },
+    {
+      "id": "c0d37291",
+      "segments": [
+        "I weave deftly through the rain of arrows. ",
+        "Had a master archer loosed them, every shot would have struck true―but whatever fired these is nothing of the sort."
+      ]
+    },
+    {
+      "id": "44138312",
+      "segments": [
+        "The wind whistles, slicing nothing but empty air. ",
+        "Deflecting, sidestepping, and pressing straight through, I leave the rain of arrows behind in no time."
+      ]
+    },
+    {
+      "id": "2b4100ca",
+      "segments": [
+        "I'm forced to push straight through the rain of arrows. ",
+        "With no way to fight back, all I can do is pray it ends soon―and that as few hit me as possible."
+      ]
+    },
+    {
+      "id": "6dcc2cc4",
+      "segments": [
+        "Even if I had an umbrella, this rain would punch straight through it and soak me to the bone."
+      ]
+    },
+    {
+      "id": "dd9a2f",
+      "segments": [
+        "Though it isn't water soaking my body. Like the aftermath of a heavy downpour, what drips off me gathers in puddles at my feet."
+      ]
+    },
+    {
+      "id": "8fbbf1b8",
+      "segments": [
+        "It's all too easy to picture that storm of arrows skewering me through. I can't take this path."
+      ]
+    },
+    {
+      "id": "af39fbe5",
+      "segments": [
+        "I spot a figure hiding in the shadow of a pillar, holding its breath. ",
+        "Its grotesque form marks it unmistakably as a monster."
+      ]
+    },
+    {
+      "id": "7ac014e0",
+      "segments": [
+        "Yet that shadow speaks."
+      ]
+    },
+    {
+      "id": "b36a6610",
+      "segments": [
+        "\"Before we fight, can we talk? Please, let me go.\""
+      ]
+    },
+    {
+      "id": "1138ee6e",
+      "segments": [
+        "...The monster is holding something out."
+      ]
+    },
+    {
+      "id": "f7cdbfbd",
+      "en_text": "Hear it out[listen][sanity:60;success:2/failure:2]"
+    },
+    {
+      "id": "92c2fc31",
+      "en_text": "Show no mercy"
+    },
+    {
+      "id": "3f4ff26e",
+      "segments": [
+        "The Hero takes what it offers, then wordlessly levels their weapon at it."
+      ]
+    },
+    {
+      "id": "520983f2",
+      "segments": [
+        "\"Well hey, if you're handin' out freebies, I'll gladly take it off your hands. Thanks a bunch... huh?\""
+      ]
+    },
+    {
+      "id": "79550929",
+      "segments": [
+        "Keeping his weapon half-leveled at the monster, the Warrior takes what it's holding out."
+      ]
+    },
+    {
+      "id": "1542932",
+      "segments": [
+        "\"If you're offering, don't mind if I take it.\""
+      ]
+    },
+    {
+      "id": "9e36e54d",
+      "segments": [
+        "In the breath between words, the Mage snatches the offering right out of its grasp, ",
+        "and instantly leaps back out of reach."
+      ]
+    },
+    {
+      "id": "1152f78e",
+      "segments": [
+        "\"You meant to strike while we were distracted, didn't you? Too bad―that didn't pan out. What's your move now?\""
+      ]
+    },
+    {
+      "id": "7552bbaa",
+      "segments": [
+        "I decide to hear it out. Taking what it offers, ",
+        "I keep my guard up and level my weapon at it."
+      ]
+    },
+    {
+      "id": "9b050a7e",
+      "segments": [
+        "As if cowed by that stance and gaze, the monster slowly sinks back into the darkness."
+      ]
+    },
+    {
+      "id": "a09ab916",
+      "segments": [
+        "Without even taking what's being offered, the Hero simply keeps staring straight at the monster."
+      ]
+    },
+    {
+      "id": "1fd27f34",
+      "segments": [
+        "After an uncanny silence stretches on, the monster begins to inch backward. ",
+        "Then it suddenly spins around and flees into the dark."
+      ]
+    },
+    {
+      "id": "fac4eab2",
+      "segments": [
+        "<size=150%>\"EAT THIIIS―!!\"</size>"
+      ]
+    },
+    {
+      "id": "e0b9f181",
+      "segments": [
+        "In a single flash, the Warrior swings his weapon at the monster with everything he's got."
+      ]
+    },
+    {
+      "id": "4d8ae7d3",
+      "segments": [
+        "\"W-Wait... what are you doing, Warrior?!\""
+      ]
+    },
+    {
+      "id": "9f4804c4",
+      "segments": [
+        "\"Chop off its arm and we grab the loot AND stop an ambush! Talk about a two-for-one deeeeaal―!!\""
+      ]
+    },
+    {
+      "id": "2290cdf4",
+      "segments": [
+        "...Looks like the monster got away. ",
+        "No item was obtained."
+      ],
+      "note": "JP abruptly shifts from plain narration to polite RPG system-message register for deadpan comedic effect."
+    },
+    {
+      "id": "7da30da2",
+      "segments": [
+        "\"...Nah, this is a trap, right?\""
+      ]
+    },
+    {
+      "id": "fc60d33e",
+      "segments": [
+        "\"Yeah, it's a trap.\""
+      ]
+    },
+    {
+      "id": "209b8ed9",
+      "segments": [
+        "\"Definitely a trap. Don't look at me―I'm not going over there.\""
+      ]
+    },
+    {
+      "id": "e3c4b91a",
+      "segments": [
+        "Faced with such blatant suspicion, the monster slowly shuffles backward and retreats."
+      ]
+    },
+    {
+      "id": "2e9c1b5a",
+      "segments": [
+        "At its words, I let my guard slip without thinking. ",
+        "Was it pity for the look of it, or the foolish thought that we might actually understand each other?"
+      ]
+    },
+    {
+      "id": "6612480f",
+      "segments": [
+        "I fail to see through the lie. ",
+        "Grotesque claws and fangs rip into my flesh."
+      ]
+    },
+    {
+      "id": "fd1ed98b",
+      "segments": [
+        "While my body and mind still reel, ",
+        "its form melts away into the distant dark."
+      ]
+    },
+    {
+      "id": "b243c6ef",
+      "segments": [
+        "I swing my weapon without mercy. ",
+        "There's no way I could ever trust a monster."
+      ]
+    },
+    {
+      "id": "22deebad",
+      "segments": [
+        "The figure of the Evil God looks down upon us."
+      ]
+    },
+    {
+      "id": "1a2d32d",
+      "segments": [
+        "Carved from stone, it extends an open palm as though demanding blood."
+      ]
+    },
+    {
+      "id": "7459980",
+      "en_text": "Offer blood"
+    },
+    {
+      "id": "caa34e26",
+      "en_text": "Do nothing and move on"
+    },
+    {
+      "id": "4f7dda57",
+      "segments": [
+        "I slice open my fingertip and offer my blood."
+      ]
+    },
+    {
+      "id": "2ed9444a",
+      "segments": [
+        "Fear, suffering, a reality I cannot accept. ",
+        "An inexplicable heaviness buried deep in my chest. ",
+        "That shapeless something turns into red blood and is drained away."
+      ]
+    },
+    {
+      "id": "8efc52fd",
+      "segments": [
+        "Even knowing it's a wicked ritual, the more blood the statue drinks in, the more a strange sense of relief fills my heart."
+      ]
+    },
+    {
+      "id": "31181d21",
+      "segments": [
+        "Perhaps this is what one might call the blessing of the Evil God."
+      ]
+    },
+    {
+      "id": "8ca6b89c",
+      "segments": [
+        "\"......\""
+      ]
+    },
+    {
+      "id": "29596bf4",
+      "segments": [
+        "I turn my back on the figure. ",
+        "I can't turn to the Evil God for salvation, let alone offer it my blood."
+      ]
+    },
+    {
+      "id": "f744c6f5",
+      "segments": [
+        "Even if it brings a fleeting moment of relief, it will only lead to my ruin in the end."
+      ]
+    },
+    {
+      "id": "b78d0ff2",
+      "segments": [
+        "\"...If that is your choice, then I have no objection.\""
+      ]
+    },
+    {
+      "id": "b3a2ab78",
+      "segments": [
+        "The darkness of the unnaturally high ceiling hangs over me, pressing down as if to crush me."
+      ]
+    },
+    {
+      "id": "52e733b3",
+      "en_text": "Look closely[focus][dex:5;success:2/death:2]"
+    },
+    {
+      "id": "39cc0e1e",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Find another way"
+    },
+    {
+      "id": "930447ff",
+      "segments": [
+        "Monsters lie in wait up in the dark ceiling, ready to ambush us. ",
+        "I pick them off one by one from a distance."
+      ]
+    },
+    {
+      "id": "769b58d1",
+      "segments": [
+        "No matter how many I crush, I can't crush the unease that something else might still drop out of the dark."
+      ]
+    },
+    {
+      "id": "ce009c9",
+      "segments": [
+        "My eyes find nothing at all in that darkness. ",
+        "Thinking I worried for nothing, I step forward."
+      ]
+    },
+    {
+      "id": "a1aeb71d",
+      "segments": [
+        "It doesn't take long before I'm cursing my own carelessness."
+      ]
+    },
+    {
+      "id": "741e4178",
+      "segments": [
+        "Liquid monsters spill down from the ceiling in heavy drips, ",
+        "enveloping my head and sealing off my airways in an instant."
+      ]
+    },
+    {
+      "id": "4df05f07",
+      "segments": [
+        "\"...........!!!!\""
+      ]
+    },
+    {
+      "id": "28d77eec",
+      "segments": [
+        "After a wet, squelching jolt travels through me, the darkness is ripped off my head and my vision clears."
+      ]
+    },
+    {
+      "id": "34062b8f",
+      "segments": [
+        "Looking up, I see the Hero flinging away the torn remains of the monster that had been clinging to me."
+      ]
+    },
+    {
+      "id": "757d7439",
+      "segments": [
+        "\"!!!!!\""
+      ]
+    },
+    {
+      "id": "e743c0af",
+      "segments": [
+        "Another monster is still stuck to their own head, yet they simply jab their fingers straight into it and peel it off with a wet splat."
+      ]
+    },
+    {
+      "id": "1608f59",
+      "segments": [
+        "Did they really save me first? How could they even hold their breath that long? Questions like that start to well up inside me, but..."
+      ]
+    },
+    {
+      "id": "e42dae57",
+      "segments": [
+        "...Something is still writhing nearby. We have to finish off the rest of them."
+      ]
+    },
+    {
+      "id": "437ffaf",
+      "segments": [
+        "\"Yes!\""
+      ]
+    },
+    {
+      "id": "bb6418bf",
+      "segments": [
+        "\"Gblgh―!!!!!!!!!\""
+      ]
+    },
+    {
+      "id": "98ce1842",
+      "segments": [
+        "A single flash. A line slices cleanly across the darkness covering my eyes. ",
+        "With a wet slide, it splits open along the cut and my vision clears."
+      ]
+    },
+    {
+      "id": "622aa834",
+      "segments": [
+        "It takes me a beat to grasp what happened. Apparently the Warrior just saved me, except..."
+      ]
+    },
+    {
+      "id": "d3ad0036",
+      "segments": [
+        "\"Glub! Glub-glub-glub-glub―\""
+      ]
+    },
+    {
+      "id": "71e80a8a",
+      "segments": [
+        "\"You still have one stuck to your own head?!\""
+      ]
+    },
+    {
+      "id": "3c6d4cb7",
+      "segments": [
+        "...Between him gesturing that he's fine and the rest of the monsters still writhing around us, it takes a while before we finally get it off him."
+      ]
+    },
+    {
+      "id": "763cf98d",
+      "segments": [
+        "My hands claw uselessly at the empty air, never once finding anything to grasp."
+      ]
+    },
+    {
+      "id": "3064fa79",
+      "segments": [
+        "You can never be too careful. ",
+        "Better to take a safe detour than risk a dangerous path."
+      ]
+    },
+    {
+      "id": "ede92c6c",
+      "segments": [
+        "A sweet scent swims inside my skull. ",
+        "The room beyond is brimming with every kind of happiness."
+      ]
+    },
+    {
+      "id": "dab0e158",
+      "segments": [
+        "A warm meal, a soft bed. ",
+        "And countless things that should have vanished from this world long ago."
+      ]
+    },
+    {
+      "id": "600726fc",
+      "segments": [
+        "Dancing silhouettes and happiness given form beckon me inside."
+      ]
+    },
+    {
+      "id": "1d405178",
+      "en_text": "Step inside[enter][sanity:55;success:2/failure:2]"
+    },
+    {
+      "id": "9bc981a3",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Turn away"
+    },
+    {
+      "id": "7b8d9bf7",
+      "segments": [
+        "I walk straight through the overflowing happiness without looking back."
+      ]
+    },
+    {
+      "id": "12210a4",
+      "segments": [
+        "That trap is more terrifying than any other. ",
+        "Far more than harsh, bitter despair, it's sweet, warm happiness that stops people in their tracks and ensnares them."
+      ]
+    },
+    {
+      "id": "1069de93",
+      "segments": [
+        "I tighten my grip on my weapon. I still have a road I must walk."
+      ]
+    },
+    {
+      "id": "bcb5e9a1",
+      "segments": [
+        "\"If you'd fallen for that happy illusion, I was thinking it wouldn't be so bad to drown in it with you.\""
+      ]
+    },
+    {
+      "id": "972b6367",
+      "segments": [
+        "\"Come on, let's move. Looks like our journey isn't over yet.\""
+      ]
+    },
+    {
+      "id": "90d29e6c",
+      "segments": [
+        "\"Pressing onward without yielding to an illusion of happiness... How truly admirable.\""
+      ]
+    },
+    {
+      "id": "59daa7af",
+      "segments": [
+        "The Priest laughs with eerie amusement. That's right―I can't afford to give in to happiness."
+      ],
+      "note": "JP uses the kanji (warau), denoting a mocking, derisive, or unsettling laugh rather than a warm smile."
+    },
+    {
+      "id": "999236b2",
+      "segments": [
+        "Before I can stop myself, I reach out toward that happiness. ",
+        "Just as my fingers are about to brush the warm meal―"
+      ]
+    },
+    {
+      "id": "d71a5fa7",
+      "segments": [
+        "It crumbles apart into pieces, bursting into countless insects that skitter past my feet."
+      ]
+    },
+    {
+      "id": "7b30956f",
+      "segments": [
+        "I knew it was a trap. ",
+        "Even if it meant being a fish taking the hook, I still wanted that happiness right now."
+      ]
+    },
+    {
+      "id": "7714e158",
+      "segments": [
+        "The more clearly I feel that weakness in my own heart, the harder my body seems to tremble."
+      ]
+    },
+    {
+      "id": "5067355e",
+      "segments": [
+        "\"......... ",
+        "No?\""
+      ]
+    },
+    {
+      "id": "273a33d1",
+      "segments": [
+        "\"..., ......? ",
+        null
+      ]
+    },
+    {
+      "id": "3bb5c50d",
+      "segments": [
+        "\"...........!\""
+      ]
+    },
+    {
+      "id": "759575c",
+      "segments": [
+        null,
+        "Why are you pointing at your own mouth...\""
+      ]
+    },
+    {
+      "id": "8acc911b",
+      "segments": [
+        "\"...Wait, are you asking if I'm not going to catch and eat them?\""
+      ]
+    },
+    {
+      "id": "6898deaa",
+      "segments": [
+        "\"Yes! Yes!!!!\""
+      ]
+    },
+    {
+      "id": "13336de2",
+      "segments": [
+        "\"...I'm not eating them...\""
+      ]
+    },
+    {
+      "id": "894b154d",
+      "segments": [
+        "\"...Well, not like I could've eaten it anyway! Gyahahaha!\""
+      ]
+    },
+    {
+      "id": "62a14d31",
+      "segments": [
+        "\"......... Let's go.\""
+      ]
+    }
+  ]
+}

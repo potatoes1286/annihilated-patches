@@ -1,0 +1,588 @@
+{
+  "chunk_name": "scenario_hero4_03",
+  "entries": [
+    {
+      "id": "2244db88",
+      "segments": [
+        "\"Im...possible... Me, an elite... Red... Beaten by some plain blue slime... By a soldier...\""
+      ]
+    },
+    {
+      "id": "8d9769c",
+      "segments": [
+        "The form that had clung plastered to the body slowly collapses."
+      ]
+    },
+    {
+      "id": "3c853ea5",
+      "segments": [
+        "The body the slime had been propping upright topples to the floor right after it."
+      ]
+    },
+    {
+      "id": "2231a2b6",
+      "segments": [
+        "Splat, splat―the sound of rotten vegetables dropping onto the floor."
+      ]
+    },
+    {
+      "id": "4b4ff843",
+      "segments": [
+        "Red spreads endlessly across the floor. The very sight that began this Labyrinth of the Dead."
+      ]
+    },
+    {
+      "id": "1904fe6d",
+      "segments": [
+        "Once, caught between sanity and madness, I could only stare blankly at that sight through unfocused, unreal eyes. This time―this time for sure―I face it squarely."
+      ]
+    },
+    {
+      "id": "5a049985",
+      "segments": [
+        null,
+        "Hey, Blue.\""
+      ]
+    },
+    {
+      "id": "17b41894",
+      "segments": [
+        null,
+        "my buddy, weren't you?\""
+      ]
+    },
+    {
+      "id": "b64df62a",
+      "segments": [
+        "\"You'd cut down your own buddy without mercy?\""
+      ]
+    },
+    {
+      "id": "b56bc987",
+      "segments": [
+        "Those quietly rippling blue eyes look down at it. ",
+        "I have no way of knowing what kind of friendship existed between two slimes."
+      ]
+    },
+    {
+      "id": "e7213ccb",
+      "segments": [
+        "Did they eat moss together? Did they talk with each other, the way humans do?"
+      ]
+    },
+    {
+      "id": "b4dbf910",
+      "segments": [
+        "Until now, the Hero had taken lives without mercy, no matter who stood in their way. Yet they make no move to strike the finishing blow against the collapsed, quivering slime on the floor."
+      ]
+    },
+    {
+      "id": "dbc97d9a",
+      "segments": [
+        "It looks as though they're remembering the days they once spent side by side with \"Red,\" nibbling on moss."
+      ]
+    },
+    {
+      "id": "1e68771b",
+      "segments": [
+        "\"Man, ever since the old days, ",
+        "you've done nothing but exasperate me.\""
+      ]
+    },
+    {
+      "id": "4709c941",
+      "segments": [
+        "For a moment, the red liquid ripples thickly, catching and throwing back a dim light."
+      ]
+    },
+    {
+      "id": "683b4f15",
+      "en_text": "\"...Listen up."
+    },
+    {
+      "id": "c8313a2c",
+      "en_text": " <size=125%><shake><B>I'm a bad slime!!</B></shake>\"</size>",
+      "note": "Inversion of the iconic Dragon Quest slime catchphrase 'Boku, warui suraimu ja nai yo!' ('I'm not a bad slime!'). Red Slime deliberately plays the villain so Blue/the Hero can strike the finishing blow."
+    },
+    {
+      "id": "8461fa9f",
+      "segments": [
+        "The red body shoots out and snatches up a fallen sword. ",
+        "I'd let my guard down while it lay quiet, and my reaction comes too late. ",
+        "The stretching red mass lunges straight at me―"
+      ]
+    },
+    {
+      "id": "32505c41",
+      "segments": [
+        "<size=125%>\"...Kh!!!\"</size>"
+      ]
+    },
+    {
+      "id": "1fe9c608",
+      "segments": [
+        "The Hero's blade slices clean through that outstretched body. ",
+        "As if cleaving their own powerless past right in two."
+      ]
+    },
+    {
+      "id": "2e0d467",
+      "segments": [
+        null,
+        null,
+        "The Hero is ",
+        "an ally of justice. ",
+        "Gotta cut down the bad guys ",
+        "without mercy.\""
+      ]
+    },
+    {
+      "id": "8e262d8",
+      "en_text": "So long.\""
+    },
+    {
+      "id": "df32a7a",
+      "segments": [
+        "It speaks no more. The red liquid splits in two, leaving twin stains on the Labyrinth floor, and nothing more."
+      ]
+    },
+    {
+      "id": "eb25da24",
+      "segments": [
+        "Neither of them moves again. ",
+        "Not my comrade, long since turned into a corpse. ",
+        "Not the red slime, who had once been the Hero's friend."
+      ]
+    },
+    {
+      "id": "c41d2765",
+      "segments": [
+        null,
+        "Hero... ",
+        "you're going to become a truly worthy Hero.\""
+      ]
+    },
+    {
+      "id": "812eeaa",
+      "segments": [
+        "That was surely the first weight the two of us ever shouldered together―a heart trampled in the name of becoming the Hero."
+      ]
+    },
+    {
+      "id": "b52a0679",
+      "segments": [
+        "Striving to become the Hero, we'll surely keep going on like this―cutting someone down to save someone else."
+      ]
+    },
+    {
+      "id": "1055540e",
+      "segments": [
+        "Yet for now, we both forget about moving on. ",
+        "...We simply stand there, looking down at two motionless corpses."
+      ]
+    },
+    {
+      "id": "f30080e4",
+      "segments": [
+        "Clatter, clatter―a hollow sound keeps echoing on and on. ",
+        "All my eyes take in anymore is an endless expanse of gray."
+      ]
+    },
+    {
+      "id": "9159d191",
+      "segments": [
+        "Push forward, even a step faster. Before my resolve wavers. ",
+        "Thinking that, all my words dried up completely."
+      ]
+    },
+    {
+      "id": "673cbf9a",
+      "segments": [
+        "Thankfully, if I don't speak, the Hero says nothing at all. ",
+        "For a while they kept making strange little motions, glancing my way as if concerned, but once they saw I wasn't going to say a word, they seemed to give up."
+      ]
+    },
+    {
+      "id": "7833f6a8",
+      "segments": [
+        "In silence, the two of us march single file through the dungeon. ",
+        "Past traps, cutting down monsters, never once looking aside."
+      ]
+    },
+    {
+      "id": "34bc0ea7",
+      "segments": [
+        "Fulfilling my objective is all that matters; how I get there means nothing. ",
+        "Before I even realize it, the look of the Labyrinth itself begins to change."
+      ]
+    },
+    {
+      "id": "f088d6f9",
+      "segments": [
+        "The end of this journey is almost here."
+      ]
+    },
+    {
+      "id": "555b42a6",
+      "segments": [
+        "A spike of bloodlust halts my mechanical stride. ",
+        "My eyes dart left and right, and I swipe my blade to deflect the threat."
+      ]
+    },
+    {
+      "id": "4ee5981b",
+      "segments": [
+        "Deflected wide, the red spear splatters onto the floor with a wet slap and draws back."
+      ]
+    },
+    {
+      "id": "841cf87d",
+      "segments": [
+        "\"...Another enemy.\""
+      ]
+    },
+    {
+      "id": "cef8ab15",
+      "segments": [
+        "I level my already-drawn sword ahead. ",
+        "No matter who shows up, what I have to do doesn't change."
+      ]
+    },
+    {
+      "id": "836f0b17",
+      "segments": [
+        "\"Is that any way to look at a former comrade―the one who saved your life, no less?\""
+      ]
+    },
+    {
+      "id": "890459ec",
+      "segments": [
+        "A figure steps out, wearing a warped smile. ",
+        "It really is my former comrade."
+      ]
+    },
+    {
+      "id": "ac027dde",
+      "segments": [
+        "With red liquid oozing from all over its body, the sight forces memories of my dead comrades back whether I want them or not."
+      ]
+    },
+    {
+      "id": "4a683271",
+      "segments": [
+        "\"Everything in this Labyrinth is an enemy anyway.\""
+      ]
+    },
+    {
+      "id": "ac6a2cae",
+      "segments": [
+        "Beside me, I see the Hero raise their sword. ",
+        "I can't trust them either."
+      ]
+    },
+    {
+      "id": "2be5b569",
+      "segments": [
+        "Trust no one―I decided that long ago. ",
+        "I'll use the slime puppeting the Hero to reach the surface. ",
+        "And I've already decided everything I'll do after that."
+      ]
+    },
+    {
+      "id": "b89b879e",
+      "segments": [
+        "\"Haha! Hey, Blue Slime!! Sounds like they've seen right through your scheme!!\""
+      ]
+    },
+    {
+      "id": "ad465318",
+      "segments": [
+        "\"Oh, pardon my manners. Name's Red. ",
+        "I was the one supposed to take over that Hero, pretend to be them, and destroy the world.\""
+      ]
+    },
+    {
+      "id": "b63b3ca1",
+      "segments": [
+        "\"...Though it looks like that dud over there is planning to take the job over instead.\""
+      ]
+    },
+    {
+      "id": "edf20dbf",
+      "segments": [
+        null,
+        "I don't even feel shocked. ",
+        "Just as I've been using them, they've been using me too."
+      ]
+    },
+    {
+      "id": "7fd71186",
+      "segments": [
+        "Get out of this Labyrinth and see my objective through."
+      ]
+    },
+    {
+      "id": "72704119",
+      "segments": [
+        "That's all this partnership ever was."
+      ]
+    },
+    {
+      "id": "82d2340",
+      "segments": [
+        "\"I already know. It doesn't matter.\""
+      ]
+    },
+    {
+      "id": "7be2f844",
+      "segments": [
+        "My vision dulls to an endless gray; the Hero's voice doesn't even reach my ears anymore. ",
+        "All this did was confirm what I already knew."
+      ]
+    },
+    {
+      "id": "2bdd2fd",
+      "segments": [
+        "Then all that's left is..."
+      ]
+    },
+    {
+      "id": "98ee66c3",
+      "segments": [
+        "\"Guess you're in no mood to listen to anything I have to say, huh?\""
+      ]
+    },
+    {
+      "id": "13eb3eb6",
+      "segments": [
+        "\"...Give me back my comrade.\""
+      ]
+    },
+    {
+      "id": "658b5eea",
+      "segments": [
+        "Saying it quietly like that is enough."
+      ]
+    },
+    {
+      "id": "e5e20519",
+      "segments": [
+        "The nearly hundred comrades I once had. ",
+        "They were the only true comrades I ever had. ",
+        "There's no reason to let the thing that stole their corpse go on living."
+      ]
+    },
+    {
+      "id": "d7d2079a",
+      "segments": [
+        "\"You're not getting away...!!\""
+      ]
+    },
+    {
+      "id": "405294ce",
+      "segments": [
+        "I sprint after it as it pours out of the corpse and tries to flee. ",
+        "I don't care what it says―leave it alive, and it'll just slip into someone else's body."
+      ]
+    },
+    {
+      "id": "56847ecb",
+      "segments": [
+        "I hack down at the crawling mass several times until it stops moving altogether."
+      ]
+    },
+    {
+      "id": "58d4c597",
+      "segments": [
+        "I flick my blade clean and feel a wave of relief at the sight. ",
+        "The Hero's body really does carry the Blessing of Immortality. The slime inside it does not."
+      ]
+    },
+    {
+      "id": "2aaed00c",
+      "segments": [
+        "Now I know for sure."
+      ]
+    },
+    {
+      "id": "105e5d71",
+      "segments": [
+        "\"Hero... that's enough now, isn't it?\""
+      ]
+    },
+    {
+      "id": "d20fd2a9",
+      "segments": [
+        "I already know. ",
+        "The Hero's true objective. ",
+        "To pretend to be the Hero and destroy the surface world."
+      ]
+    },
+    {
+      "id": "f4852a71",
+      "segments": [
+        "\"No.\""
+      ]
+    },
+    {
+      "id": "27cb7fb9",
+      "segments": [
+        "\"I've had enough of your lies.\""
+      ]
+    },
+    {
+      "id": "418ff752",
+      "segments": [
+        "<B><size=150%>\"At least say something other than 'yes' and 'no'!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "23fd4844",
+      "segments": [
+        "I thrust my tightly gripped sword straight into the Hero. ",
+        "Their body collapses, the blue in their eyes wavering."
+      ]
+    },
+    {
+      "id": "290c4afb",
+      "segments": [
+        "<shake a=2 d=1>\"I don't get it! I have no idea what you're thinking!!!\"</shake>"
+      ]
+    },
+    {
+      "id": "70acf83a",
+      "segments": [
+        "How could I possibly trust them? ",
+        "Those hollow black sockets―and the blue spilling out of them―are burned deep into my eyes."
+      ]
+    },
+    {
+      "id": "7daaccb9",
+      "segments": [
+        "<shake a=2 d=1>\"You keep saving me over and over, and I don't even know why!!!\"</shake>"
+      ]
+    },
+    {
+      "id": "11f7cbe6",
+      "segments": [
+        "<shake a=1.5 d=5>\"N",
+        "o.\"</shake>"
+      ]
+    },
+    {
+      "id": "8c37906a",
+      "segments": [
+        "This thing is a monster. Even wearing human skin, no matter how many times it saved me in the dungeon―unmistakably, undeniably, beyond any doubt, it's a monster."
+      ]
+    },
+    {
+      "id": "30b68a88",
+      "segments": [
+        "<shake a=2.1 d=1>\"You just keep swinging your sword, cold and merciless!!!!\"</shake>"
+      ]
+    },
+    {
+      "id": "b8981772",
+      "segments": [
+        "<shake a=2 d=8>\"N...",
+        "o...\"</shake>"
+      ]
+    },
+    {
+      "id": "ada8dcfb",
+      "segments": [
+        "I feel my own mouth twisting out of shape."
+      ]
+    },
+    {
+      "id": "89316eb3",
+      "segments": [
+        "<shake a=2.2 d=1>\"Of course I'm terrified of something like you!!!!\"</shake>"
+      ]
+    },
+    {
+      "id": "fd888a58",
+      "segments": [
+        "From the thing shaped like the Hero, blue ooze spills out in a thick glop."
+      ]
+    },
+    {
+      "id": "e5af872",
+      "segments": [
+        "<shake a=1 d=1>\"If only I could have known ",
+        "a little more about you.\"</shake>"
+      ]
+    },
+    {
+      "id": "debbb2c6",
+      "en_text": "Chasing after it,"
+    },
+    {
+      "id": "4e450201",
+      "en_text": " once,"
+    },
+    {
+      "id": "a5572f87",
+      "en_text": " twice,"
+    },
+    {
+      "id": "24b52b0",
+      "en_text": " three times―I hack down furiously with my sword."
+    },
+    {
+      "id": "b01ac520",
+      "segments": [
+        "<shake a=1 d=1>\"If I could know even a fragment ",
+        "of what you're thinking.\"</shake>"
+      ]
+    },
+    {
+      "id": "2dafa92b",
+      "segments": [
+        "No voice answers anymore."
+      ]
+    },
+    {
+      "id": "10ac76b3",
+      "segments": [
+        "Slimes are troublesome monsters, sure, but here near the surface, I'm not about to lose to one."
+      ]
+    },
+    {
+      "id": "c3c5206d",
+      "segments": [
+        "<shake a=1 d=1>\"...Say something, ",
+        "anything, please.\"</shake>"
+      ]
+    },
+    {
+      "id": "84a36b93",
+      "en_text": "Even watching that form quiver as if trying to flee, or deny something,"
+    },
+    {
+      "id": "de774614",
+      "en_text": " my hand never stopped."
+    },
+    {
+      "id": "eb79d9ba",
+      "segments": [
+        "As if trying to shake off something abhorrent, I keep swinging my sword endlessly."
+      ]
+    },
+    {
+      "id": "a8052df4",
+      "segments": [
+        "The Hero's Party had been annihilated. ",
+        "The Hero I was supposed to save was already gone. ",
+        "Maybe this world really is finished."
+      ]
+    },
+    {
+      "id": "36293532",
+      "segments": [
+        "What had once been blue simply lies spread wretchedly across the ground. ",
+        "Only a dry laugh echoes through the colorless, gray Labyrinth."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "chunk_name": "opening3_01",
+  "entries": [
+    {
+      "id": "78e99bec",
+      "segments": [
+        "None of this makes any sense...!!"
+      ]
+    },
+    {
+      "id": "79f5b27e",
+      "segments": [
+        "I clutch the cards as endless questions race through my mind. ",
+        "Why cards in the first place...?"
+      ]
+    },
+    {
+      "id": "566cdd6f",
+      "segments": [
+        "To the Hero's Party, is a situation like this not even worth getting rattled over?"
+      ]
+    },
+    {
+      "id": "90f12bdc",
+      "segments": [
+        "Once the card game ended, the four of them scattered across the bottom of the Labyrinth, leaving me standing there stunned."
+      ]
+    },
+    {
+      "id": "4b9c4ca6",
+      "segments": [
+        "It's a shocking story. ",
+        "Yet the Mage said none of it was a lie."
+      ]
+    },
+    {
+      "id": "e41a5811",
+      "segments": [
+        "There's still so much I didn't understand from what little they explained between rounds."
+      ]
+    },
+    {
+      "id": "1ab13574",
+      "segments": [
+        "A Mage stripped of her magic? ",
+        "A Hero who's lost their words? What's with that uncanny presence...? ",
+        null
+      ]
+    },
+    {
+      "id": "5d8ee9ad",
+      "segments": [
+        "Right―there's no point standing here agonizing over it. ",
+        "...I should go ask them for the full story."
+      ]
+    },
+    {
+      "id": "5c838b0e",
+      "segments": [
+        "Who would be the best one to talk to―"
+      ]
+    },
+    {
+      "id": "1c383546",
+      "en_text": "[cif=xSwitchOpHeroChoiceHanasiEnd==1||xSwitchOpMageChoiceHanasiEnd==1||xSwitchOpWarriorChoiceHanasiEnd==1||xSwitchOpPriestChoiceHanasiEnd==1]Think of a way out"
+    },
+    {
+      "id": "19b047a1",
+      "segments": [
+        "I decide to talk to the Hero and head their way."
+      ]
+    },
+    {
+      "id": "f992e7ff",
+      "segments": [
+        "They turn eyes like blue light toward me."
+      ]
+    },
+    {
+      "id": "b9a0902",
+      "segments": [
+        "Even if a real conversation is out of the question, I ought to talk to the Hero first and foremost."
+      ]
+    },
+    {
+      "id": "7903f245",
+      "segments": [
+        "\"Excuse me... Hero?\""
+      ],
+      "note": "Protagonist addresses the Hero with the highly deferential honorific the Japanese wording (Hero-sama), conveyed here through polite phrasing."
+    },
+    {
+      "id": "6b43cfc9",
+      "segments": [
+        "I walk deeper into the cave, stepping closer to them."
+      ]
+    },
+    {
+      "id": "bf33a3af",
+      "segments": [
+        "In the dim shadows, ",
+        "the Hero is chewing away on something."
+      ]
+    },
+    {
+      "id": "26362d02",
+      "segments": [
+        "At the thought that there's food here, my mouth suddenly goes tight and dry."
+      ]
+    },
+    {
+      "id": "5b36c512",
+      "segments": [
+        "Before asking about what comes next, I should ask about that food."
+      ]
+    },
+    {
+      "id": "8ea8e122",
+      "segments": [
+        "I ask what on earth they're eating. ",
+        "I'm not sure I'll get a straight answer, though..."
+      ]
+    },
+    {
+      "id": "423d55d5",
+      "segments": [
+        "Without a word, the Hero walks off to a corner and crouches down."
+      ]
+    },
+    {
+      "id": "6c7077c0",
+      "en_text": "Just as I wonder what they're up to,"
+    },
+    {
+      "id": "45a9cc84",
+      "en_text": " they turn around and meet my eyes."
+    },
+    {
+      "id": "1946883",
+      "segments": [
+        "With a cheerful shout, they hold out a hand cradling a green clump...",
+        " Moss. ...Have they really been eating this?"
+      ]
+    },
+    {
+      "id": "841e3b20",
+      "segments": [
+        "They thrust their hand out toward me again. ",
+        "...Are they telling me to eat it...?"
+      ]
+    },
+    {
+      "id": "a4fd7cf4",
+      "en_text": "Don't eat it"
+    },
+    {
+      "id": "89cf0c6b",
+      "segments": [
+        "Steeling myself, I toss the moss ball into my mouth."
+      ],
+      "note": "The Japanese wording (kokedama) refers to a moss ball—normally a traditional Japanese ornamental plant ball of soil wrapped in moss, here literally a clump of dungeon moss the Hero eats."
+    },
+    {
+      "id": "33eb412a",
+      "segments": [
+        "Deli..."
+      ],
+      "note": "Sets up a split-word fakeout across two lines (JP 'the Japanese wording………' / the Japanese wording for the Japanese wording, 'no way it's delicious')."
+    },
+    {
+      "id": "acc15c1d",
+      "segments": [
+        "...cious? Not a chance. It's awful. Moss is moss."
+      ]
+    },
+    {
+      "id": "cd2effb",
+      "segments": [
+        "The taste of dirt and forest spreads across my mouth."
+      ]
+    },
+    {
+      "id": "dc5699ac",
+      "segments": [
+        "Coarse and fibrous―forest, sheer green, stretching on and on."
+      ]
+    },
+    {
+      "id": "763c6cb2",
+      "segments": [
+        "The sound of my own gagging is what makes me realize I've spat it back out. ",
+        "Not food, not food―my brain recognized it and rejected it with everything it had. ",
+        "This isn't about logic or reason. My very soul knows what isn't edible."
+      ]
+    },
+    {
+      "id": "f0b80c7a",
+      "segments": [
+        "\"I'm sorry, it tastes awful...\""
+      ]
+    },
+    {
+      "id": "9a56cfe1",
+      "segments": [
+        "If by some one-in-a-million, one-in-a-billion chance this stuff had been insanely delicious, packed to the brim with nutrients, and enough to live down here forever..."
+      ]
+    },
+    {
+      "id": "947f40ec",
+      "segments": [
+        "Maybe I could've considered just spending eternity here eating moss."
+      ]
+    },
+    {
+      "id": "620fe165",
+      "segments": [
+        "Judging by their faintly crestfallen look, they hadn't handed it to me just to make a fool of me."
+      ],
+      "note": "JP wordplay: the Japanese wording (koke ni suru, 'to make a fool of someone') written in katakana to pun on the Japanese wording (koke, 'moss')."
+    },
+    {
+      "id": "f20e793e",
+      "segments": [
+        "Still, the lush overgrowth lingering in my mouth proves there's no way I can humor them on this."
+      ]
+    },
+    {
+      "id": "b76d0d77",
+      "segments": [
+        "It's just so ridiculously fuzzy."
+      ]
+    },
+    {
+      "id": "f33e39ff",
+      "segments": [
+        "<size=120%>\"I can't eat that―――!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "b25c9b72",
+      "segments": [
+        "Obviously. Humans aren't built to be moss-eating organisms."
+      ]
+    },
+    {
+      "id": "e3369752",
+      "segments": [
+        "Wait―maybe there really are races out there that eat moss."
+      ]
+    },
+    {
+      "id": "322e2acb",
+      "segments": [
+        "People in the East eat something called nori―those creepy leaves clinging to rocks... Well, that's basically moss anyway. So yeah, they eat moss."
+      ],
+      "note": "The Japanese wording (nori, edible seaweed) is humorously equated by the protagonist to rock moss eaten by people in the source wording (a fantasy stand-in for Japan/East Asia)."
+    },
+    {
+      "id": "5f05814c",
+      "segments": [
+        "Maybe by some fluke, we could end up evolving to live on these green spheres―these moss balls―as our staple food."
+      ]
+    },
+    {
+      "id": "e4d46e7a",
+      "segments": [
+        "Maybe we could, sure―but..."
+      ]
+    },
+    {
+      "id": "717e5504",
+      "segments": [
+        "Moss is moss. I almost feel a crisp breeze blow past. ",
+        "I squint off into the distance―pure escapism. Three seconds."
+      ]
+    },
+    {
+      "id": "e2e9d25e",
+      "segments": [
+        "The Hero looks strangely disappointed, too. Sorry about that."
+      ]
+    },
+    {
+      "id": "274963af",
+      "segments": [
+        "The sheer shock of it nearly made me forget why I came over here. ",
+        "Digressions aside, I should ask the Hero a few things before moving on."
+      ]
+    },
+    {
+      "id": "2759010f",
+      "en_text": "[cif=xSwitchOpHeroChoiceKokonani!=1]What happened here?"
+    },
+    {
+      "id": "d6314ae9",
+      "en_text": "[cif=xSwitchOpHeroChoiceKonomama!=1]Is it safe to just stay here?"
+    },
+    {
+      "id": "1763b221",
+      "en_text": "[cif=xSwitchOpHeroChoiceKorekara!=1]What should we do now?"
+    },
+    {
+      "id": "9febca61",
+      "en_text": "[cif=xSwitchOpHeroChoiceKotobaha!=1]You can actually understand me, right...?"
+    },
+    {
+      "id": "e92a36cc",
+      "segments": [
+        "'Yes' isn't an answer..."
+      ]
+    },
+    {
+      "id": "aad400bd",
+      "segments": [
+        "I got nothing out of that―maybe that was the wrong question to ask. ",
+        "I'll have to be smarter about how I phrase things."
+      ]
+    },
+    {
+      "id": "d5b15731",
+      "segments": [
+        "\"Um... were you beaten by some insanely strong monster or something?\""
+      ]
+    },
+    {
+      "id": "fbbdd4a6",
+      "segments": [
+        "Figuring everything out from yes-or-no questions alone... ",
+        "Feels like there was a genie of the lamp in some legend who did just that. ",
+        "Still, I probably won't get much more out of talking like this."
+      ],
+      "note": "Subtle nod to Akinator, the web genie who deduces answers solely through yes-or-no questions, framed in-universe as a genie of the lamp from legend."
+    },
+    {
+      "id": "2a7691c2",
+      "segments": [
+        "\"Um... you're doing okay yourself, right, Hero?\""
+      ],
+      "note": "Protagonist shifts from the Japanese wording (Hero-sama) to the slightly less stiff the Japanese wording (Hero-san) as they get used to talking with the Hero."
+    },
+    {
+      "id": "649437a5",
+      "segments": [
+        "Well, if they're doing fine, I suppose that's something. ",
+        "I'll leave it at that for now and ask about something else."
+      ]
+    },
+    {
+      "id": "9db0247e",
+      "segments": [
+        "They shake their head vigorously."
+      ]
+    },
+    {
+      "id": "6ba416e1",
+      "segments": [
+        "It's the answer I expected, yet there's an unmistakable urgency to the way they react."
+      ]
+    },
+    {
+      "id": "fe39af84",
+      "segments": [
+        "\"Wait―is there a reason we shouldn't stay here?\""
+      ]
+    },
+    {
+      "id": "8d2a06fc",
+      "segments": [
+        "They nod up and down with startling force. ",
+        "Some looming danger that only the Hero knows about. ",
+        "Or maybe it's the sense of duty only a Hero could feel."
+      ]
+    },
+    {
+      "id": "1565321e",
+      "segments": [
+        "\"If we stay here, something bad is going to happen?\""
+      ]
+    },
+    {
+      "id": "9aa2f3f1",
+      "segments": [
+        "Their blue eyes waver with quiet sorrow. ",
+        "The Hero may have lost their words, yet they clearly know something. ",
+        "Figuring out the details―or even guessing at them―is beyond me. Still..."
+      ]
+    },
+    {
+      "id": "facb444b",
+      "segments": [
+        "\"Then we'll just have to do everything we can to get out of here.\""
+      ]
+    },
+    {
+      "id": "564ab48e",
+      "segments": [
+        "We share the same goal. Somehow, we have to find a way back to the surface."
+      ]
+    },
+    {
+      "id": "ff7f5eea",
+      "segments": [
+        "...But..."
+      ]
+    },
+    {
+      "id": "4de67fa3",
+      "segments": [
+        "Is there really no choice left but to die down here?"
+      ]
+    },
+    {
+      "id": "5af5e045",
+      "segments": [
+        "My comrades came all this way to rescue them, all in vain. ",
+        null
+      ]
+    },
+    {
+      "id": "f25ad07",
+      "segments": [
+        "Perhaps seeing me like this, the Hero shakes their head. ",
+        "The hand resting on my shoulder is unmistakably that of a Hero. ",
+        "...And their gleaming eyes feel as though they're illuminating my own dark, downcast gaze."
+      ]
+    },
+    {
+      "id": "e7ab1b6b",
+      "segments": [
+        "Saying 'no,' they shake their head vigorously. ",
+        "I can't be sure what they mean, but maybe they're telling me not to give up."
+      ]
+    },
+    {
+      "id": "2e01742",
+      "segments": [
+        "There's only one choice―go back the way we came. ",
+        "Back through this Labyrinth of the Dead that my comrades carved open at the cost of their lives."
+      ]
+    },
+    {
+      "id": "5581e6bd",
+      "segments": [
+        "Somehow, we have to climb back up to the surface. Whatever comes after, we can think about it then."
+      ]
+    },
+    {
+      "id": "cde6d1ca",
+      "segments": [
+        "Even if they've lost something―even if they've lost everything―",
+        " this Hero is unmistakably still the Hero."
+      ]
+    },
+    {
+      "id": "6109a44a",
+      "segments": [
+        "In those gleaming blue eyes, I catch a faint ray of hope."
+      ]
+    },
+    {
+      "id": "744349b6",
+      "segments": [
+        "And with that, we'll step back out into the dark, dark Labyrinth of the Dead."
+      ]
+    },
+    {
+      "id": "74629401",
+      "segments": [
+        "A Hero who only ever replies with 'yes' or 'no.' ",
+        "It's a fair enough question to ask, so I peer into their eyes and ask it."
+      ]
+    },
+    {
+      "id": "85cf50bb",
+      "segments": [
+        "<size=120%>\"Yes!!!!!!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "594a8d13",
+      "segments": [
+        "\"Uh, right, I figured as much.\""
+      ]
+    },
+    {
+      "id": "9e341f7a",
+      "segments": [
+        "There's no doubt they understand me, though actually holding a conversation is another matter entirely."
+      ]
+    },
+    {
+      "id": "d52663f6",
+      "segments": [
+        "I suppose I should be glad I'm at least getting a proper reply."
+      ]
+    },
+    {
+      "id": "6de01bca",
+      "segments": [
+        "They keep stuffing their cheeks with the moss ball, munching away. ",
+        "What if they only make sounds by reflex whenever someone speaks to them? ",
+        "What if there's actually no will left inside them at all? That worst-case thought crosses my mind."
+      ]
+    },
+    {
+      "id": "635d2a26",
+      "segments": [
+        "\"Please answer me.\""
+      ]
+    },
+    {
+      "id": "98a291cb",
+      "segments": [
+        "\"Please don't answer me.\""
+      ]
+    },
+    {
+      "id": "a6945993",
+      "segments": [
+        "\".........\""
+      ]
+    },
+    {
+      "id": "b2295683",
+      "segments": [
+        "Figuring a test beats guessing, I tried it out. ",
+        "Looks like they really do understand me."
+      ]
+    },
+    {
+      "id": "f4c966c1",
+      "segments": [
+        "...Though no matter what, they still won't speak a normal sentence."
+      ]
+    },
+    {
+      "id": "351d5a67",
+      "segments": [
+        "\"I'd heard the Hero was always the quiet type, but... were they really always like this?\""
+      ],
+      "note": "Meta-RPG nod to classic silent JRPG protagonists who are famously taciturn and only respond with 'Yes' or 'No.'"
+    },
+    {
+      "id": "5c15f675",
+      "segments": [
+        "The words slip out as a quiet mutter. ",
+        "It's a natural question―and given what happened to the others, it's not hard to guess. ",
+        "Hasn't the Hero lost something precious too?"
+      ]
+    },
+    {
+      "id": "50ec9de5",
+      "segments": [
+        "Was that chilly reply an answer to my unspoken thought? ",
+        "Or had they overheard my muttering? ",
+        "In the dark, silent cave, only that flat, detached word lingered in the air."
+      ]
+    },
+    {
+      "id": "fdf4e0ca",
+      "segments": [
+        "I decide to talk to the Mage and head over to her."
+      ]
+    },
+    {
+      "id": "93d04959",
+      "segments": [
+        "Out of the four of them here, who's the most likely to actually make sense?"
+      ]
+    },
+    {
+      "id": "90dfbbef",
+      "segments": [
+        "By process of elimination, that pretty much decides who I'm going to."
+      ]
+    },
+    {
+      "id": "e8013ee4",
+      "segments": [
+        "\"Excuse me, Mage. I was hoping I could ask you for more details.\""
+      ]
+    },
+    {
+      "id": "e83f40f4",
+      "segments": [
+        "\"Fair enough. Try talking to the others and you won't get a sane conversation out of them.\""
+      ]
+    },
+    {
+      "id": "6a3d5a66",
+      "segments": [
+        "\"Honestly, I'm a little relieved you came to me.\""
+      ]
+    },
+    {
+      "id": "a613cc38",
+      "segments": [
+        "\"You're the kind of person who can still think straight.\""
+      ]
+    },
+    {
+      "id": "f66db2e2",
+      "segments": [
+        "Letting the words slip out, she tilts her clouded eyes slightly toward me. ",
+        "She doesn't even need to say 'well?'―I get the message."
+      ]
+    },
+    {
+      "id": "bc164080",
+      "segments": [
+        "\"Details, huh? What do you want to know?\""
+      ]
+    },
+    {
+      "id": "b159bfd6",
+      "segments": [
+        "\"I thought I'd already told you everything I could, though.\""
+      ]
+    },
+    {
+      "id": "20e9bb7f",
+      "en_text": "[cif=xSwitchOpMageChoiceKokonani!=1]What happened here?"
+    },
+    {
+      "id": "3b98ae04",
+      "en_text": "[cif=xSwitchOpMageChoiceKonomama!=1]Is it safe to just stay here?"
+    },
+    {
+      "id": "769d4bf2",
+      "en_text": "[cif=xSwitchOpMageChoiceKorekara!=1]What should we do now?"
+    },
+    {
+      "id": "f8d44edb",
+      "en_text": "[cif=xSwitchOpMageChoiceHokano!=1]...Isn't something seriously wrong with the others?"
+    },
+    {
+      "id": "94c19162",
+      "segments": [
+        "I've roughly grasped what happened to each of them and how they ended up like this. ",
+        "Still, what actually went down here remains completely shrouded in mystery. ",
+        "Naturally, there's only one thing to ask."
+      ]
+    },
+    {
+      "id": "284ccfc3",
+      "segments": [
+        "What happened here? What happened to all of you?"
+      ]
+    },
+    {
+      "id": "9eeee34b",
+      "segments": [
+        "A dry, self-deprecating laugh slips from her lips."
+      ]
+    },
+    {
+      "id": "27128bc3",
+      "segments": [
+        "\"Magic emanates from the heart. You know what they always say about vampires―drive a stake through the heart. Same idea.\""
+      ]
+    },
+    {
+      "id": "63d3edce",
+      "segments": [
+        "\"I was brought down, and they drove a stake straight through my heart.\""
+      ]
+    },
+    {
+      "id": "71e28352",
+      "segments": [
+        "\"I was an archmage, after all, so it didn't kill me. Still...\""
+      ]
+    },
+    {
+      "id": "26a5162",
+      "segments": [
+        "\"...I lost every last drop of my magic.\""
+      ]
+    },
+    {
+      "id": "7f81dd2",
+      "segments": [
+        "\"So now I'm no better than an ordinary village girl.\""
+      ]
+    },
+    {
+      "id": "d8faa33c",
+      "segments": [
+        "\"It's depressing, really. From now on, I have to live for thousands of years as a powerless human.\""
+      ]
+    },
+    {
+      "id": "7879a078",
+      "segments": [
+        "The Mage lowers her clouded eyes slightly."
+      ]
+    },
+    {
+      "id": "21ed6546",
+      "segments": [
+        "Eyes like an overcast sky―somehow fragile, steeped in resignation. ",
+        "Yet the intellect glimmering in their depths feels like turning through the rings of a tree that has weathered ages upon ages."
+      ]
+    },
+    {
+      "id": "8f7b23fd",
+      "segments": [
+        "\"...Why drive you this far into a corner, only to let you go?\""
+      ]
+    },
+    {
+      "id": "e47b29ba",
+      "segments": [
+        "The Mage told me they'd been all but 'annihilated.' ",
+        "Yet not a single one of them has actually been killed. ",
+        "And whatever monsters attacked them are nowhere to be found down here, either."
+      ],
+      "note": "JP writes the Japanese wording (zenmetsu, 'annihilated'—the game's title) in hiragana with quotation brackets, underscoring the ironic gap between being functionally wiped out and still being alive."
+    },
+    {
+      "id": "a8ad610",
+      "segments": [
+        "\"Right.\""
+      ]
+    },
+    {
+      "id": "3da8b253",
+      "segments": [
+        "\"Whoever attacked us―I think they understood the 'Hero's Blessing' all too well.\""
+      ]
+    },
+    {
+      "id": "91a2fa35",
+      "segments": [
+        "\"'The Hero's Blessing'?\""
+      ]
+    },
+    {
+      "id": "9361fd9",
+      "segments": [
+        "I've never even heard of such a thing."
+      ]
+    },
+    {
+      "id": "32a0230e",
+      "segments": [
+        "In the first place, an ordinary person like me would never have gotten this close to the Hero―let alone heard about their circumstances and inner workings―if not for a situation like this."
+      ]
+    },
+    {
+      "id": "c4f54f37",
+      "segments": [
+        "\"The Hero's Party―we're immortal.\""
+      ]
+    },
+    {
+      "id": "ceb738d0",
+      "segments": [
+        "\"We've made a pact with this world's Reaper. Until the crisis threatening the world is over, even if we die, we come right back in the exact state we were in moments before.\""
+      ]
+    },
+    {
+      "id": "8a0cca81",
+      "segments": [
+        "\"Say I killed myself right now―I'd come back just like this.\""
+      ]
+    },
+    {
+      "id": "fb0806cd",
+      "segments": [
+        "\"...Even if I starved to death, it'd be the same.",
+        " I'd just end up dying over and over in a state where I couldn't even move―so I'd kill myself before it got that far, to reset myself to just before.\""
+      ]
+    },
+    {
+      "id": "fcce824e",
+      "segments": [
+        "Just picturing that hellish cycle makes me want no part of it. ",
+        "What about me, though? Would I at least be able to die normally? ",
+        "Or have I already been roped into the Hero's Party?"
+      ]
+    },
+    {
+      "id": "ec75b03c",
+      "segments": [
+        "\"Some people call that immortality the Hero's Blessing.",
+        " Only a handful should even know about it, though live long enough and it's easy enough to find out.\""
+      ]
+    },
+    {
+      "id": "a6d8eb6",
+      "segments": [
+        "\"So if you wanted to 'annihilate' a party like ours, leaving us alive and trapping us in an unwinnable checkmate like this makes complete sense.\""
+      ]
+    },
+    {
+      "id": "eab94bb7",
+      "segments": [
+        "\"We weren't spared―we were abandoned here by design.\""
+      ]
+    },
+    {
+      "id": "1ce44f7a",
+      "segments": [
+        "\"...Though that's just what I'd do if I were trying to take down the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "ff6a8e46",
+      "segments": [
+        "'It's utterly depressing,' she concludes. ",
+        "An enemy of the Hero's Party who knows the Hero inside and out. ",
+        "Someone like that is lurking right here in this Labyrinth of the Dead."
+      ]
+    },
+    {
+      "id": "be3d50b8",
+      "segments": [
+        "If we try to get out, we might run straight into them. ",
+        "The thought only makes escaping seem even more impossible."
+      ]
+    }
+  ]
+}

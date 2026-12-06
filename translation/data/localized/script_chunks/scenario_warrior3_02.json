@@ -1,0 +1,1018 @@
+{
+  "chunk_name": "scenario_warrior3_02",
+  "entries": [
+    {
+      "id": "3da49b44",
+      "segments": [
+        "As we make our way through the Labyrinth, we come across things that look like graves here and there."
+      ]
+    },
+    {
+      "id": "687c400e",
+      "segments": [
+        "Beside each one lie the belongings our comrades left behind―proof that someone besides us grieved for them and laid them to rest."
+      ]
+    },
+    {
+      "id": "db9831b6",
+      "segments": [
+        "At the very least, our comrades on this floor must be resting in peace."
+      ]
+    },
+    {
+      "id": "598f1343",
+      "segments": [
+        "\"This isn't the age of the chosen Hero anymore―it's the age of ordinary people.\""
+      ]
+    },
+    {
+      "id": "2aab2498",
+      "segments": [
+        "The Dropout's words come back to me."
+      ]
+    },
+    {
+      "id": "42e810d1",
+      "segments": [
+        "The salvation of the world―by people who aren't anything special."
+      ]
+    },
+    {
+      "id": "28ce8cf",
+      "segments": [
+        "Reading between the lines... ",
+        "the Dropout probably sympathizes with those who die like this, unknown to anyone."
+      ]
+    },
+    {
+      "id": "b55cd6a3",
+      "segments": [
+        "It's nothing more than speculation, of course, but I can't help thinking the Dropout might be the one who laid our comrades on this floor to rest."
+      ]
+    },
+    {
+      "id": "64290423",
+      "segments": [
+        "<B><size=125%>\"Hnnnnngaaaaah!! Woooooaaah!!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "c8ed5b6f",
+      "segments": [
+        "\"Guts! Guts! Guts! Guts!!!!!!!\""
+      ]
+    },
+    {
+      "id": "b1667cfe",
+      "segments": [
+        "\"Nah, that ain't it―",
+        "is it more of a 'daaaamn it all―' kinda vibe!?!?\""
+      ],
+      "note": "Warrior first tries summoning curse power with shonen fighting spirit (kiai), then pivots to shouting 'kuso---' ('damn it all') to force the bitter, grudge-like mindset of a curse."
+    },
+    {
+      "id": "6a797c71",
+      "segments": [
+        "\"...What are you doing?\""
+      ]
+    },
+    {
+      "id": "336eab79",
+      "segments": [
+        "While I stand lost in thought before the undersea graves,"
+      ]
+    },
+    {
+      "id": "70c95b28",
+      "segments": [
+        "the Warrior is off to the side doing... something. He's so loud."
+      ]
+    },
+    {
+      "id": "3e53d44b",
+      "segments": [
+        "\"Yeah, well, they said I've got the power of a curse, didn't they?\""
+      ]
+    },
+    {
+      "id": "31757d38",
+      "segments": [
+        "\"So I'm testing if I can pull out something besides bread.\""
+      ]
+    },
+    {
+      "id": "743c4f72",
+      "segments": [
+        "\"Oh, there it is.\""
+      ]
+    },
+    {
+      "id": "3e86ef9c",
+      "segments": [
+        "\"Here, go on and try it out.\""
+      ]
+    },
+    {
+      "id": "1b4a4901",
+      "segments": [
+        null,
+        "Um, is this... a potion?\""
+      ]
+    },
+    {
+      "id": "53ea2c3f",
+      "segments": [
+        "What the Warrior hands me is a potion I know all too well."
+      ]
+    },
+    {
+      "id": "4dba43e4",
+      "segments": [
+        "\"All the curse-made stuff we've seen so far―like that mansion, or showing off memories―it's always been stuff the user knows inside and out, right?\""
+      ]
+    },
+    {
+      "id": "ecaa14dd",
+      "segments": [
+        "\"Guess a curse can only spit out stuff you're already familiar with.\""
+      ]
+    },
+    {
+      "id": "cd7694ac",
+      "segments": [
+        "I'm honestly torn on whether to drink the potion he handed me. Then again, after eating that bread, it's probably too late to worry about it now. ",
+        "...I can't shake the feeling that calling it a \"curse\" just gives it a bad name."
+      ]
+    },
+    {
+      "id": "90307a4a",
+      "segments": [
+        null,
+        "what're you gonna do? You gonna accept?\""
+      ]
+    },
+    {
+      "id": "f835c656",
+      "segments": [
+        "The sudden question freezes my mind for a split second."
+      ]
+    },
+    {
+      "id": "83cf0504",
+      "segments": [
+        "Knowing full well we're on the same page, the Warrior deliberately kept it vague to test me."
+      ]
+    },
+    {
+      "id": "156f5ddf",
+      "segments": [
+        "To test what's really in my heart."
+      ]
+    },
+    {
+      "id": "2ae6ce62",
+      "en_text": "[cif=false]Refuse"
+    },
+    {
+      "id": "6c292b1a",
+      "segments": [
+        null,
+        "Nah. Actually, you don't have to answer.\""
+      ]
+    },
+    {
+      "id": "b42c0978",
+      "segments": [
+        "\"End of the day, I was just checking anyway. For all I know, maybe you've always wanted to be a Hero... ",
+        "Can't rule that out, right?\""
+      ]
+    },
+    {
+      "id": "82708278",
+      "segments": [
+        null,
+        "Nah, forget it.\""
+      ]
+    },
+    {
+      "id": "78b55e7b",
+      "segments": [
+        "I turn over the words I almost spoke. If someone asked whether I want to become a Hero... what would I say?"
+      ]
+    },
+    {
+      "id": "fb55914",
+      "en_text": "..."
+    },
+    {
+      "id": "e6b8628f",
+      "segments": [
+        "\"I have no intention of accepting their offer. I want to make that clear right now.\""
+      ]
+    },
+    {
+      "id": "37ac9bd",
+      "segments": [
+        null,
+        "It's true that I wavered, just a little.\""
+      ]
+    },
+    {
+      "id": "28762e94",
+      "segments": [
+        "\"But throwing away everything we've been through on this journey―casting aside my mission with the Search Squad―just to become a Hero... I can't bring myself to do that.\""
+      ]
+    },
+    {
+      "id": "8c8733bf",
+      "segments": [
+        null,
+        "or that heartless.\""
+      ]
+    },
+    {
+      "id": "88c0520c",
+      "segments": [
+        "\"You're the one who started this journey, so I'd respect whatever call you made.",
+        " Still, I was wondering what the hell I'd do if we ended up at odds.\""
+      ]
+    },
+    {
+      "id": "d897e120",
+      "segments": [
+        "\"I wonder what the Dropout expected me to do when they brought up an offer like that.\""
+      ]
+    },
+    {
+      "id": "b216a38b",
+      "segments": [
+        "\"Did they think I'd turn it down, or did they expect me to accept?\""
+      ]
+    },
+    {
+      "id": "8c4746d3",
+      "segments": [
+        "\"When you're pitching a deal, you don't give the other guy time to think it over. Way better for you if you corner 'em at the last second.\""
+      ]
+    },
+    {
+      "id": "da76c3eb",
+      "segments": [
+        "\"That casino owner who talked me into gambling way back pulled the exact same trick. All, 'If you don't play right now, somebody else might walk off with the prize!'\""
+      ]
+    },
+    {
+      "id": "7168df6",
+      "segments": [
+        "\"So they didn't necessarily want me to become a Hero?\""
+      ]
+    },
+    {
+      "id": "515cc101",
+      "segments": [
+        "\"Yeah. Bet they had some other angle in mind.\""
+      ]
+    },
+    {
+      "id": "dc8b487e",
+      "segments": [
+        "\"Eh, probably just trying to mess with us―?\""
+      ]
+    },
+    {
+      "id": "4b899d72",
+      "segments": [
+        "\"After all, this is the Mage's nemesis we're talking about.\""
+      ]
+    },
+    {
+      "id": "f4685e69",
+      "segments": [
+        "\"Gotta have one seriously twisted personality to match.\""
+      ]
+    },
+    {
+      "id": "bf72f8fd",
+      "segments": [
+        "\"So that's what you think of the Mage.\""
+      ]
+    },
+    {
+      "id": "a0ef6b5a",
+      "segments": [
+        "\"Still, doing it purely to mess with us... ",
+        "seems a little far-fetched.\""
+      ]
+    },
+    {
+      "id": "96d41ab0",
+      "segments": [
+        "\"Hey, we're talkin' about the Mage here...\""
+      ]
+    },
+    {
+      "id": "8b917d26",
+      "segments": [
+        "\"Other than that... maybe my charm finally got through to 'em.\""
+      ]
+    },
+    {
+      "id": "bb651960",
+      "segments": [
+        "\"Like, maybe they got hung up on me and came sniffing around to scout me out.\""
+      ]
+    },
+    {
+      "id": "20d1bb1",
+      "segments": [
+        "\"They did seem pretty fixated on you, I'll admit.\""
+      ]
+    },
+    {
+      "id": "d0b6fa5",
+      "segments": [
+        "\"Wait, if that's true, how'd they even know I was out here? Think they're watching us from somewhere?\""
+      ]
+    },
+    {
+      "id": "89d7ae74",
+      "segments": [
+        null,
+        "No way.\""
+      ]
+    },
+    {
+      "id": "30af0df",
+      "segments": [
+        "Even as I say it, I can't help glancing around."
+      ]
+    },
+    {
+      "id": "d5f3940",
+      "segments": [
+        "For now, at least, all that moves nearby are the shadows of fish."
+      ]
+    },
+    {
+      "id": "5d6a17b7",
+      "segments": [
+        "You don't have to answer."
+      ]
+    },
+    {
+      "id": "de2317a5",
+      "segments": [
+        "The fact that hearing him say that made me feel relieved must mean I'm still torn."
+      ]
+    },
+    {
+      "id": "b4768c39",
+      "segments": [
+        "The chance that I could become a Hero―that offer really has shaken me."
+      ]
+    },
+    {
+      "id": "4f728c8f",
+      "segments": [
+        "That's why I can't reject it right now. ",
+        "At the very least, I need a little more time to think it over."
+      ]
+    },
+    {
+      "id": "ea78d906",
+      "segments": [
+        "\"Everybody's got some wish tucked away inside 'em, don't they?\""
+      ]
+    },
+    {
+      "id": "d732e4cb",
+      "segments": [
+        "\"Besides, I could use some time to think too. ",
+        "I'm gonna throw every last thought I've got right in their face.\""
+      ]
+    },
+    {
+      "id": "194ca983",
+      "segments": [
+        "\"Alright, then―get some real rest while you've got the chance. Anyone with a flesh-and-blood body needs all the rest they can get.\""
+      ]
+    },
+    {
+      "id": "d6d57d14",
+      "segments": [
+        "\"This time on the menu... ",
+        "fish I grabbed nearby, with a side of curse bread!\""
+      ]
+    },
+    {
+      "id": "3e02c9c3",
+      "segments": [
+        "\"I'm impressed you managed to catch them while they were swimming around.\""
+      ]
+    },
+    {
+      "id": "a145c7fd",
+      "segments": [
+        "\"Just gotta snatch 'em quick―whoosh!―before they even react. ",
+        "No idea if they're actually safe to eat, though.\""
+      ]
+    },
+    {
+      "id": "4c658df9",
+      "segments": [
+        "\"Going by the species... ",
+        "they look safe enough, I think, though who knows. They're swimming in this mysterious water, after all...\""
+      ]
+    },
+    {
+      "id": "1998024c",
+      "segments": [
+        "\"Come to think of it, you haven't had a single decent meal, have ya?\""
+      ]
+    },
+    {
+      "id": "98398940",
+      "segments": [
+        "He's right. It's been nothing but mystery fish and bread conjured by a curse."
+      ]
+    },
+    {
+      "id": "df5d26fb",
+      "segments": [
+        "Even if we make it out of the Labyrinth, I might be stuck with some awful aftereffects."
+      ]
+    },
+    {
+      "id": "f20895a5",
+      "segments": [
+        "I let out a wry smile, yet reach for the bread all the same."
+      ]
+    },
+    {
+      "id": "a43438b6",
+      "segments": [
+        "\"Thanks to you, though, I haven't gone hungry.\""
+      ]
+    },
+    {
+      "id": "ecf88b44",
+      "segments": [
+        "The fish and the bread alike are happiness spun from a curse―"
+      ]
+    },
+    {
+      "id": "50771c1f",
+      "segments": [
+        "...and yet, both of them taste genuinely good."
+      ]
+    },
+    {
+      "id": "1288a457",
+      "segments": [
+        "\"Is this... ",
+        null
+      ]
+    },
+    {
+      "id": "538217f5",
+      "segments": [
+        "An endless stretch of blue―this undersea Labyrinth offers a scenery that, in a way, never changes."
+      ]
+    },
+    {
+      "id": "c722724b",
+      "segments": [
+        "Yet resting before us is what looks like a shipwreck, sunk all the way down from the light far overhead."
+      ]
+    },
+    {
+      "id": "6138319f",
+      "segments": [
+        "\"Think it's got a treasure vault or somethin'? Maybe a crazy-strong weapon hiding inside?\""
+      ]
+    },
+    {
+      "id": "c533c2da",
+      "segments": [
+        "\"I doubt it. I get the feeling there's a tough enemy lying in wait...\""
+      ]
+    },
+    {
+      "id": "28cb4477",
+      "segments": [
+        "\"Let's go check it out!\""
+      ]
+    },
+    {
+      "id": "8d3e5b59",
+      "segments": [
+        "\"Wait―no, I think that's dangerous...\""
+      ]
+    },
+    {
+      "id": "ac445fb5",
+      "segments": [
+        "\"This whole place is scenery built by a 'curse.' Just like with the Villainess... with her, we might dig up something about the Dropout in there.\""
+      ]
+    },
+    {
+      "id": "a47caf0d",
+      "segments": [
+        "\"We're gonna have to fight 'em sooner or later. I want to know whatever I can about 'em first.\""
+      ]
+    },
+    {
+      "id": "391770ec",
+      "segments": [
+        "\"You're still on the fence, aren't ya? More intel never hurts. Am I wrong?\""
+      ]
+    },
+    {
+      "id": "155487b7",
+      "segments": [
+        null,
+        "You have a point. Alright.\""
+      ]
+    },
+    {
+      "id": "16ba385e",
+      "segments": [
+        "\"Alright then...\""
+      ]
+    },
+    {
+      "id": "ca1e291d",
+      "segments": [
+        "\"Any crazy-strong weapons in heeeere―?!!!!\""
+      ]
+    },
+    {
+      "id": "5351bdb1",
+      "segments": [
+        "\"Or somethin' they're weak against―I'll take that too!!!!\""
+      ]
+    },
+    {
+      "id": "8834cc11",
+      "segments": [
+        "Shouting at the top of his lungs, the Warrior marches right into the shipwreck."
+      ]
+    },
+    {
+      "id": "5a16c389",
+      "segments": [
+        "It doesn't seem about to cave in on us. After watching for a moment to be sure, I follow him inside."
+      ]
+    },
+    {
+      "id": "4dbd376a",
+      "segments": [
+        "Inside, the shipwreck is even dimmer and colder than outside. ",
+        "The air feels a little like the mansion the Villainess conjured."
+      ]
+    },
+    {
+      "id": "79b04c69",
+      "segments": [
+        "What sets it apart from the Villainess's mansion is how badly trashed and rundown it looks."
+      ]
+    },
+    {
+      "id": "35e46ce6",
+      "segments": [
+        "\"Looked like a shipwreck, ",
+        "so we walked in, ",
+        "and yet...\""
+      ]
+    },
+    {
+      "id": "79b28eb0",
+      "segments": [
+        "Tap, tap―the Warrior's foot raps the floor as he thinks. ",
+        "He's right: the interior doesn't quite look like a shipwreck."
+      ]
+    },
+    {
+      "id": "a8ff94d6",
+      "segments": [
+        "...To my eyes, it looks like someone's house."
+      ]
+    },
+    {
+      "id": "2199be42",
+      "segments": [
+        "\"...Could this be ",
+        "the Dropout's house?\""
+      ]
+    },
+    {
+      "id": "e82925d5",
+      "segments": [
+        "I pick up one of the books scattered across the floor and wipe its cover clean. It's a tale of the Hero."
+      ]
+    },
+    {
+      "id": "ef4aa4",
+      "segments": [
+        "The dream the Dropout spoke of lies sunken and rotting here. That's the kind of place this is."
+      ]
+    },
+    {
+      "id": "6b7c79cd",
+      "segments": [
+        "\"Ugh, creepy vibes in here. Feel like I'm gonna start growing mold...\""
+      ]
+    },
+    {
+      "id": "c19e84fe",
+      "en_text": "The moment the Warrior mutters that,"
+    },
+    {
+      "id": "e82c5559",
+      "en_text": " a thunderous roar breaks out, along with the bursting of countless bubbles."
+    },
+    {
+      "id": "5b16ff30",
+      "segments": [
+        "At the exact same instant, I feel my body lift slightly off the floor."
+      ]
+    },
+    {
+      "id": "c61941bc",
+      "segments": [
+        "\"Sorry―and thank you.\""
+      ]
+    },
+    {
+      "id": "8acd0cdf",
+      "segments": [
+        "\"Nah, my bad. ",
+        "Figured I'd draw out anything hiding in here, but the bastard went straight for you instead.\""
+      ]
+    },
+    {
+      "id": "955c96eb",
+      "segments": [
+        "The Warrior must have sensed the danger first and hauled me out of the way along with himself."
+      ]
+    },
+    {
+      "id": "1a080dc8",
+      "segments": [
+        "The thought crosses my mind as I face the bizarre creature blocking our path―part dragon, part fish."
+      ]
+    },
+    {
+      "id": "7a5fde37",
+      "segments": [
+        null,
+        "I hate those eyes.\""
+      ]
+    },
+    {
+      "id": "d33bfafa",
+      "segments": [
+        "Right after the Warrior mutters those words, the fight breaks out."
+      ]
+    },
+    {
+      "id": "834f38cb",
+      "segments": [
+        "It thrashes wildly, letting out ragged shrieks. ",
+        "Once we bring the beast down, I sheathe my sword."
+      ]
+    },
+    {
+      "id": "3f7d2d40",
+      "segments": [
+        "Something about that creature seems to have stuck with the Warrior."
+      ]
+    },
+    {
+      "id": "3cc755cc",
+      "segments": [
+        "Instead of making his usual racket, he stands in silence, looking down at the fallen beast."
+      ]
+    },
+    {
+      "id": "29ef2931",
+      "segments": [
+        "The doll's body is expressionless and cold. ",
+        "Yet because the Warrior animating it is so bright, it ends up looking bright too."
+      ]
+    },
+    {
+      "id": "59ce3b3d",
+      "segments": [
+        "Still, I get the sense that the Warrior is the type to let dark feelings pool and stagnate inside him."
+      ]
+    },
+    {
+      "id": "96a75790",
+      "segments": [
+        "It's something I've gradually picked up on over the course of our journey."
+      ]
+    },
+    {
+      "id": "cbe5832f",
+      "segments": [
+        null,
+        "Just as I thought―you're one of those who wanted to become someone other than yourself, too.\""
+      ]
+    },
+    {
+      "id": "60c4f42d",
+      "segments": [
+        "At the sudden sound of a voice, I spin around."
+      ]
+    },
+    {
+      "id": "5d4cc9d7",
+      "segments": [
+        "Striking right after a battle, when exhaustion hits hardest―only natural for an enemy."
+      ]
+    },
+    {
+      "id": "ebb4676d",
+      "segments": [
+        "Raising my guard, I grip my sword tightly to jolt my battered body back into action."
+      ]
+    },
+    {
+      "id": "85436cc8",
+      "segments": [
+        null,
+        "I didn't come here to fight―not yet.\""
+      ]
+    },
+    {
+      "id": "ced82e61",
+      "segments": [
+        "\"After all, there's still a chance you'll join my side.\""
+      ]
+    },
+    {
+      "id": "73fd0d24",
+      "segments": [
+        "\"You get it, don't you? As long as you don't turn me down on the spot, I have every excuse to put off fighting you.\""
+      ]
+    },
+    {
+      "id": "30d89cb",
+      "segments": [
+        null,
+        "Then it's me you've got business with.\""
+      ]
+    },
+    {
+      "id": "f99be789",
+      "segments": [
+        "Before I can ask why they're here, the Warrior reads right through them."
+      ]
+    },
+    {
+      "id": "36982679",
+      "segments": [
+        "And the Dropout doesn't deny it."
+      ]
+    },
+    {
+      "id": "780f1ebd",
+      "segments": [
+        null,
+        "Nobody gets to choose how they're born.\""
+      ]
+    },
+    {
+      "id": "3e8ebf76",
+      "segments": [
+        "\"Not their abilities, not their traits.",
+        " ...Nor their parents, nor their family.\""
+      ]
+    },
+    {
+      "id": "e24cbab3",
+      "segments": [
+        "The Dropout surveys the dim room, then looks down at the slain monster, their eyes clouding over. ",
+        "This is a shipwreck―proof that the Dropout's dream rotted and sank."
+      ]
+    },
+    {
+      "id": "4543e2bb",
+      "segments": [
+        "...And that monster must be what sank it."
+      ]
+    },
+    {
+      "id": "2ad8ee4f",
+      "segments": [
+        "\"Every once in a while, someone's birth and talent happen to line up with what they want to do―with how they want to live.\""
+      ]
+    },
+    {
+      "id": "6c1049d1",
+      "segments": [
+        "\"In reality, though, far more often they don't.\""
+      ]
+    },
+    {
+      "id": "84e54f64",
+      "segments": [
+        "\"You love something, you dream of it, you want to do it―and your own talent just can't keep up.\""
+      ]
+    },
+    {
+      "id": "f15ebbf",
+      "segments": [
+        "\"Then on the flip side, you turn out to have an unmatched aptitude for something you don't even care for.\""
+      ]
+    },
+    {
+      "id": "854a1833",
+      "segments": [
+        "\"Even knowing it'll be painful, you can still chase after what you long for.\""
+      ]
+    },
+    {
+      "id": "4bf128b3",
+      "segments": [
+        "\"Yet there are times when you're not even allowed to do that, aren't there?\""
+      ]
+    },
+    {
+      "id": "8eb88cce",
+      "segments": [
+        null,
+        "Isn't that right, Warrior?\""
+      ]
+    },
+    {
+      "id": "fbe543f6",
+      "segments": [
+        null,
+        "Yeah... guess so.\""
+      ]
+    },
+    {
+      "id": "3deef7e1",
+      "segments": [
+        "\"For me, ",
+        "from the day I was born, ",
+        "fighting was already laid out as my lot in life.\""
+      ]
+    },
+    {
+      "id": "fb41a479",
+      "segments": [
+        "\"It's not like I ever loved fighting or dreamed of doing it. ",
+        "I do it 'cause there's nobody else who can take my place.\""
+      ]
+    },
+    {
+      "id": "7a6aa8dc",
+      "segments": [
+        "\"'Cause I was good enough at it to get called the Warrior. ",
+        "'Cause at the end of the day, it's faster if I just do it myself. ",
+        "'Cause I can pull it off better than everyone around me, better than my superiors, better than my own family.\""
+      ]
+    },
+    {
+      "id": "bf5ffbde",
+      "segments": [
+        "\"Even packed on piles of bulging muscle just to get the job done!!!!\""
+      ]
+    },
+    {
+      "id": "dfa278a2",
+      "segments": [
+        null,
+        "If I had the choice... ",
+        "I'd rather have been cute, though.\""
+      ]
+    },
+    {
+      "id": "b4b36958",
+      "segments": [
+        "The Warrior ends his thought, letting the words sink in. ",
+        "That's the real reason he never despairs over what happened to him. ",
+        "The reason he longs so fiercely for something to change―and why he can wield the power of a \"curse.\""
+      ]
+    },
+    {
+      "id": "f6eb5769",
+      "segments": [
+        "Yet beneath all those feelings, what is it the Warrior truly wants in the end?"
+      ]
+    },
+    {
+      "id": "b2703ad4",
+      "segments": [
+        "\"Now it all makes sense.\""
+      ]
+    },
+    {
+      "id": "7f76bf5a",
+      "segments": [
+        "\"You wanted to change your lot, so you ended up with a weak body...",
+        null,
+        "and just like us, gained an affinity for the power of curses.\""
+      ]
+    },
+    {
+      "id": "9c11b8bc",
+      "segments": [
+        "\"Guess that's the gist of it.\""
+      ]
+    },
+    {
+      "id": "2e543724",
+      "segments": [
+        null,
+        "So, what're you gonna do now that you've dug all that up? ",
+        "Your big pitch for recruiting us―having curse powers―just went right out the window...",
+        " And calling me out sure ain't gonna slow me down.\""
+      ]
+    },
+    {
+      "id": "11a6227d",
+      "segments": [
+        "\"Come now. It's nothing like that. ",
+        "If I were willing to stoop to any dirty scheme, you of all people know I'd have much better ways to go about it.\""
+      ]
+    },
+    {
+      "id": "38444380",
+      "segments": [
+        "\"This was... ",
+        "well, call it a kind of empathy. I just wanted to ask someone else who wields the same power.\""
+      ]
+    },
+    {
+      "id": "3dbb08d4",
+      "segments": [
+        null,
+        "And yet, even knowing all that...\""
+      ]
+    },
+    {
+      "id": "74eddbc3",
+      "segments": [
+        "\"I still envy you, and I can't see you as the same kind of person as me.\""
+      ]
+    },
+    {
+      "id": "2138761e",
+      "segments": [
+        "\"Well, nowadays I'm a doll, after all!!!\""
+      ],
+      "note": "Wordplay on Dropout's 'onaji hito' ('same kind of person/human') in the previous line and Warrior's 'ningyou' ('doll', literally 'human figure')."
+    },
+    {
+      "id": "7c4b5928",
+      "segments": [
+        "\"Haha, ",
+        "you really are a little like that Mage.\""
+      ]
+    },
+    {
+      "id": "c60137b3",
+      "segments": [
+        "\"No matter how hard you struggle, you'll never be ordinary.",
+        " And yet you're full of such privileged worries.\""
+      ]
+    },
+    {
+      "id": "8bee83df",
+      "segments": [
+        null,
+        "If I had to point out one difference... let's see.\""
+      ]
+    },
+    {
+      "id": "cf448de4",
+      "segments": [
+        "\"She never had a finish line to begin with, whereas you hated running in the first place. That's the difference, I'd say.\""
+      ]
+    },
+    {
+      "id": "5f70ecd",
+      "segments": [
+        "\"You and the Mage both―nothing but overcomplicated nonsense out of you two.\""
+      ]
+    },
+    {
+      "id": "d75b8d8",
+      "segments": [
+        "\"Keep it simple―",
+        "just say 'I can't stand you.'\""
+      ]
+    },
+    {
+      "id": "7cac57f",
+      "segments": [
+        "Without answering, the Dropout leaves behind only a single line―\"I'll be waiting.\"―",
+        "and vanishes into the dark undersea Labyrinth."
+      ]
+    }
+  ]
+}

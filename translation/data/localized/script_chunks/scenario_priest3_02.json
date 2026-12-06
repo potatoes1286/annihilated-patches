@@ -1,0 +1,757 @@
+{
+  "chunk_name": "scenario_priest3_02",
+  "entries": [
+    {
+      "id": "df7601e",
+      "segments": [
+        "\"Being able to light a campfire underwater... it feels rather strange, doesn't it?\""
+      ]
+    },
+    {
+      "id": "839a5614",
+      "segments": [
+        "The light shimmering through the water mirrors my own restless heart, with nowhere to settle."
+      ]
+    },
+    {
+      "id": "220dad70",
+      "segments": [
+        "The questions I truly want to ask never leave my lips; instead, I toss idle, pointless ones at the Priest."
+      ]
+    },
+    {
+      "id": "5d60a47",
+      "segments": [
+        "\"Our clothes don't even seem to get wet, and swinging my sword feels just the same as it does on land.\""
+      ]
+    },
+    {
+      "id": "fe419bde",
+      "segments": [
+        "\"It looks like we're underwater, yet there isn't actually water filling this place, is there?\""
+      ]
+    },
+    {
+      "id": "699379cb",
+      "segments": [
+        "\"And... what is that light overhead, rippling like the water's surface? It couldn't possibly be light from above ground.\""
+      ]
+    },
+    {
+      "id": "ab8835fe",
+      "segments": [
+        "Gazing up from below at a sight meant to be looked down upon from above―it feels terribly warped, utterly absurd."
+      ]
+    },
+    {
+      "id": "fe2554a3",
+      "segments": [
+        "Beyond the bubbles rising with a soft gurgle shines a dazzling light... yet the bubbles never reach it."
+      ]
+    },
+    {
+      "id": "681fc9fc",
+      "segments": [
+        "\"As this place was shaped by a curse, it must reflect the world just as the Dropout perceives it.\""
+      ]
+    },
+    {
+      "id": "f8cd9f71",
+      "segments": [
+        "\"To the Dropout, the light at the surface is as distant as it looks from the ocean floor.\""
+      ]
+    },
+    {
+      "id": "76bb38b1",
+      "segments": [
+        "\"...That light blazing like the sun far above must be the embodiment of the Dropout's deepest longing.\""
+      ]
+    },
+    {
+      "id": "e0a312c5",
+      "segments": [
+        "\"Everyone needs a sun. And as a rule, the farther away it is, the more dazzling it shines.\""
+      ]
+    },
+    {
+      "id": "ea4f06f4",
+      "segments": [
+        "After speaking for a moment, the Priest slowly reaches out toward me. ",
+        "As if confirming my shape, he lightly traces along my fingertips."
+      ]
+    },
+    {
+      "id": "f3269566",
+      "segments": [
+        "Whenever I'm close and his hands are idle, he reaches out for me without fail."
+      ]
+    },
+    {
+      "id": "dd5ded0a",
+      "segments": [
+        "The sound of stirring water drifts past my ear."
+      ]
+    },
+    {
+      "id": "b7b3ddca",
+      "segments": [
+        "\"Are you injured? Please, let me take a look.\""
+      ]
+    },
+    {
+      "id": "fcc83b83",
+      "segments": [
+        "It's only a healer checking for wounds, yet it leaves me deeply uneasy. Where on earth does this restlessness come from?"
+      ]
+    },
+    {
+      "id": "eb2c7299",
+      "segments": [
+        "\"You have a small scratch right here.\""
+      ]
+    },
+    {
+      "id": "be2b7fd5",
+      "segments": [
+        "\"...That's nothing. I'm fine.\""
+      ]
+    },
+    {
+      "id": "c7eed203",
+      "segments": [
+        "On this grueling journey, there are plenty of moments when I'm tempted to lean on the Priest. Clinging to his hand makes everything far easier, yet I can't shake the feeling that I'm losing something in return."
+      ]
+    },
+    {
+      "id": "30bfffec",
+      "segments": [
+        "\"Through this journey, I want you to feel the Great God's blessing.\""
+      ]
+    },
+    {
+      "id": "cd3942b0",
+      "segments": [
+        "That's what the Priest had told me. Surely, that must be his true aim."
+      ]
+    },
+    {
+      "id": "ba4d98df",
+      "segments": [
+        "Even so, I don't understand why he wants me to believe in this so-called Great God. Does he merely want me to sink into the same madness as him, or..."
+      ]
+    },
+    {
+      "id": "b2f86f19",
+      "segments": [
+        "\"Your lips are dry. Shall I put some salve on them for you?\""
+      ]
+    },
+    {
+      "id": "9b8c93a9",
+      "segments": [
+        "\"Why do you even carry something like that around?\""
+      ]
+    },
+    {
+      "id": "8007476d",
+      "segments": [
+        "\"...Through a curse, naturally.\""
+      ]
+    },
+    {
+      "id": "211b5790",
+      "segments": [
+        "Combat and the moments that actually count aside, when we stop to rest, the Priest is unbelievably devoted."
+      ]
+    },
+    {
+      "id": "5969348d",
+      "segments": [
+        "Perhaps this is simply who he was even before he fell into madness."
+      ]
+    },
+    {
+      "id": "f60b1312",
+      "segments": [
+        "A revelation he claims to have received from the Great God―and his effort to keep that fate from coming to pass."
+      ]
+    },
+    {
+      "id": "59de83e4",
+      "segments": [
+        "If the Hero's Party sets out as they are to defeat the Demon King, each of them will lose the person dearest to them."
+      ]
+    },
+    {
+      "id": "b3ff7a97",
+      "segments": [
+        "The Hero's traveling companion, the Warrior's fiancée, the Mage's friend. The Priest is trying to change that fate. ...Supposedly."
+      ]
+    },
+    {
+      "id": "d7eed027",
+      "segments": [
+        "\"What are you doing?\""
+      ]
+    },
+    {
+      "id": "7800dfd3",
+      "segments": [
+        "\"Nothing at all―I simply wanted to get a good look at your face. You seemed quite lost in thought.\""
+      ]
+    },
+    {
+      "id": "20612ad7",
+      "segments": [
+        "\"An opportune moment, wouldn't you say? Normally you shake me off right away.\""
+      ]
+    },
+    {
+      "id": "e7164bf7",
+      "segments": [
+        "Cool, smooth gloves press against both my cheeks. Right before my eyes, the Priest's face fills my vision."
+      ]
+    },
+    {
+      "id": "30b6e6ce",
+      "segments": [
+        "\"...Please step back.\""
+      ]
+    },
+    {
+      "id": "47e71fef",
+      "segments": [
+        "...Just as I mean to shove him away, my eyes catch a jellyfish swaying gently past us."
+      ]
+    },
+    {
+      "id": "325cef70",
+      "segments": [
+        "In the end, can I really trust the Priest?"
+      ]
+    },
+    {
+      "id": "cc551c06",
+      "segments": [
+        "This choice seems complicated, yet it all comes down to that single question."
+      ]
+    },
+    {
+      "id": "a2715e23",
+      "segments": [
+        "Set out with the Dropout to become the Hero. ...Leaving the Priest behind, surely."
+      ]
+    },
+    {
+      "id": "aa4997f1",
+      "segments": [
+        "Or continue this journey as it is―even if I can't fully trust the Priest, if only to see what truly lies inside his heart."
+      ]
+    },
+    {
+      "id": "4ce0802d",
+      "segments": [
+        "Trust no one, and play into no one's schemes. Believe in myself, and myself alone."
+      ]
+    },
+    {
+      "id": "7f47d6d9",
+      "segments": [
+        "Yet the more I think about it, the more a single thought takes hold."
+      ]
+    },
+    {
+      "id": "4293ab93",
+      "segments": [
+        "There's no way I could ever leave him, is there?"
+      ]
+    },
+    {
+      "id": "2e10d11c",
+      "segments": [
+        "I was never special to begin with. It's only because of the Priest's power and guidance that I've made it this far at all."
+      ]
+    },
+    {
+      "id": "2857001",
+      "segments": [
+        "I just want to entrust my whole heart to the Priest."
+      ]
+    },
+    {
+      "id": "49b94985",
+      "segments": [
+        "Agonizing over and over, forced to find the right answer―how impossibly hard that is."
+      ]
+    },
+    {
+      "id": "9024bdc9",
+      "segments": [
+        "I want the right answer. I just want relief."
+      ]
+    },
+    {
+      "id": "9d4b479b",
+      "segments": [
+        "Leave it all to the Priest, who can always choose the right path through his divine oracles."
+      ]
+    },
+    {
+      "id": "24f2d705",
+      "segments": [
+        "Because if I do, everything is bound to turn out fine."
+      ]
+    },
+    {
+      "id": "55155643",
+      "segments": [
+        "No matter how much I turn it over, my thoughts refuse to come together."
+      ]
+    },
+    {
+      "id": "df03d94b",
+      "segments": [
+        "Still, the moment I have to give my answer is closing in."
+      ]
+    },
+    {
+      "id": "9c0271",
+      "segments": [
+        "I can't put this off forever, just drifting along like that jellyfish."
+      ]
+    },
+    {
+      "id": "20ab102d",
+      "segments": [
+        "\"What am I supposed to believe in?\""
+      ]
+    },
+    {
+      "id": "9fdec090",
+      "segments": [
+        "Testing my boundaries step by careful step, the Priest strokes my cheek."
+      ]
+    },
+    {
+      "id": "a077e739",
+      "segments": [
+        "\"Just this once, I cannot tell you everything.\""
+      ]
+    },
+    {
+      "id": "8e94a3cb",
+      "segments": [
+        "\"I need to know what it is you will choose for yourself.\""
+      ]
+    },
+    {
+      "id": "8e08593d",
+      "segments": [
+        "\"Whether you will crumble to pieces, or manage to keep your own shape.\""
+      ]
+    },
+    {
+      "id": "6c710007",
+      "segments": [
+        "Half ticklish, half terrifying―as I freeze in place, he leans in and whispers at my ear."
+      ]
+    },
+    {
+      "id": "58bb0433",
+      "segments": [
+        null,
+        "Whichever it is, ",
+        "I don't mind either way.\""
+      ]
+    },
+    {
+      "id": "314da55c",
+      "segments": [
+        "That whisper against my ear feels like a rough tongue rasping across my heart. At last, I shove the Priest away."
+      ]
+    },
+    {
+      "id": "77db991c",
+      "segments": [
+        "I lower my eyes, turning the choice over and over in my mind."
+      ]
+    },
+    {
+      "id": "71e6e423",
+      "segments": [
+        "This is something I have to decide for myself―I force my weak heart to accept it."
+      ]
+    },
+    {
+      "id": "1d6603bf",
+      "segments": [
+        "\"Let's get moving.\""
+      ]
+    },
+    {
+      "id": "ae42f82d",
+      "segments": [
+        "Deep within the Labyrinth, a huge silhouette looms at the edge of my wavering vision."
+      ]
+    },
+    {
+      "id": "9c5b5d81",
+      "segments": [
+        "As we draw closer, the shadow slowly sharpens into focus―a massive sunken ship."
+      ]
+    },
+    {
+      "id": "f675e540",
+      "segments": [
+        "\"...What is this?\""
+      ]
+    },
+    {
+      "id": "57258d7c",
+      "segments": [
+        "\"A symbol of the Dropout's failure, conjured from their overflowing curse―something of the sort, I would say.\""
+      ]
+    },
+    {
+      "id": "5ab97168",
+      "segments": [
+        "Stepping over fallen planks of wood, I slip inside through a rotted-out hole in the hull. Dimmer than outside, lit only by thin shafts of sunlight, the interior is strewn with countless books."
+      ]
+    },
+    {
+      "id": "ae326b0c",
+      "segments": [
+        "\"A ship that once sailed beneath the dazzling sun, laden with a cargo of knowledge, now lies sunken and rotting.\""
+      ]
+    },
+    {
+      "id": "3eaaf3de",
+      "segments": [
+        "\"...At the very bottom of a deep, deep sea called sorrow. That is what this sight looks like to me.\""
+      ]
+    },
+    {
+      "id": "a1d55526",
+      "segments": [
+        "I pick up a few books and flip them open. Nearly all of them are magic texts I can't make sense of, yet mixed in among them is one I recognize."
+      ]
+    },
+    {
+      "id": "58b80791",
+      "segments": [
+        null,
+        "the story of the 'Hero'...\""
+      ]
+    },
+    {
+      "id": "23411086",
+      "segments": [
+        "It's a fairy tale everyone has heard as a child. A Hero chosen by the god of light sets out to slay the Demon King. Overcoming countless trials, they succeed at last. Just a commonplace story."
+      ]
+    },
+    {
+      "id": "fa0c9013",
+      "segments": [
+        "\"If this place was shaped by the Dropout's overflowing curse―by their longing―then could this be a book they once read?\""
+      ],
+      "note": "Echoes the game's recurring ateji motif pairing the Japanese wording (curse) with the Japanese wording (feelings/longing)."
+    },
+    {
+      "id": "67852ea0",
+      "segments": [
+        "\"In all likelihood, yes.\""
+      ]
+    },
+    {
+      "id": "2063382",
+      "segments": [
+        "I gaze down at the book in silence. Was there a time when the Dropout, too, looked up to this tale, clung to hope, and pressed forward beneath that bright sun?"
+      ]
+    },
+    {
+      "id": "276e0c91",
+      "segments": [
+        "\"Though it may not be my place to say so.\""
+      ]
+    },
+    {
+      "id": "a8369d19",
+      "segments": [
+        "\"Whatever their motives may be, the Dropout's wish to save the world―and their admiration for heroes―is entirely genuine.\""
+      ]
+    },
+    {
+      "id": "8576846f",
+      "segments": [
+        "\"Of course, one might say that is precisely why my sweet nothings worked so well on them.\""
+      ],
+      "note": "Priest uses the Japanese wording (mutsugoto, 'pillow talk' / intimate sweet nothings) to describe manipulating the Dropout, underscoring his unsettlingly intimate tone."
+    },
+    {
+      "id": "7fe9a6d7",
+      "segments": [
+        "The Priest says it so lightly. Exploiting even feelings like those―what on earth is he trying to accomplish? No matter how hard I try, I can't fathom what goes on inside his head."
+      ]
+    },
+    {
+      "id": "b8221662",
+      "segments": [
+        "...As though some vital piece of information is missing."
+      ]
+    },
+    {
+      "id": "2706b953",
+      "segments": [
+        "\"...Seems we've lingered too long in the softest part of someone's heart.\""
+      ],
+      "note": "Priest momentarily drops his usual polite speech (the Japanese wording -> plain the Japanese wording) upon sensing immediate danger."
+    },
+    {
+      "id": "8a891635",
+      "en_text": "Murmuring those words, the Priest shoves me out of the way."
+    },
+    {
+      "id": "c82fd4cb",
+      "en_text": " The book flies from my hand, and before I can even wonder what he's done,"
+    },
+    {
+      "id": "feeadc93",
+      "en_text": " the spot where I was standing is swallowed whole by a gaping maw."
+    },
+    {
+      "id": "7ecd60cd",
+      "segments": [
+        "Red clouds the water. It takes me a beat to register that the Priest's arm has just been bitten off."
+      ]
+    },
+    {
+      "id": "9d330a56",
+      "segments": [
+        "\"Honestly, this calls to mind a rather unpleasant sight.\""
+      ]
+    },
+    {
+      "id": "a21d187",
+      "segments": [
+        "\"...! I'm sorry―I let my guard down!\""
+      ]
+    },
+    {
+      "id": "149921a6",
+      "segments": [
+        "\"Pay it no mind. Have I not told you that I exist to save you?\""
+      ]
+    },
+    {
+      "id": "be5d29b4",
+      "segments": [
+        "\"A cheap price to pay―just a single arm.\""
+      ]
+    },
+    {
+      "id": "ea02a1a6",
+      "segments": [
+        "\"...Your arms really do come cheap, don't they?\""
+      ]
+    },
+    {
+      "id": "d0ff054",
+      "segments": [
+        "\"How cruel of you. If you felt even a shred of guilt, it would give me an opening to exploit.\""
+      ]
+    },
+    {
+      "id": "d10132f0",
+      "segments": [
+        "While we trade dry banter, the Priest's arm regenerates completely. ",
+        "...I hate myself for feeling relieved at the sight."
+      ]
+    },
+    {
+      "id": "44a3e39a",
+      "segments": [
+        "Amid splintered wood and rising bubbles, the shipwreck's dim interior opens back up to the sunlight. Looking around, I realize the roof and walls have been torn clean away."
+      ]
+    },
+    {
+      "id": "7f44a255",
+      "segments": [
+        "Right in front of us, the monster's roar bears down."
+      ]
+    },
+    {
+      "id": "40f802dd",
+      "segments": [
+        "\"Looks like we have no choice but to fight.\""
+      ]
+    },
+    {
+      "id": "4cc66743",
+      "segments": [
+        "After barely bringing down the beast―something like a cross between a dragon and a shark―I flick my blade clean. Come to think of it, each Labyrinth has had a \"formidable foe\" like this. The Outcast's armored knight, the Villainess's maid, and now this monster."
+      ]
+    },
+    {
+      "id": "f9f6250c",
+      "segments": [
+        "\"Priest, this warped Labyrinth was reshaped by its master's curse... Have I got that right?\""
+      ]
+    },
+    {
+      "id": "996a7df9",
+      "segments": [
+        "\"Yes, quite right.\""
+      ]
+    },
+    {
+      "id": "b4aa5179",
+      "segments": [
+        "\"Then do these formidable foes we keep running into each mean something?\""
+      ]
+    },
+    {
+      "id": "c389106a",
+      "segments": [
+        "\"Who can say? Though I do believe some things are better left unknown.\""
+      ]
+    },
+    {
+      "id": "6740a3c6",
+      "segments": [
+        "I think of the maid turned into a doll. Perhaps none of these formidable foes have a pleasant origin."
+      ]
+    },
+    {
+      "id": "f194fe52",
+      "segments": [
+        "After all, this is a Labyrinth built from human curses."
+      ]
+    },
+    {
+      "id": "1fccb8c",
+      "segments": [
+        "...Still, there's no point dwelling on that now. I pick up the story of the Hero from the floor, a little dirtied from the fight."
+      ]
+    },
+    {
+      "id": "2a9d782",
+      "segments": [
+        "The stories a person reads―the favorite tales that stay in their memory―reflect who they truly are, without a trace of falsehood."
+      ]
+    },
+    {
+      "id": "c17c81",
+      "segments": [
+        "If this book still remains among all the knowledge piled up here, then the Dropout's feelings must be genuine after all."
+      ]
+    },
+    {
+      "id": "3cee7d1f",
+      "segments": [
+        "\"I want to save the world\"... If they truly mean that, maybe taking the Dropout's hand wouldn't be such a bad choice."
+      ]
+    },
+    {
+      "id": "53c04fc5",
+      "segments": [
+        "\"Come to think of it, Priest, you always step in to save me whenever I'm about to die, don't you?\""
+      ]
+    },
+    {
+      "id": "738320dc",
+      "segments": [
+        "\"Even though when I'm suffering enough to wish I were dead, you just stand there smiling.\""
+      ]
+    },
+    {
+      "id": "4eff9187",
+      "segments": [
+        "\"If you were to die on me, there would be no coming to believe in God's blessing, would there?\""
+      ]
+    },
+    {
+      "id": "2502d7cc",
+      "segments": [
+        "\"Hardship that lets you feel God's mercy is most welcome, of course, but I hardly wish for you to die.\""
+      ]
+    },
+    {
+      "id": "4901580e",
+      "segments": [
+        "Even as my doubts keep piling up, very little time remains to think in this Labyrinth at the bottom of the sea."
+      ]
+    },
+    {
+      "id": "7dff9833",
+      "segments": [
+        "\"So you made the climb.\""
+      ]
+    },
+    {
+      "id": "4fccfb32",
+      "segments": [
+        "Unlike the Outcast and the Villainess before them, the Dropout waits right at the center of the Labyrinth, blocking my path with brimming confidence."
+      ]
+    },
+    {
+      "id": "953ed468",
+      "segments": [
+        "\"Now then, let's hear your answer.\""
+      ]
+    },
+    {
+      "id": "82b5e58a",
+      "segments": [
+        "\"You've agonized over it more than enough by now. What do you want to do?\""
+      ]
+    },
+    {
+      "id": "5eb61ca8",
+      "segments": [
+        "\"No―the answer is obvious, isn't it? You're coming with me. There couldn't possibly be any other choice.\""
+      ]
+    },
+    {
+      "id": "63103e2a",
+      "segments": [
+        "The Dropout holds out a hand."
+      ]
+    },
+    {
+      "id": "22e04ec",
+      "segments": [
+        "\"Come. Save the world with us.\""
+      ]
+    },
+    {
+      "id": "bec3fb95",
+      "segments": [
+        "The time has come to put this long hesitation to rest. Hate to admit it though I do, the Priest was right―this is a crucial crossroads for me."
+      ]
+    },
+    {
+      "id": "14c59874",
+      "segments": [
+        "Whether I take their hand or refuse it, what lies ahead is bound to change."
+      ]
+    },
+    {
+      "id": "4aa59cb1",
+      "segments": [
+        "And so, I―"
+      ]
+    },
+    {
+      "id": "3cb6a585",
+      "en_text": "{zyouken1}<color=#FF6666>Look away and turn toward the Priest.</color>"
+    },
+    {
+      "id": "d0854194",
+      "en_text": "{zyouken2}I don't take their hand."
+    },
+    {
+      "id": "b0d2d6aa",
+      "en_text": "{zyouken3}I take their hand without hesitation."
+    }
+  ]
+}

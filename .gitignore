@@ -4,3 +4,15 @@ __pycache__/
 build/
 *.bundle
 *.nson
+/translation/data/extracted/
+/translation/data/work/i2_manifest.json
+/translation/data/work/i2_batches/
+/translation/data/work/script_chunks/
+/translation/data/localized/i2_batches/
+/translation/data/localized/scripts/
+/translation/data/localized/stats.json
+/translation/docs/TRANSLATOR_NOTES.md
+/translation/docs/EDITORIAL_REVIEW.md
+/translation/docs/LOCALIZATION_BIBLE.md
+/translation/docs/scripts/
+/translation/scripts/workflow_*.py

@@ -1,37 +1,39 @@
-# Annihilated
+# Annihilated patches
 
-Local gameplay patches, an offline story tracker, and save-edit tools for Steam build **26845264**.
+For Steam build **26845264**.
 
-- The unbreakable starter sword deals 1,000,000 damage to all enemies.
-- **Skip to end of map** jumps to the last tile and plays its encounter. The tutorial and the fork with two story exits keep their usual controls.
-- The camera patch levels the camera when a map or fight hands control to a story scene. It also corrects the Mage flashback when continuing an older save.
-- The [story tracker](tracker/README.md) follows route choices and endings from your local saves.
+My personal patches. Hard patches & WebUI made with GPT 6.2 Sol. Translation by Gemini 4 Neon.
+
+## Patches
+
+- English re-translation
+- English re-translation with in-game TL notes
+- Skip-to-end-of-map button (for moving about scenes quickly - does not give xp!)
+- 10,000-damage starter sword (for ending fights quickly)
+- Local scene-viewed tracker + requirements
+
+To review the original English and Japanese, [extract the text from your local installation](https://github.com/potatoes1286/annihilated-patches/tree/main/translation#extract-the-original-text).
 
 ## Build and install
 
-Close the game. From the repository root, point `GAME` at an unmodified installation of the supported build. The builder checks the input and output hashes. These commands use Python 3.12.
+Download `Annihilated-patches.zip` from [Releases](https://github.com/potatoes1286/annihilated-patches/releases/latest).
+
+On Windows, install [Python 3.12](https://www.python.org/downloads/release/python-31210/) with the default options. Extract the ZIP and double-click **Run patcher.cmd**. The first run downloads the patch dependencies.
+
+Close the game before patching. When prompted, paste the folder opened by Steam’s **Browse local files**. Start with stock game files if you installed other mods. The menu also has restore options.
+
+For the scene tracker, open the address printed by the launcher. Press Ctrl+C to stop it.
+
+On Linux or Steam Deck, run these from the extracted folder.
 
 ```sh
-GAME="/path/to/steamapps/common/Annihilated"
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python gameplay/build.py "$GAME" --output build
-.venv/bin/python gameplay/install.py "$GAME" --from build
+.venv/bin/python patch.py
 ```
 
-The installer keeps the stock catalog and startup bundle in the game’s Addressables folder. To restore an installation made with this tool, close the game and run the following command.
+## Contributing
 
-```sh
-.venv/bin/python gameplay/install.py "$GAME" --restore
-```
+Go open an issue and i'll tell my AIs to do it
 
-## Edit a save
-
-These commands write a new file and require only Python. Pick a free output path.
-
-```sh
-python3 gameplay/save_edit.py kill-outcast GameSave111.nson warrior-kill-outcast.nson
-python3 gameplay/save_edit.py level-camera GameSave075.nson level-camera.nson
-```
-
-`kill-outcast` changes the Warrior’s recorded Outcast judgment after that choice has been made. `level-camera` corrects a frame already saved with unwanted camera tilt. To use the result, place it in the game’s Saves folder with the name of a free slot, such as `GameSave077.nson`.
+I dont want to waste your time. Don't waste your precious time manually writing some code or something.

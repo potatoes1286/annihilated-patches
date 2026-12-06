@@ -1,0 +1,814 @@
+{
+  "chunk_name": "scenario_priest4_03",
+  "entries": [
+    {
+      "id": "2a6d6454",
+      "segments": [
+        "Warm blood runs further across the pale, cold steel, binding us closer still. Yet even so."
+      ]
+    },
+    {
+      "id": "6644ed2",
+      "segments": [
+        null,
+        "you say ",
+        "that...\""
+      ]
+    },
+    {
+      "id": "e0ce5018",
+      "segments": [
+        "...Even so, the Priest and I are still strangers, after all."
+      ]
+    },
+    {
+      "id": "ac5bd884",
+      "segments": [
+        "Because I could never return feelings of equal measure to a desperation that goes this far―to an emotion this unhinged."
+      ]
+    },
+    {
+      "id": "387913c6",
+      "segments": [
+        "\"You are such an earnest person. Truly.\""
+      ]
+    },
+    {
+      "id": "7ce57856",
+      "segments": [
+        "The Priest lets slip only those words, then releases the sword."
+      ]
+    },
+    {
+      "id": "36b880e5",
+      "segments": [
+        "I had finally glimpsed what lay inside the Priest, yet the more I learned, the farther away his heart seemed to drift."
+      ]
+    },
+    {
+      "id": "4212d11d",
+      "segments": [
+        "That's right―now is no time to hesitate. Keep my mind simple."
+      ]
+    },
+    {
+      "id": "87138cfc",
+      "segments": [
+        "Right now, I just have to make it out of this Labyrinth alive."
+      ]
+    },
+    {
+      "id": "25f1059b",
+      "segments": [
+        "The Priest and the red slime alike―both are unforgivable enemies, nothing more."
+      ]
+    },
+    {
+      "id": "53514e15",
+      "segments": [
+        "One stole my comrades' lives; the other toys with their corpses."
+      ]
+    },
+    {
+      "id": "ec9f9c64",
+      "segments": [
+        "\"Yes, that will do.\""
+      ]
+    },
+    {
+      "id": "c5095059",
+      "segments": [
+        "\"Come now. Only a little of this Labyrinth remains.\""
+      ]
+    },
+    {
+      "id": "a9ff67fe",
+      "segments": [
+        "The Priest says this brightly, then lets go of the sword."
+      ]
+    },
+    {
+      "id": "c4595907",
+      "segments": [
+        "Blood trickles down the blade clenched in my hand, dripping onto the burning Labyrinth that mirrors someone's rage."
+      ]
+    },
+    {
+      "id": "9507b63e",
+      "segments": [
+        "Surely nothing kindles the will to live quite like vengeance."
+      ]
+    },
+    {
+      "id": "55e68c6a",
+      "segments": [
+        "All the more so for the weak."
+      ]
+    },
+    {
+      "id": "2ec1bbcf",
+      "segments": [
+        "...Picking up the pack I set aside before the fight, I keep walking."
+      ]
+    },
+    {
+      "id": "94dbed41",
+      "segments": [
+        null,
+        "If I told you to die for my sake, would you be able to?\""
+      ]
+    },
+    {
+      "id": "2823dc5b",
+      "segments": [
+        "While we rest, my mind already crowded with unease over the Priest's demeanor, he throws that question at me."
+      ],
+      "note": "In the low-Sanity branch (Slime2SanLow onward), the protagonist's internal narration shifts from plain the Japanese wording ('the Priest') to the affectionate/deferential the Japanese wording, reflecting anxious codependent devotion."
+    },
+    {
+      "id": "c8db51e7",
+      "segments": [
+        "What answer would make the Priest's face brighten again?"
+      ]
+    },
+    {
+      "id": "44932edf",
+      "segments": [
+        "I don't know―I really don't know, yet I couldn't possibly agree to that. Because..."
+      ]
+    },
+    {
+      "id": "dc7aad48",
+      "segments": [
+        "\"No, I couldn't―if I die, then I won't be able to stay with you anymore, will I?\""
+      ]
+    },
+    {
+      "id": "52e5a2d0",
+      "segments": [
+        "\"I'll do anything. If it's for the world, for your sake, if it's needed―I'll do it. Still...\""
+      ]
+    },
+    {
+      "id": "6343bce2",
+      "segments": [
+        null,
+        "I can't bring myself to go so far as dying myself.\""
+      ]
+    },
+    {
+      "id": "690a3ca4",
+      "segments": [
+        "\"...Of course. You are... ",
+        null
+      ]
+    },
+    {
+      "id": "7342d008",
+      "segments": [
+        "In the flickering firelight, his face looks almost like a plaster statue."
+      ]
+    },
+    {
+      "id": "d268dcb9",
+      "segments": [
+        "I want to know what emotions lie beneath that face, yet right now his heart feels as cold and distant as stone."
+      ]
+    },
+    {
+      "id": "6c149c57",
+      "note": "The Japanese wording uses the soft, childlike onomatopoeia the Japanese wording ('squeeze tight'), underscoring the protagonist's regressed, clinging state at low Sanity."
+    },
+    {
+      "id": "1f29c067",
+      "segments": [
+        "My sudden words are met with a faintly surprised expression."
+      ]
+    },
+    {
+      "id": "2897ce0f",
+      "segments": [
+        "\"...How sudden. Haven't we been holding hands this whole time?\""
+      ]
+    },
+    {
+      "id": "ff0f0e3f",
+      "segments": [
+        "\"That's not enough to put me at ease.\""
+      ]
+    },
+    {
+      "id": "49ca4e61",
+      "segments": [
+        "If I can't fathom what lies inside his heart, then at the very least, I want to be close to him in body."
+      ]
+    },
+    {
+      "id": "a45a2e6c",
+      "segments": [
+        "So, giving in to my unease, I draw in close against the Priest."
+      ]
+    },
+    {
+      "id": "6b04335d",
+      "segments": [
+        "I reach around him tentatively, clutching the cloth at his back and burying my face against him, desperate to get even a fraction closer."
+      ]
+    },
+    {
+      "id": "eabb6ba3",
+      "segments": [
+        "He smells of sooty ash, and the thought that this is the Priest's own scent softens my anxiety."
+      ]
+    },
+    {
+      "id": "b0bc53ea",
+      "segments": [
+        "\"I didn't say anything wrong, did I?\""
+      ]
+    },
+    {
+      "id": "4bdbd507",
+      "segments": [
+        "\"You'll tell me I'm in the right, won't you, Priest?\""
+      ]
+    },
+    {
+      "id": "d97e862d",
+      "segments": [
+        "\"No matter who I kill, no matter who I trample, it's all for the cause.\""
+      ]
+    },
+    {
+      "id": "78509c73",
+      "segments": [
+        "\"That I'm always doing the right thing, no matter what.\""
+      ]
+    },
+    {
+      "id": "3a51b985",
+      "segments": [
+        "Pressed this close, I can't make out his expression."
+      ]
+    },
+    {
+      "id": "3dfca1ce",
+      "segments": [
+        "Still, maybe that's for the best right now. Even if I can't see inside his heart, just knowing he's right here beside me is enough."
+      ]
+    },
+    {
+      "id": "3bf3efff",
+      "segments": [
+        "It doesn't matter if I don't understand, or if I never know. As long as I know I'm following someone righteous―that's all I need."
+      ]
+    },
+    {
+      "id": "efd48839",
+      "segments": [
+        "\"Then once we kill that red slime and leave this place, will you kill many more people for my sake?\""
+      ]
+    },
+    {
+      "id": "26db0eff",
+      "segments": [
+        "\"Royalty, the princess, great merchants―the more influential they are, the better.\""
+      ]
+    },
+    {
+      "id": "656ac702",
+      "segments": [
+        "\"It is for my sake. Of course you will do it, won't you?\""
+      ]
+    },
+    {
+      "id": "3c57db",
+      "segments": [
+        "A hand gently strokes my head, and from above comes a quiet, whispering voice."
+      ]
+    },
+    {
+      "id": "78f450d9",
+      "segments": [
+        "Shutting my eyes tight against whatever lies in the Priest's heart, I nod over and over again."
+      ]
+    },
+    {
+      "id": "47b21b97",
+      "segments": [
+        "As if rubbing myself against the Priest's body. As if clinging to him for dear life."
+      ]
+    },
+    {
+      "id": "fa7575c6",
+      "segments": [
+        "\"Yes, yes.\""
+      ]
+    },
+    {
+      "id": "de4364fd",
+      "segments": [
+        "Once I leave this place, I'll kill a lot of people."
+      ]
+    },
+    {
+      "id": "29fb074d",
+      "segments": [
+        "Hearing that unthinkable \"request\"―something no sane mind could fathom―my nameless dread finally subsides."
+      ]
+    },
+    {
+      "id": "731504cf",
+      "segments": [
+        "\"And then, once it's all over... I'll be able to live with you, won't I?\""
+      ]
+    },
+    {
+      "id": "8d51479f",
+      "segments": [
+        "\"Together, until the world ends.\""
+      ]
+    },
+    {
+      "id": "bb894677",
+      "segments": [
+        "\"Yes. Surely, that is how it will be.\""
+      ]
+    },
+    {
+      "id": "8a5f2f8d",
+      "segments": [
+        "\"...Someday, surely.\""
+      ]
+    },
+    {
+      "id": "6ee700f5",
+      "segments": [
+        "As we press deeper into the crimson Labyrinth, splashes of red liquid catch my eye, spattered here and there."
+      ]
+    },
+    {
+      "id": "f310077f",
+      "segments": [
+        "Lit by the roaring flames, it looks strangely unreal―almost like fake blood."
+      ]
+    },
+    {
+      "id": "ee383fdc",
+      "segments": [
+        "\"He too must have been desperate, in his own way.\""
+      ]
+    },
+    {
+      "id": "7947ca3",
+      "segments": [
+        "\"Born as a slime―the weakest of all monsters―to survive, he surely had no choice but to smear his path with blood like this.\""
+      ]
+    },
+    {
+      "id": "9c0cbc0b",
+      "segments": [
+        "Even as he looks down at the scattered trails of blood, the Priest lets those words fall with a strange lightness."
+      ]
+    },
+    {
+      "id": "a72a5270",
+      "segments": [
+        "\"Even so, that doesn't mean I can forgive him for toying with my fallen comrades' corpses...\""
+      ]
+    },
+    {
+      "id": "398d39a7",
+      "segments": [
+        "For him and for me alike, neither of us will ever be able to forgive the other."
+      ]
+    },
+    {
+      "id": "6e1f8514",
+      "segments": [
+        "I cut that red slime down, so he will never forgive me either."
+      ]
+    },
+    {
+      "id": "417fe601",
+      "segments": [
+        "All that flickers within the crimson Labyrinth is the rage each of us carries."
+      ]
+    },
+    {
+      "id": "40b684a3",
+      "segments": [
+        "As if to affirm it, a towering silhouette appears before us."
+      ]
+    },
+    {
+      "id": "7f57fd21",
+      "segments": [
+        "\"A monster born of a curse, is it?\""
+      ]
+    },
+    {
+      "id": "a451e0d5",
+      "segments": [
+        "\"And a remarkably distinctive one, at that.\""
+      ]
+    },
+    {
+      "id": "ba610d6c",
+      "segments": [
+        "\"This must be how the world has always looked through his eyes.\""
+      ]
+    },
+    {
+      "id": "aa89f0fc",
+      "segments": [
+        "\"Or perhaps it is mere payback―an attempt to make you taste for yourself what it feels like to be killed by your own hand. That is another possibility.\""
+      ]
+    },
+    {
+      "id": "a1d4f97e",
+      "segments": [
+        "\"...As if to say: when you killed him, this is how you looked to that slime.\""
+      ]
+    },
+    {
+      "id": "74d99c20",
+      "segments": [
+        "Having brought down the giant, I watch its form vanish, as if dissolving back into the Labyrinth."
+      ]
+    },
+    {
+      "id": "53773946",
+      "segments": [
+        "If this really is an embodiment of terror born from that red slime's curse..."
+      ]
+    },
+    {
+      "id": "c8d6e6b3",
+      "segments": [
+        "Then the world seen through the eyes of a single weak slime is this horrifying."
+      ]
+    },
+    {
+      "id": "9c234724",
+      "segments": [
+        "It seemed more than enough reason to crave power―to declare he would become the Demon King."
+      ]
+    },
+    {
+      "id": "925d4f9a",
+      "segments": [
+        "Perhaps that red slime's aggressive posturing is merely the flip side of the terror buried deep inside him."
+      ]
+    },
+    {
+      "id": "92bd631",
+      "segments": [
+        "\"I'm sure it's nothing more than payback.\""
+      ]
+    },
+    {
+      "id": "9a885a93",
+      "segments": [
+        "I've glimpsed a fraction of my enemy's heart. Still, for now, I brush it aside with those words and press onward."
+      ]
+    },
+    {
+      "id": "ec2bb62b",
+      "segments": [
+        "If sympathy dulls my blade, I won't be able to finish what I came to do―or so I tell myself."
+      ]
+    },
+    {
+      "id": "2863d7e4",
+      "segments": [
+        "...Standing before the collapsed giant, I simply sheathe my sword."
+      ]
+    },
+    {
+      "id": "84904adf",
+      "segments": [
+        "No matter what threat bars my path now, nothing can stop my feet from moving forward."
+      ]
+    },
+    {
+      "id": "1cb2e9e3",
+      "segments": [
+        "I am simply going to live with the Priest forever."
+      ]
+    },
+    {
+      "id": "6964e06d",
+      "segments": [
+        "All I have to do is walk toward that future."
+      ]
+    },
+    {
+      "id": "59563d5e",
+      "segments": [
+        "\"Priest, it looks safe now. Let's move on.\""
+      ]
+    },
+    {
+      "id": "a9ae4507",
+      "segments": [
+        "The fallen giant melts away into nothing, leaving behind a strange phosphorescent glow."
+      ]
+    },
+    {
+      "id": "ae252580",
+      "segments": [
+        "So long as it's out of our way, all the better."
+      ]
+    },
+    {
+      "id": "79cb61a",
+      "segments": [
+        "Yet the Priest gazes intently at the sight."
+      ]
+    },
+    {
+      "id": "8f843528",
+      "segments": [
+        "\"...A curse can even give birth to moving, counterfeit life like this. ...Yes, surely that must be it.\""
+      ]
+    },
+    {
+      "id": "221959a9",
+      "segments": [
+        "I can't make sense of his hushed murmur, yet..."
+      ]
+    },
+    {
+      "id": "98a1250a",
+      "segments": [
+        "In the Priest's eyes, a resolve of some kind unmistakably takes shape."
+      ]
+    },
+    {
+      "id": "6087ecd9",
+      "segments": [
+        "Because he is the one I love, I feel that aura all the more sharply... and I seize his arm."
+      ]
+    },
+    {
+      "id": "7d8b11ec",
+      "segments": [
+        "\"Let's keep going. Once we get outside, once we've done what needs to be done... we're going to live together, right?\""
+      ]
+    },
+    {
+      "id": "e7e78345",
+      "segments": [
+        "There was no mistaking it―what I sensed on his face was the scent of parting, no matter how desperately I clung to him."
+      ]
+    },
+    {
+      "id": "2eef9c3c",
+      "segments": [
+        "No matter how tightly you hold on, refusing to let go, you cannot stop the heart of the one you love from drifting away."
+      ]
+    },
+    {
+      "id": "c0c2795c",
+      "segments": [
+        "They were the words of the one person I had sworn to believe in, and yet..."
+      ]
+    },
+    {
+      "id": "18a70d1d",
+      "segments": [
+        "Even as the Priest smiles and affirms it, some part of my heart cannot bring itself to believe him."
+      ]
+    },
+    {
+      "id": "3c3066c7",
+      "segments": [
+        "What was supposed to be an adventure to save people has, before I knew it, turned into an adventure to kill them."
+      ]
+    },
+    {
+      "id": "6acfd534",
+      "segments": [
+        "Leave the Labyrinth and lay waste to human towns. ",
+        "As thoroughly as possible. Someday, they'll probably call me the Demon King."
+      ]
+    },
+    {
+      "id": "556a8cad",
+      "segments": [
+        "Even so, the Priest will affirm every last deed I commit."
+      ]
+    },
+    {
+      "id": "92885f0d",
+      "segments": [
+        "The Priest acts for the salvation of the world, so no matter how many die along the way, they must be necessary sacrifices."
+      ]
+    },
+    {
+      "id": "578e2387",
+      "segments": [
+        "So I don't need to think about anything at all. ",
+        "All I have to do is carry out whatever the Priest says is necessary, for his sake."
+      ]
+    },
+    {
+      "id": "5295ba90",
+      "segments": [
+        null,
+        "Look at that face―you've completely fallen. Pisses me off.\""
+      ]
+    },
+    {
+      "id": "90a0edfd",
+      "segments": [
+        "\"Whether you like it or not makes no difference to me. Every word the Priest gives me belongs to me alone.\""
+      ]
+    },
+    {
+      "id": "b5460be0",
+      "segments": [
+        "Blade faces blade. ",
+        "My opponent is like a mirror image of myself, yet I feel not a shred of hesitation."
+      ]
+    },
+    {
+      "id": "7582593e",
+      "segments": [
+        "To get what I want, I simply kick aside anyone in my way. Nothing more to it."
+      ]
+    },
+    {
+      "id": "fd3042b6",
+      "segments": [
+        "\"Even so, the one becoming the Demon King is the great 'Red'―me! As for you...\""
+      ],
+      "note": "The Japanese wording is the red slime's name 'Red' (correcting the original translation's 'Herd'); the Japanese wording conveys grandiose self-importance."
+    },
+    {
+      "id": "70f1368c",
+      "segments": [
+        "<size=125%><B>\"Get crushed and die already!!!\"</B></size>"
+      ]
+    },
+    {
+      "id": "19b7fd5",
+      "segments": [
+        "Few words are exchanged; only the sound of charging footsteps echoes."
+      ]
+    },
+    {
+      "id": "ae03e2d",
+      "segments": [
+        "...Behind me, my sole ally shows not the slightest sign of moving."
+      ]
+    },
+    {
+      "id": "1121a514",
+      "segments": [
+        "\"Well? Did you enjoy the little road I staged for you?\""
+      ]
+    },
+    {
+      "id": "1130fd80",
+      "segments": [
+        "\"You don't need to stick with the Priest, do you? Don't you get it yet? That guy's your enemy.\""
+      ]
+    },
+    {
+      "id": "b654e71d",
+      "segments": [
+        "A shrill, grating voice screeches through the air."
+      ]
+    },
+    {
+      "id": "43ae51bb",
+      "segments": [
+        "That mass, like a red soup of vegetable scraps, binds itself together with crimson to form a barely coherent human shape."
+      ]
+    },
+    {
+      "id": "be82e9d2",
+      "segments": [
+        "\"Even if that's true, it's no reason not to cut you down.\""
+      ]
+    },
+    {
+      "id": "463a7fc",
+      "segments": [
+        "\"This time, it isn't just to cling to my own life―I'm putting everything into bringing you down.\""
+      ]
+    },
+    {
+      "id": "969ebc27",
+      "segments": [
+        "\"Everyone I've fought until now was, in a sense, a stranger to me. But...\""
+      ]
+    },
+    {
+      "id": "97101ab1",
+      "segments": [
+        "\"...for you alone, there's no need for quarter or mercy.\""
+      ]
+    },
+    {
+      "id": "a0c228ba",
+      "segments": [
+        "Only the plant of my boots against the ground and the trembling hum of steel in my clenched fist speak my fury toward the foe before me."
+      ]
+    },
+    {
+      "id": "dc74906",
+      "segments": [
+        "Until now, this sword has only cut a way through whatever calamity fell upon me. For the first time, it points squarely at an enemy."
+      ]
+    },
+    {
+      "id": "1ed0cac3",
+      "segments": [
+        "\"Whoa, whoa, hey now―don't say something so cruel! Come on, after all we've been through, you and me?\""
+      ]
+    },
+    {
+      "id": "f4cc870b",
+      "segments": [
+        "\"Shut up. You are not the one who saved me.\""
+      ]
+    },
+    {
+      "id": "5865a04c",
+      "segments": [
+        "\"...So it would seem.\""
+      ]
+    },
+    {
+      "id": "500a6b36",
+      "segments": [
+        "\"Naturally, I have no intention of showing mercy either.\""
+      ]
+    },
+    {
+      "id": "fcf300c5",
+      "segments": [
+        "\"To me, that person too is a dear childhood friend.\""
+      ]
+    },
+    {
+      "id": "db72df",
+      "segments": [
+        "\"Hahaha, guess that was a bust...\""
+      ]
+    },
+    {
+      "id": "61dfe849",
+      "segments": [
+        "\"Thought I could stir up a little bad blood and knock you two off your game.\""
+      ]
+    },
+    {
+      "id": "2b3c674f",
+      "segments": [
+        "\"Guess all I did was piss you off instead.\""
+      ]
+    },
+    {
+      "id": "3b4281dc",
+      "segments": [
+        "\"Not even a hint of hesitation about cutting down this face, this body?\""
+      ]
+    },
+    {
+      "id": "a1f67b1c",
+      "segments": [
+        "\"Aw, come on, that's just cold. Haha.\""
+      ]
+    },
+    {
+      "id": "c952ebaf",
+      "segments": [
+        "\"No helping it, then. Guess we'll just have to fight this out head-on.\""
+      ]
+    },
+    {
+      "id": "7e51e312",
+      "segments": [
+        "\"I'm Red―the elite of all slimes, the bad slime who's going to usurp the Demon King and take the throne for himself.\""
+      ],
+      "note": "The Japanese wording is the red slime's name 'Red' (correcting 'Herd'); the Japanese wording ('bad slime') playfully inverts the iconic Dragon Quest slime catchphrase the Japanese wording ('I'm not a bad slime!')."
+    },
+    {
+      "id": "a86ddbe1",
+      "segments": [
+        "\"Now just shut up and...\""
+      ]
+    },
+    {
+      "id": "627db3ed",
+      "segments": [
+        "<B><size=150%>\"Let the great 'Red' kill you already―――!!!\"</size></B>"
+      ],
+      "note": "The Japanese wording is 'Red' (correcting 'Herd')."
+    }
+  ]
+}

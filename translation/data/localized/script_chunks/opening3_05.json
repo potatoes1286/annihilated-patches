@@ -1,0 +1,816 @@
+{
+  "chunk_name": "opening3_05",
+  "entries": [
+    {
+      "id": "34b83c2",
+      "segments": [
+        "\"You're picking me, of all people...\""
+      ]
+    },
+    {
+      "id": "7ef3335f",
+      "segments": [
+        "Her quiet, exasperated gaze pierces straight through me."
+      ]
+    },
+    {
+      "id": "d02c15fe",
+      "segments": [
+        "\"You were listening to me, weren't you? ",
+        "I've lost all my magic. To put it bluntly, I'm useless.\""
+      ]
+    },
+    {
+      "id": "fab57580",
+      "segments": [
+        "\"I'd recommend asking someone else, though.\""
+      ]
+    },
+    {
+      "id": "3f3bc9a0",
+      "segments": [
+        "The Mage says that, but..."
+      ]
+    },
+    {
+      "id": "bee7a7d4",
+      "segments": [
+        "The Hero, the Warrior, the Priest―none of them can hold a normal conversation. ",
+        "To survive this brutal adventure, we need wits more than sheer strength."
+      ]
+    },
+    {
+      "id": "6ee4efd8",
+      "segments": [
+        "Maybe I just want someone to talk to. ",
+        "It might come down to something as simple as that, though..."
+      ]
+    },
+    {
+      "id": "7a9d7b57",
+      "segments": [
+        "A rational reason, and an emotional one. ",
+        "Holding both in mind, I turn the Mage's words over again."
+      ]
+    },
+    {
+      "id": "20313d31",
+      "segments": [
+        "She won't be any help in a fight, yet she can still lend me her wits. As for combat, I'll just have to fight for my life myself."
+      ]
+    },
+    {
+      "id": "9657e7c8",
+      "segments": [
+        "...Can I accept that or not? That's all there is to it."
+      ]
+    },
+    {
+      "id": "487402bd",
+      "en_text": "Go with the Mage anyway."
+    },
+    {
+      "id": "5587ec9a",
+      "en_text": "Never mind."
+    },
+    {
+      "id": "fe2ce65d",
+      "segments": [
+        "\"Even so, I still want to go with you.\""
+      ]
+    },
+    {
+      "id": "1f8b06de",
+      "segments": [
+        null,
+        "I think you'll regret it.\""
+      ]
+    },
+    {
+      "id": "c6afb68d",
+      "segments": [
+        "I've already accepted that. ",
+        "Once I've made up my mind, I won't regret it."
+      ]
+    },
+    {
+      "id": "e6e6dd97",
+      "segments": [
+        "\"I won't. I'm sure of it.\""
+      ]
+    },
+    {
+      "id": "a6155356",
+      "segments": [
+        "She lets out an exasperated sigh."
+      ]
+    },
+    {
+      "id": "594625ae",
+      "segments": [
+        "\"I'm the one who said I'd leave it to you, after all. ",
+        "If you've made up your mind, there's no point in me kicking up a fuss now.\""
+      ]
+    },
+    {
+      "id": "d06ce9c0",
+      "segments": [
+        "\"Still, let me explain what I can actually do.\""
+      ]
+    },
+    {
+      "id": "50bbd55c",
+      "segments": [
+        "\"I've lost all my magic, so figure I'm pretty much useless in a fight.\""
+      ]
+    },
+    {
+      "id": "5a3a7443",
+      "segments": [
+        "\"It doesn't take much imagination to guess how useless a mage without magic is―I'm sure you already know that much.\""
+      ]
+    },
+    {
+      "id": "6d9584f0",
+      "segments": [
+        "\"Still, it's not as if I've lost all my wits.\""
+      ]
+    },
+    {
+      "id": "50835aed",
+      "segments": [
+        "\"I've lived far longer than you have. When it comes to exploring dungeons, I'm a veteran.\""
+      ]
+    },
+    {
+      "id": "493c4bd8",
+      "segments": [
+        "\"All the hazards that crop up on an expedition, all the traps...\""
+      ]
+    },
+    {
+      "id": "9207279f",
+      "segments": [
+        "\"I know every last one of them ahead of time. I can advise you on how to handle them properly, too.\""
+      ]
+    },
+    {
+      "id": "79526017",
+      "segments": [
+        "\"In other words, I'm of some use while we're exploring.\""
+      ]
+    },
+    {
+      "id": "3fdb8008",
+      "segments": [
+        "\"You'll still be the one dealing with them in the end, of course, but things should go a lot smoother than charging in blind.\""
+      ]
+    },
+    {
+      "id": "29f387f7",
+      "segments": [
+        "\"And... let's see.\""
+      ]
+    },
+    {
+      "id": "7fd3bcac",
+      "segments": [
+        "\"I've lost my magic, sure, but I haven't forgotten how to wield it. ",
+        "If we can get hold of an external source of magic, I might still be able to cast―even if only a limited number of times.\""
+      ]
+    },
+    {
+      "id": "79623b52",
+      "segments": [
+        "\"That about covers it. You're really sure you want to head out with me?\""
+      ]
+    },
+    {
+      "id": "8235cd5e",
+      "en_text": "I'm sure. Go with the Mage."
+    },
+    {
+      "id": "5587ec9a#1",
+      "en_text": "Never mind."
+    },
+    {
+      "id": "3aa13f7d",
+      "segments": [
+        "\"Well then, steel yourself and let's go. ",
+        "To think I'd end up going along with a fool's plan like this."
+      ]
+    },
+    {
+      "id": "97fa9441",
+      "en_text": " Guess that makes me quite the fool too.\""
+    },
+    {
+      "id": "e054fb5a",
+      "segments": [
+        "Standing beside the Mage, I face the door. ",
+        "From here, the two of us will climb back up through this dark Labyrinth of the Dead."
+      ]
+    },
+    {
+      "id": "64fabc4c",
+      "segments": [
+        "Believing that we'll make it out beneath the open sky above."
+      ]
+    },
+    {
+      "id": "9490e14",
+      "segments": [
+        "\"I think that's the smart choice.\""
+      ]
+    },
+    {
+      "id": "943de973",
+      "segments": [
+        "With a faintly self-mocking smile, she gives a light wave of her hand."
+      ]
+    },
+    {
+      "id": "3e31e776",
+      "segments": [
+        "If not the Mage, then who else should I choose?"
+      ]
+    },
+    {
+      "id": "f06d0c1e",
+      "segments": [
+        "A quiet creak echoes through the heavy depths of the dark. ",
+        "This is the second time I've opened this door."
+      ]
+    },
+    {
+      "id": "f638b62c#1",
+      "segments": [
+        "Yet both times, the feeling as it opens is the same."
+      ]
+    },
+    {
+      "id": "dae6c03b#1",
+      "segments": [
+        "Hope. Keeping that single word lit within my heart."
+      ],
+      "note": "JP literally says the Japanese wording ('those two characters', referring to the two kanji of the Japanese wording, hope), adapted naturally to the source wording."
+    },
+    {
+      "id": "aaa555bb",
+      "segments": [
+        "\"As long as we don't smash any jars and make a racket, the road ahead should be peaceful for a while. No need to get so worked up.\""
+      ]
+    },
+    {
+      "id": "c6c35481",
+      "segments": [
+        "The Mage speaks up, giving a few light pats to my shoulder, stiff and trembling with fear."
+      ]
+    },
+    {
+      "id": "66f35513",
+      "segments": [
+        "\"The ones who trapped us here would never expect us, 'annihilated' as we are",
+        "... to come climbing back up through this Labyrinth.\""
+      ],
+      "note": "JP puts the Japanese wording (hiragana for the game's title, Annihilated) in quotes, underscoring the irony that the party was rendered functionally wiped out without actually dying."
+    },
+    {
+      "id": "83ceac36",
+      "segments": [
+        "The Mage narrows her overcast eyes and gazes ahead into the darkness."
+      ]
+    },
+    {
+      "id": "4080638f",
+      "segments": [
+        "\"Remember how I told you whoever did this knows us well?\""
+      ]
+    },
+    {
+      "id": "405a938b",
+      "segments": [
+        "\"Um, if I remember right, because they knew about the Hero's Blessing, they chose to incapacitate you instead of killing you...\""
+      ]
+    },
+    {
+      "id": "ce0fd984",
+      "segments": [
+        "\"Looks like you've got a pretty good memory. ",
+        "Or did you just happen to remember that part?\""
+      ]
+    },
+    {
+      "id": "68133552",
+      "segments": [
+        "\"I didn't mention it back there since it seemed beside the point, but every last one of them was someone we knew.\""
+      ]
+    },
+    {
+      "id": "8f7b23fd#1",
+      "segments": [
+        "\"...Why drive you this far into a corner, only to let you go?\""
+      ]
+    },
+    {
+      "id": "e47b29ba#1",
+      "segments": [
+        "The Mage told me they'd been all but 'annihilated.' ",
+        "Yet not a single one of them has actually been killed. ",
+        "And whatever monsters attacked them are nowhere to be found down here, either."
+      ],
+      "note": "JP writes the Japanese wording (zenmetsu, 'annihilated'―the game's title) in hiragana with quotation brackets, underscoring the ironic gap between being functionally wiped out and still being alive."
+    },
+    {
+      "id": "a8ad610#1",
+      "segments": [
+        "\"Right.\""
+      ]
+    },
+    {
+      "id": "3da8b253#1",
+      "segments": [
+        "\"Whoever attacked us―I think they understood the 'Hero's Blessing' all too well.\""
+      ]
+    },
+    {
+      "id": "91a2fa35#1",
+      "segments": [
+        "\"'The Hero's Blessing'?\""
+      ]
+    },
+    {
+      "id": "9361fd9#1",
+      "segments": [
+        "I've never even heard of such a thing."
+      ]
+    },
+    {
+      "id": "32a0230e#1",
+      "segments": [
+        "In the first place, an ordinary person like me would never have gotten this close to the Hero―let alone heard about their circumstances and inner workings―if not for a situation like this."
+      ]
+    },
+    {
+      "id": "c4f54f37#1",
+      "segments": [
+        "\"The Hero's Party―we're immortal.\""
+      ]
+    },
+    {
+      "id": "ceb738d0#1",
+      "segments": [
+        "\"We've made a pact with this world's Reaper. Until the crisis threatening the world is over, even if we die, we come right back in the exact state we were in moments before.\""
+      ]
+    },
+    {
+      "id": "8a0cca81#1",
+      "segments": [
+        "\"Say I killed myself right now―I'd come back just like this.\""
+      ]
+    },
+    {
+      "id": "fb0806cd#1",
+      "segments": [
+        "\"...Even if I starved to death, it'd be the same.",
+        " I'd just end up dying over and over in a state where I couldn't even move―so I'd kill myself before it got that far, to reset myself to just before.\""
+      ]
+    },
+    {
+      "id": "fcce824e#1",
+      "segments": [
+        "Just picturing that hellish cycle makes me want no part of it. ",
+        "What about me, though? Would I at least be able to die normally? ",
+        "Or have I already been roped into the Hero's Party?"
+      ]
+    },
+    {
+      "id": "ec75b03c#1",
+      "segments": [
+        "\"Some people call that immortality the Hero's Blessing.",
+        " Only a handful should even know about it, though live long enough and it's easy enough to find out.\""
+      ]
+    },
+    {
+      "id": "a6d8eb6#1",
+      "segments": [
+        "\"So if you wanted to 'annihilate' a party like ours, leaving us alive and trapping us in an unwinnable checkmate like this makes complete sense.\""
+      ]
+    },
+    {
+      "id": "eab94bb7#1",
+      "segments": [
+        "\"We weren't spared―we were abandoned here by design.\""
+      ]
+    },
+    {
+      "id": "3f4029ad",
+      "segments": [
+        "\"...No wonder they know us so well. ",
+        "One of them used to be a member of our party, after all.\""
+      ]
+    },
+    {
+      "id": "d5f441f4",
+      "segments": [
+        "\"A former party member?\""
+      ]
+    },
+    {
+      "id": "a1f8b356",
+      "segments": [
+        "\"He was our party's thief. Good at lockpicking and scouting―he was a huge help to us at first, though...\""
+      ]
+    },
+    {
+      "id": "765ef3ab",
+      "segments": [
+        "\"Once I learned an unlocking spell, honestly, we didn't really have any use for him anymore.\""
+      ]
+    },
+    {
+      "id": "206043c3",
+      "segments": [
+        "\"So we told him, 'Sorry, we don't need you here anymore, go somewhere else,' and kicked him out.\""
+      ]
+    },
+    {
+      "id": "f4ff4e02",
+      "segments": [
+        null,
+        "How could you...!!\""
+      ]
+    },
+    {
+      "id": "5f10b1fa",
+      "segments": [
+        "\"Going to tell me that was cruel? ",
+        "How could we drag unnecessary hands along on a journey? ",
+        "There's no reason to risk lives for nothing.\""
+      ]
+    },
+    {
+      "id": "28fb057d",
+      "segments": [
+        "\"Dragging someone useless along with you―I'd say that's far crueler.\""
+      ]
+    },
+    {
+      "id": "e0d730a6",
+      "segments": [
+        "\"...Still, I suppose someone who's willingly dragging along a useless companion wouldn't understand that.\""
+      ]
+    },
+    {
+      "id": "c2b36ddf",
+      "segments": [
+        "With a flippant \"haha,\" the Mage plants the staff in her hand, sending its echo ringing alongside her footsteps."
+      ]
+    },
+    {
+      "id": "e1fa41c4",
+      "segments": [
+        null,
+        "The Mage never stops spitting out barbed remarks."
+      ]
+    },
+    {
+      "id": "ca4a2f57",
+      "segments": [
+        "So I―"
+      ]
+    },
+    {
+      "id": "89c330e7",
+      "en_text": "Isn't that staff useless now too?"
+    },
+    {
+      "id": "9565b113",
+      "en_text": "You're not useless."
+    },
+    {
+      "id": "b9375e39",
+      "segments": [
+        "\"Isn't that staff of yours useless now too?\""
+      ]
+    },
+    {
+      "id": "d712f21a",
+      "segments": [
+        "The staff the Mage still carries in her hand, same as ever. ",
+        "She has no use for it anymore, now that she can't cast magic."
+      ]
+    },
+    {
+      "id": "5afe40f6",
+      "segments": [
+        "If she still holds onto it, it must be out of attachment, or lingering regret―",
+        "something like that must still cling to it."
+      ]
+    },
+    {
+      "id": "833f64e2",
+      "segments": [
+        "\"You've got quite the mouth on you for someone with such an innocent face.\""
+      ]
+    },
+    {
+      "id": "71a59345",
+      "segments": [
+        "She narrows her pale, clouded eyes with a wince. ",
+        "Her fingers seem to tighten around the staff."
+      ]
+    },
+    {
+      "id": "d266f943",
+      "segments": [
+        "\"Ah, no, I...\""
+      ]
+    },
+    {
+      "id": "712ed12a",
+      "segments": [
+        "I start to deny it―to say that's not what I meant. ",
+        "Still, can I honestly say that's true?"
+      ]
+    },
+    {
+      "id": "545f90eb",
+      "segments": [
+        "Because she kept throwing barbed words at me, some part of me definitely wanted to sting her back, even a little."
+      ]
+    },
+    {
+      "id": "a4c2d22d",
+      "segments": [
+        "\"You're right―this staff is useless now too. ",
+        "Even so, it's better than going empty-handed, so I keep it.\""
+      ]
+    },
+    {
+      "id": "f9ef5926",
+      "segments": [
+        "\"Rest assured, I'm not carrying it around for any sentimental reason like you're imagining.\""
+      ]
+    },
+    {
+      "id": "86335494",
+      "segments": [
+        "That didn't look like the reaction of someone who doesn't care. ",
+        "...I decide to hold off on saying that back, for now."
+      ]
+    },
+    {
+      "id": "473bbe76",
+      "segments": [
+        "<B>\"You're not useless!\"</B>"
+      ]
+    },
+    {
+      "id": "cfe41b13",
+      "segments": [
+        "I reject her claim outright. ",
+        "Every one of the Mage's barbed words is turned back on herself too. ",
+        "Just because she lost her magic―only because of that."
+      ]
+    },
+    {
+      "id": "110d01cc",
+      "segments": [
+        "She shouldn't have to be so cruel as to call herself useless."
+      ]
+    },
+    {
+      "id": "21ed95cc",
+      "segments": [
+        "\"How I happen to look to you―now that's what's truly useless.\""
+      ]
+    },
+    {
+      "id": "b71b83e7",
+      "segments": [
+        "\"You ought to look a little closer at the facts. ",
+        "Though since this is your first adventure, maybe it can't be helped.\""
+      ]
+    },
+    {
+      "id": "6dcb5061",
+      "segments": [
+        "\"When you get a stronger weapon, you don't need the old one anymore. ",
+        "Once you move on to the next town, you've got no use for the last one either. ",
+        "...A journey is just throwing one thing away after another.\""
+      ]
+    },
+    {
+      "id": "7d98e195",
+      "segments": [
+        "\"End up with something you can't throw away, and you'll die young.\""
+      ]
+    },
+    {
+      "id": "af4aeb18",
+      "segments": [
+        "All of the Mage's words trace back to some single root. ",
+        "For all she talks about throwing one thing away after another, she probably hasn't thrown away a single piece of her own past."
+      ]
+    },
+    {
+      "id": "ff81f4fe",
+      "segments": [
+        "I don't have enough time, or enough of the facts. ",
+        "Not for a newcomer like me to overturn the conclusions she's spent so long reaching herself."
+      ]
+    },
+    {
+      "id": "53c112c5",
+      "segments": [
+        "\"I definitely won't die young, and I won't regret this either.\""
+      ]
+    },
+    {
+      "id": "6d590459",
+      "segments": [
+        "It feels like no more words are needed."
+      ]
+    },
+    {
+      "id": "1319c17f",
+      "segments": [
+        "She gives no reply."
+      ]
+    },
+    {
+      "id": "1e2f1ea2",
+      "segments": [
+        "She turns her back and starts walking, as if the conversation is over."
+      ]
+    },
+    {
+      "id": "fa76177e",
+      "segments": [
+        "\"What's the matter? You're the one who's going to protect me, aren't you? ",
+        "You dragged me out here, so take responsibility for it.\""
+      ]
+    },
+    {
+      "id": "52a93a27",
+      "segments": [
+        null,
+        "Yes.\""
+      ]
+    },
+    {
+      "id": "e1340deb",
+      "segments": [
+        "I brought her along because I can actually talk to her, yet the Mage clearly has a difficult streak of her own."
+      ]
+    },
+    {
+      "id": "b3644f08",
+      "segments": [
+        "With a wry smile, I step forward into the darkness ahead."
+      ]
+    },
+    {
+      "id": "3c970f1e",
+      "segments": [
+        "\"To place your faith in the power of the Great God―",
+        "one could scarcely ask for a finer choice.\""
+      ]
+    },
+    {
+      "id": "21e97cd9",
+      "segments": [
+        "After agonizing over it, I choose the Priest."
+      ]
+    },
+    {
+      "id": "7067cdea",
+      "segments": [
+        "Even if both his eyes and his faith are clouded with the murk of madness, he's still a man of the cloth."
+      ]
+    },
+    {
+      "id": "9332cdde",
+      "segments": [
+        "If my goal is to make it out of this brutal Labyrinth alive, healing magic should be ideal."
+      ]
+    },
+    {
+      "id": "fd9709bf",
+      "segments": [
+        "\"Amidst the trials the two of us shall walk together,",
+        " you too will surely come to believe in the Great God.\""
+      ]
+    },
+    {
+      "id": "64d3284a",
+      "segments": [
+        "By the same token, this journey is going to be a battle against my own mind even more than my body. ",
+        "I think that to myself as I look up into his eyes―dark whirlpools threatening to pull me in."
+      ]
+    },
+    {
+      "id": "18d302c0",
+      "segments": [
+        null,
+        "That said, let me see... ",
+        "there is a small matter I ought to tell you beforehand.\""
+      ]
+    },
+    {
+      "id": "90c84ac6",
+      "segments": [
+        "\"I can wield healing magic. ",
+        "Yes―an unmistakable miracle of the Great God, a power able to defy all of creation.\""
+      ]
+    },
+    {
+      "id": "f3d1b9f5",
+      "segments": [
+        "\"However, I am God's mouthpiece. ",
+        "It must be you yourself who faces every trial ahead.\""
+      ]
+    },
+    {
+      "id": "dc66ee41",
+      "segments": [
+        "\"I will never step in front of you.\""
+      ]
+    },
+    {
+      "id": "2d26ab05",
+      "segments": [
+        "\"Should you wish it, I will gladly heal your wounds. ",
+        "Yet I will never take them in your stead.\""
+      ]
+    },
+    {
+      "id": "397be8c9",
+      "segments": [
+        null,
+        "To put it simply, as one would to a child, I will always follow behind you.\""
+      ]
+    },
+    {
+      "id": "155ba0b1",
+      "segments": [
+        "\"Strictly rear guard, you might say.\""
+      ]
+    },
+    {
+      "id": "c6dd0d5f",
+      "segments": [
+        "Mad as his proposal sounds, there's a sliver of sense to it."
+      ]
+    },
+    {
+      "id": "5d214e5a",
+      "segments": [
+        "Rather than letting the healer fall, it's better for anyone else to serve as the sacrifice."
+      ],
+      "note": "JP uses the Japanese wording (suteishi, literally a 'sacrificial stone' in Go), meaning an expendable pawn sacrificed for strategic advantage."
+    },
+    {
+      "id": "91fec229",
+      "segments": [
+        "Still, that means what awaits me is an endless road of pain,"
+      ]
+    },
+    {
+      "id": "4c9683d4",
+      "segments": [
+        "and I'll never be able to share it with the one walking beside me."
+      ]
+    },
+    {
+      "id": "e0f81d0f",
+      "segments": [
+        null,
+        "That's...\""
+      ]
+    },
+    {
+      "id": "ab0cf69d",
+      "segments": [
+        "\"Have you come to your answer?\""
+      ]
+    },
+    {
+      "id": "70f5cee2",
+      "en_text": "...I have."
+    },
+    {
+      "id": "256efad5",
+      "en_text": "{tempCif}Please, let me think it over again."
+    },
+    {
+      "id": "334feaed",
+      "en_text": "...I understand."
+    },
+    {
+      "id": "a6cf0e18",
+      "en_text": "{tempCif}Please give me a moment to think."
+    }
+  ]
+}

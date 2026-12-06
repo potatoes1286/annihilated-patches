@@ -1,0 +1,866 @@
+{
+  "chunk_name": "scenario_priest2_03",
+  "entries": [
+    {
+      "id": "acbd1e62",
+      "segments": [
+        "The mansion holds all sorts of rooms, surely mirroring the layout of its original owner's estate."
+      ]
+    },
+    {
+      "id": "aa78982a",
+      "segments": [
+        "\"Welcome! Welcome, one and all!\""
+      ],
+      "note": "Dealer's dialogue is written entirely in halting, comma-broken katakana in JP to evoke a mechanical, puppet-like cadence beneath a bright showman greeting."
+    },
+    {
+      "id": "a66192e5",
+      "segments": [
+        "Even knowing what kind of place this is, anyone would be thrown off after cautiously pushing open a door only to be greeted so cheerfully."
+      ]
+    },
+    {
+      "id": "730fe344",
+      "segments": [
+        "Every corner of the room is decked out in bright colors and packed with all kinds of games."
+      ]
+    },
+    {
+      "id": "87a08090",
+      "segments": [
+        "Every last one chimes with a gaudy cheer that feels far too hollow―including, of course, the servant-like puppet standing before us."
+      ]
+    },
+    {
+      "id": "d7bd31a7",
+      "segments": [
+        "\"Ah, it seems this is a game room.\""
+      ]
+    },
+    {
+      "id": "11997833",
+      "segments": [
+        "The Priest wanders around looking over the game tables with evident amusement. All sorts of games line the room, yet every single one is meant for a single player."
+      ]
+    },
+    {
+      "id": "2f616398",
+      "segments": [
+        "A picture comes to mind: a lone girl sitting before a slot machine in this glittering, clamorous room, hollowly spinning the reels. Did all this noise ever ease her loneliness, even a little?"
+      ]
+    },
+    {
+      "id": "890fb47d",
+      "segments": [
+        "\"You can talk, then.\""
+      ]
+    },
+    {
+      "id": "449cec94",
+      "segments": [
+        "\"Yes. It is... necessary, in order to run the games.\""
+      ]
+    },
+    {
+      "id": "4d8d08d1",
+      "segments": [
+        "\"This servant is no different from the game machines in here.\""
+      ]
+    },
+    {
+      "id": "51722faf",
+      "segments": [
+        "\"Merely a talking game machine... A puppet of hers, assigned that role.\""
+      ]
+    },
+    {
+      "id": "d21109b8",
+      "segments": [
+        "Standing beside the billiard table, the Priest pulls a cue from nearby."
+      ]
+    },
+    {
+      "id": "d51818a6",
+      "segments": [
+        "I'm not sure whether it suits his image or not, though the way he takes his stance looks surprisingly natural."
+      ]
+    },
+    {
+      "id": "779f64ab",
+      "segments": [
+        "Since I started talking to this puppet, I suppose he's just killing a bit of time while I do."
+      ]
+    },
+    {
+      "id": "a4af0189",
+      "segments": [
+        null,
+        "...Ah, a name...\""
+      ]
+    },
+    {
+      "id": "b092eeec",
+      "segments": [
+        "\"Once... I was called... Pigeon.\""
+      ],
+      "note": "The Japanese wording (Pigeon) is unified with the enemy name 'Mocking Pigeon' in I2Languages, part of the game's bird-named boss motif alongside Grouse, Harrier, and Crane."
+    },
+    {
+      "id": "17cb9dc5",
+      "segments": [
+        "\"Once?\""
+      ]
+    },
+    {
+      "id": "b982e6c2",
+      "segments": [
+        "A sharp clack echoes through the room―the Priest striking a ball. It slams into the cluster and scatters them in a mess all across the table."
+      ]
+    },
+    {
+      "id": "7a2bd754",
+      "segments": [
+        "\"Yes. Everything is... in the past... now...\""
+      ]
+    },
+    {
+      "id": "8977b456",
+      "segments": [
+        "\"Pay it no mind now... ",
+        "Let us enjoy the game!!\""
+      ]
+    },
+    {
+      "id": "b59a67fc",
+      "segments": [
+        null,
+        "Do you intend to keep speaking with that person?\""
+      ]
+    },
+    {
+      "id": "5174d83e",
+      "segments": [
+        "\"I doubt you will learn anything useful. Now, it is nothing more than a puppet.\""
+      ]
+    },
+    {
+      "id": "668b3ac3",
+      "segments": [
+        "I tilt my head, failing to grasp the Priest's meaning. 'Nothing more than a puppet now'―is he saying it wasn't always a puppet?"
+      ]
+    },
+    {
+      "id": "180405de",
+      "segments": [
+        "\"In her world, everything must have looked like a puppet to her.\""
+      ]
+    },
+    {
+      "id": "1e95b374",
+      "segments": [
+        "\"And so her 'curse' remade them into just that.\""
+      ]
+    },
+    {
+      "id": "28789cfc",
+      "segments": [
+        null,
+        "That is the servant who stayed by her side ever since she was a child.\""
+      ]
+    },
+    {
+      "id": "dc384ba4",
+      "segments": [
+        "\"She often kept the young lady company at play in this room. She used to be a much calmer soul, though.\""
+      ]
+    },
+    {
+      "id": "421f6b9e",
+      "segments": [
+        "All at once, the puppet before me feels unspeakably grotesque. Instinctively, I draw my sword―though what do I even mean to do with it? Did I think I could sever the red strings trailing from it?"
+      ]
+    },
+    {
+      "id": "a94a2d3c",
+      "segments": [
+        "\"Please... put that away, and do enjoy yourself.\""
+      ]
+    },
+    {
+      "id": "82251379",
+      "segments": [
+        "\"For I am here... to make our honored guests... ",
+        null
+      ],
+      "note": "JP 'the Japanese wording!!!' puns on the casino/card-game call the source wording (stand) and physically forcing the guests to stay forever."
+    },
+    {
+      "id": "2a494551",
+      "en_text": "Arms shoot out from the puppet―four in total."
+    },
+    {
+      "id": "c9d3d029",
+      "en_text": " Every hand clutches a different weapon."
+    },
+    {
+      "id": "4fd657cf",
+      "en_text": " Every last one rises overhead, aimed straight at me."
+    },
+    {
+      "id": "cc08e158",
+      "segments": [
+        "A horizontal sweep of the Priest's magic blasts the danger away."
+      ]
+    },
+    {
+      "id": "587540b1",
+      "segments": [
+        "\"That was a close call.\""
+      ]
+    },
+    {
+      "id": "c2e78ff4",
+      "segments": [
+        null,
+        "Even I feel a touch of pity for her. At the very least, shall we break her... and let her sleep?\""
+      ]
+    },
+    {
+      "id": "1401395",
+      "segments": [
+        null,
+        "Yes... you're right.\""
+      ]
+    },
+    {
+      "id": "983d640",
+      "segments": [
+        "Every now and then, the Priest reveals a sliver of reason I can actually understand. I want to wonder why, but clearing the threat right in front of us comes first."
+      ]
+    },
+    {
+      "id": "12558cb3",
+      "segments": [
+        "I destroy the puppet, Pigeon. Red strings spread across the floor like blood, trailing over the shattered pieces."
+      ]
+    },
+    {
+      "id": "bf2203a",
+      "segments": [
+        "\"She treated me to tea once, you know.\""
+      ]
+    },
+    {
+      "id": "1fbd4521",
+      "segments": [
+        "\"She cared deeply for the young lady―perhaps even thought of her as her own daughter.\""
+      ]
+    },
+    {
+      "id": "1207716a",
+      "segments": [
+        "\"...She was a good woman. ...Though now that things have come to this, there is nothing to be done―it simply cannot be helped.\""
+      ]
+    },
+    {
+      "id": "4c55d648",
+      "segments": [
+        "When the Priest brushes his palm over its face, the puppet regains its human features. That the face looks peaceful is, at least, a small mercy."
+      ]
+    },
+    {
+      "id": "64c34104",
+      "segments": [
+        "\"What's the point of telling me that now? You're the one who sowed all of this.\""
+      ]
+    },
+    {
+      "id": "1b09fde1",
+      "segments": [
+        "\"Indeed. Most regrettably so.\""
+      ]
+    },
+    {
+      "id": "3fc905a3",
+      "segments": [
+        "The Priest's gaze drifts over to the billiard table."
+      ]
+    },
+    {
+      "id": "c6d16ae9",
+      "segments": [
+        "\"In billiards, there is a game called nine-ball.\""
+      ]
+    },
+    {
+      "id": "8d2caac8",
+      "segments": [
+        "\"No matter how chaotic the table becomes, there is only one objective: to sink the nine-ball.\""
+      ]
+    },
+    {
+      "id": "8fdf5636",
+      "segments": [
+        "\"What I am doing must be much the same.\""
+      ]
+    },
+    {
+      "id": "e98f8526",
+      "segments": [
+        "\"Though I aim for a single goal, the colliding balls scatter across the table as they please, throwing everything into disarray.\""
+      ]
+    },
+    {
+      "id": "b3e4b9a6",
+      "segments": [
+        "\"Sometimes that makes the goal easier to reach, sometimes harder―and before you know it, balls other than the target drop into the pockets as well.\""
+      ]
+    },
+    {
+      "id": "27b14439",
+      "segments": [
+        "\"...Even so, as long as I never lose sight of the final objective, I am sure I will reach it in the end.\""
+      ]
+    },
+    {
+      "id": "a60b86d6",
+      "segments": [
+        "The balls lie scattered across the billiard table, without a trace of order left. ",
+        "Before that nine-ball ever drops, countless others will surely fall along the way."
+      ]
+    },
+    {
+      "id": "c0ae5635",
+      "segments": [
+        "\"Your wish is to save as many people as possible.\""
+      ]
+    },
+    {
+      "id": "cbb1d008",
+      "segments": [
+        "\"Then shouldn't you be playing a different game altogether, instead of billiards?\""
+      ]
+    },
+    {
+      "id": "c7eb2c5b",
+      "en_text": " Well now, who can say?\""
+    },
+    {
+      "id": "91c57ba8",
+      "segments": [
+        "\"Let us be on our way. We cannot afford to keep idling away our time in a place like this.\""
+      ]
+    },
+    {
+      "id": "9840aa46",
+      "segments": [
+        "The Priest only answers with a knowing smile. ",
+        "What, really, is his nine-ball? The question surfaces, only to fade into the mansion's gaudy splendor."
+      ]
+    },
+    {
+      "id": "d3ec4a41",
+      "segments": [
+        "An endless corridor. Peering past each door reveals no one―only a cold, empty mansion. As we walk through it, from behind―"
+      ]
+    },
+    {
+      "id": "87760d78",
+      "segments": [
+        "From the dark corners out of sight, a clattering sound echoes―clack, clack, clack. ",
+        "Cold, clammy sweat trickles down my cheek."
+      ]
+    },
+    {
+      "id": "4485a3ca",
+      "segments": [
+        "\"Those must be her attendants. ",
+        "Watching us with hollow glass eyes.\""
+      ]
+    },
+    {
+      "id": "d393351b",
+      "segments": [
+        "\"Is that a comrade's advice?\""
+      ]
+    },
+    {
+      "id": "80e6ac",
+      "segments": [
+        "\"My, my―what else could it possibly be?\""
+      ]
+    },
+    {
+      "id": "d044e518",
+      "segments": [
+        "Hearing the Priest speak in his usual, unbothered tone, I draw a slow breath and let it out."
+      ]
+    },
+    {
+      "id": "928803a9",
+      "segments": [
+        "Compared to the monster walking beside me, no matter who appears next, it hardly makes a difference."
+      ]
+    },
+    {
+      "id": "41afdd7d",
+      "segments": [
+        "The Priest's presence really has become a support for standing against despair."
+      ]
+    },
+    {
+      "id": "a83122d0",
+      "segments": [
+        "\"That is the spirit. You have me by your side.\""
+      ]
+    },
+    {
+      "id": "847a3180",
+      "segments": [
+        "\"You have the guidance of the Great God.\""
+      ]
+    },
+    {
+      "id": "fb3771b8",
+      "segments": [
+        "\"You need only swing that sword without fear.\""
+      ]
+    },
+    {
+      "id": "9241744d",
+      "segments": [
+        "\"Think of nothing else but your own survival.\""
+      ]
+    },
+    {
+      "id": "8a576cd",
+      "segments": [
+        "The Priest's long fingers trace the back of my hand as his sweet, rasping voice vibrates deep in my ear. ",
+        "The very instant I think those fingers feel like a serpent―"
+      ]
+    },
+    {
+      "id": "76b288fe",
+      "segments": [
+        "One of the shadows inside the mansion takes shape."
+      ]
+    },
+    {
+      "id": "4cfd57ea",
+      "segments": [
+        "\"...",
+        "My, what a familiar face we have here.\""
+      ]
+    },
+    {
+      "id": "1d5a47c",
+      "segments": [
+        "The figure stepping into view is a young girl. Her eyes are clouded with the same stagnant madness as the Priest's, and just as I was told, she cradles something round in her arms."
+      ]
+    },
+    {
+      "id": "b4ed1738",
+      "segments": [
+        "Only when my nails bite into my palm do I realize I've clenched my fist without thinking."
+      ]
+    },
+    {
+      "id": "3314aad9",
+      "segments": [
+        "I almost feel as if those shut eyelids might snap open at any moment, piercing right through me with a hollow stare."
+      ]
+    },
+    {
+      "id": "411dddd3",
+      "segments": [
+        "A thing that used to be alive is eerie and terrifying beyond measure."
+      ]
+    },
+    {
+      "id": "781e035c",
+      "segments": [
+        "There's no mistaking it. It's a human head."
+      ]
+    },
+    {
+      "id": "919a22fd",
+      "segments": [
+        "\"Yes, it has been quite some time. It appears you, too, have come to harbor the blessing of the Great God.\""
+      ]
+    },
+    {
+      "id": "91986c7f",
+      "segments": [
+        "Faced with such an aberration, he speaks to her in the same gentle tone he'd use with a neighborhood grandmother visiting church."
+      ]
+    },
+    {
+      "id": "90e5a8a5",
+      "segments": [
+        "Her madness must have been invited by the Priest's own madness―whether he intended it or not."
+      ]
+    },
+    {
+      "id": "410927dc",
+      "segments": [
+        "\"Personally, I am quite grateful to you.\""
+      ]
+    },
+    {
+      "id": "3adc27a7",
+      "segments": [
+        "\"Even at the farthest reaches of darkness, it is thanks to you that I have a mansion in which to spend eternity with my beloved.\""
+      ]
+    },
+    {
+      "id": "2e881980",
+      "segments": [
+        "At those words, the Priest smiles in satisfaction, as if to say, 'Of course, of course.'"
+      ]
+    },
+    {
+      "id": "3e210c9a",
+      "segments": [
+        "If any hope exists inside despair, it is only to go mad―I feel that truth all over again."
+      ]
+    },
+    {
+      "id": "c5da57f2",
+      "segments": [
+        "\"Now then, who might that be beside you?\""
+      ]
+    },
+    {
+      "id": "8e11e565",
+      "segments": [
+        "Her stagnant eyes bore straight through me. ",
+        "Her gentle smile still belongs to a noble lady, yet those lightless eyes are like bottomless pits."
+      ]
+    },
+    {
+      "id": "7b4299d0",
+      "segments": [
+        "\"Ah, this is {TranslateCharacterName(\"player\")}. ",
+        "{SoldierEnHe} is one of the hundreds who stepped into this Labyrinth to rescue the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "8a9ba7f1",
+      "segments": [
+        "\"To have survived this far is nothing short of the Great God's guidance.\""
+      ]
+    },
+    {
+      "id": "e9c74822",
+      "segments": [
+        "It feels as though I alone am standing outside a painting. The two of them laugh together like acquaintances passing on a sunlit roadside."
+      ]
+    },
+    {
+      "id": "49b8ebf9",
+      "segments": [
+        "And there I am, gripping my sword tight at that painting, all by myself. How absurd."
+      ]
+    },
+    {
+      "id": "41e64471",
+      "segments": [
+        "\"Is that so... ",
+        "Hmm.\""
+      ]
+    },
+    {
+      "id": "aa560a7b",
+      "segments": [
+        "Then that idyllic scene inside the painting takes on a shimmering blade's edge and pierces right through me."
+      ]
+    },
+    {
+      "id": "3cd78cd1",
+      "segments": [
+        "All she did was narrow her eyes―as if appraising me, measuring something."
+      ]
+    },
+    {
+      "id": "19eb5def",
+      "segments": [
+        "\"In that case, I have a proposition for you.\""
+      ]
+    },
+    {
+      "id": "c38365cc",
+      "segments": [
+        "\"I do not mind if you take the Priest out of here. It is the romance you have chosen, after all―you have my full support.\""
+      ],
+      "note": "The Japanese wording (koiji, 'path of love / romance') reflects the Villainess's warped projection of her own obsession onto the protagonist's rescue of the Priest."
+    },
+    {
+      "id": "1e4c1d39",
+      "segments": [
+        "\"However, in return for my supporting your romance, I must ask that you not interfere with mine.\""
+      ]
+    },
+    {
+      "id": "99cc4dc2",
+      "segments": [
+        null,
+        "What do you mean by that?\""
+      ]
+    },
+    {
+      "id": "bf666be3",
+      "segments": [
+        "Only the gritty scrape of a boot rings out. It isn't until a moment after I speak that I realize I've taken a step back."
+      ]
+    },
+    {
+      "id": "a53da2b4",
+      "segments": [
+        "Surely because I already sensed the words that were coming next."
+      ]
+    },
+    {
+      "id": "a72ba8d1",
+      "segments": [
+        "\"Would you be so kind as to cleanly abandon everyone else besides the Priest?\""
+      ]
+    },
+    {
+      "id": "8ff6326f",
+      "segments": [
+        "\"No coming back to rescue them once you get outside, and no trying to save them by any other means.\""
+      ]
+    },
+    {
+      "id": "aaf0d4c0",
+      "segments": [
+        "\"So long as you do none of that―so long as you allow Lord Warrior and me to spend the rest of our lives here together―I have no objections at all.\""
+      ],
+      "note": "The Japanese wording (Senshi-sama) uses the reverent '-sama' honorific alongside Villainess's aristocratic ojou-sama speech ('-desu wa', '-masu no'), contrasting with her casual the Japanese wording (Priest-san)."
+    },
+    {
+      "id": "a9d99edc",
+      "segments": [
+        "\"If that is acceptable to you, I have no reason to stop you, nor do I hold any particular grudge against the Priest.\""
+      ]
+    },
+    {
+      "id": "a52ee791",
+      "segments": [
+        "\"I have no reason to go out of my way to fight you. I shall simply return to bed to spend some quiet time with Lord Warrior.\""
+      ]
+    },
+    {
+      "id": "1b3b1276",
+      "segments": [
+        "She offers the deal with a bright smile. ",
+        "All around her, her servants―the puppets―gather close, clack, clack, clack..."
+      ]
+    },
+    {
+      "id": "c0124e10",
+      "segments": [
+        "Rattling as if to hurry my answer. If I refuse here, every single one of them will become my enemy."
+      ]
+    },
+    {
+      "id": "faf79250",
+      "segments": [
+        "It wavers. ",
+        "The scales inside my heart."
+      ]
+    },
+    {
+      "id": "6ba9ec57",
+      "segments": [
+        "\"Now isn't that a wonderful offer? From the very start, we have been climbing this Labyrinth with the understanding that saving just one person would be enough, have we not?\""
+      ]
+    },
+    {
+      "id": "6021785e",
+      "segments": [
+        "\"Why go out of our way to step on the tiger's tail?\""
+      ]
+    },
+    {
+      "id": "ccfa013a",
+      "segments": [
+        "\"Let us abandon them. Cut them loose. That is the most rational―and the right―choice.\""
+      ]
+    },
+    {
+      "id": "93a7598",
+      "segments": [
+        "The sound of his voice, the way his mind works―everything about them is completely different from mine. So why does the way the Priest speaks feel so much like me?"
+      ]
+    },
+    {
+      "id": "445b9541",
+      "segments": [
+        "The incongruous thought races through my head. Ah―it sounds just like the whisper of my own dark heart. Like sweet syrup dripped into water, my mind drifts toward it, murmuring how sweet, how sweet it tastes. Even so."
+      ]
+    },
+    {
+      "id": "2a20050d",
+      "en_text": "{zyouken1}I can't do that"
+    },
+    {
+      "id": "10a9da15",
+      "en_text": "{zyouken2}Abandon every party member except the Priest"
+    },
+    {
+      "id": "e4aabc36",
+      "segments": [
+        null,
+        "I can't make that promise.\""
+      ]
+    },
+    {
+      "id": "637ef43",
+      "segments": [
+        "Hard―harder than I ever have before, as if to shake off that clinging voice echoing after me."
+      ]
+    },
+    {
+      "id": "7129918c",
+      "segments": [
+        "\"Right now, maybe I really can only save one person.\""
+      ]
+    },
+    {
+      "id": "44a6c322",
+      "segments": [
+        "\"Even so, I can't stand here and say I'm giving up on everyone else.\""
+      ]
+    },
+    {
+      "id": "60d2c575",
+      "segments": [
+        "\"Once we get out of here, I'll come back and rescue the others, too. I'll at least try.\""
+      ]
+    },
+    {
+      "id": "c70b5f6b",
+      "segments": [
+        "\"My duty...",
+        " I have no intention of throwing it away.\""
+      ],
+      "note": "Here the protagonist drops their usual polite desu/masu speech into plain form ('suteru ki wa nai'), marking a moment of steel resolve."
+    },
+    {
+      "id": "6f945b5f",
+      "segments": [
+        "I tighten my grip once more on the sword that had almost slipped from my hand. I know I'm weak. Yet even so, I still haven't let go of my own heart."
+      ]
+    },
+    {
+      "id": "f4ab8fbb",
+      "segments": [
+        "Precisely because I'm weak, I won't cut them away. Because if I do, I'll shatter."
+      ]
+    },
+    {
+      "id": "11934d4b",
+      "segments": [
+        "\"On top of the peril before us now, you mean to invite even more peril down the road?\""
+      ]
+    },
+    {
+      "id": "977a1298",
+      "segments": [
+        "\"After finally plucking a destiny from among the common run, you would knowingly throw it all away?\""
+      ],
+      "note": "The Japanese wording (bonpyaku, 'the ordinary/mediocre masses') echoes the game's recurring contrast between ordinary people and the chosen Hero."
+    },
+    {
+      "id": "db692795",
+      "segments": [
+        "\"I won't take back what I said. I will 'never' abandon anyone.\""
+      ]
+    },
+    {
+      "id": "3a5fff68",
+      "segments": [
+        "\"I'm sorry, but I can't choose a path where I live by killing someone else.\""
+      ]
+    },
+    {
+      "id": "192117b3",
+      "segments": [
+        "\"You're the same, aren't you? Isn't that why you're willing to curse even the world itself?\""
+      ]
+    },
+    {
+      "id": "8a6a41b5",
+      "segments": [
+        null,
+        " said so yourself.\""
+      ]
+    },
+    {
+      "id": "b9363712",
+      "segments": [
+        null,
+        "What a troublesome person you are.\""
+      ],
+      "note": "Priest momentarily drops his polite keigo into plain form ('komatta hito da'), revealing a flash of wry exasperation."
+    },
+    {
+      "id": "85dbd1be",
+      "segments": [
+        "\"Put like that, as a believer in the Great God, I have no choice but to yield.\""
+      ]
+    },
+    {
+      "id": "9219174",
+      "segments": [
+        "\"Yes, indeed―that is how you must be. You must possess a heart that charges straight into hardship.\""
+      ]
+    },
+    {
+      "id": "4b772ee7",
+      "segments": [
+        "\"...Only by shielding that heart with the Great God's blessing, guiding it, and ultimately breaking it, can I prove the Great God.\""
+      ]
+    },
+    {
+      "id": "df476e17",
+      "segments": [
+        "And so our footsteps fall in step, turning together to face the girl before us."
+      ]
+    },
+    {
+      "id": "38ea840",
+      "segments": [
+        "\"Oh, is that so...\""
+      ]
+    },
+    {
+      "id": "e1696ec9",
+      "segments": [
+        "To sever ties by taking the life right in front of you―that shouldn't be a choice anyone can make lightly, nor one to propose so lightly either."
+      ]
+    },
+    {
+      "id": "91873771",
+      "segments": [
+        "Yet she brushes past it as lightly as picking tonight's dinner. 'Oh, so you went with that one'―that's the exact air she gives off."
+      ]
+    },
+    {
+      "id": "60d5babd",
+      "segments": [
+        "The Villainess's form begins to warp and twist."
+      ]
+    },
+    {
+      "id": "38884e",
+      "en_text": " With a sickening crack, monstrous arms burst out from her back."
+    },
+    {
+      "id": "f48eff42",
+      "en_text": " Her legs collapse, twisting her into the shape of a giant spider."
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "chunk_name": "scenario_warrior2_02",
+  "entries": [
+    {
+      "id": "e3cb639",
+      "segments": [
+        "\"Yes, well then, shall we leave it here for now?\""
+      ]
+    },
+    {
+      "id": "514fe5e9",
+      "segments": [
+        "In an instant, the illusion and the darkness clear away together, and we're back in the Labyrinth."
+      ]
+    },
+    {
+      "id": "703be701",
+      "segments": [
+        "Dim and frigid, in stark contrast to the illusion. Back to the Labyrinth. ",
+        null
+      ]
+    },
+    {
+      "id": "47210fec",
+      "segments": [
+        "\"...Wait a moment. You still haven't shown the part where the engagement was broken off...\""
+      ]
+    },
+    {
+      "id": "7ba462f8",
+      "segments": [
+        "\"Oh, how impatient you are!\""
+      ]
+    },
+    {
+      "id": "9948c0e8",
+      "segments": [
+        "\"Why, that is the most thrilling part of all! I could hardly just show it to you so easily!!\""
+      ]
+    },
+    {
+      "id": "a5e70345",
+      "segments": [
+        "She started showing it all on her own, only to cut it off just as selfishly. ",
+        "She really is the Warrior's fiancée―even twisted by madness."
+      ]
+    },
+    {
+      "id": "f37bdbf9",
+      "segments": [
+        "\"Indeed... if possible, I would rather look back on this with just the two of us. It is a private matter, after all.\""
+      ]
+    },
+    {
+      "id": "3c350092",
+      "segments": [
+        "\"After all, it is the path of our love. I want to sit side by side and look back on it as though turning the pages of an album. Surely you can understand?\""
+      ]
+    },
+    {
+      "id": "3651da85",
+      "segments": [
+        null,
+        "Meaning you intend to eliminate me?\""
+      ]
+    },
+    {
+      "id": "e45ffcab",
+      "segments": [
+        "\"Heehee, I am genuinely torn about it.\""
+      ]
+    },
+    {
+      "id": "99df66d2",
+      "segments": [
+        "\"After all, if one is going to die anyway, wanting to see the climax first is only human nature.\""
+      ]
+    },
+    {
+      "id": "bca3b42a",
+      "segments": [
+        "\"Naturally, you must be curious too―the path of love between myself and the Warrior...!\""
+      ]
+    },
+    {
+      "id": "d8e4a0b8",
+      "segments": [
+        "\"If at all possible, I would rather you hear it first before making your exit.\""
+      ],
+      "note": "The Japanese wording (\"I would like you to exit/leave the stage\") is a polite, theatrical euphemism for killing the protagonist."
+    },
+    {
+      "id": "1fb7738a",
+      "en_text": "Without warning, the sound of tearing air rings out."
+    },
+    {
+      "id": "661fab77",
+      "en_text": " Unlike anything an ordinary monster would unleash,"
+    },
+    {
+      "id": "6722b30f",
+      "en_text": " it is a strike devoid of emotion or will."
+    },
+    {
+      "id": "9177eaf3",
+      "en_text": "I don't even have time to raise my sword."
+    },
+    {
+      "id": "fc2242ef",
+      "en_text": " All I can do is brace for the pain."
+    },
+    {
+      "id": "f894c7a8",
+      "en_text": " ...Yet the blow never lands."
+    },
+    {
+      "id": "a94f1cb7",
+      "segments": [
+        "\"Yeah.\""
+      ]
+    },
+    {
+      "id": "309cd716",
+      "segments": [
+        "\"You protected {SoldierEnHim}? Oh, goodness, I'm positively jealous.\""
+      ]
+    },
+    {
+      "id": "ce00edb3",
+      "segments": [
+        "\"Well, no reason to go out of our way to eat a hit that obvious.\""
+      ]
+    },
+    {
+      "id": "4e652a2c",
+      "segments": [
+        "\"Still... ",
+        "can you really keep protecting {SoldierEnHim}, I wonder?\""
+      ]
+    },
+    {
+      "id": "98d75faf",
+      "segments": [
+        "\"In that body I prepared for you?\""
+      ]
+    },
+    {
+      "id": "2a6247e4",
+      "segments": [
+        "<B><shake d=1.5>\"Even though that body certainly doesn't have four arms or anything!!\"</shake></B>"
+      ]
+    },
+    {
+      "id": "c6be78b9",
+      "segments": [
+        "The doll rattles and clatters, almost as if mocking the two of us."
+      ]
+    },
+    {
+      "id": "626cf1b5",
+      "segments": [
+        "\"Get ready―",
+        "here it comes.\""
+      ]
+    },
+    {
+      "id": "fb61c1",
+      "segments": [
+        "We somehow manage to smash the attacking dolls, scattering their wreckage across the floor. ",
+        "I stay on guard for a follow-up attack, but there's no sign of one. ",
+        "It looks like the Villainess has already left."
+      ]
+    },
+    {
+      "id": "95d0aa67",
+      "segments": [
+        "While I'm still scanning our surroundings, the Warrior gathers the broken pieces and sets them alight."
+      ]
+    },
+    {
+      "id": "d206751a",
+      "segments": [
+        "\"Let's catch a breather while we can. She's not gonna bother doubling back to jump us―that'd be way too lame!\""
+      ]
+    },
+    {
+      "id": "3e2f056b",
+      "segments": [
+        "\"She's the type who really cares about that kinda stuff, y'know.\""
+      ]
+    },
+    {
+      "id": "407e627d",
+      "segments": [
+        null,
+        "I suppose so.\""
+      ]
+    },
+    {
+      "id": "bf82d3b6",
+      "segments": [
+        "We let the Villainess get away. Even though she still seemed to have plenty left in the tank,"
+      ]
+    },
+    {
+      "id": "b34ad7a5",
+      "segments": [
+        "wouldn't it have been better to catch her off guard―or do whatever it took―and finish her off right here?"
+      ]
+    },
+    {
+      "id": "637424e4",
+      "segments": [
+        "Thinking about how we deliberately left a threat like her alive makes my chest sink."
+      ]
+    },
+    {
+      "id": "c90154b",
+      "segments": [
+        "And besides, where those illusions are headed..."
+      ]
+    },
+    {
+      "id": "2eaff9e4",
+      "segments": [
+        "\"Hey now, what's with that heavy silence? Somethin' on your mind?\""
+      ]
+    },
+    {
+      "id": "6ac456da",
+      "segments": [
+        "\"No, ",
+        "...well, I suppose there is something...\""
+      ]
+    },
+    {
+      "id": "6b7a8603",
+      "segments": [
+        "\"Lemme guess: since she pulled a sneak attack on us, you're thinking we should've ambushed her right back and finished her off, huh?\""
+      ]
+    },
+    {
+      "id": "73f7d411",
+      "segments": [
+        "\"Well... ",
+        "that's part of it.\""
+      ]
+    },
+    {
+      "id": "ae264b3d",
+      "segments": [
+        "\"Not a bad idea as a tactic, sure, but if it turns into an all-out fight right now, our odds aren't great.\""
+      ]
+    },
+    {
+      "id": "a408abe2",
+      "segments": [
+        "\"If the enemy's gonna trickle her forces at us bit by bit, we're better off playing along to rack up experience and gather intel. Classic Hero's Party playbook.\""
+      ]
+    },
+    {
+      "id": "eef86c9f",
+      "segments": [
+        "\"Like her weaknesses, and her dolls' too. ",
+        "Case in point, we just found out they're nice and flammable.\""
+      ]
+    },
+    {
+      "id": "cb28ac7f",
+      "segments": [
+        "As always, when it comes to fighting, the Warrior keeps a remarkably cool head. ",
+        "With a sharp crackle, a faceless doll's head burns in the flames. ",
+        "There's no point rushing―telling myself that, my regret ebbs away like a receding tide."
+      ]
+    },
+    {
+      "id": "31bc8471",
+      "segments": [
+        "\"Wrapping us in darkness to show those illusions... I don't buy for a second that she can throw around a reality-bending trick like that freely, let alone infinitely.\""
+      ]
+    },
+    {
+      "id": "7c3b1421",
+      "segments": [
+        "\"So she's probably taking a breather and prepping too. ",
+        "She's a total amateur when it comes to actual fighting―doubt she's got any slick tricks up her sleeve.\""
+      ]
+    },
+    {
+      "id": "27bb561",
+      "segments": [
+        null,
+        "About that part, at least.\""
+      ]
+    },
+    {
+      "id": "d8e5dafb",
+      "segments": [
+        "\"C'mon, quit draggin' it out already. ",
+        "So what's the other part, huh?\""
+      ]
+    },
+    {
+      "id": "b43d59d",
+      "segments": [
+        "\"I'm just wondering if we should really keep letting the Villainess show us these illusions of you.\""
+      ]
+    },
+    {
+      "id": "ac27982b",
+      "segments": [
+        "\"She must have a reason for showing them―something meant to prove you're in the wrong, and that she's the righteous one.\""
+      ]
+    },
+    {
+      "id": "4217a5b0",
+      "segments": [
+        "It leaves an uncomfortable knot in my stomach. ",
+        "I don't think I could stop trusting the Warrior now, not after everything."
+      ]
+    },
+    {
+      "id": "65230fd9",
+      "segments": [
+        "Still, what if what she shows us turns out to be even more selfish than I expected? ",
+        "And what if the fate it drove her into was truly wretched?"
+      ]
+    },
+    {
+      "id": "b97a0b54",
+      "segments": [
+        "I might actually end up sympathizing with her."
+      ]
+    },
+    {
+      "id": "e366532a",
+      "segments": [
+        "And if she exploits a moment of hesitation like that, I'll have played right into her hands."
+      ]
+    },
+    {
+      "id": "c2075c4",
+      "segments": [
+        null,
+        "Well... ",
+        "it's all true, so what can you do.\""
+      ]
+    },
+    {
+      "id": "5cb9a017",
+      "segments": [
+        "The Warrior murmurs quietly, as if accepting all of it. ",
+        "Firelight from the burning dolls dances softly across his rigid, unchanging face."
+      ]
+    },
+    {
+      "id": "f5679e60",
+      "segments": [
+        "His demeanor seems to say that because he's the one at fault, he'll take every tantrum she throws at him."
+      ]
+    },
+    {
+      "id": "186f324f",
+      "segments": [
+        "Maybe putting off cutting her down is about more than just strategy."
+      ]
+    },
+    {
+      "id": "c5616ff",
+      "segments": [
+        "Maybe the Warrior still has his own lingering feelings for her. ",
+        "That quiet look was more than enough to make me wonder."
+      ]
+    },
+    {
+      "id": "e82a2a48",
+      "segments": [
+        "The instant I slash through the dolls closing in around us, darkness swallows my vision once again."
+      ]
+    },
+    {
+      "id": "722fcc5e",
+      "segments": [
+        null,
+        "Not again...!\""
+      ]
+    },
+    {
+      "id": "ecb57bcf",
+      "segments": [
+        "Even as I tighten my grip on my sword and scan the gloom on high alert, there's no sign of her anywhere in the dark."
+      ]
+    },
+    {
+      "id": "7e1b6dc4",
+      "segments": [
+        "Instead, only her narrating voice echoes through the dark―as if talking on and on to a doll."
+      ]
+    },
+    {
+      "id": "bd788097",
+      "segments": [
+        "\"While playing with dolls and the like, the sickly young lady and the young Warrior grew closer and closer.\""
+      ]
+    },
+    {
+      "id": "f476bc8d",
+      "segments": [
+        "\"Days drifting gently by, peaceful and carefree.\""
+      ]
+    },
+    {
+      "id": "124f0312",
+      "segments": [
+        "\"Even as a child, he often went off on adventures...\""
+      ]
+    },
+    {
+      "id": "bb4e855e",
+      "segments": [
+        "\"And on his way home, he would always stop by my estate to regale me with his exploits.\""
+      ]
+    },
+    {
+      "id": "358a28f1",
+      "segments": [
+        "\"So out in the forest, there was this huge, fuzzy white thing, right?\""
+      ]
+    },
+    {
+      "id": "f3205401",
+      "segments": [
+        "\"F-Fuzzy...? Could it have been a monster...?\""
+      ]
+    },
+    {
+      "id": "a2de6868",
+      "segments": [
+        "\"Nope! I gave it a kick and it just went rolling right off! ",
+        "Soon as I saw its shape, I knew―that thing was a mushroom!!!!\""
+      ]
+    },
+    {
+      "id": "cc4e3004",
+      "segments": [
+        "\"Far more than any tale of dragon-slaying written in books, listening to his little adventures in the nearby woods... brought me so much more joy.\""
+      ]
+    },
+    {
+      "id": "ee6fc4d1",
+      "segments": [
+        "\"Tasted awful, though.\""
+      ]
+    },
+    {
+      "id": "c400ffcc",
+      "segments": [
+        "\"What?! You ate it?!\""
+      ]
+    },
+    {
+      "id": "9d38d06d",
+      "segments": [
+        "\"Course I ate it! White mushrooms are edible, y'know.\""
+      ]
+    },
+    {
+      "id": "d33ecdda",
+      "segments": [
+        "\"Th-That isn't necessarily true...! Are you feeling alright...?\""
+      ]
+    },
+    {
+      "id": "d46e4519",
+      "segments": [
+        "\"Super! Totally fine!!!!!\""
+      ]
+    },
+    {
+      "id": "1cb9bb71",
+      "segments": [
+        "\"Later then, see ya tomorrow!\""
+      ]
+    },
+    {
+      "id": "d883af37",
+      "segments": [
+        "\"With someone as wild and unpredictable as him... I never had a dull moment.\""
+      ]
+    },
+    {
+      "id": "7372088a",
+      "segments": [
+        "\"I talked big back there, sure, but now my stomach's actually starting to cramp up...\""
+      ]
+    },
+    {
+      "id": "164f3f4f",
+      "segments": [
+        "\"Eh... it'll work itself out!\""
+      ]
+    },
+    {
+      "id": "932fd8ef",
+      "segments": [
+        "\"Gotta say, one perk of getting this body is never getting a stomachache again.\""
+      ]
+    },
+    {
+      "id": "a8dc97f9",
+      "segments": [
+        null,
+        "Warrior, wasn't that last part a little strange?\""
+      ]
+    },
+    {
+      "id": "758c073c",
+      "segments": [
+        "\"Huh...? How so?\""
+      ]
+    },
+    {
+      "id": "81064c65",
+      "segments": [
+        "\"Well, if you ask me what exactly...\""
+      ]
+    },
+    {
+      "id": "60e4fbbb",
+      "segments": [
+        "What the Villainess is showing us is supposed to be her own memories. ",
+        "...Yes, if these are her memories, it makes no sense for the Warrior's words after parting ways with her to be in them."
+      ]
+    },
+    {
+      "id": "c1b2b45a",
+      "segments": [
+        "Then again, if someone asked what that proves, there's not much to say. ",
+        "Since it's her illusion, it could just be warped by her own assumptions."
+      ]
+    },
+    {
+      "id": "9e66a486",
+      "segments": [
+        "As I push the nagging doubt from the corner of my mind, her voice draws me into the next tale."
+      ]
+    },
+    {
+      "id": "42718275",
+      "segments": [
+        null,
+        "As the years went by, his stories grew ever more numerous.\""
+      ]
+    },
+    {
+      "id": "42d24872",
+      "segments": [
+        "\"The story of the time he watched his own father fight.\""
+      ]
+    },
+    {
+      "id": "4c22ac71",
+      "segments": [
+        "\"Man, the sheer power behind his swing―WHOOSH!―it's on a whole different level!\""
+      ]
+    },
+    {
+      "id": "fae61e2c",
+      "segments": [
+        "\"I wanna get stronger too! ",
+        "Hey, mind if I lift this table for training?\""
+      ]
+    },
+    {
+      "id": "cac13f2f",
+      "segments": [
+        "\"Y-Yes, go ahead...!\""
+      ]
+    },
+    {
+      "id": "b3c088e1",
+      "segments": [
+        "\"You actually went through with that?\""
+      ]
+    },
+    {
+      "id": "ca01b29f",
+      "segments": [
+        "\"Sure did. Trying not to spill anything sitting on top of it made for great training, too.\""
+      ]
+    },
+    {
+      "id": "264cc2c7",
+      "segments": [
+        "\"The story of the first time he slew a monster by his own hand.\""
+      ]
+    },
+    {
+      "id": "87e36dc3",
+      "segments": [
+        "\"Guess I didn't panic... like everyone said I would.\""
+      ]
+    },
+    {
+      "id": "592de9d8",
+      "en_text": "\"...So that's what it's like."
+    },
+    {
+      "id": "2bb241bd",
+      "en_text": " ...Better find somewhere to wipe this off.\""
+    },
+    {
+      "id": "d6804558",
+      "segments": [
+        "\"And then it jumps straight out at me―\""
+      ]
+    },
+    {
+      "id": "de738215",
+      "segments": [
+        "\"Looked like it was just as surprised as I was!\""
+      ]
+    },
+    {
+      "id": "3b7c8370",
+      "segments": [
+        "\"So I didn't miss a beat―drew my sword and went SLASH―!!!\""
+      ]
+    },
+    {
+      "id": "ea09d986",
+      "segments": [
+        "\"Oh, oh my... oh dear, oh dear...\""
+      ]
+    },
+    {
+      "id": "d99c0ea2",
+      "segments": [
+        "\"...I never had the strength to leave the estate and play outside...\""
+      ]
+    },
+    {
+      "id": "7ca09457",
+      "segments": [
+        "\"Simply walking left me out of breath, so listening to the one I loved tell tales of the outside world was truly the most idyllic time of my life.\""
+      ]
+    },
+    {
+      "id": "819d5133",
+      "segments": [
+        "\"Yet the day came when even those idyllic days were shattered.\""
+      ]
+    },
+    {
+      "id": "9aaff11b",
+      "segments": [
+        "\"Yes. By the time we had grown... and come of age, the Hero's Party arrived.\""
+      ]
+    },
+    {
+      "id": "5df48a26",
+      "segments": [
+        "\"The tales the Hero told... even compared to the Warrior's own battles as a grown man, they were fantastical, wondrous stories.\""
+      ]
+    },
+    {
+      "id": "87cfbcf",
+      "segments": [
+        "\"How they navigated a trap-ridden Labyrinth in the sky, despite falling time and time again.\""
+      ]
+    },
+    {
+      "id": "b21ad354",
+      "segments": [
+        "\"How on earth they slew a colossal dragon that even the order of knights couldn't stand against.\""
+      ]
+    },
+    {
+      "id": "3f39eee5",
+      "segments": [
+        "\"The very instant I heard them, I knew. ",
+        "...Ah, there are stories out there that do not exist here. You will be drawn to them, and you will leave.\""
+      ]
+    },
+    {
+      "id": "94f04b9d",
+      "segments": [
+        "\"And my dread... came true in an even crueler form than I had imagined...\""
+      ]
+    },
+    {
+      "id": "c197a7b5",
+      "segments": [
+        "At last, the heart of the matter―the part the Villainess really wanted to show us."
+      ]
+    },
+    {
+      "id": "30c038d3",
+      "segments": [
+        "Right at that moment, the illusion and narration cut off just as selfishly as before, returning us to the estate―to the Labyrinth."
+      ]
+    },
+    {
+      "id": "c65136d6",
+      "segments": [
+        "\"...And so, the rest will have to wait for next time.\""
+      ]
+    },
+    {
+      "id": "a6a64d9f",
+      "segments": [
+        "\"Next time! <B>'The Young Lady Whose Engagement Was Broken ― Condemned for Her Love and Banished to the Backwaters, She Gains Power and Resolves to Become a Villainess ― Throwing All Pride Aside, I Shall Have My Beloved in the Palm of My Hand'</B> Please look forward to it!\""
+      ],
+      "note": "Parodies overly long Japanese \"villainess\" (akuyaku reijou) web-novel titles (Narou-kei) combined with anime \"next episode\" preview tropes."
+    },
+    {
+      "id": "3062c522",
+      "segments": [
+        "<size=120%>\"You just gave away the whole thing!!!\"</size>"
+      ]
+    },
+    {
+      "id": "6e591899",
+      "segments": [
+        "The words slip out before I can stop myself."
+      ]
+    },
+    {
+      "id": "f73b2f44",
+      "segments": [
+        "How should I put it... just like the Warrior, she marches entirely to the beat of her own drum. Being around her completely throws off my rhythm."
+      ]
+    },
+    {
+      "id": "cd3e7295",
+      "segments": [
+        "...Well, I suppose she would be like that, seeing as she was the Warrior's fiancée."
+      ]
+    },
+    {
+      "id": "db28f037",
+      "segments": [
+        "It must have been just as she showed us. ",
+        "She and the Warrior truly did share peaceful, radiant days together."
+      ]
+    },
+    {
+      "id": "a4df5a2c",
+      "segments": [
+        "Even if she's only cherry-picking the moments she wants us to see, the Warrior in them was smiling―genuinely enjoying himself."
+      ]
+    },
+    {
+      "id": "2da6e648",
+      "segments": [
+        "That's precisely why it feels so unbearably sad to see what they had twist into this."
+      ]
+    },
+    {
+      "id": "f21e2751",
+      "segments": [
+        "<size=90%>\"...Maybe I'm being a little too sympathetic.\"</size>"
+      ]
+    },
+    {
+      "id": "89413a54",
+      "segments": [
+        "I murmur to myself and look down at the sword hanging at my hip."
+      ]
+    },
+    {
+      "id": "f91c07b",
+      "segments": [
+        "She's a dangerous foe who committed the unforgivable atrocity of forcing the Warrior into a doll's body. I have to shake off any stray sentiment."
+      ]
+    },
+    {
+      "id": "a37fb4b7",
+      "segments": [
+        "...I've already resolved that she's an enemy I have to kill."
+      ]
+    },
+    {
+      "id": "662c5d63",
+      "segments": [
+        "...Still, what about the Warrior? Being forced to relive those old memories, ",
+        "having to treat the Villainess as an enemy when they used to be so close. What is he thinking?"
+      ]
+    },
+    {
+      "id": "ae381d4c",
+      "segments": [
+        "\"Alright! Time to rest up―!!!\""
+      ]
+    },
+    {
+      "id": "5d3380b9",
+      "segments": [
+        null,
+        "Are you really alright?\""
+      ]
+    },
+    {
+      "id": "79232551",
+      "segments": [
+        "\"I'm fine. And even if I wasn't, all we can do right now is rest anyway, right?\""
+      ]
+    },
+    {
+      "id": "2fd9e487",
+      "segments": [
+        "\"Well, yes, that's true, but...\""
+      ]
+    },
+    {
+      "id": "2e207e4a",
+      "segments": [
+        "\"You grew up together from childhood―she was practically your childhood friend...\""
+      ]
+    },
+    {
+      "id": "e875351a",
+      "segments": [
+        "\"She's dredging up even those ordinary days that surely weren't bad at all, turning everything you did into a sin...",
+        " trying to say you toyed with her heart.\""
+      ]
+    },
+    {
+      "id": "de3938",
+      "segments": [
+        "\"...I think it'd be stranger if that didn't get to you.\""
+      ]
+    },
+    {
+      "id": "420b8a33",
+      "segments": [
+        "Maybe I'm only measuring him by an ordinary person's yardstick, and someone from the Hero's Party is just built different."
+      ]
+    },
+    {
+      "id": "81a54870",
+      "segments": [
+        "Even so, the members of the Hero's Party are still human. I want him to feel something about it. ",
+        "At least that much ought to be the same between us. ...And yet."
+      ]
+    },
+    {
+      "id": "5a5eee50",
+      "segments": [
+        null,
+        "Doesn't bother me none. Told ya already―it all really happened, didn't it?\""
+      ]
+    },
+    {
+      "id": "bd6a8457",
+      "segments": [
+        "The Warrior brushes it right off. ",
+        "Nothing ever seems to tie him down. Even forced into an inhuman, lifeless body, he never breaks."
+      ]
+    },
+    {
+      "id": "abaa7d1e",
+      "segments": [
+        "He's someone so free that if adventure beckoned from beyond, he could break off an engagement to a childhood friend he'd known for years and walk right out the door."
+      ]
+    },
+    {
+      "id": "3458fc2",
+      "segments": [
+        "Selfish―able to trample without a second thought over what people... ",
+        "what ordinary people call attachment."
+      ]
+    },
+    {
+      "id": "cb503fbb",
+      "segments": [
+        "Still... ",
+        "is that really true? ",
+        "Is that really all the Warrior is?"
+      ]
+    },
+    {
+      "id": "ce2e5834",
+      "segments": [
+        "When I first met him, I might have thought so. ",
+        "But by now, I've come to know the Warrior."
+      ]
+    },
+    {
+      "id": "bf77ff39",
+      "segments": [
+        "Throughout our journey together, ",
+        "the Warrior has always looked out for me. Deep inside him, a warm fire has always been burning."
+      ]
+    },
+    {
+      "id": "29b3bd56",
+      "segments": [
+        "He may seem tactless, flippant, always laughing things off. ",
+        "His expression never changes. He never closes his eyelids, never sleeps. ",
+        "He'll answer when I ask, yet that never lets me see inside his heart."
+      ]
+    },
+    {
+      "id": "329f6cbf",
+      "segments": [
+        "Maybe he was already like that even before he became a doll."
+      ]
+    },
+    {
+      "id": "f30a20d6",
+      "segments": [
+        "Cheerful, thoughtless, blunt, insensitive, devil-may-care, always cracking jokes."
+      ]
+    },
+    {
+      "id": "7232c8d0",
+      "segments": [
+        "Both the warmth in his heart and the true feelings he really ought to voice... ",
+        "...he hides them all beneath that unchanging face, behind a casual \"I'm fine.\""
+      ]
+    },
+    {
+      "id": "2a9abd9",
+      "segments": [
+        "\"Heeey, ",
+        "you gonna rest or what?\""
+      ]
+    },
+    {
+      "id": "6463382c",
+      "segments": [
+        "\"I'm a doll, and I'm used to fighting. ",
+        "O creature of flesh and blood, thou oughta just worry about thyself...\""
+      ],
+      "note": "Warrior playfully shifts into mock-archaic register (the Japanese wording…, \"O creature of flesh, thou...\") before dropping straight back into his usual rough slang."
+    },
+    {
+      "id": "9b08d89a",
+      "segments": [
+        "\"Oh, right... I'll get some rest now.\""
+      ]
+    },
+    {
+      "id": "cce4abb0",
+      "segments": [
+        "\"That's the spirit!\""
+      ]
+    },
+    {
+      "id": "cbd39ff",
+      "segments": [
+        "You can never truly know another person's heart; all you can do is fill in the blanks with imagination. ",
+        "And that imagination is only ever born inside your own mind."
+      ]
+    },
+    {
+      "id": "cb568d1d",
+      "segments": [
+        "That must be why people long to see a real expression, not a doll's mask."
+      ]
+    },
+    {
+      "id": "b44e00be",
+      "segments": [
+        "Pretending to rest for a moment, I glance up at the Warrior's face."
+      ]
+    },
+    {
+      "id": "a90fb049",
+      "segments": [
+        "The Warrior never sleeps. Only now, while I'm asleep, is he truly alone. ",
+        "Not a face put on for someone else's sake―just whatever expression he wants to wear."
+      ]
+    },
+    {
+      "id": "6afff10f",
+      "segments": [
+        "His eyes drift vaguely into the far reaches of the dark. ",
+        "Not a single word of what he really feels ever slips from that endlessly flippant mouth."
+      ]
+    },
+    {
+      "id": "8d14b8b1",
+      "segments": [
+        "For this one moment, I actually envy the Villainess's power. ",
+        "If there were a mirror that could reflect what's inside a person's heart, maybe I could hear the true feelings the Warrior keeps hidden."
+      ]
+    },
+    {
+      "id": "515e8fc9",
+      "segments": [
+        "...With that thought, I quietly close my eyes for now."
+      ]
+    }
+  ]
+}

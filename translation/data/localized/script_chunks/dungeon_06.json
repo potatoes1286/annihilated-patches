@@ -1,0 +1,325 @@
+{
+  "chunk_name": "dungeon_06",
+  "entries": [
+    {
+      "id": "5bc350dc",
+      "en_text": "Never mind"
+    },
+    {
+      "id": "5e2bc537",
+      "segments": [
+        "The moment I toss the item in, the ripples waver unnaturally."
+      ]
+    },
+    {
+      "id": "720251e1",
+      "segments": [
+        "I only threw in a single item, yet the ripples multiply endlessly―one, two, three, and more."
+      ]
+    },
+    {
+      "id": "5d890e14",
+      "segments": [
+        "As a cascade of bell-like chimes rings out, the item is \"spat back up\" before me."
+      ],
+      "note": "JP uses the Japanese wording (literally 'a sound like clustered bells', a synaesthetic use of the Japanese wording) and puts the Japanese wording ('regurgitated / spat back up') in scare quotes to heighten the uncanny tone."
+    },
+    {
+      "id": "35994f45",
+      "segments": [
+        "Its form has changed, though―perhaps from that strange glow."
+      ]
+    },
+    {
+      "id": "5e2bc537#1",
+      "segments": [
+        "The moment I toss the item in, the ripples waver unnaturally."
+      ]
+    },
+    {
+      "id": "84dc0fd1",
+      "segments": [
+        "But the ripples fade away, and the item never returns."
+      ]
+    },
+    {
+      "id": "29df5632",
+      "segments": [
+        "\"Glug, glug, gluuug――!!!\""
+      ]
+    },
+    {
+      "id": "2b3a96ff",
+      "segments": [
+        "\"Figure if I store it up in my gut like this, it might come in handy some daaaay!!!!!!\""
+      ]
+    },
+    {
+      "id": "ffe4d186",
+      "segments": [
+        "Drinking water from the Labyrinth is probably a foolish thing to do."
+      ]
+    },
+    {
+      "id": "f4cc06f4",
+      "segments": [
+        "Yet for some reason, this time, I feel none of that unease."
+      ]
+    },
+    {
+      "id": "1824680b",
+      "segments": [
+        "True to that feeling, the water fills both my mind and body."
+      ]
+    },
+    {
+      "id": "22f615e7",
+      "segments": [
+        "When I look back, the spring is already gone."
+      ]
+    },
+    {
+      "id": "ffe4d186#1",
+      "segments": [
+        "Drinking water from the Labyrinth is probably a foolish thing to do."
+      ]
+    },
+    {
+      "id": "31a5c60f",
+      "segments": [
+        "The moment it enters my mouth, bitterness and regret spread through me."
+      ]
+    },
+    {
+      "id": "b6d47b54",
+      "segments": [
+        "...Precious as water is, I have no desire to touch something this suspicious."
+      ]
+    },
+    {
+      "id": "6d6691a6",
+      "segments": [
+        "Leaving the shimmering spring behind, I hurry away from the spot."
+      ]
+    },
+    {
+      "id": "a4d90680",
+      "segments": [
+        "As I explore, I arrive at a room with a strange machine."
+      ]
+    },
+    {
+      "id": "fb58ac1f",
+      "segments": [
+        "Thrumming with a low, heavy rumble, it appears to be a machine for grinding animals and the like into mincemeat."
+      ]
+    },
+    {
+      "id": "1ac8993c",
+      "en_text": "{cifText}Toss in the meat you have<BR>(Requires item)"
+    },
+    {
+      "id": "f144a31a",
+      "en_text": "{cifText2}<color=#DD1144>Toss in a companion</color>"
+    },
+    {
+      "id": "852cb72b",
+      "en_text": "Ignore it<BR>and move on"
+    },
+    {
+      "id": "f3808349",
+      "en_text": "Never mind"
+    },
+    {
+      "id": "85589284",
+      "segments": [
+        "Might as well give it a try while I'm here."
+      ]
+    },
+    {
+      "id": "b2905154",
+      "segments": [
+        "Half out of curiosity, I decide to toss in the meat I'm carrying."
+      ]
+    },
+    {
+      "id": "d1c27fe8",
+      "segments": [
+        "With a brisk, hearty clamor, the mangled meat is churned into coarse-ground meatballs."
+      ],
+      "note": "JP deliberately writes the Japanese wording using the Japanese wording ('run over / crush violently') instead of the culinary kanji ('mince / grind'), underscoring the machine's gruesome nature."
+    },
+    {
+      "id": "a1612abb",
+      "segments": [
+        "...Even with no idea what went into them, the meatball soup is delicious."
+      ]
+    },
+    {
+      "id": "ecbe1edd",
+      "segments": [
+        "...There's no taking this back. I should shake it off as a passing mad impulse."
+      ]
+    },
+    {
+      "id": "f865849d",
+      "en_text": "Toss them in"
+    },
+    {
+      "id": "2716b087",
+      "segments": [
+        "They'll come back to life before long anyway."
+      ]
+    },
+    {
+      "id": "202ae667",
+      "segments": [
+        "Tossing a companion in shouldn't cause much of a problem."
+      ]
+    },
+    {
+      "id": "4529f89f",
+      "segments": [
+        "Catching my companion off guard as they inspect the machine, I shove their body inside."
+      ]
+    },
+    {
+      "id": "e9d2d2fc",
+      "segments": [
+        "\"Hey, wait―are you insane, you―!\""
+      ]
+    },
+    {
+      "id": "d9315940",
+      "segments": [
+        "\"...You're gonna pay for thiiiis――!!!!!\""
+      ]
+    },
+    {
+      "id": "e9151be2",
+      "segments": [
+        "\"Ah, well... I suppose this much is quite all right.\""
+      ]
+    },
+    {
+      "id": "29c314cf",
+      "segments": [
+        "The meat grinder roars, turning my companion into mincemeat."
+      ]
+    },
+    {
+      "id": "19c06b48",
+      "segments": [
+        "Even their agonized screams sound frailer than a bird's chirp against the sound of crushing bone."
+      ]
+    },
+    {
+      "id": "7ba541f5",
+      "segments": [
+        "After a brief wait, a few meatballs are freshly processed."
+      ]
+    },
+    {
+      "id": "a79618bb",
+      "segments": [
+        "...It may chip away at my humanity, but at least it'll fill my belly."
+      ]
+    },
+    {
+      "id": "6666cf89",
+      "segments": [
+        "Or so I thought... yet they're far too hard to eat."
+      ]
+    },
+    {
+      "id": "9575f044",
+      "segments": [
+        "Not like I have any meat on me anyway."
+      ]
+    },
+    {
+      "id": "a149af4a",
+      "segments": [
+        "I decide to keep exploring."
+      ]
+    },
+    {
+      "id": "c3151f41",
+      "en_text": "You have explored extensively, so a special event is about to occur."
+    },
+    {
+      "id": "b0b2e3e8",
+      "segments": [
+        "Reward obtained! (To be updated later with actual reward-granting logic)"
+      ]
+    },
+    {
+      "id": "59d81149",
+      "en_text": "Dodge on instinct[agi:1;success:2/failure:2/death:2]"
+    },
+    {
+      "id": "44f79763",
+      "en_text": "Dodge by calculation[sanity:1]"
+    },
+    {
+      "id": "9b5529a",
+      "segments": [
+        "Having struck down the walking corpse, I let out a breath."
+      ]
+    },
+    {
+      "id": "3f5b8800",
+      "segments": [
+        "Yet freed from the tension of battle, I let my guard down. ",
+        "I make the mistake of thinking there's nothing left in this room."
+      ]
+    },
+    {
+      "id": "f78f04d6",
+      "segments": [
+        "Click. A sound from beneath my feet."
+      ]
+    },
+    {
+      "id": "ebaf36e8",
+      "segments": [
+        "An instant later, the price of my carelessness comes hurtling from the side wall."
+      ]
+    },
+    {
+      "id": "e87e3b4a",
+      "en_text": "Move your head to dodge[avoid][agi:1;death:1]"
+    },
+    {
+      "id": "16959009",
+      "segments": [
+        "My body won't move. No―maybe the arrow is simply too fast."
+      ]
+    },
+    {
+      "id": "11caa2d",
+      "segments": [
+        "The trap must have been cleverly designed to shoot straight through the head of whoever steps on it."
+      ]
+    },
+    {
+      "id": "8d1e7e14",
+      "segments": [
+        "My thoughts race as though time itself has stretched out. ",
+        "Yet even as my life flashes before my eyes, time refuses to stop."
+      ]
+    },
+    {
+      "id": "bbad1383",
+      "segments": [
+        "And so, the arrow drives toward my head――"
+      ]
+    },
+    {
+      "id": "fb3186b5",
+      "segments": [
+        "――just before it pierces through, a shadow steps in front of me."
+      ]
+    }
+  ]
+}

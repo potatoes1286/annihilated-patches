@@ -1,0 +1,716 @@
+{
+  "chunk_name": "dungeon_05",
+  "entries": [
+    {
+      "id": "3b8dd59d",
+      "segments": [
+        "I simply turn my back in silence."
+      ]
+    },
+    {
+      "id": "4d163bb7",
+      "segments": [
+        "Flop-flop-flop-flop-flop!!!!"
+      ],
+      "note": "The Japanese wording is onomatopoeia specifically for a freshly caught live fish flopping and thrashing around."
+    },
+    {
+      "id": "32fc9990",
+      "segments": [
+        "A fish-like shadow with legs bolts right past my eyes!!"
+      ]
+    },
+    {
+      "id": "32da8069",
+      "segments": [
+        "Unbelievable!!!"
+      ]
+    },
+    {
+      "id": "3aba1e2a",
+      "segments": [
+        "It's a tuna!! A tuna is sprinting past!!!"
+      ]
+    },
+    {
+      "id": "bf74bdaf",
+      "en_text": "Catch it (Triggers battle)"
+    },
+    {
+      "id": "526b7728",
+      "segments": [
+        "The tuna streaks past, spraying fresh juices everywhere."
+      ]
+    },
+    {
+      "id": "80f71e24",
+      "segments": [
+        "With lightning-swift resolve, I pounce on it!"
+      ],
+      "note": "The Japanese wording is a playful mashup of the Japanese wording (swift) and the four-character idiom the Japanese wording (swift as the wind, fierce as lightning)."
+    },
+    {
+      "id": "69020bae",
+      "segments": [
+        "The tuna collapses to the ground, and in no time at all, it's turned into sashimi."
+      ]
+    },
+    {
+      "id": "4795f371",
+      "segments": [
+        "The decadent taste of fish fills my stomach for the first time in ages."
+      ]
+    },
+    {
+      "id": "5c495e4d",
+      "segments": [
+        "I stuff my mouth full of tuna, the so-called \"meat of the sea.\""
+      ]
+    },
+    {
+      "id": "bb9d5133",
+      "segments": [
+        "Yet once the meal is over, gazing into the flickering flames, a stray thought crosses my mind―"
+      ]
+    },
+    {
+      "id": "a8d26068",
+      "segments": [
+        "Could a running tuna really exist in the Labyrinth?"
+      ]
+    },
+    {
+      "id": "2e0c6eed",
+      "segments": [
+        "I'll probably never know what it was I just ate."
+      ]
+    },
+    {
+      "id": "325c27ab",
+      "segments": [
+        "That only gnaws at me all the more."
+      ]
+    },
+    {
+      "id": "8650f4c2",
+      "segments": [
+        "My eyes must have been playing tricks on me."
+      ]
+    },
+    {
+      "id": "6b496dcb",
+      "segments": [
+        "I watch the shadow disappear and continue exploring."
+      ]
+    },
+    {
+      "id": "4e209047",
+      "segments": [
+        "The light of the torch in my hand reflects back with striking brilliance."
+      ]
+    },
+    {
+      "id": "706900c4",
+      "segments": [
+        "Gold―a golden gleam fills the corridor."
+      ]
+    },
+    {
+      "id": "a961830d",
+      "segments": [
+        "Countless alluring gleams lie carelessly strewn across the floor, as though utterly worthless."
+      ]
+    },
+    {
+      "id": "f710f04c",
+      "en_text": "Take the gold coins"
+    },
+    {
+      "id": "74e9bbcb",
+      "en_text": "Follow the path of gold coins{tempEventTag}"
+    },
+    {
+      "id": "659dd362",
+      "en_text": "[cif=curse>=tempNeedCurse](<sprite name=\"curse\">Curse -{tempNeedCurse}) Turn back"
+    },
+    {
+      "id": "cd3d8495",
+      "segments": [
+        "I stuff as many of the scattered gold coins as I can into my empty bags."
+      ]
+    },
+    {
+      "id": "d7384f65",
+      "segments": [
+        "The spoils feel like they give this brutal expedition a shred of meaning, and I can't help but feel my spirits lift."
+      ]
+    },
+    {
+      "id": "3c594fc1",
+      "segments": [
+        "...It won't be until a little later that I learn the weight of that sack of gold means nothing at all."
+      ]
+    },
+    {
+      "id": "39c42cf4",
+      "segments": [
+        "\"H-Hero! You can't eat that!!!\""
+      ]
+    },
+    {
+      "id": "576e226d",
+      "segments": [
+        "\"...(clack)...\""
+      ],
+      "note": "The Japanese wording conveys teeth biting down hard against unyielding metal, hinting the gold is fake since pure gold is soft enough to take teeth marks."
+    },
+    {
+      "id": "a4717059",
+      "segments": [
+        "The hard golden piece bears no teeth marks―it's probably fake."
+      ]
+    },
+    {
+      "id": "2f93dcc6",
+      "segments": [
+        "Real gold is supposed to be soft."
+      ]
+    },
+    {
+      "id": "8f30b363",
+      "segments": [
+        "...Unexpectedly, that brings me back to my senses. Leaving the pile of fakes behind, I press on."
+      ]
+    },
+    {
+      "id": "4ac19519",
+      "segments": [
+        "Utterly worthless."
+      ]
+    },
+    {
+      "id": "ced98ba7",
+      "segments": [
+        "Of course―carrying this stuff around won't do me any good inside the Labyrinth."
+      ]
+    },
+    {
+      "id": "f337c07d",
+      "segments": [
+        "That clear-headed thought reassures me that my sanity is still intact."
+      ]
+    },
+    {
+      "id": "81da11bc",
+      "segments": [
+        "With an inexplicably light step, I tread right over the gold and silver and move on."
+      ]
+    },
+    {
+      "id": "1285f8a",
+      "segments": [
+        "Only after moving ahead do I think back on it."
+      ]
+    },
+    {
+      "id": "502687d5",
+      "segments": [
+        "...The bitten golden piece did bear the Hero's teeth marks."
+      ]
+    },
+    {
+      "id": "30360431",
+      "segments": [
+        "I've heard that gold is soft."
+      ]
+    },
+    {
+      "id": "5e2a47fd",
+      "segments": [
+        "Was it real, after all?"
+      ]
+    },
+    {
+      "id": "5192640e",
+      "segments": [
+        "Treasure you can't eat is nothing but dead weight in the Labyrinth. Even so, that gleam refuses to leave my mind for a while."
+      ]
+    },
+    {
+      "id": "3b2d41d1",
+      "segments": [
+        "\"Sure, it ain't any use to us right now...\""
+      ]
+    },
+    {
+      "id": "2255067",
+      "segments": [
+        "\"...but once we get outta here, it'll be worth somethin', won't it?\""
+      ]
+    },
+    {
+      "id": "ac9709b6",
+      "segments": [
+        "\"Even so, right now it'd only get in our way, so...\""
+      ]
+    },
+    {
+      "id": "dfe2e286",
+      "segments": [
+        "\"Aw, no go on my pop-idol funding plan, huh...\""
+      ]
+    },
+    {
+      "id": "8410954b",
+      "segments": [
+        "Even as I trade lighthearted banter with the Warrior, feeling a slight pang of regret over leaving all that treasure behind is probably only human."
+      ]
+    },
+    {
+      "id": "2ec61b22",
+      "segments": [
+        "\"After all, you already hold in your hands something far more valuable than gold or silver.\""
+      ]
+    },
+    {
+      "id": "af87bd8e",
+      "segments": [
+        "\"Gold and gems actually have magical value. ...Let me just grab a few...\""
+      ]
+    },
+    {
+      "id": "3599e2b3",
+      "segments": [
+        "\"Good point. With this much, we'll be rich once we make it out.\""
+      ]
+    },
+    {
+      "id": "3b2d41d1#1",
+      "segments": [
+        "\"Sure, it ain't any use to us right now...\""
+      ]
+    },
+    {
+      "id": "2255067#1",
+      "segments": [
+        "\"...but once we get outta here, it'll be worth somethin', won't it?\""
+      ]
+    },
+    {
+      "id": "dcc4c951",
+      "segments": [
+        "Before I know it, I've scooped as much of the treasure as I can carry into my pack."
+      ]
+    },
+    {
+      "id": "b13f7c92",
+      "segments": [
+        "The satisfying heft of my pack brings an involuntary smile to my lips."
+      ]
+    },
+    {
+      "id": "46fbb428",
+      "segments": [
+        "It takes me a while to realize that all that weight means nothing at all."
+      ]
+    },
+    {
+      "id": "fcb660aa",
+      "segments": [
+        "That's just how deeply the gleam of gold and silver had warped my weakened mind."
+      ]
+    },
+    {
+      "id": "7a7eab83",
+      "segments": [
+        "If I'd stopped there..."
+      ]
+    },
+    {
+      "id": "ba336638",
+      "segments": [
+        "I'd have been completely ensnared by that gleam."
+      ]
+    },
+    {
+      "id": "77d92bc0",
+      "segments": [
+        "I pretend I never saw it and press on."
+      ]
+    },
+    {
+      "id": "6044ad3",
+      "segments": [
+        "A mangled corpse lies sprawled across the path. ...It could be one of my former comrades. The thought crosses my mind."
+      ]
+    },
+    {
+      "id": "641fbae9",
+      "segments": [
+        "They must have clung to it until the very end. Only the weapon clutched in their hand gives off a quiet glow."
+      ]
+    },
+    {
+      "id": "8c96fda7",
+      "segments": [
+        "The droplets of red spreading nearby stand out with sickening clarity."
+      ]
+    },
+    {
+      "id": "24fe6823",
+      "segments": [
+        "...The Hero gazes down at the spreading red with a grave expression."
+      ]
+    },
+    {
+      "id": "ce819c50",
+      "segments": [
+        "\"What'll it be? Think we should at least take the weapon?\""
+      ]
+    },
+    {
+      "id": "f72e3e0b",
+      "segments": [
+        "\"We'll need to stay properly on our guard, though.\""
+      ]
+    },
+    {
+      "id": "a2ce7f78",
+      "segments": [
+        "\"Whatever you decide to do, I ain't gonna stop ya...\""
+      ]
+    },
+    {
+      "id": "1745218c",
+      "segments": [
+        "\"You might very well have died just like that yourself, you know.\""
+      ]
+    },
+    {
+      "id": "af8ba563",
+      "en_text": "Thoroughly finish it off"
+    },
+    {
+      "id": "605c630a",
+      "en_text": "Lay the corpse to rest{tempEventTag}"
+    },
+    {
+      "id": "435fbb5",
+      "segments": [
+        "In this Labyrinth, even a moment's carelessness invites death."
+      ]
+    },
+    {
+      "id": "80108598",
+      "segments": [
+        "The dread of a corpse rising up to attack seems to have stripped away even the last shred of conscience I had left."
+      ]
+    },
+    {
+      "id": "e80f3abc",
+      "segments": [
+        "At the price of a pang of guilt, I secure a safe path forward."
+      ]
+    },
+    {
+      "id": "f2558594",
+      "segments": [
+        "\"I'd call that the rational choice.\""
+      ]
+    },
+    {
+      "id": "649b2fb4",
+      "segments": [
+        "\"Don't sweat it. With stuff like this, you just tell yourself you won't complain when it's your turn.\""
+      ]
+    },
+    {
+      "id": "317c2d53",
+      "segments": [
+        "\"...Even if ya do feel a little bad about it. C'mon, let's move.\""
+      ]
+    },
+    {
+      "id": "88104d79",
+      "segments": [
+        "One by one, I pry loose the corpse's fingers, clung fast to the weapon."
+      ]
+    },
+    {
+      "id": "c8ad4337",
+      "segments": [
+        "Only when I peel back the last finger does the corpse finally relinquish its weapon."
+      ]
+    },
+    {
+      "id": "bec2fd80",
+      "segments": [
+        "How much terror and sheer will did it take to die like this?"
+      ]
+    },
+    {
+      "id": "4a581040",
+      "segments": [
+        "...The thought flashes unbidden through my mind."
+      ]
+    },
+    {
+      "id": "854deb53",
+      "segments": [
+        "I lay the body to rest, clutched weapon and all."
+      ]
+    },
+    {
+      "id": "5cfa7a6c",
+      "segments": [
+        "I close the eyes still wide with terror, and fold the weapon―still gripped and pointed outward even in death―against their chest."
+      ]
+    },
+    {
+      "id": "f3e36833",
+      "segments": [
+        "Doing so makes their death seem just a little more decent, a little more peaceful."
+      ]
+    },
+    {
+      "id": "c812b16f",
+      "segments": [
+        "The terror of the dying belongs to them alone; no matter how you dress up a corpse, it's only ever self-satisfaction for the living."
+      ]
+    },
+    {
+      "id": "b079a9aa",
+      "segments": [
+        "Still, granting a measure of dignity to a body decaying in this ruthless Labyrinth calms my nerves, if only a little."
+      ]
+    },
+    {
+      "id": "921fab31",
+      "segments": [
+        "{partnerName} steps closer to the corpse."
+      ]
+    },
+    {
+      "id": "ab8071cc",
+      "segments": [
+        "At almost the same instant, I catch sight of the rotting body giving a sudden twitch."
+      ]
+    },
+    {
+      "id": "19b5674",
+      "segments": [
+        "As I creep nervously toward the corpse, I'm suddenly yanked hard from behind."
+      ]
+    },
+    {
+      "id": "42253cf8",
+      "segments": [
+        "\"...Stay back―it's a zombie!\""
+      ]
+    },
+    {
+      "id": "df108e62",
+      "segments": [
+        "\"Man, talk about bad taste.\""
+      ]
+    },
+    {
+      "id": "a8967468",
+      "segments": [
+        "\"...I am here to save you. I trust you understand that now.\""
+      ]
+    },
+    {
+      "id": "ac856b13",
+      "segments": [
+        "Calming my racing heart and ragged breath, I square off against the shadow trying to make me one of its own."
+      ]
+    },
+    {
+      "id": "40c4b368",
+      "segments": [
+        "A group of robed figures gaze fervently up at the dark ceiling in prayer."
+      ]
+    },
+    {
+      "id": "58aec228",
+      "segments": [
+        "Even in the glow of the surrounding flames, the pitch darkness beneath their robes doesn't stir in the slightest."
+      ]
+    },
+    {
+      "id": "79e63a41",
+      "segments": [
+        "\"Well then, won't you pray with us too?\""
+      ]
+    },
+    {
+      "id": "c51899df",
+      "segments": [
+        "A hand withered like a dead branch beckons me forward."
+      ]
+    },
+    {
+      "id": "42e95214",
+      "en_text": "Pray with them to get past{tempEventTag}"
+    },
+    {
+      "id": "9101f26c",
+      "en_text": "Cut down the robed figures<BR>and push forward"
+    },
+    {
+      "id": "fc388d54",
+      "en_text": "[cif=curse>=tempNeedCurse](<sprite name=\"curse\">Curse -{tempNeedCurse}) Turn back"
+    },
+    {
+      "id": "437ffaf#2",
+      "segments": [
+        "\"Yes!\""
+      ]
+    },
+    {
+      "id": "8f8c6a49",
+      "segments": [
+        "The Hero eagerly looks up at the ceiling, mimicking the shadowy figures' pose. Whether they actually realize it's meant to be a prayer, however, seems a bit doubtful."
+      ]
+    },
+    {
+      "id": "b7a8bfa",
+      "segments": [
+        "\"...Better than fighting whatever these things are, I suppose.\""
+      ]
+    },
+    {
+      "id": "21f79e65",
+      "segments": [
+        "The Mage clasps her hands and bows her head, her slightly faded blonde hair shimmering with a warm glow in the firelight."
+      ]
+    },
+    {
+      "id": "b38e7e8d",
+      "segments": [
+        "\"What a pain, but hey, if it gets us through, I'll take it.\""
+      ]
+    },
+    {
+      "id": "ffc247b0",
+      "segments": [
+        "\"Whom one prays to is a matter of freedom, is it not? That being so, I shall pray to my own God.\""
+      ]
+    },
+    {
+      "id": "e40ed091",
+      "segments": [
+        "Not quite knowing what came over me, I face the robed figures and pray alongside them."
+      ]
+    },
+    {
+      "id": "9e6fd99e",
+      "segments": [
+        "Nothing in their manner changes. It seems our form of prayer passed muster."
+      ]
+    },
+    {
+      "id": "883a9fb9",
+      "segments": [
+        "...By the time I realize it, the robed figures are already gone."
+      ]
+    },
+    {
+      "id": "7afb1add",
+      "segments": [
+        "I have no way of knowing right now what effect that prayer might have."
+      ]
+    },
+    {
+      "id": "8a6fde4f",
+      "segments": [
+        "Still, it's safe to say the immediate danger has passed."
+      ]
+    },
+    {
+      "id": "8da4fc66",
+      "segments": [
+        "\"Wrong, wrong, wrong, WRONG!!!!\""
+      ]
+    },
+    {
+      "id": "8a8c985d",
+      "segments": [
+        "Suddenly, a black shadow lunges straight at us."
+      ]
+    },
+    {
+      "id": "a8b18fc5",
+      "segments": [
+        "...Only flickering flames and pain are left behind."
+      ]
+    },
+    {
+      "id": "186f5581",
+      "segments": [
+        "\"Nooo...\""
+      ]
+    },
+    {
+      "id": "3a63073b",
+      "segments": [
+        "\"...I didn't get it wrong.\""
+      ]
+    },
+    {
+      "id": "509d03b9",
+      "segments": [
+        "\"...Ow, that hurts...\""
+      ]
+    },
+    {
+      "id": "d76efd88",
+      "segments": [
+        "\"...It seems they noticed I was praying to a different god.\""
+      ]
+    },
+    {
+      "id": "4fe5066b",
+      "segments": [
+        "There's no reason to mingle with a suspicious crowd like that―I draw my sword without hesitation."
+      ]
+    },
+    {
+      "id": "909111af",
+      "segments": [
+        "It's always best to steer clear of danger."
+      ]
+    },
+    {
+      "id": "a4633d4b",
+      "segments": [
+        "Even after I turn my back, the words of their prayer keep echoing behind me."
+      ]
+    },
+    {
+      "id": "14c1f053",
+      "segments": [
+        "My vision shimmers, and a glowing spring appears before me."
+      ]
+    },
+    {
+      "id": "4af15500",
+      "segments": [
+        "Strangely, the bottom is nowhere to be seen beneath the rippling surface, yet I can almost sense some kind of pure blessing radiating from it."
+      ]
+    },
+    {
+      "id": "ceb5c49a",
+      "en_text": "[cif=event29ThrowableItemCount>0]Toss an item in{tempEventTag}"
+    },
+    {
+      "id": "56c366d",
+      "en_text": "Drink from the spring{tempEventTag}"
+    },
+    {
+      "id": "ce4028d6",
+      "en_text": "[cif=curse>=tempNeedCurse](<sprite name=\"curse\">Curse -{tempNeedCurse}) Turn back"
+    }
+  ]
+}

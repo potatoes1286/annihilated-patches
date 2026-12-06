@@ -1,0 +1,976 @@
+{
+  "chunk_name": "scenario_mage5_01",
+  "entries": [
+    {
+      "id": "503dc764",
+      "segments": [
+        "The end of our adventure is drawing near. ",
+        "Even into this seemingly endless darkness, a light―the exit―shines through."
+      ]
+    },
+    {
+      "id": "eeed292c",
+      "segments": [
+        "Like sunlight filtering through a dark sky shrouded by forest trees."
+      ]
+    },
+    {
+      "id": "7d84904d",
+      "segments": [
+        "I've finally made it back here―to the first floor of the Labyrinth, the entrance I once stepped through prepared to die."
+      ]
+    },
+    {
+      "id": "dc7cfaa9",
+      "segments": [
+        "I find myself wishing this adventure could go on forever, a thought entirely at odds with how brutal it has been."
+      ]
+    },
+    {
+      "id": "90a72a02",
+      "segments": [
+        "Even if I return to my nearly forgotten hometown, there'll surely be no one by my side."
+      ]
+    },
+    {
+      "id": "57a812ff",
+      "segments": [
+        "Carrying a star―that is a role only I can fulfill. ",
+        "The hope I deliver will surely become a light that illuminates the world."
+      ]
+    },
+    {
+      "id": "4d06d861",
+      "segments": [
+        "I want to talk to her―as much as I can, while she's still here beside me. ",
+        "That's why I called out to her, yet no words come to mind."
+      ]
+    },
+    {
+      "id": "d84521ef",
+      "segments": [
+        null,
+        "A lot has happened, and I've talked to all sorts of people.\""
+      ]
+    },
+    {
+      "id": "674f0586",
+      "segments": [
+        "While I fumble for words, the Mage speaks up, sounding half-exasperated."
+      ]
+    },
+    {
+      "id": "6a192fe3",
+      "segments": [
+        "\"The guy we cast out told me he still wanted to travel with us, even if he was useless.\""
+      ]
+    },
+    {
+      "id": "7eb66254",
+      "segments": [
+        "\"Maybe I still don't really understand that, after all.\""
+      ]
+    },
+    {
+      "id": "bb205442",
+      "segments": [
+        "\"Being able to help you with my magic like this―traveling that way just feels a lot easier for me.\""
+      ]
+    },
+    {
+      "id": "ba62196",
+      "segments": [
+        "\"With the young lady, I had what they call 'romance talk.'\""
+      ],
+      "note": "Japanese 'ojou-sama' (noble young lady) is Mage's wry nickname for the Villainess, and 'koibana' is casual slang for romance talk / love-life gossip."
+    },
+    {
+      "id": "bdd546cb",
+      "segments": [
+        "\"I managed to understand just a little bit of what love is.\""
+      ]
+    },
+    {
+      "id": "777be82",
+      "segments": [
+        "\"After that, when I talked with my nemesis...\""
+      ]
+    },
+    {
+      "id": "64ecce67",
+      "segments": [
+        "\"I asked you whether I should take my magic back or not.\""
+      ]
+    },
+    {
+      "id": "3a4c9958",
+      "segments": [
+        "\"I briefly pictured a future like that―spending ordinary days by your side, thinking maybe that wouldn't be so bad―and I couldn't help laughing.\""
+      ]
+    },
+    {
+      "id": "ad280ef0",
+      "segments": [
+        "\"That brief moment of weakness―I suppose that's what they call 'love.'\""
+      ]
+    },
+    {
+      "id": "6ec0219d",
+      "segments": [
+        "\"...Hey, don't get the wrong idea. I'm just saying everyone has their own idea of what counts as love.\""
+      ]
+    },
+    {
+      "id": "fa47e5ec",
+      "segments": [
+        "\"Yeah. Taking back my magic, deciding what to do once we return to the surface―even that's the same.\""
+      ]
+    },
+    {
+      "id": "6f1c3bba",
+      "segments": [
+        "It's a natural question to ask. I figured the Mage had simply \"reclaimed\" her magic and \"gone back to being the special person she used to be\"―nothing more than that."
+      ]
+    },
+    {
+      "id": "1bfeb2da",
+      "segments": [
+        null,
+        "You're surprisingly dense, aren't you?\""
+      ]
+    },
+    {
+      "id": "34aa4165",
+      "segments": [
+        "\"...I'm going to save the world for you.\""
+      ]
+    },
+    {
+      "id": "aa421861",
+      "segments": [
+        "\"To protect the ordinary world you live in―and the ordinary world you'll go on living in.\""
+      ]
+    },
+    {
+      "id": "ad3d9c2c",
+      "segments": [
+        "\"Hoping that somewhere far away, you're watching my exploits, glad for me, cheering me on.\""
+      ]
+    },
+    {
+      "id": "6af1039c",
+      "segments": [
+        "\"Even if I have to endure a brutal journey far away from you...\""
+      ]
+    },
+    {
+      "id": "e5d4c5c1",
+      "segments": [
+        "\"I know I'll never forget this time, this very moment.\""
+      ]
+    },
+    {
+      "id": "e8d07901",
+      "segments": [
+        "\"Yeah. The brief time I spent with you, and the small feelings we shared―they'll always be at my back, pushing me forward.\""
+      ]
+    },
+    {
+      "id": "2dcd6990",
+      "segments": [
+        "\"So whatever happens, don't you die on me.\""
+      ]
+    },
+    {
+      "id": "936c230d",
+      "segments": [
+        "\"Don't tell yourself, 'My role is over now,' or 'This is all my role was ever meant to be.' Don't think like that.\""
+      ]
+    },
+    {
+      "id": "b797cee0",
+      "segments": [
+        "\"You have to survive and walk out of this Labyrinth with me.\""
+      ]
+    },
+    {
+      "id": "ab007db5",
+      "segments": [
+        "\"Somewhere under this wide sky... I want you to live happily.\""
+      ]
+    },
+    {
+      "id": "cc3295df",
+      "segments": [
+        "\"As long as I can believe that, I can believe this world is something worth cherishing.\""
+      ]
+    },
+    {
+      "id": "dd71a3f4",
+      "segments": [
+        "\"I can keep believing that my journey has meaning.\""
+      ]
+    },
+    {
+      "id": "d4a03a87",
+      "segments": [
+        "For a moment, I can't make sense of what she's saying."
+      ]
+    },
+    {
+      "id": "4f0d3371",
+      "segments": [
+        "The Mage is someone special, and I'm just a bit player whose role is almost over."
+      ]
+    },
+    {
+      "id": "22ef53f1",
+      "segments": [
+        "Even if I go back, I'll just live out my days alone, unknown and forgotten by everyone. That's what I always believed."
+      ]
+    },
+    {
+      "id": "464a8833",
+      "segments": [
+        "\"...To me, you're the one and only 'special' person in this whole world.\""
+      ]
+    },
+    {
+      "id": "6b27d507",
+      "segments": [
+        "\"Sure, I might have extraordinary magic.\""
+      ]
+    },
+    {
+      "id": "29531d74",
+      "segments": [
+        "\"But I never had a reason to use it. I was just drifting along in the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "b7a6ef28",
+      "segments": [
+        "\"Think about it. People just kept telling me, 'With your power, you can do it―go save the world.'\""
+      ]
+    },
+    {
+      "id": "5514eb8d",
+      "segments": [
+        "\"I had no reason to save the world. As long as I could get through my own days, that was enough for me.\""
+      ]
+    },
+    {
+      "id": "77b189c1",
+      "segments": [
+        "\"But you're in this world. ",
+        "Someone ordinary, walking a tightrope over mortal danger every single time just to scrape by to tomorrow.\""
+      ]
+    },
+    {
+      "id": "d62d0030",
+      "segments": [
+        "\"If it's to keep someone like that alive... then yeah, I think I'm willing to save the world.\""
+      ]
+    },
+    {
+      "id": "9db0ba97",
+      "segments": [
+        "\"So I want you to promise me. You must not die―no matter what.\""
+      ]
+    },
+    {
+      "id": "36e4097",
+      "segments": [
+        "\"Stay alive, and leave this Labyrinth with me. Understand?\""
+      ]
+    },
+    {
+      "id": "978cde44",
+      "segments": [
+        "I find myself staring at the little finger she holds out to me. A pinky promise―proof of a vow."
+      ]
+    },
+    {
+      "id": "53619446",
+      "en_text": "{zyouken1}<color=#fff654>Make the pinky promise</color>"
+    },
+    {
+      "id": "8151ed53",
+      "segments": [
+        "Even now, I'm still bewildered."
+      ]
+    },
+    {
+      "id": "e3e4588f",
+      "segments": [
+        "Usually, the Mage speaks slowly, laying out her thoughts in calm, logical order. ",
+        "Yet right now, the words she directs at me burn with unmistakable heat."
+      ]
+    },
+    {
+      "id": "b7daa4c8",
+      "segments": [
+        "It all comes on so suddenly that, giving in to the heat flushing through me, I tentatively hook my finger around hers."
+      ]
+    },
+    {
+      "id": "a904fff2",
+      "segments": [
+        "\"It's a strange thing.\""
+      ]
+    },
+    {
+      "id": "cbe24987",
+      "segments": [
+        "\"An adventure like this was probably nothing out of the ordinary.\""
+      ]
+    },
+    {
+      "id": "da4d8fbe",
+      "segments": [
+        "\"I've been all over with the Hero's Party, and I'm sure we had plenty of far more special adventures.\""
+      ]
+    },
+    {
+      "id": "5ec1cf62",
+      "segments": [
+        "\"Even so, I liked this adventure.\""
+      ]
+    },
+    {
+      "id": "d97d85b",
+      "segments": [
+        "\"Special magic, a special party, special people―sure, things like that are out there.\""
+      ]
+    },
+    {
+      "id": "d9d49984",
+      "segments": [
+        "\"But even out of something this ordinary, something special can be born.\""
+      ]
+    },
+    {
+      "id": "e374325",
+      "en_text": "Just as I'm finally able to get a good look at her face beneath that hat..."
+    },
+    {
+      "id": "74148ef",
+      "en_text": " The Mage gives our linked fingers a brisk shake and immediately looks away."
+    },
+    {
+      "id": "119035e4",
+      "segments": [
+        "\"You promised, all right? We're both going to survive and leave this Labyrinth together.\""
+      ]
+    },
+    {
+      "id": "d3b68cd5",
+      "en_text": "Seeing her start heading for the exit, even though I still can't let her take the lead..."
+    },
+    {
+      "id": "8695cf",
+      "en_text": " I snap out of my daze and hurry after her."
+    },
+    {
+      "id": "f1190de3",
+      "segments": [
+        "I can't bring myself to take the finger she holds out."
+      ]
+    },
+    {
+      "id": "5e8975d6",
+      "segments": [
+        "Maybe it's a premonition. ",
+        "No matter who reaches out or what they say, nothing will ever fill my loneliness."
+      ]
+    },
+    {
+      "id": "d74d3fb5",
+      "segments": [
+        "No matter what she says, once we leave this place, the Mage is going to go somewhere far away anyway."
+      ]
+    },
+    {
+      "id": "50bc7e5a",
+      "segments": [
+        "If so, then at the very least, I'll protect her. ",
+        "...I want to fulfill that role, even if it costs me my own life."
+      ]
+    },
+    {
+      "id": "adbbf926",
+      "segments": [
+        "Whatever waits up ahead, for someone as ordinary as me to accomplish anything, I'll surely have to lay my life on the line."
+      ]
+    },
+    {
+      "id": "98d39af6",
+      "segments": [
+        "...Yes. A premonition of parting."
+      ]
+    },
+    {
+      "id": "4e47aaef",
+      "segments": [
+        null,
+        "...",
+        null,
+        "So you won't ",
+        "promise me?\""
+      ]
+    },
+    {
+      "id": "1106cd85",
+      "segments": [
+        "\"Well, maybe that was a selfish thing to ask. Forget it.\""
+      ]
+    },
+    {
+      "id": "b290d247",
+      "segments": [
+        "She speaks in a lonely tone, and her outstretched finger drops. ",
+        "No lingering regret for it remains in me."
+      ]
+    },
+    {
+      "id": "e9b6097",
+      "segments": [
+        "My vision washes out to gray and starts to blur. ",
+        "I'm clearly right here, and yet it feels as though I'm not here at all."
+      ]
+    },
+    {
+      "id": "a182976f",
+      "segments": [
+        null,
+        "Even if it means sacrificing myself."
+      ]
+    },
+    {
+      "id": "5152ab76",
+      "segments": [
+        "That short final stretch of the path passes in the blink of an eye compared to the long road behind us."
+      ]
+    },
+    {
+      "id": "e2e4ce80",
+      "segments": [
+        "Maybe it's because I'm reluctant for my journey with the Mage to end―or maybe it's because I've simply grown that much stronger along the way."
+      ]
+    },
+    {
+      "id": "fef29d5c",
+      "segments": [
+        "\"Well now, we just walk right out without a hitch. ",
+        null,
+        "Yeah, of course it was never going to be that easy.\""
+      ]
+    },
+    {
+      "id": "de58a741",
+      "segments": [
+        "\"Pretty much what I expected, though. Right?\""
+      ]
+    },
+    {
+      "id": "57ca5f2a",
+      "segments": [
+        "Before the gate at the Labyrinth's entrance stands a solitary silhouette. ",
+        "Backlight swallows the figure whole, yet for some reason, only those eerily gleaming eyes stand out."
+      ]
+    },
+    {
+      "id": "ab4b1a98",
+      "segments": [
+        "With a light snap of the figure's fingers, the door to the outside shuts."
+      ]
+    },
+    {
+      "id": "1e4881dc",
+      "segments": [
+        "As the backlit figure steps clear of the glare, I grip my sword and level it at that familiar face."
+      ]
+    },
+    {
+      "id": "28787509",
+      "segments": [
+        "\"'Why would you do this?'―asking something like that now would be pointless, wouldn't it?\""
+      ]
+    },
+    {
+      "id": "d7bca7e5",
+      "segments": [
+        "\"You're the one who put them up to this... ",
+        "aren't you, Priest?\""
+      ]
+    },
+    {
+      "id": "b0cd9ff7",
+      "segments": [
+        null,
+        "your comrades, ",
+        "the Hero and the others...!\""
+      ]
+    },
+    {
+      "id": "4e24db66",
+      "segments": [
+        "Drawing my blade, I step in front of the Mage to shield her and thrust the point toward him."
+      ]
+    },
+    {
+      "id": "d6aeafda",
+      "segments": [
+        "If that last fight was against someone hard for me to face, then this time it has to be the same for the Mage."
+      ]
+    },
+    {
+      "id": "2b9838a0",
+      "segments": [
+        "Knowing I have to protect her, my body moves on instinct into the stance we've relied on all along."
+      ]
+    },
+    {
+      "id": "7e8b918e",
+      "segments": [
+        "\"It is not as though I specifically targeted the Hero's Party, you know.\""
+      ]
+    },
+    {
+      "id": "fc8e34dc",
+      "segments": [
+        "\"I merely happened to hear the voice of God. ",
+        "It told me that if things continued as they were, an 'unbearable ending' would come to pass.\""
+      ]
+    },
+    {
+      "id": "b6ee7159",
+      "segments": [
+        "\"I simply went about preaching salvation.\""
+      ]
+    },
+    {
+      "id": "e964c8c2",
+      "segments": [
+        "\"Pray to God, and should you be granted salvation, those smoldering desires of yours shall be fulfilled.\""
+      ]
+    },
+    {
+      "id": "7e8d9be3",
+      "segments": [
+        "\"Spread that curse across the world, and you may even defy 'fate' itself.\""
+      ]
+    },
+    {
+      "id": "8f90461f",
+      "segments": [
+        "\"And so, it had to be changed.\""
+      ]
+    },
+    {
+      "id": "e56a4551",
+      "segments": [
+        "\"With an overflow of curses―this <ruby=\"scenario\">fate</ruby>.\""
+      ],
+      "note": "Stylized double-meaning ruby gloss: the Japanese wording ('fate') is glossed with katakana ('scenario'), reflecting Priest's view of destiny as a pre-written script."
+    },
+    {
+      "id": "19e4413f",
+      "segments": [
+        "He delivers his speech theatrically, yet it sounds as though he's addressing empty air―I can't feel that any of these words are meant for me."
+      ]
+    },
+    {
+      "id": "245505c8",
+      "segments": [
+        "Then again, perhaps he can no longer see this world, or the people standing right in front of him."
+      ]
+    },
+    {
+      "id": "eb3b6164",
+      "segments": [
+        "\"Up until now, you two have always walked closely beside those you met.\""
+      ]
+    },
+    {
+      "id": "b8f31cb0",
+      "segments": [
+        "\"To two powerless, thoroughly ordinary, unremarkable souls, they must have felt very close to home.\""
+      ]
+    },
+    {
+      "id": "39db498",
+      "segments": [
+        "\"Speaking at length, unraveling their curse-laden hearts before moving on―that is far gentler than simply cutting them down and pressing ahead.\""
+      ]
+    },
+    {
+      "id": "e4c89d00",
+      "segments": [
+        "\"And in all likelihood, it is a way of thinking quite close to my own.\""
+      ]
+    },
+    {
+      "id": "17f0a0c",
+      "segments": [
+        "\"...Though it appears you did ruthlessly cut a few of them down.\""
+      ]
+    },
+    {
+      "id": "c2fc4cd7",
+      "segments": [
+        "\"Even if, in the end, they still died.\""
+      ]
+    },
+    {
+      "id": "46b54c24",
+      "segments": [
+        null,
+        "I merely wished to 'save' them, nothing more.\""
+      ]
+    },
+    {
+      "id": "55931d84",
+      "segments": [
+        "\"I drew close to their hearts, granted them the strength to fulfill their desires, and supported their cause.\""
+      ]
+    },
+    {
+      "id": "f58c0e99",
+      "segments": [
+        "\"That is all I have done.\""
+      ]
+    },
+    {
+      "id": "fba5e203",
+      "segments": [
+        "\"Even so―!\""
+      ]
+    },
+    {
+      "id": "5fc21eee",
+      "segments": [
+        "That doesn't give him any right to attack the Hero's Party."
+      ]
+    },
+    {
+      "id": "5219d1c3",
+      "segments": [
+        "If not for that, I would never have set foot in this Labyrinth to save the Hero. ",
+        "And if I hadn't, my childhood friend would surely never have died."
+      ]
+    },
+    {
+      "id": "8cb87079",
+      "segments": [
+        "If not for that, I would never have set foot in this Labyrinth to save the Hero. ",
+        "And if I hadn't, my sibling would surely never have died."
+      ]
+    },
+    {
+      "id": "23e67ac9",
+      "segments": [
+        "\"Hate me if you wish. Even so, I shall see my purpose through―for that is my faith.\""
+      ]
+    },
+    {
+      "id": "52c833c5",
+      "segments": [
+        "His warped eyes curve like crescent moons as he looks down on me. ",
+        "Do I hate him, or don't I? If I have to say―yes, I do. ",
+        "I tighten my grip on my sword, harder and harder."
+      ]
+    },
+    {
+      "id": "65dc463f",
+      "segments": [
+        "\"...Yeah, now I finally get it. ",
+        "Special power is meant to be used for the sake of someone who doesn't have any.\""
+      ]
+    },
+    {
+      "id": "6ef47d3a",
+      "segments": [
+        "\"Which is exactly why I can tell you this. ",
+        "Keep your meddling to yourself.\""
+      ]
+    },
+    {
+      "id": "d2c1405c",
+      "segments": [
+        "\"We don't need any 'curse' or 'power of God.' My magic is plenty―because I'm stronger.\""
+      ]
+    },
+    {
+      "id": "218581b8",
+      "segments": [
+        "\"What an intriguing claim. Then whether that power is truly enough to defy 'fate'...\""
+      ]
+    },
+    {
+      "id": "bbb49f00",
+      "segments": [
+        "\"Allow me to see it.\""
+      ]
+    },
+    {
+      "id": "66bd584",
+      "segments": [
+        "The Priest floats lightly into the air and takes his stance. ",
+        "The eerie power radiating from him paints over the world around us, warping it into something else entirely."
+      ]
+    },
+    {
+      "id": "c81ea37c",
+      "segments": [
+        "<B>\"By the power of this Great 'God.'\"</B>"
+      ]
+    },
+    {
+      "id": "275e0564",
+      "segments": [
+        "He wears an unhurried smile. ",
+        "Yet those swirling eyes alone pierce coldly right through me."
+      ]
+    },
+    {
+      "id": "ccc5fb0",
+      "segments": [
+        "\"...Impossible. Could a single person's magic truly surpass fate...?\""
+      ]
+    },
+    {
+      "id": "cb724563",
+      "segments": [
+        "Flung violently back, his form crumples. ",
+        "Gasping on the brink of collapse, he still locks onto us with gleaming, feverish eyes..."
+      ]
+    },
+    {
+      "id": "75ed4ec2",
+      "segments": [
+        "\"No―that cannot be.\""
+      ]
+    },
+    {
+      "id": "d4d220a1",
+      "segments": [
+        "\"Fate does not bend so easily! Not yet―not yet...!!!\""
+      ]
+    },
+    {
+      "id": "7c353bb",
+      "segments": [
+        "One last all-out, reckless strike―the shriek of a cornered rat. ",
+        "The instant he raises his hand, a torrent of power surges straight at us."
+      ]
+    },
+    {
+      "id": "292ec4ac",
+      "segments": [
+        "It rushes like a muddy torrent―like paint hurled across a delicate canvas."
+      ]
+    },
+    {
+      "id": "cfb1673b",
+      "segments": [
+        "\"The inescapable presence of death closing in right before my eyes.\" ",
+        "...I felt this once before, at the very start of this adventure. This is the second time."
+      ]
+    },
+    {
+      "id": "37db0dc8",
+      "segments": [
+        "In the face of that presence, I hesitate for a split second."
+      ]
+    },
+    {
+      "id": "d0001a56",
+      "segments": [
+        "If I shield the Mage, I'll die. I won't be able to keep our promise. ",
+        "Our promise to leave this Labyrinth together, the two of us. ",
+        "And that's why I'm able to act \"as I always do.\""
+      ]
+    },
+    {
+      "id": "a58af9a4",
+      "segments": [
+        "Seeking guidance, I tear my eyes away from the death hurtling toward me. ",
+        "I turn my gaze to the one I can rely on―to the Mage."
+      ]
+    },
+    {
+      "id": "e390030d",
+      "segments": [
+        null,
+        "Desperate flailing. ",
+        "How pathetic.\""
+      ]
+    },
+    {
+      "id": "d7e3a119",
+      "segments": [
+        "And because I looked, I don't miss it. ",
+        "The Mage already has her staff raised, pouring every ounce of her reclaimed magic into it as she chants."
+      ]
+    },
+    {
+      "id": "a0e8ebe8",
+      "segments": [
+        "Her voice, as serene as a bird in flight, strikes me as more beautiful than any song I've ever heard."
+      ]
+    },
+    {
+      "id": "df3ee202",
+      "segments": [
+        "I spin around, letting the figure I'd been shielding behind my back step forward. ",
+        "There's no need to shield her anymore. An immense surge of magic erupts."
+      ]
+    },
+    {
+      "id": "489904e",
+      "segments": [
+        null,
+        null,
+        null,
+        "Already, ",
+        "the flow of fate...\""
+      ]
+    },
+    {
+      "id": "da182f97",
+      "segments": [
+        "A flash―blazing like a star, like the sun. ",
+        "If the Priest's \"curse\" is a muddy torrent blotting out the canvas, then this is a flame that burns the canvas and all to ash."
+      ]
+    },
+    {
+      "id": "d85681a7",
+      "segments": [
+        "\"...Told you, didn't I?\""
+      ]
+    },
+    {
+      "id": "7df926fb",
+      "segments": [
+        "\"That compared to some measly 'fate'... ",
+        "my magic is stronger.\""
+      ]
+    },
+    {
+      "id": "82a138c7",
+      "segments": [
+        "The blast blows away the Labyrinth's entrance doors and all. ",
+        "Beneath the pouring sunlight, smiling up at the blue sky, she shines with an almost unbearable brilliance."
+      ]
+    },
+    {
+      "id": "a98469e4",
+      "segments": [
+        "That light must have reached the very ends of the world."
+      ]
+    },
+    {
+      "id": "6875f471",
+      "segments": [
+        "With a soft snap, I close the book."
+      ]
+    },
+    {
+      "id": "ac7397a1",
+      "segments": [
+        "So I would never forget that adventure for even a moment, I had been writing down the tale of our journey. Just now, I finally finished the very last sentence."
+      ]
+    },
+    {
+      "id": "d7a7239a",
+      "segments": [
+        "After that, the Mage set out on her journey just as she promised. ",
+        "First, she effortlessly rescued the Warrior and the Hero, who were still down at the bottom of the Labyrinth. ",
+        "Rumor has it she filled the Priest's empty spot with the Outcast and the Villainess."
+      ]
+    },
+    {
+      "id": "80841f56",
+      "segments": [
+        "The story of the do-or-die squad that rescued the Hero's Party became the prologue to their legend―no more than three or four lines told at the very start of the tale."
+      ]
+    },
+    {
+      "id": "73483e4f",
+      "segments": [
+        "That's how much time―and how long an adventure―lay ahead of them. ",
+        "Whenever I opened the occasional letters that arrived, each one carried the scent of a different land's air."
+      ]
+    },
+    {
+      "id": "48a4a087",
+      "segments": [
+        "They always remind me of the Mage, traveling somewhere out there beneath this distant sky."
+      ]
+    },
+    {
+      "id": "63d77c8c",
+      "segments": [
+        "Of the Mage, pushing onward and telling herself it's all for me, somewhere far away."
+      ]
+    },
+    {
+      "id": "121e5863",
+      "segments": [
+        "It was a clear, bright day―the kind that reminded me of the sun we looked up to when our time in the Labyrinth ended. ",
+        "Somewhere in the distance, fireworks boomed, accompanied by the lively, jubilant sound of horns."
+      ]
+    },
+    {
+      "id": "409bd3a8",
+      "segments": [
+        "It didn't take long for word to sweep through the land: the Demon King who had tormented this world had been defeated."
+      ]
+    },
+    {
+      "id": "e11df661",
+      "segments": [
+        "The \"special\" person I believed in really was special after all. ",
+        "Hearing about it only through distant rumors was a little lonely, sure―but more than anything, it made me happy."
+      ]
+    },
+    {
+      "id": "59bbb561",
+      "segments": [
+        "...That evening, I prepared a slightly more extravagant dinner than usual. ",
+        "If you asked me why, I couldn't really say."
+      ]
+    },
+    {
+      "id": "7b9ce1ae",
+      "segments": [
+        "The world had been saved, after all―maybe it was just to celebrate that."
+      ]
+    },
+    {
+      "id": "1b89d68b",
+      "segments": [
+        "Or maybe I was pinning a faint hope on my still-closed door."
+      ]
+    },
+    {
+      "id": "4171737",
+      "segments": [
+        "Yes―right after that."
+      ]
+    },
+    {
+      "id": "bed908f5",
+      "segments": [
+        "A gentle knock sounded at my door, announcing a visitor."
+      ]
+    },
+    {
+      "id": "1358336f",
+      "segments": [
+        "I slowly pulled open the slightly rusted, creaking door."
+      ]
+    }
+  ]
+}

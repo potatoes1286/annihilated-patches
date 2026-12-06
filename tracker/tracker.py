@@ -151,13 +151,13 @@ class Tracker(BaseHTTPRequestHandler):
         pass
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('game', nargs='?', type=Path, help='Steam game folder containing Annihilated_Data')
     parser.add_argument('--save-dir', type=Path, help='folder containing GlobalSave.nson')
     parser.add_argument('--port', type=int, default=26381)
     parser.add_argument('--open', action='store_true', help='open the tracker in your browser')
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     game = args.game.expanduser().resolve() if args.game else None
     if game and not (game / 'Annihilated_Data').is_dir():
         parser.error('game folder must contain Annihilated_Data')

@@ -1,0 +1,906 @@
+{
+  "chunk_name": "scenario_hero3_03",
+  "entries": [
+    {
+      "id": "1b43b06d",
+      "segments": [
+        "\"...Hah...!\""
+      ]
+    },
+    {
+      "id": "ea411c43",
+      "segments": [
+        "Relief washes over me―the rest of them is still attached to the hand I grabbed."
+      ]
+    },
+    {
+      "id": "a618c71a",
+      "segments": [
+        "Without even thinking, I had grabbed the Hero's hand."
+      ]
+    },
+    {
+      "id": "599c8aac",
+      "segments": [
+        "Even if they might be a monster, our shared journey wouldn't let me choose to abandon them."
+      ]
+    },
+    {
+      "id": "e227b68e",
+      "segments": [
+        "In the end, doubt is such a trivial thing. ",
+        "Standing by and watching someone die is sad."
+      ]
+    },
+    {
+      "id": "a24e0e6",
+      "segments": [
+        "I don't want to lose even a feeling as basic as that."
+      ]
+    },
+    {
+      "id": "87410623",
+      "segments": [
+        "Part of the Hero's body is snatched away into the monster's mouth."
+      ]
+    },
+    {
+      "id": "8503445",
+      "segments": [
+        "I hesitated―wondering if there was any reason to reach out for a monster. ",
+        "That's all it was, yet I feel as though I've lost something precious."
+      ]
+    },
+    {
+      "id": "47e83c93",
+      "segments": [
+        "It should have been enough to simply know that someone dying is sad. ",
+        "Distrust and fear robbed me of the heart to reach out to others."
+      ]
+    },
+    {
+      "id": "4d8021d0",
+      "segments": [
+        "That fact weighs heavily upon me."
+      ]
+    },
+    {
+      "id": "cd709539",
+      "segments": [
+        "<size=150%>\"No!!!!! No!!!! NO!!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "408e34e7",
+      "segments": [
+        "The Hero shakes their head furiously, as if determined not to budge an inch from this spot no matter what."
+      ]
+    },
+    {
+      "id": "cd13b07d",
+      "segments": [
+        "They have so few words that I can only guess at what lies behind them, yet I draw my own conclusion and speak it aloud."
+      ]
+    },
+    {
+      "id": "5c4508",
+      "segments": [
+        null,
+        "That book is really important to you, isn't it?\""
+      ]
+    },
+    {
+      "id": "d50224",
+      "segments": [
+        "\"Understood. In that case, let's find a way to get it back.\""
+      ]
+    },
+    {
+      "id": "41394ee6",
+      "segments": [
+        "\"...Hah, we managed somehow...\""
+      ]
+    },
+    {
+      "id": "eca57143",
+      "segments": [
+        "Standing before the now-motionless giant monster, I quietly sheathe my sword."
+      ]
+    },
+    {
+      "id": "ff80a933",
+      "segments": [
+        "The Hero has already jammed their head straight into the monster's mouth, rummaging around deep inside."
+      ]
+    },
+    {
+      "id": "a6a90a3c",
+      "segments": [
+        "...I honestly don't think they'll find it like that, though if it helps them feel better, I suppose it's fine."
+      ]
+    },
+    {
+      "id": "7347cef5",
+      "segments": [
+        "No sooner does the thought cross my mind than the Hero holds the book in both hands and hoists it toward the sky."
+      ]
+    },
+    {
+      "id": "f8df97ac",
+      "segments": [
+        "Luckily, the book must have snagged somewhere inside the monster's mouth before slipping down into its stomach."
+      ]
+    },
+    {
+      "id": "2a3f6bee",
+      "segments": [
+        "Then again, for a monster probably born purely from a curse, I'm not even sure the concept of a \"stomach\" applies."
+      ]
+    },
+    {
+      "id": "832ef227",
+      "segments": [
+        "Clutching the book, the Hero celebrates with genuine delight."
+      ]
+    },
+    {
+      "id": "28362d84",
+      "segments": [
+        "Throughout our journey so far, they've seemed to admire the very idea of being a Hero."
+      ]
+    },
+    {
+      "id": "99a12714",
+      "segments": [
+        "If that book is where it all began, then maybe the Hero isn't such a bad person―or rather, not such a bad slime after all."
+      ],
+      "note": "Subtle nod to the classic JRPG slime line 'I'm not a bad slime'."
+    },
+    {
+      "id": "48ccba57",
+      "segments": [
+        "The ocean path that had seemed to stretch on forever is finally nearing its end. ",
+        "The stairs leading up to the next floor are drawing near."
+      ]
+    },
+    {
+      "id": "686a92ed",
+      "segments": [
+        "Every fish swimming past moves in the opposite direction from me. ",
+        "It must be because they're swimming outward from the center―out from the Dropout."
+      ]
+    },
+    {
+      "id": "96bdb1c2",
+      "segments": [
+        "The sight is utterly surreal, yet this is unmistakably reality."
+      ]
+    },
+    {
+      "id": "8b3772ca",
+      "segments": [
+        null,
+        "Ah, you made it.\""
+      ]
+    },
+    {
+      "id": "d2962599",
+      "segments": [
+        "The Dropout, who had been sitting idly, rises to their feet and levels their staff at us. ",
+        "Their slightly narrowed eyes brim with hatred, locked unblinkingly onto the Hero's face."
+      ]
+    },
+    {
+      "id": "bb68dd38",
+      "segments": [
+        "The Hero, too, raises their sword toward the Dropout, not letting their guard down."
+      ]
+    },
+    {
+      "id": "6f658aed",
+      "segments": [
+        "\"I spelled it all out for you, ",
+        "and you're still sticking with that monster?\""
+      ]
+    },
+    {
+      "id": "d54e3f05",
+      "segments": [
+        "\"...Please don't attack just yet.\""
+      ]
+    },
+    {
+      "id": "8772a3dd",
+      "segments": [
+        "It's true―I could have parted ways with them right away, or even killed them."
+      ]
+    },
+    {
+      "id": "12500ca9",
+      "segments": [
+        "Yet in the end, I came all this way with the Hero."
+      ]
+    },
+    {
+      "id": "b1eeb15e",
+      "segments": [
+        "Because climbing alone was too hard; because I couldn't bring myself to cast aside my attachment; because I wanted to believe in the Hero."
+      ]
+    },
+    {
+      "id": "f00ad677",
+      "segments": [
+        "There were plenty of reasons, yet none solid enough to put into words."
+      ]
+    },
+    {
+      "id": "161f1933",
+      "segments": [
+        null,
+        "All right.\""
+      ]
+    },
+    {
+      "id": "7369c99f",
+      "segments": [
+        "\"Not that I want to forgive the thing that killed two of my dearest companions.\""
+      ]
+    },
+    {
+      "id": "c929bb22",
+      "segments": [
+        "\"Still, I'll put that on hold until we're done talking.\""
+      ]
+    },
+    {
+      "id": "5b5d6170",
+      "segments": [
+        "With a light flick of their staff, it dissolves into bubbles and vanishes."
+      ]
+    },
+    {
+      "id": "5d9bf083",
+      "segments": [
+        "It seems meant to show they have no intention of attacking for now. ",
+        "Apparently grasping that those words were meant for them too, the Hero sheathes their sword."
+      ]
+    },
+    {
+      "id": "c6237c26",
+      "segments": [
+        "\"Ordinary people like us and the kind of people counted among the Hero's Party are fundamentally different to begin with.\""
+      ]
+    },
+    {
+      "id": "1275c462",
+      "segments": [
+        null,
+        "Though what's inside that one is just a slime.\""
+      ]
+    },
+    {
+      "id": "71ffd3d",
+      "segments": [
+        "\"Even piloted by a mere slime, the Hero's body is still extraordinarily powerful.\""
+      ]
+    },
+    {
+      "id": "7a419374",
+      "segments": [
+        "\"Having seen it up close, you know that better than anyone.\""
+      ]
+    },
+    {
+      "id": "540030a4",
+      "segments": [
+        "Is that so? I look back over our adventure so far. ",
+        "Certainly, the Hero's power is something special―though compared to me, I'm not so sure. ",
+        "Still, there's no denying that the members of the Hero's Party are a bunch of oddballs."
+      ]
+    },
+    {
+      "id": "4522c9cb",
+      "segments": [
+        "\"Exactly. Simply being near a genius whittles away the confidence of everyone around them. ",
+        "They always pull off what you could never hope to do, as effortlessly as breathing.\""
+      ]
+    },
+    {
+      "id": "4e48bd94",
+      "segments": [
+        "\"The things you strain with everything you have―even risking your life―to pull off, the Hero always manages without so much as a change of expression. Isn't that right?\""
+      ]
+    },
+    {
+      "id": "2f49229",
+      "segments": [
+        "\"The Labyrinth it took hundreds of you banding together to push through―they cleared it with just four people. That alone proves it.\""
+      ]
+    },
+    {
+      "id": "848b82ef",
+      "segments": [
+        "Maybe that's true. ",
+        "Precisely because they were so extraordinary, we entrusted our hopes to them and formed a search squad hundreds strong to come looking for them."
+      ]
+    },
+    {
+      "id": "3153b3db",
+      "segments": [
+        "Unable to flatly deny it, I simply stay silent and listen."
+      ]
+    },
+    {
+      "id": "9075b8e0",
+      "segments": [
+        "\"We were on the side of ordinary people. Every little thing the geniuses did was blinding to us. ",
+        "We worked ourselves desperate over things they did while laughing without a care.\""
+      ]
+    },
+    {
+      "id": "986dc1ce",
+      "segments": [
+        "\"I couldn't catch up. There was no way I ever could. Even while I was suffering, they always looked like they were having fun.\""
+      ]
+    },
+    {
+      "id": "ac699cbb",
+      "segments": [
+        "\"That's the crushing gap in talent. The ones who can do it have fun doing it―and because they have fun, they only get better.\""
+      ]
+    },
+    {
+      "id": "5df0bab1",
+      "segments": [
+        "\"You suffer and suffer until you're spent, all just to barely sink your teeth into their heels.\""
+      ]
+    },
+    {
+      "id": "983d3a1a",
+      "segments": [
+        "\"...I think you're that kind of person, too.\""
+      ]
+    },
+    {
+      "id": "c2847883",
+      "segments": [
+        "\"Piling death upon death along an agonizing road... you've finally made it here.\""
+      ]
+    },
+    {
+      "id": "64e39dde",
+      "segments": [
+        "A trace of heat creeps into their words. ",
+        "The Mage spoke with cool detachment, her words like the deep blue of the ocean floor― ",
+        "unfathomably deep, quiet, and calm."
+      ]
+    },
+    {
+      "id": "935ef497",
+      "segments": [
+        "This person's words are different. ",
+        "They sound like someone forcing down a mass of dark, churning magma inside themselves just to speak."
+      ]
+    },
+    {
+      "id": "17ca5c5d",
+      "segments": [
+        "For a moment, I feel as though I've caught a glimpse of the madness inside the person before me―the source of their curse."
+      ]
+    },
+    {
+      "id": "f413f6b8",
+      "segments": [
+        "And that must be the difference between them and the Mage."
+      ]
+    },
+    {
+      "id": "8e054744",
+      "segments": [
+        "Yet as they clench their fist and let out a breath, that presence recedes once more."
+      ]
+    },
+    {
+      "id": "67992e18",
+      "segments": [
+        null,
+        null,
+        "what are you getting at?\""
+      ]
+    },
+    {
+      "id": "ba5bef4e",
+      "segments": [
+        "\"Can't you tell?\""
+      ]
+    },
+    {
+      "id": "2f2dc8d8",
+      "segments": [
+        "\"There are things only someone who isn't special can understand. That's what I believe.\""
+      ]
+    },
+    {
+      "id": "c2527fda",
+      "segments": [
+        "\"They can truly stand on the side of those who suffer―walk beside them, empathize with them, and reach out a hand.\""
+      ]
+    },
+    {
+      "id": "4cb8fb6c",
+      "segments": [
+        "\"That's what a Hero ought to be. That's what I think.\""
+      ]
+    },
+    {
+      "id": "c443c22e",
+      "segments": [
+        "\"The age of antiquated tales where a single special person unilaterally brands others as evil and cuts them down―that era is already over. Don't you think?\""
+      ]
+    },
+    {
+      "id": "50b49a94",
+      "segments": [
+        "\"From here on out, it's the age of ordinary people like us. Anyone can become special; anyone can become a Hero. Everyone holds that potential.\""
+      ]
+    },
+    {
+      "id": "6fb1a687",
+      "segments": [
+        null,
+        "I...\""
+      ]
+    },
+    {
+      "id": "79193f7e",
+      "segments": [
+        null,
+        "to become the 'protagonist' of this world.\""
+      ]
+    },
+    {
+      "id": "fb022c80",
+      "segments": [
+        "\"Not merely some side character walking beside the Hero, hovering at their shoulder. ",
+        "Become the 'Hero' who saves this world―a true hero.\""
+      ],
+      "note": "JP distinguishes the Japanese wording (the capital-H 'Hero' of JRPG legend, placed in quotes) from the Japanese wording (a true hero / champion of the people)."
+    },
+    {
+      "id": "ec50e1a0",
+      "segments": [
+        null,
+        "Me...? ",
+        "I could never...\""
+      ]
+    },
+    {
+      "id": "b471ee9f",
+      "segments": [
+        "Through and through, I'm just an ordinary person. ",
+        "Out of hundreds, I only survived by sheer luck. ",
+        "I'm not still standing here because I was better than anyone else."
+      ]
+    },
+    {
+      "id": "cd52f9ae",
+      "segments": [
+        "I only had to do this because I was the one left alive. Nothing more than that."
+      ]
+    },
+    {
+      "id": "ed5f7b50",
+      "segments": [
+        "\"Stop letting the shadow of the 'special' ones keep whittling away your confidence. ",
+        "...If you put it that way, I'm only the last one left by sheer luck, too.\""
+      ]
+    },
+    {
+      "id": "e785740",
+      "segments": [
+        "\"I think I understand what's in your heart. You have to see this through―isn't that right?\""
+      ]
+    },
+    {
+      "id": "d549a3c2",
+      "segments": [
+        "\"Remember everyone who died along the way. If you fail to save the world, what becomes of everything they wished for?\""
+      ]
+    },
+    {
+      "id": "95195a6b",
+      "segments": [
+        "\"You're strong. You're already more than worthy of being called chosen.\""
+      ]
+    },
+    {
+      "id": "6cbea8e9",
+      "segments": [
+        "From a mouth as dim as the ocean depths, warm, sweet water drips. ",
+        "Everything inside me is churned round and round, my heart pulling to swim toward that sweetness."
+      ]
+    },
+    {
+      "id": "eee38370",
+      "segments": [
+        "\"Paint over this world with me.\""
+      ]
+    },
+    {
+      "id": "c23d06c0",
+      "segments": [
+        "\"What does it matter? That Hero is nothing but a slime now. ",
+        null
+      ]
+    },
+    {
+      "id": "6358079f",
+      "segments": [
+        "\"It isn't fit to save the world. ",
+        null,
+        "must be saved by human hands.\""
+      ]
+    },
+    {
+      "id": "684deadf",
+      "segments": [
+        "\"It has to be saved by our hands―by ordinary people.\""
+      ]
+    },
+    {
+      "id": "d9d08f21",
+      "segments": [
+        "Justified madness eats away at my mind. ",
+        "It starts to make me wonder whether the words spilling from the person in front of me might actually be right."
+      ]
+    },
+    {
+      "id": "b951df96",
+      "segments": [
+        "\"Though only an ordinary person, you struggled desperately and fought your way all the way here. ",
+        "That sword of yours, that unyielding heart of yours...\""
+      ]
+    },
+    {
+      "id": "df1e4f0f",
+      "segments": [
+        null,
+        "I want them.\""
+      ]
+    },
+    {
+      "id": "8f7201f3",
+      "segments": [
+        "\"Because I believe I can do it with you.\""
+      ]
+    },
+    {
+      "id": "2cc6e1e1",
+      "segments": [
+        "Into my shattered, jumbled heart― ",
+        "one last nudge of warm words descends like a spider's thread."
+      ],
+      "note": "The Japanese wording (spider's thread) evokes Ryunosuke Akutagawa's classic story 'The Spider's Thread', a fragile lifeline lowered into hell."
+    },
+    {
+      "id": "3f00af45",
+      "segments": [
+        "\"What do you say?\""
+      ]
+    },
+    {
+      "id": "b3b805fc",
+      "segments": [
+        "\"To start, let's take down that fake Hero.\""
+      ]
+    },
+    {
+      "id": "d4751e1a",
+      "segments": [
+        "\"It's nothing more than a butcher―devoid of any understanding of the human heart. A monster of a Hero.\""
+      ]
+    },
+    {
+      "id": "7ac63f14",
+      "segments": [
+        "\"How could something like that ever be the Hero?\""
+      ]
+    },
+    {
+      "id": "7f0f095c",
+      "segments": [
+        "The words pour out rapid-fire―orderly, yet feverish. ",
+        "Luring me into frenzy, as if grabbing my ankles from the bottom of the sea."
+      ]
+    },
+    {
+      "id": "e12f31f1",
+      "segments": [
+        "In spite of that―or perhaps because of it―those words sway my heart. ",
+        "My mind feels stirred into a tangled mess."
+      ]
+    },
+    {
+      "id": "4be9eb07",
+      "segments": [
+        "Out in this vast sea, without a compass of my own, I'd only be pulled along by the strongest voice. ",
+        "Yet that would only drag me down into madness."
+      ]
+    },
+    {
+      "id": "1b81a195",
+      "segments": [
+        "I will choose the path I walk from here on my own. ",
+        "...If I truly have the power to save the world..."
+      ]
+    },
+    {
+      "id": "2746e2fe",
+      "en_text": "[cif=yValHeroDistrustPoint<=4]I'll save the world with the Hero."
+    },
+    {
+      "id": "e85b534",
+      "en_text": "I'll save the world with you."
+    },
+    {
+      "id": "601fca4d",
+      "en_text": "[cif=yValHeroDistrustPoint>=2]<color=#FF6666>I can't trust anyone.</color>"
+    },
+    {
+      "id": "3798e946",
+      "segments": [
+        "\"I believe in the Hero. ",
+        "I'm going to save the world together with this Hero.\""
+      ]
+    },
+    {
+      "id": "be6c486e",
+      "segments": [
+        "I make up my mind―to believe in the Hero."
+      ]
+    },
+    {
+      "id": "5eea5e45",
+      "segments": [
+        "Even if there's a slime inside, they are unmistakably the Hero."
+      ]
+    },
+    {
+      "id": "ba208329",
+      "segments": [
+        "They saved me time and time again."
+      ]
+    },
+    {
+      "id": "1ce5c398",
+      "segments": [
+        "They offered me their favorite moss, hoping it would cheer me up even a little. ",
+        "They walked this grueling road beside me, lighting the way with their bright spirit."
+      ]
+    },
+    {
+      "id": "865a81e7",
+      "segments": [
+        "...So I believe in them."
+      ]
+    },
+    {
+      "id": "bf2dc4e2",
+      "segments": [
+        "\"I'm surprised. ",
+        "You really intend to put your faith in such a counterfeit hope?\""
+      ]
+    },
+    {
+      "id": "f0b9fb30",
+      "segments": [
+        "\"Even though the light in those eyes is nothing but the shimmer of blue slime filling an empty skull.\""
+      ]
+    },
+    {
+      "id": "7d0285b0",
+      "segments": [
+        "\"The Hero has always saved me. ",
+        "Being human and monster, maybe we see things a little differently, but...\""
+      ]
+    },
+    {
+      "id": "9e894882",
+      "segments": [
+        "\"...From now on, I can set that straight, and we'll bear it together.\""
+      ]
+    },
+    {
+      "id": "4c3f4790",
+      "segments": [
+        "\"If I really do have the power to save this world, like you said...\""
+      ]
+    },
+    {
+      "id": "dfb57ee8",
+      "segments": [
+        "\"Then I want to save it together with the Hero standing right here.\""
+      ]
+    },
+    {
+      "id": "e209cc7c",
+      "segments": [
+        null,
+        "What do you say? ",
+        "Will you strive with me ",
+        "to become a Hero?\""
+      ]
+    },
+    {
+      "id": "a375e751",
+      "segments": [
+        "At my resolute words, the Dropout lets out a soft sigh. ",
+        "They sound as though they knew all along it would end this way―and somehow, almost relieved."
+      ]
+    },
+    {
+      "id": "bcf77823",
+      "segments": [
+        "What comes back is a flat, detached reply."
+      ]
+    },
+    {
+      "id": "523ed0b2",
+      "segments": [
+        "\"You didn't really mean it when you invited me, did you?\""
+      ]
+    },
+    {
+      "id": "aadd0726",
+      "segments": [
+        "I draw my sword. Answering as I did means there can only be a break between us now. ",
+        "The Dropout will never forgive the Hero for killing their two precious companions. ",
+        "The more I hear of their convictions, the surer I am of that."
+      ]
+    },
+    {
+      "id": "ab924ba3",
+      "segments": [
+        "\"Oh, I meant it. Even I had a wish I had to carry on.\""
+      ]
+    },
+    {
+      "id": "2636e3e2",
+      "segments": [
+        "\"Together, we'd get our revenge on the Hero's Party―and then we'd become the Heroes.\""
+      ]
+    },
+    {
+      "id": "c5683a56",
+      "segments": [
+        null,
+        null,
+        "the Villainess― ",
+        "we, the hated misfits, would be the ones to save the world. We'd become the protagonists.\""
+      ]
+    },
+    {
+      "id": "d6d30278",
+      "segments": [
+        "\"Then we'd be true heroes―we'd show them. We'd show the entire world.\""
+      ]
+    },
+    {
+      "id": "209e1b2",
+      "segments": [
+        null,
+        "That's what we talked about, <shake d=2>the three of us.</shake>\""
+      ]
+    },
+    {
+      "id": "52a77452",
+      "en_text": "A stifled chuckle gradually builds into a manic, high-pitched laugh."
+    },
+    {
+      "id": "a417a28d",
+      "en_text": " The faint trembling in their hands turns into violent, screaming gestures."
+    },
+    {
+      "id": "43f6cbf6",
+      "segments": [
+        "...This is, without a doubt, the Dropout's madness."
+      ]
+    },
+    {
+      "id": "2fbe196",
+      "segments": [
+        "A thirst to be the protagonist―a craving to prove their own abilities to the world."
+      ]
+    },
+    {
+      "id": "20f05ad1",
+      "segments": [
+        "\"Dropout... you can't fight for the sake of a mission. ",
+        "...You'll never become a hero.\""
+      ]
+    },
+    {
+      "id": "bb981a2e",
+      "segments": [
+        "\"Because you're just an ordinary person, like me―ordinary through and through.\""
+      ]
+    },
+    {
+      "id": "b51aeb37",
+      "segments": [
+        "\"We can only pick up a sword for far pettier feelings―for our own hopeless, selfish desires.\""
+      ]
+    },
+    {
+      "id": "7cff4758",
+      "segments": [
+        "\"...Maybe this Hero is the same. ...Even so, what they carry goes further than your thirst for revenge.\""
+      ]
+    },
+    {
+      "id": "5f1f5232",
+      "segments": [
+        "<shake d=10>\"...Yeah, you're right.\"</shake>"
+      ]
+    },
+    {
+      "id": "c7daf81a",
+      "segments": [
+        "<shake d=5>\"Drop it all―all of it, all of it, all of it―and it's just this simple.\"</shake>"
+      ]
+    },
+    {
+      "id": "6f998ad3",
+      "segments": [
+        null,
+        "They were my companions...\"</shake>"
+      ]
+    },
+    {
+      "id": "dba25159",
+      "segments": [
+        "<shake d=1.5><B>\"I hate you both for cutting those two down―so much I want to kill you.\"</B></shake>"
+      ]
+    },
+    {
+      "id": "89714d35",
+      "segments": [
+        "<shake d=1><B>\"That's all it is. That's all it needs to be. It's the only thing I can still do for them...\"</B></shake>"
+      ]
+    },
+    {
+      "id": "fafd0263",
+      "segments": [
+        "I step up beside the Hero and raise my sword. ",
+        "Now that I've decided to believe, my heart feels light. ",
+        "Two gleaming blades level at our foe in unison."
+      ]
+    },
+    {
+      "id": "8682edf1",
+      "segments": [
+        "\"I suppose we have no choice but to fight.\""
+      ]
+    },
+    {
+      "id": "ba15fb61",
+      "segments": [
+        "\"...Because this is surely a reckoning we have to face.\""
+      ],
+      "note": "The Japanese wording (inga) literally means Buddhist cause-and-effect / karma; rendered here as 'reckoning' to capture the weight of facing the consequences of cutting down the Dropout's companions."
+    },
+    {
+      "id": "d0a17ebf",
+      "segments": [
+        null,
+        "But...\"</B>"
+      ]
+    },
+    {
+      "id": "54a13233",
+      "segments": [
+        "<B><size=125%>\"<shake d=1>Raw strength alone―the destructive might of magic alone―</size><size=150%>I'll teach you those aren't the only kind of strength!!!</shake>\"</size></B>"
+      ]
+    }
+  ]
+}

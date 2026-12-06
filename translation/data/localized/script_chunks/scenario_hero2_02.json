@@ -1,0 +1,837 @@
+{
+  "chunk_name": "scenario_hero2_02",
+  "entries": [
+    {
+      "id": "23789ee3",
+      "segments": [
+        "\"I'm sorry, but I'd like to talk with the Villainess for a bit.\""
+      ]
+    },
+    {
+      "id": "3a796a0a",
+      "segments": [
+        "As if shaking off the Hero's hand, I take the seat across from the Villainess."
+      ]
+    },
+    {
+      "id": "7874d22a",
+      "segments": [
+        "\"What a relief to find someone who can be reasoned with, unlike the Hero.\""
+      ]
+    },
+    {
+      "id": "cedb8158",
+      "segments": [
+        "\"Now then, please help yourself―before the tea grows cold.\""
+      ]
+    },
+    {
+      "id": "b1c04583",
+      "segments": [
+        "The Villainess gestures toward the tea before me. ",
+        "As I lift the cup, a rich aroma and my own wavering reflection greet me."
+      ]
+    },
+    {
+      "id": "350a1d3f",
+      "segments": [
+        "After conferring with that reflection for a moment over whether I should really drink this... I raise the cup to my lips."
+      ]
+    },
+    {
+      "id": "a88ad1da",
+      "segments": [
+        "\"...It's warm.\""
+      ]
+    },
+    {
+      "id": "3a9c3029",
+      "segments": [
+        "Fortunately, none of my fears come to pass. ",
+        "I don't lose my mind, choke on my own breath, or collapse to the floor on the spot."
+      ]
+    },
+    {
+      "id": "448a3781",
+      "segments": [
+        "Nothing but the taste of good tea seeps gently into my exhausted body."
+      ]
+    },
+    {
+      "id": "f97abd9a",
+      "segments": [
+        "\"I'm delighted that it's to your liking.\""
+      ]
+    },
+    {
+      "id": "cb828caa",
+      "segments": [
+        "If not for the sword hanging at my waist, I might have forgotten we were inside the Labyrinth."
+      ]
+    },
+    {
+      "id": "5b41ce51",
+      "segments": [
+        "Invited to a mansion on a whim by a noble lady met in town, shown inside... and simply served tea."
+      ]
+    },
+    {
+      "id": "3a631e98",
+      "segments": [
+        "If only that were really all this was."
+      ]
+    },
+    {
+      "id": "f28c5ee0",
+      "segments": [
+        "The Hero is trying to stop me, too, and consuming anything offered by an enemy is pure suicide."
+      ]
+    },
+    {
+      "id": "d49a0f54",
+      "segments": [
+        "My mind, worn raw by the Labyrinth, reaches that conclusion."
+      ]
+    },
+    {
+      "id": "69190bc9",
+      "segments": [
+        "An enemy is an enemy, and an ally is an ally―I have to draw a firm line between them."
+      ]
+    },
+    {
+      "id": "69db8e96#1",
+      "segments": [
+        "\"Yes.\""
+      ]
+    },
+    {
+      "id": "3691c132",
+      "segments": [
+        "The Hero nods firmly, as if approving of my unspoken thoughts."
+      ]
+    },
+    {
+      "id": "fa4e97e4",
+      "segments": [
+        "\"Is that so? What a shame, when I went to all the trouble of preparing it.\""
+      ]
+    },
+    {
+      "id": "55ae28e3",
+      "segments": [
+        "\"Then I suppose I shall just enjoy both portions by myself.\""
+      ]
+    },
+    {
+      "id": "b438676c",
+      "segments": [
+        "\"Do not concern yourself! I am quite used to it!! Being turned down, that is!!!\""
+      ]
+    },
+    {
+      "id": "9071a08a",
+      "segments": [
+        "Maybe she used to invite her own companions for tea, only to be turned down every time. ",
+        "...The Outcast certainly seems the type to refuse."
+      ]
+    },
+    {
+      "id": "29733939",
+      "segments": [
+        "Picturing that makes this mere enemy feel hopelessly, undeniably human."
+      ]
+    },
+    {
+      "id": "5db17097",
+      "segments": [
+        "And the more I think that... the more those cut-down hunks of flesh, and the Outcast's terrified eyes, fill me with unspeakable dread."
+      ]
+    },
+    {
+      "id": "140fd3f2",
+      "segments": [
+        "\"This power is called a 'curse.'\""
+      ]
+    },
+    {
+      "id": "d59128c5",
+      "segments": [
+        "The Villainess begins to speak, gently swirling her cup of tea."
+      ]
+    },
+    {
+      "id": "8f16586e",
+      "segments": [
+        "\"One's own feelings.\""
+      ],
+      "note": "The Japanese wording (omoi: feelings, longing, deep attachment) echoes the game's recurring ateji motif pairing the Japanese wording (curse) with the reading the Japanese wording."
+    },
+    {
+      "id": "126c2883",
+      "segments": [
+        "\"A power that uses them as fuel to warp this world... or so the leader who taught us claimed.\""
+      ]
+    },
+    {
+      "id": "401177b",
+      "segments": [
+        "\"Well, the complicated details are quite beyond me. I simply find it somewhat convenient to use.\""
+      ]
+    },
+    {
+      "id": "11bdc4bf",
+      "segments": [
+        "\"In my case, the power of my 'curse' apparently grows even stronger outside the mansion... You might call it a talent!\""
+      ]
+    },
+    {
+      "id": "5579203f",
+      "segments": [
+        "\"Why are you just staring blankly? I went out of my way to graciously answer your question!!\""
+      ]
+    },
+    {
+      "id": "a8d3bf1f",
+      "segments": [
+        "\"At least say 'Oh, really?' or 'How impressive!'―give me some sort of reaction, please!!\""
+      ],
+      "note": "The Japanese wording (un to ka sun to ka) is a colloquial idiom meaning 'to make even the slightest peep or reaction.'"
+    },
+    {
+      "id": "836298f",
+      "segments": [
+        "\"Uh, oh...\""
+      ]
+    },
+    {
+      "id": "181e78f7",
+      "segments": [
+        "I was caught off guard by how abruptly she started talking, but it seems the Villainess was actually answering my earlier question."
+      ]
+    },
+    {
+      "id": "27372d1",
+      "segments": [
+        "In her own way, does she actually intend to have a conversation with me?"
+      ]
+    },
+    {
+      "id": "eb2b2663",
+      "segments": [
+        "I find myself glancing over at the Hero―still offering nothing more than \"yes\" and \"no.\""
+      ]
+    },
+    {
+      "id": "edc29cf4",
+      "segments": [
+        "It's hard to get to know someone like that. I can't help feeling closer to someone I can actually hold a proper conversation with."
+      ]
+    },
+    {
+      "id": "295fbdce",
+      "segments": [
+        "Ask a question, and she answers; speak to her, and she speaks back. ",
+        "How easily that alone makes one person open up to another."
+      ]
+    },
+    {
+      "id": "7da2241c",
+      "segments": [
+        "That's why I decide I should at least try to learn about the Hero. ",
+        "If they won't speak for themselves, then through someone else... even from scraps of what an enemy has to say."
+      ]
+    },
+    {
+      "id": "b1f4c592",
+      "segments": [
+        "\"Have you known the Hero for a long time?\""
+      ]
+    },
+    {
+      "id": "4617e1c6",
+      "segments": [
+        "\"...Yes, I suppose you could say that.\""
+      ]
+    },
+    {
+      "id": "859ce7cf",
+      "segments": [
+        "\"You may already know this, but I am the Warrior's fiancée.\""
+      ]
+    },
+    {
+      "id": "f4b1fe3e",
+      "segments": [
+        "\"Even though I loved him first.\""
+      ]
+    },
+    {
+      "id": "be122f57",
+      "segments": [
+        "\"He went so far as to break off our engagement just to run off on an adventure with the Hero!!!\""
+      ]
+    },
+    {
+      "id": "1df78d77",
+      "segments": [
+        "\"Oh, how utterly unforgivable...\""
+      ]
+    },
+    {
+      "id": "1540abcf",
+      "segments": [
+        "If I want the full story, I'd be better off asking the Warrior or the Mage..."
+      ]
+    },
+    {
+      "id": "4626cf26",
+      "segments": [
+        "The Warrior isn't here right now, and even if I pressed her for details, I'd have no way to tell delusion from reality."
+      ]
+    },
+    {
+      "id": "9863420c",
+      "segments": [
+        "For now, a rough grasp of how they're connected will have to do."
+      ]
+    },
+    {
+      "id": "e5f87695",
+      "segments": [
+        "Apparently, the Warrior walked out on the Villainess to go on his adventure."
+      ]
+    },
+    {
+      "id": "753572be",
+      "segments": [
+        "It's completely selfish, sure, though knowing the Warrior's personality, I can't say it surprises me."
+      ]
+    },
+    {
+      "id": "b111fe5c",
+      "segments": [
+        "\"...You fell for quite a troublesome man.\""
+      ]
+    },
+    {
+      "id": "d7cd0c0",
+      "segments": [
+        "\"I have no regrets―only in hindsight, perhaps, but now we can stay together forever.\""
+      ]
+    },
+    {
+      "id": "65497cce",
+      "segments": [
+        "Now that she's locked the Warrior away, she'll never be parted from him again―that's what she means."
+      ]
+    },
+    {
+      "id": "92361813",
+      "segments": [
+        "Her narrowed eyes are like spider silk, checking the budding sense of closeness I'd felt at the very last second."
+      ]
+    },
+    {
+      "id": "572e9f1a",
+      "segments": [
+        "\"...Now that I have achieved my goal, I had intended to bestow my revenge upon that Hero who stole the Warrior from me as well.\""
+      ]
+    },
+    {
+      "id": "59a2ef93",
+      "segments": [
+        "\"However, the Hero standing over there does not seem to be the Hero I know.\""
+      ]
+    },
+    {
+      "id": "2605b90",
+      "segments": [
+        "\"That Hero was far more... selfish, irresponsible, and flippant―someone utterly devoid of any sense of what it means to be the Hero.\""
+      ]
+    },
+    {
+      "id": "1cacc5f1",
+      "segments": [
+        "\"Hero, is that true?\""
+      ]
+    },
+    {
+      "id": "c6b0b6fc",
+      "segments": [
+        "After a brief pause to think, the Hero answers with a \"yes.\" ",
+        "What they actually mean by it is impossible to tell from \"yes\" and \"no\" alone."
+      ]
+    },
+    {
+      "id": "927c347e",
+      "segments": [
+        "At the very least, I agree with her. ",
+        "Yes―the Hero is unmistakably trying to be the Hero."
+      ]
+    },
+    {
+      "id": "49112219",
+      "segments": [
+        "...Though I don't think I could ever truly know them through \"yes\" and \"no\" alone."
+      ]
+    },
+    {
+      "id": "e4543fc6",
+      "segments": [
+        "\"I thought as muuuuch!! As expected of me―a master detective!!!\""
+      ]
+    },
+    {
+      "id": "7921d175",
+      "segments": [
+        "\"That is why I am accompanying you―to take their measure for myself.\""
+      ]
+    },
+    {
+      "id": "3fcb3c94",
+      "segments": [
+        "\"As long as I have the Warrior in my possession, nothing else matters to me. If revenge proves unnecessary, I'm quite willing to simply... let them go.\""
+      ],
+      "note": "JP uses the inanimate verb 'aru' ('in my possession') for the Warrior rather than animate 'iru', subtly reflecting how the Villainess treats him as an object."
+    },
+    {
+      "id": "f630009f",
+      "segments": [
+        "\"Mind you, I have no intention of taking your side. I do still owe my duty to the others, and to the Evil God.\""
+      ]
+    },
+    {
+      "id": "da283f56",
+      "segments": [
+        "\"Take the Hero's measure...\""
+      ]
+    },
+    {
+      "id": "985e12be",
+      "segments": [
+        "Strangely enough, it's the exact same thing I've been trying to do. ",
+        "The Villainess, too, is trying to paint some color onto this taciturn Hero."
+      ]
+    },
+    {
+      "id": "fd575d78",
+      "segments": [
+        "And it also proves that the Hero's current state isn't the attackers' doing. ",
+        "Then by whose design did the Hero let go of their words and their heart?"
+      ]
+    },
+    {
+      "id": "c4afc377",
+      "segments": [
+        "With that question lingering in my mind, our strange tea party with the enemy comes to an end."
+      ]
+    },
+    {
+      "id": "2a940583",
+      "segments": [
+        "...The Hero, the Villainess, and I press deeper into the Labyrinth."
+      ]
+    },
+    {
+      "id": "2f87f6",
+      "segments": [
+        "\"Oh, this room!\""
+      ]
+    },
+    {
+      "id": "9fb254ea",
+      "segments": [
+        "As we walk on, the Villainess stops in front of a certain door."
+      ]
+    },
+    {
+      "id": "3dd53892",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}, I did promise to give you a tour of the mansion, didn't I?\""
+      ]
+    },
+    {
+      "id": "9393015a",
+      "segments": [
+        "\"The time has come to make good on that promise!\""
+      ]
+    },
+    {
+      "id": "71381c1c",
+      "segments": [
+        "For some reason, she strikes an excited pose in front of the door. ",
+        "What on earth is waiting on the other side? ",
+        "...Whatever it is, I have nothing but a bad feeling about it."
+      ]
+    },
+    {
+      "id": "3b178100",
+      "segments": [
+        "\"...What kind of room is this?\""
+      ]
+    },
+    {
+      "id": "eb3e63ea",
+      "segments": [
+        "Caving under the weight of her stare, I can't help asking. ",
+        "I had no choice―her eyes were shining, practically begging me to ask."
+      ]
+    },
+    {
+      "id": "555bed35",
+      "segments": [
+        "<size=125%>\"This room is... none other than...!\"</size>"
+      ]
+    },
+    {
+      "id": "4c43d3c4",
+      "segments": [
+        "<size=150%>\"<B>The game room</B>!!\"</size>"
+      ]
+    },
+    {
+      "id": "bac07b6",
+      "segments": [
+        "\"I see. Then there's no need to go in. Let's hurry on ahead, Hero.\""
+      ]
+    },
+    {
+      "id": "7dd010d",
+      "segments": [
+        "Good―that saves us from opening an unnecessary room. ",
+        "I didn't think she'd actually act as our guide, but she has her uses."
+      ]
+    },
+    {
+      "id": "2b246cb5",
+      "segments": [
+        "\"W-Wait...",
+        " wait just a moment?!\""
+      ]
+    },
+    {
+      "id": "6266ed90",
+      "segments": [
+        "\"It's a game room?! A detour?!\""
+      ]
+    },
+    {
+      "id": "fe6279c7",
+      "segments": [
+        "\"Yes, and we really don't need any detours right now.\""
+      ]
+    },
+    {
+      "id": "f0126159",
+      "segments": [
+        "\"That's the whole thrill of an adventure! The Hero I met absolutely loved detours?!\""
+      ]
+    },
+    {
+      "id": "823fa4f7",
+      "segments": [
+        "Wondering if they're secretly interested, I glance at the Hero's face beside me."
+      ]
+    },
+    {
+      "id": "756400d7",
+      "segments": [
+        "Still completely expressionless, they shake their head furiously."
+      ]
+    },
+    {
+      "id": "4f3c5b53",
+      "segments": [
+        "\"And you still call yourself a 'Hero'?!\""
+      ]
+    },
+    {
+      "id": "36cf602b",
+      "segments": [
+        "The Villainess steps right up and shakes the Hero back and forth, their head bobbing helplessly."
+      ]
+    },
+    {
+      "id": "12d3a250",
+      "segments": [
+        "There's no way a Hero tasked with saving the world would put their quest on hold just to get hooked on gambling mid-journey."
+      ],
+      "note": "A playful nod to the classic JRPG trope of heroes halting their world-saving quest to gamble in optional casino minigames."
+    },
+    {
+      "id": "2fc977c",
+      "segments": [
+        "It sounds absurd, yet apparently the Hero the Villainess knew was just that sort of person."
+      ]
+    },
+    {
+      "id": "9df05cb5",
+      "segments": [
+        "Shaken so thoroughly, even their \"yes\" sounds a little wobbly."
+      ]
+    },
+    {
+      "id": "723e7a5c",
+      "segments": [
+        "If the Hero is suffering from some form of amnesia, encountering something they once loved might jog their memory."
+      ]
+    },
+    {
+      "id": "203031b",
+      "segments": [
+        "\"Why don't we play a bit while we take a breather?\""
+      ]
+    },
+    {
+      "id": "69db8e96#2",
+      "segments": [
+        "\"Yes.\""
+      ]
+    },
+    {
+      "id": "1b1b0fa6",
+      "segments": [
+        "There's a reluctant beat to it, as if to say, \"Fine, if we must.\""
+      ]
+    },
+    {
+      "id": "b7f3edee",
+      "segments": [
+        "This is another chance to understand the Hero, I tell myself, and push open the door to our grand detour."
+      ]
+    },
+    {
+      "id": "389b3d89",
+      "segments": [
+        "\"Normally I only have the servants to play with, so it's lovely to finally play with actual people.\""
+      ],
+      "note": "Foreshadows the Villainess's mindset: she contrasts her servants with 'people', implying she doesn't consider her servants human."
+    },
+    {
+      "id": "b46ac1cd",
+      "segments": [
+        "<size=150%>\"HEEEY! WELCOME! WELCOME IN!!\"</size>"
+      ]
+    },
+    {
+      "id": "e340cbcb",
+      "segments": [
+        "<size=150%>\"Waaaaaaaah!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "cac43fe9",
+      "en_text": "The very first thing to greet us when the door opens is..."
+    },
+    {
+      "id": "59fd71f1",
+      "en_text": " just like the ones we've already struck down,"
+    },
+    {
+      "id": "9c4b1e94",
+      "en_text": " a slightly fancier version of a doll servant."
+    },
+    {
+      "id": "561b85be",
+      "segments": [
+        "Drawing my sword on reflex was... well, hardly something I could help."
+      ]
+    },
+    {
+      "id": "df11d14d",
+      "segments": [
+        "<size=125%><wave a=0.5>\"Aaaaah! My Pigeoooooon!!!\"</wave></size>"
+      ],
+      "note": "The Japanese wording (Pigeon) matches the localized enemy name 'Mocking Pigeon' and the game's bird-named boss motif (Graus, Pigeon, Harrier, Crane)."
+    },
+    {
+      "id": "dc64b304",
+      "segments": [
+        "\"You didn't have to smash it on sight!!\""
+      ]
+    },
+    {
+      "id": "2a8a4617",
+      "segments": [
+        "\"...That thing was clearly trying to kill us, right, Hero?\""
+      ]
+    },
+    {
+      "id": "24d195ea",
+      "segments": [
+        "Feeling the sting of every bruise and ache down to my fingertips, I sheathe my sword before the shattered doll."
+      ]
+    },
+    {
+      "id": "e4a5714f",
+      "segments": [
+        "Still, do doll mages really go out of their way to name their dolls?"
+      ]
+    },
+    {
+      "id": "99384080",
+      "segments": [
+        "\"So this doll was named Pigeon.\""
+      ]
+    },
+    {
+      "id": "eaf28e8e",
+      "segments": [
+        "\"Yes, indeed. ",
+        "...Pigeon, the head maid who has served me for ever so long.\""
+      ]
+    },
+    {
+      "id": "f75b0ff6",
+      "segments": [
+        "With those words, the Villainess picks up the head that had rolled across the floor."
+      ]
+    },
+    {
+      "id": "d4099ffc",
+      "segments": [
+        "If it was a doll she'd cherished for so long, maybe I do feel a little bad for destroying it."
+      ]
+    },
+    {
+      "id": "b5933319",
+      "segments": [
+        "It happens the very instant an apology is about to slip from my lips."
+      ]
+    },
+    {
+      "id": "137b0f3e",
+      "segments": [
+        "<B>\"Oh well,",
+        " I can simply make her a new body, so she'll be quite all right.\"</B>"
+      ]
+    },
+    {
+      "id": "20c67013",
+      "segments": [
+        null,
+        "What?\"</B>"
+      ]
+    },
+    {
+      "id": "3d624b5a",
+      "segments": [
+        "Watching the Villainess stroke the head as she says this, a sickening thought flashes through my mind."
+      ]
+    },
+    {
+      "id": "10193b7b",
+      "segments": [
+        "Just like the Warrior, this doll used to be human. ",
+        "Which means every single one we've cut down and shattered up until now..."
+      ]
+    },
+    {
+      "id": "4beb5131",
+      "segments": [
+        "As the thought sinks in, the red threads that controlled the doll―now strewn across the floor―glisten like fresh blood."
+      ]
+    },
+    {
+      "id": "403a87ac",
+      "segments": [
+        "\"Oh my,",
+        " what's the matter? Are you feeling unwell?\""
+      ]
+    },
+    {
+      "id": "acc5d461",
+      "segments": [
+        "Up until now, I had convinced myself that the Villainess was someone I could understand."
+      ]
+    },
+    {
+      "id": "59dd6303",
+      "segments": [
+        "How completely naive of me. A human led into madness by the \"Evil God.\""
+      ]
+    },
+    {
+      "id": "38e54178",
+      "segments": [
+        "She is unmistakably one of them... and her mind is beyond anything I could ever comprehend."
+      ]
+    },
+    {
+      "id": "1147d800",
+      "segments": [
+        "\"You turned someone who served you all those years",
+        " into a doll?\""
+      ]
+    },
+    {
+      "id": "835aeb4b",
+      "segments": [
+        "My own voice trembles more than I expected. ",
+        "I can't tell whether it's from anger or fear."
+      ]
+    },
+    {
+      "id": "9dc7a12a",
+      "segments": [
+        "\"...Turned her into a doll? Please do not misunderstand―this thing was always my doll from the very start.\""
+      ],
+      "note": "JP uses katakana (kore, 'this thing') for her head maid Pigeon, underscoring the Villainess's total dehumanization of her servants."
+    },
+    {
+      "id": "c0e6f41a",
+      "segments": [
+        "\"Assigned a role by Mother and Father, handed money, and doing nothing more than playing house in front of me―just a doll.\""
+      ]
+    },
+    {
+      "id": "35917771",
+      "segments": [
+        "\"Moving as I command, speaking only what I wish to hear. ",
+        "How is that any different from a doll?\""
+      ]
+    },
+    {
+      "id": "d902adda",
+      "segments": [
+        "\"I merely gave them a more fitting form. If they're going to be dolls anyway, I'd rather they didn't pretend to be human.\""
+      ]
+    },
+    {
+      "id": "edb38a0e",
+      "segments": [
+        "\"Even if you believe the thread binding you together is real, to the other person it's nothing more than a role―an obligation. It's simply hollow.\""
+      ],
+      "note": "Plays on the Japanese wording (the thread tying two people together, evoking the Japanese red thread of fate/bonds) twisted into the Villainess's doll strings."
+    },
+    {
+      "id": "1d22de47",
+      "segments": [
+        "This must be the world as the Villainess sees it. ",
+        "Everyone standing before her―nothing more than bloodless dolls dancing on strings."
+      ]
+    },
+    {
+      "id": "446fd840",
+      "segments": [
+        "The mansion is dim, cold, and endlessly vast. ",
+        "...After all, no room feels larger than one with nobody in it."
+      ]
+    },
+    {
+      "id": "ca66085d",
+      "segments": [
+        "...At the back of my mind, her earlier words flicker back: \"A power that warps the world with one's own feelings.\""
+      ]
+    },
+    {
+      "id": "697b563d",
+      "en_text": "She must be terribly lonely."
+    },
+    {
+      "id": "bc16885f",
+      "en_text": "She's utterly monstrous."
+    }
+  ]
+}

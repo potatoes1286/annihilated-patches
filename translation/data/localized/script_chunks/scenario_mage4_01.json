@@ -1,0 +1,774 @@
+{
+  "chunk_name": "scenario_mage4_01",
+  "entries": [
+    {
+      "id": "1c81c8bb",
+      "segments": [
+        "As far as the Mage knows, there shouldn't be any more attackers left."
+      ]
+    },
+    {
+      "id": "680854ac",
+      "segments": [
+        "Yet the curse still drifts thick around us, shrouding everything. If the air on the last floor was blue, here it's red."
+      ]
+    },
+    {
+      "id": "c299a187",
+      "segments": [
+        "With every step, an air that clings to my whole body and pricks like thorns fills this floor."
+      ]
+    },
+    {
+      "id": "8e809fe5",
+      "segments": [
+        "Glittering crimson crystals bathe our surroundings in a strange light―one I feel like I've seen sometime, somewhere before, and yet never at all."
+      ]
+    },
+    {
+      "id": "223b6d4",
+      "segments": [
+        "At a glance, the scenery looks much like any ordinary cavern, yet this is unmistakably no longer the Labyrinth it once was."
+      ]
+    },
+    {
+      "id": "22b7bf6c",
+      "segments": [
+        "What on earth is waiting for us ahead, I wonder?"
+      ]
+    },
+    {
+      "id": "d7b8db9a",
+      "segments": [
+        "\"Just like they said, I can't get all my magic back right away.\""
+      ]
+    },
+    {
+      "id": "2f5f14f9",
+      "segments": [
+        "\"I can't get all my magic back right away.\""
+      ]
+    },
+    {
+      "id": "662f010c",
+      "en_text": "The Mage"
+    },
+    {
+      "id": "41c2a3d7",
+      "en_text": " waves her staff a couple of times as she speaks. "
+    },
+    {
+      "id": "23fe653d",
+      "en_text": "A few sparks of light flicker around us, drifting gently through the Labyrinth,"
+    },
+    {
+      "id": "3ce2fa4c",
+      "en_text": " only to dissolve right back into the darkness."
+    },
+    {
+      "id": "a2fa0df0",
+      "segments": [
+        "Hearing her mutter, \"So that's all for now,\" she must just be testing the state of her magic."
+      ]
+    },
+    {
+      "id": "36b0f2fc",
+      "segments": [
+        "\"I'll still be leaning on you for a while longer. I'm counting on you.\""
+      ]
+    },
+    {
+      "id": "299ba9a1",
+      "segments": [
+        "\"That said, I'm not completely useless in a fight anymore like I was before.\""
+      ]
+    },
+    {
+      "id": "c634f030",
+      "segments": [
+        "\"Getting through the dungeon should be a bit easier now.\""
+      ]
+    },
+    {
+      "id": "cb21e4e3",
+      "segments": [
+        "Her tone is no different from usual. ",
+        "After putting a choice like that on me, she must have already made complete peace with it herself."
+      ]
+    },
+    {
+      "id": "5a1f765",
+      "segments": [
+        "I gave my answer. There's no point regretting it now."
+      ]
+    },
+    {
+      "id": "2ff5b663",
+      "segments": [
+        "\"Yes. Let's make sure we both make it out of this dungeon safely.\""
+      ]
+    },
+    {
+      "id": "d9e7d899",
+      "segments": [
+        "Getting us both out of the Labyrinth safely―that was my top priority."
+      ]
+    },
+    {
+      "id": "4b90cebf",
+      "segments": [
+        "Even if what waits beyond that is a parting of ways, I braced myself for it back then."
+      ]
+    },
+    {
+      "id": "c4dc0288",
+      "segments": [
+        "I believed that was where the Mage's happiness lay. So right now, I need to press on without hesitation."
+      ]
+    },
+    {
+      "id": "ba867e27",
+      "segments": [
+        "Side by side, we gaze out into the Labyrinth bathed in flickering crimson. ",
+        "The path toward the end of our journey together is beginning to come into view."
+      ]
+    },
+    {
+      "id": "f6e4395c",
+      "segments": [
+        "\"Well then, since you chose for me not to take my magic back, {TranslateCharacterName(\"player\")}, you'd better take responsibility and pull your weight.\""
+      ]
+    },
+    {
+      "id": "d4541d37",
+      "segments": [
+        "Looking out at the crimson Labyrinth―a place steeped in nothing but unease―the Mage laughs lightly."
+      ]
+    },
+    {
+      "id": "19d3ebe1",
+      "segments": [
+        "Her face carries a newfound brightness, as if a weight has finally lifted from her. ",
+        "That change makes my chest feel oddly restless, and all the more for it, I tighten my grip on my sword."
+      ]
+    },
+    {
+      "id": "db1358b7",
+      "segments": [
+        null,
+        "I will get you out of this dungeon, no matter what.\""
+      ]
+    },
+    {
+      "id": "9379c5bd",
+      "segments": [
+        "I didn't want her to take her magic back. I didn't want her to go back to being the Mage of the Hero's Party."
+      ]
+    },
+    {
+      "id": "cf0ad738",
+      "segments": [
+        "It's hopelessly selfish. Just because I wanted her to stay with me, I rejected the future where she'd be everyone's Mage."
+      ]
+    },
+    {
+      "id": "b86d75da",
+      "segments": [
+        "Narrowing my eyes toward the deepest reaches of the crimson-lit Labyrinth, my thoughts turn to whatever enemy waits to face me there."
+      ]
+    },
+    {
+      "id": "75722194",
+      "segments": [
+        "Was it really right for her not to take her magic back? Can I truly protect her?"
+      ]
+    },
+    {
+      "id": "4395dde7",
+      "en_text": "I'm kidding―don't take it so seriously.\""
+    },
+    {
+      "id": "77bc840b",
+      "segments": [
+        "My mind, sinking into a mire of thought, is pulled back by her palm patting my back."
+      ]
+    },
+    {
+      "id": "6cc25a60",
+      "segments": [
+        "\"I was fine with giving up my magic, sure, but I haven't given up rational thought.\""
+      ]
+    },
+    {
+      "id": "88e1ce00",
+      "segments": [
+        "\"If I'd thought it was impossible, I wouldn't have let you choose in the first place―I'd have just taken my magic back.\""
+      ]
+    },
+    {
+      "id": "fc1be645",
+      "segments": [
+        "\"Walk with confidence. We can clear a dungeon like this just fine without my magic.\""
+      ]
+    },
+    {
+      "id": "bab997c4",
+      "segments": [
+        "Just a few words―yet the churning heaviness weighing down my body is already gone."
+      ]
+    },
+    {
+      "id": "6686275d",
+      "segments": [
+        "\"Yes. Let's go.\""
+      ]
+    },
+    {
+      "id": "9140f4cf",
+      "segments": [
+        "I can't let the words I spoke when I made that choice turn into a lie."
+      ]
+    },
+    {
+      "id": "78c98d1e",
+      "segments": [
+        "I will protect the Mage. And we will make it out of this Labyrinth together."
+      ]
+    },
+    {
+      "id": "e51bf318",
+      "segments": [
+        "With resolve set firm in my eyes, I no longer fear the shadows ahead."
+      ]
+    },
+    {
+      "id": "9ab0755f",
+      "segments": [
+        "Side by side, we gaze out into the Labyrinth bathed in flickering crimson. ",
+        "Believing that the path to the beginning of our journey together stretches out ahead."
+      ]
+    },
+    {
+      "id": "cdc2bb4a",
+      "segments": [
+        "I step forward."
+      ]
+    },
+    {
+      "id": "7b034408",
+      "segments": [
+        "Orange firelight mingles with the crimson glow of the Labyrinth."
+      ]
+    },
+    {
+      "id": "6471b0e3",
+      "segments": [
+        "For a while I feed the crackling campfire in silence, until I can't stand it any longer and speak up to the Mage."
+      ]
+    },
+    {
+      "id": "e2179afd",
+      "segments": [
+        "\"Why did you leave it up to me whether you took your magic back?\""
+      ]
+    },
+    {
+      "id": "6e5111af",
+      "segments": [
+        "That was the one and only time the Mage ever called me by my name instead of just \"you.\""
+      ],
+      "note": "In JP, Mage habitually addresses the Protagonist with the casual pronoun the Japanese wording (kimi, 'you'); on the Magic-Reclaimed branch, calling them by name when asking them to choose was a one-time exception, contrasting with the No-Magic branch where she continues using their name."
+    },
+    {
+      "id": "e1520b1c",
+      "segments": [
+        "Ever since, no matter what we talk about or what happens, the Mage hasn't called me by name once."
+      ]
+    },
+    {
+      "id": "56931a15",
+      "segments": [
+        "In that single moment, and only then, it felt like the Mage was truly right beside me."
+      ]
+    },
+    {
+      "id": "aa125498",
+      "segments": [
+        "Now, once again, she feels just out of reach―as if the real Mage stands on the far side of that thin veil of cloud in her eyes."
+      ]
+    },
+    {
+      "id": "61bb387",
+      "segments": [
+        "Sitting just as close as before, she keeps her eyes fixed somewhere far away as she speaks."
+      ]
+    },
+    {
+      "id": "e2b354e6",
+      "segments": [
+        "\"I just couldn't decide for myself, so I put it in your hands.\""
+      ]
+    },
+    {
+      "id": "fe13b827",
+      "segments": [
+        "\"After all our adventures and all the talks we've had, I stopped knowing the answer.\""
+      ]
+    },
+    {
+      "id": "eaac0c0b",
+      "segments": [
+        "\"Losing my magic, living out ordinary days as a nobody―is that what a happy life looks like?\""
+      ]
+    },
+    {
+      "id": "49440a6f",
+      "segments": [
+        "\"Or is it wielding the gift I was born with for the sake of the world, and maybe being called a hero―is that a happy life?\""
+      ]
+    },
+    {
+      "id": "14b4aba7",
+      "segments": [
+        "\"A pretty privileged dilemma to have, I suppose. Even being able to pick between the two just proves I'm special.\""
+      ]
+    },
+    {
+      "id": "d27c1437",
+      "segments": [
+        "\"Still, in the end, it was probably nothing more than a moment of weakness.\""
+      ]
+    },
+    {
+      "id": "de33ca03",
+      "segments": [
+        "\"I have magic. I was never going to be able to throw that away and walk on without it.\""
+      ]
+    },
+    {
+      "id": "aa72cd0",
+      "segments": [
+        "\"So that question was just a foolish moment of weakness. You can go ahead and forget about it.\""
+      ]
+    },
+    {
+      "id": "613dcf1e",
+      "segments": [
+        "\"The path you chose for me was unquestionably the right one.\""
+      ]
+    },
+    {
+      "id": "cd72f624",
+      "segments": [
+        "\"I'll keep walking with my magic.\""
+      ]
+    },
+    {
+      "id": "a96cb80e",
+      "segments": [
+        "\"Just as I always have―as the Mage of the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "f62d52a9",
+      "segments": [
+        "\"I guess that's the role the world handed me for this life.\""
+      ]
+    },
+    {
+      "id": "d26a5725",
+      "segments": [
+        "The campfire's flame flickers small in her eyes. ",
+        "The Mage won't waver anymore. All that's left for her now is to keep walking forward."
+      ]
+    },
+    {
+      "id": "7dbb2c05",
+      "segments": [
+        "Seeing that resolve―that flame-like hope flickering deep in her eyes―I suddenly remember the true purpose of my own expedition, the one I'd let slip my mind."
+      ]
+    },
+    {
+      "id": "30bb45bc",
+      "segments": [
+        "To rescue the world's hope―the Hero's Party―from the dark depths of this Labyrinth of death and despair, and bring them back to the surface. ",
+        "Yes. As she is now, the Mage can surely become the world's hope."
+      ]
+    },
+    {
+      "id": "9c83275c",
+      "segments": [
+        "\"I promise I'll see you safely back to the surface.\""
+      ]
+    },
+    {
+      "id": "8a3ef859",
+      "segments": [
+        "I'm just one person picked out of a hundred by sheer chance. ",
+        "If I also have a role handed to me by this world, like the Mage said―"
+      ]
+    },
+    {
+      "id": "1892843d",
+      "segments": [
+        "Then it must be to deliver this confident, peerlessly strong Mage back to the surface. ",
+        "That flame is dazzling and distant as the sun―enough to make me certain of it."
+      ]
+    },
+    {
+      "id": "f5c0e772",
+      "segments": [
+        "With a dry clatter, our footsteps carry us forward through the crimson Labyrinth where someone's rage has taken form as light."
+      ]
+    },
+    {
+      "id": "b418256d",
+      "segments": [
+        "A word of advice here, a callout in battle there―we exchange only the bare minimum of words."
+      ]
+    },
+    {
+      "id": "38aa034b",
+      "segments": [
+        null,
+        "I get the feeling I got carried away and said all kinds of things back there."
+      ]
+    },
+    {
+      "id": "f762ad75",
+      "segments": [
+        "How stupid of me―that's all I can think about."
+      ]
+    },
+    {
+      "id": "95e0b0c6",
+      "segments": [
+        "If I let myself be conceited for a second, does that mean the Mage was okay with it too?"
+      ]
+    },
+    {
+      "id": "277b90e2",
+      "segments": [
+        "The Mage has a habit of assuming everyone else thinks at the same breakneck speed she does."
+      ]
+    },
+    {
+      "id": "51e828ac",
+      "segments": [
+        "That's why she rarely spells things out in words. I've learned that much over the course of our journey."
+      ]
+    },
+    {
+      "id": "4bd7d462",
+      "segments": [
+        "Even so."
+      ]
+    },
+    {
+      "id": "e16b17fd",
+      "segments": [
+        "The way she started calling me by name without me even noticing, the smaller distance between us―it all leaves me feeling oddly lightheaded."
+      ]
+    },
+    {
+      "id": "a7adb78c",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}, don't lose focus. Let your guard down and you're dead.\""
+      ]
+    },
+    {
+      "id": "465ec7fc",
+      "segments": [
+        "\"Eek!!\""
+      ]
+    },
+    {
+      "id": "85cae8e",
+      "segments": [
+        "\"Seriously? 'Eek'?\""
+      ]
+    },
+    {
+      "id": "6019250",
+      "segments": [
+        null,
+        "Let's take a break. We're taking this journey slow anyway, and we've still got a long way to go...\""
+      ]
+    },
+    {
+      "id": "506ed6b2",
+      "segments": [
+        "\"You've got the face of someone choking on words they want to say, like you can barely even breathe.\""
+      ]
+    },
+    {
+      "id": "fa3937da",
+      "segments": [
+        "Her clear, seeing eyes pierce straight to the bottom of my heart. ",
+        "All I can do is nod, frozen like a frog caught in a snake's stare."
+      ],
+      "note": "Alludes to the Japanese idiom the Japanese wording (hebi ni niramareta kaeru, 'a frog glared at by a snake'), meaning frozen helplessly under someone's gaze."
+    },
+    {
+      "id": "5f89ca84",
+      "segments": [
+        "Yet another campfire dyes the crimson Labyrinth an even deeper shade of red."
+      ]
+    },
+    {
+      "id": "23657875",
+      "segments": [
+        "The distance between the Mage and me shouldn't be any different from usual, yet she feels closer than ever."
+      ]
+    },
+    {
+      "id": "b7bf62a4",
+      "segments": [
+        "Every quiet breath she takes, even the soft whisper of her hair shifting―it feels like I can hear it all."
+      ]
+    },
+    {
+      "id": "d310265c",
+      "segments": [
+        "As I'm wondering that, she suddenly leans over, and her weight settles against my arm."
+      ]
+    },
+    {
+      "id": "eb670863",
+      "en_text": "I used to think I had to be 'special.'\""
+    },
+    {
+      "id": "ff2eb8e1",
+      "segments": [
+        "\"Special magic from birth. A lifespan utterly unlike a human's. A different way of thinking.\""
+      ]
+    },
+    {
+      "id": "e93fea1",
+      "segments": [
+        "\"Not with the elves back in my own village, and not with the mages at the magic academy―I could never blend in with any of them.\""
+      ]
+    },
+    {
+      "id": "c2361903",
+      "segments": [
+        "\"The more I spoke, the further apart our minds drifted―like I was trying to talk to a different species altogether.\""
+      ]
+    },
+    {
+      "id": "605c23d1",
+      "segments": [
+        "\"For someone who isn't like other people, I figured the only way to connect with them was by being special.\""
+      ]
+    },
+    {
+      "id": "9bb1f880",
+      "segments": [
+        "\"Wielding your power for the sake of some faceless crowd of strangers, telling yourself that's a good way to live. That's what I thought―\""
+      ]
+    },
+    {
+      "id": "af3d23d1",
+      "en_text": "\"...But,"
+    },
+    {
+      "id": "198ad55b",
+      "en_text": " in that world I was barely managing to stay connected to, I think I was all alone.\""
+    },
+    {
+      "id": "2fcb1e0",
+      "segments": [
+        "\"Even when I wanted to lean on someone, ",
+        "even when I wanted to laugh together as equals,",
+        " no matter how many people sang my praises.\""
+      ]
+    },
+    {
+      "id": "52ee0037",
+      "segments": [
+        "\"That foothold of being 'someone special' beneath my feet was always wobbling―it took everything I had just to stay standing on it.\""
+      ]
+    },
+    {
+      "id": "840f5dea",
+      "segments": [
+        "\"A hand I was allowed to hold... ",
+        "I never had one, not once.\""
+      ]
+    },
+    {
+      "id": "de51f7ae",
+      "segments": [
+        "The small girl leaning against me lets her feelings spill out, dressed up in roundabout, overly clever words."
+      ]
+    },
+    {
+      "id": "72d4faa",
+      "segments": [
+        null,
+        "I don't quite follow.\""
+      ]
+    },
+    {
+      "id": "f616f3af",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}, you're not dense enough to tell me you don't get it right here, are you?\""
+      ]
+    },
+    {
+      "id": "982a608f",
+      "en_text": "Do you like me, Mage?"
+    },
+    {
+      "id": "e33eff25",
+      "segments": [
+        null,
+        "Lonely, huh.\""
+      ]
+    },
+    {
+      "id": "8ef214dd",
+      "segments": [
+        "\"...Yeah. ",
+        "I suppose... ",
+        "maybe I really was lonely.\""
+      ]
+    },
+    {
+      "id": "dd166687",
+      "segments": [
+        "\"That's why I tried so desperately to connect with people, made myself special―and only pushed myself even further away.\""
+      ]
+    },
+    {
+      "id": "16aa68b1",
+      "segments": [
+        "\"Absurdly inefficient, even by my own standards. All I probably ever wanted was for someone to gently pat my head―that would've been enough.\""
+      ]
+    },
+    {
+      "id": "d7aa13cc",
+      "segments": [
+        null,
+        "Th-that's ",
+        "skipping about seven steps at once.\""
+      ]
+    },
+    {
+      "id": "b38e9781",
+      "segments": [
+        "\"Well, ",
+        "I'm not sure you should be jumping to conclusions like that, but...\""
+      ]
+    },
+    {
+      "id": "168c858a",
+      "segments": [
+        "\"Yeah... ",
+        "I guess that's about what it comes down to.\""
+      ]
+    },
+    {
+      "id": "93388d46",
+      "segments": [
+        "\"Not being some triumphant champion cheered by thousands, but feeling the warmth of the one person right beside me...\""
+      ]
+    },
+    {
+      "id": "14abcb14",
+      "segments": [
+        "\"That's the kind of life I must've wanted. All along.\""
+      ]
+    },
+    {
+      "id": "f44aac7d",
+      "segments": [
+        null,
+        "You're the one who let me have it.\""
+      ]
+    },
+    {
+      "id": "144b4b66",
+      "segments": [
+        "\"Joining hands with someone, each of us giving everything we can to press forward―this one, singular adventure...\""
+      ]
+    },
+    {
+      "id": "45a9f01a",
+      "segments": [
+        "\"It turned out to be the life I'd longed for all this time―a life where I can stay by someone's side.\""
+      ]
+    },
+    {
+      "id": "d74afdb8",
+      "segments": [
+        "\"So from here on out, ",
+        "let me lean on you to my heart's content.\""
+      ],
+      "note": "The Japanese wording (amaeru) conveys leaning on someone affectionately and letting oneself be pampered or indulged; it sets up the Protagonist's choice the Japanese wording (amayakasu, 'spoil/indulge') a few lines later."
+    },
+    {
+      "id": "ddb5e8ac",
+      "segments": [
+        "Leaning her weight against me as she speaks, she feels impossibly close."
+      ]
+    },
+    {
+      "id": "f1cdc7e9",
+      "segments": [
+        "Not a distant sun to look up to, and not the Mage of the Hero's Party wielding her staff in some story."
+      ]
+    },
+    {
+      "id": "f154c8ff",
+      "segments": [
+        "She's someone fragile and ordinary who's willing to live alongside me. ",
+        "Just an ordinary girl―maybe a little bossy, too."
+      ]
+    },
+    {
+      "id": "f1b7c41",
+      "en_text": "Just make sure you still give me advice."
+    },
+    {
+      "id": "1002afac",
+      "en_text": "I'll spoil you as much as you like."
+    },
+    {
+      "id": "fba0836c",
+      "segments": [
+        "At my words, the Mage simply replies with a smile."
+      ]
+    },
+    {
+      "id": "d232f3b1",
+      "segments": [
+        "No matter what, I'll see her safely back to the surface."
+      ]
+    },
+    {
+      "id": "13ad2e3e",
+      "segments": [
+        "Even if she's no longer the Mage of the Hero's Party, even if she isn't someone special to the world."
+      ]
+    },
+    {
+      "id": "2fc61b89",
+      "segments": [
+        "Even if none of this leads to saving countless other people."
+      ]
+    },
+    {
+      "id": "dfa7ce4",
+      "segments": [
+        "Gently, I reach out and place my hand on the Mage's head."
+      ]
+    },
+    {
+      "id": "391afa9f",
+      "segments": [
+        "Her hair is soft and fluffy, warm in the glow of the campfire."
+      ]
+    }
+  ]
+}

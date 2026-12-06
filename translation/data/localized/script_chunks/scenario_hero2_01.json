@@ -1,0 +1,843 @@
+{
+  "chunk_name": "scenario_hero2_01",
+  "entries": [
+    {
+      "id": "5f6e5553",
+      "segments": [
+        "\"Uh― um... Hero, what is that?\""
+      ]
+    },
+    {
+      "id": "7028e801",
+      "segments": [
+        "For some reason, the Hero is holding up a moss ball."
+      ],
+      "note": "Kokedama is a Japanese ornamental moss ball; in-game it is dungeon moss the Hero eats."
+    },
+    {
+      "id": "b9de8d4b",
+      "en_text": " A literally bitter memory resurfaces of the time I tried eating one―completely defeated by its sheer mossiness and overwhelming 'deep-forest green' flavor.",
+      "note": "Wordplay on 'nigai kioku' (the source wording) used both figuratively and literally for the moss ball's bitter taste, along with the playful coined phrase 'mori-mori guriin-ppuri' (intense forest-greenness)."
+    },
+    {
+      "id": "717ed184",
+      "en_text": "Thinking about an adventure so brutal"
+    },
+    {
+      "id": "ff5d42a9",
+      "en_text": " that you'd be forced to eat something like that... I can't help but marvel at the Hero..."
+    },
+    {
+      "id": "3386e302",
+      "segments": [
+        "Moss and sword, combined! Yahoo! They hoist it gleefully to the heavens..."
+      ]
+    },
+    {
+      "id": "e6828615",
+      "segments": [
+        "And plunge the sword straight into the fire they just lit!!!"
+      ]
+    },
+    {
+      "id": "764569aa",
+      "segments": [
+        "<size=150%>\"Herooooooo?!?!?\"</size>"
+      ]
+    },
+    {
+      "id": "acc9f44d",
+      "segments": [
+        "While my head fills with question marks over what on earth they're doing, the Hero contentedly pulls out the thoroughly roasted, savory-smelling moss."
+      ]
+    },
+    {
+      "id": "24ab84ce",
+      "segments": [
+        "They nod approvingly to themselves for a moment."
+      ]
+    },
+    {
+      "id": "69db8e96",
+      "segments": [
+        "\"Yes.\""
+      ]
+    },
+    {
+      "id": "b56a591b",
+      "segments": [
+        "\"Does that really fall under 'yes' and 'no'?\""
+      ],
+      "note": "Japanese 'hai' means both 'yes' and 'here you go' when offering something; the Hero stretches their yes/no-only vocabulary to hand over the moss."
+    },
+    {
+      "id": "af554285",
+      "segments": [
+        "With a \"Yes\"―meaning \"here you go\"―they hold it out to me."
+      ]
+    },
+    {
+      "id": "29a6d03f",
+      "segments": [
+        "I mean, it's moss. Raw or roasted, I really don't think I can eat this."
+      ]
+    },
+    {
+      "id": "bce8de11",
+      "segments": [
+        "They want me to eat it, don't they. Oh, I get it all right."
+      ]
+    },
+    {
+      "id": "b7eecf69",
+      "segments": [
+        "\"Um, you want me to eat it, right?\""
+      ]
+    },
+    {
+      "id": "9dbb0a06",
+      "en_text": "I really can't"
+    },
+    {
+      "id": "cce5cb1f",
+      "segments": [
+        "No matter how you look at it, this is not food."
+      ]
+    },
+    {
+      "id": "987989e1",
+      "segments": [
+        "Could a quick roast really fix the taste of an entire forest? ",
+        "Even if the flavor changes, wouldn't it just taste like a scorched wasteland instead?"
+      ]
+    },
+    {
+      "id": "2f7a69b5",
+      "segments": [
+        "...Still, a kind gesture is a kind gesture. I steel myself."
+      ]
+    },
+    {
+      "id": "a8a390b2",
+      "segments": [
+        "\"Thank you for the meal.\""
+      ],
+      "note": "Literal rendering of 'itadakimasu', the standard Japanese phrase spoken before eating, used here with deadpan politeness toward roasted moss."
+    },
+    {
+      "id": "bde82127",
+      "segments": [
+        "I raise the moss, its surface roasted to a savory crisp, to my mouth."
+      ]
+    },
+    {
+      "id": "ea44a3a",
+      "en_text": " Hmm, well, surprisingly... though..."
+    },
+    {
+      "id": "aa8920cc",
+      "segments": [
+        "\"I-It tastes like dirt... and forest... and charcoal...\""
+      ]
+    },
+    {
+      "id": "294f0e2f",
+      "segments": [
+        "Skewering the whole thing on a sword and roasting it―that wild cooking method was the mistake."
+      ]
+    },
+    {
+      "id": "c4ac8547",
+      "segments": [
+        "Crispy on the outside, soft on the inside―put like that, it might almost sound appetizing. ",
+        "It might sound appetizing, but in reality it's an indescribably vile sensation."
+      ]
+    },
+    {
+      "id": "81cb560d",
+      "segments": [
+        "Even so... hmm."
+      ]
+    },
+    {
+      "id": "9f43bc",
+      "segments": [
+        "\"Surprisingly, it's actually not that bad.\""
+      ]
+    },
+    {
+      "id": "ccef0c7b",
+      "segments": [
+        "If you just pick off the parts on the moss ball's surface that roasted nicely, it doesn't seem nearly as bad as all that."
+      ]
+    },
+    {
+      "id": "8c0525b9",
+      "segments": [
+        "If we figure out a better way to cook it, we might actually be able to use it as food in the dungeon. ",
+        "I nod to myself, right in the middle of that thought..."
+      ]
+    },
+    {
+      "id": "ab487f1f",
+      "segments": [
+        null,
+        "Yes!!!!!!\""
+      ]
+    },
+    {
+      "id": "25aaf8d",
+      "segments": [
+        "The Hero looked pleased, too."
+      ]
+    },
+    {
+      "id": "37f5c32d",
+      "segments": [
+        "As everyone knows, normal human beings cannot eat moss. ",
+        "Even if it somehow smells savory and roasted."
+      ]
+    },
+    {
+      "id": "62807de1",
+      "segments": [
+        "Once again, I politely declined."
+      ]
+    },
+    {
+      "id": "bd65d539",
+      "segments": [
+        "I politely declined."
+      ]
+    },
+    {
+      "id": "1142abd5",
+      "segments": [
+        "Maybe the Hero prefers it raw, or maybe they were just sad I turned them down..."
+      ]
+    },
+    {
+      "id": "1736cebd",
+      "segments": [
+        "Looking oddly deflated, they munched away at it."
+      ]
+    },
+    {
+      "id": "cf92ce9c",
+      "segments": [
+        "A twinge of guilt."
+      ]
+    },
+    {
+      "id": "81ad29ba",
+      "segments": [
+        "Still, I don't think I'm the one in the wrong here."
+      ]
+    },
+    {
+      "id": "116a02be",
+      "segments": [
+        "Our conversation―and that brief moment of peace―comes to an end. ",
+        "The Hero and I press deeper into the Labyrinth once more."
+      ]
+    },
+    {
+      "id": "9b355d18",
+      "segments": [
+        "\"...About the Outcast―do you really... have no idea who he was?\""
+      ]
+    },
+    {
+      "id": "891cd307",
+      "segments": [
+        "\"Someone you... don't... know?\""
+      ]
+    },
+    {
+      "id": "f7eb9f7b",
+      "segments": [
+        "No matter how many times I ask, or how I phrase it, the answer is always the same. I let out a sigh―I suppose I'll just have to accept it."
+      ]
+    },
+    {
+      "id": "96d5186b",
+      "segments": [
+        "Did I get dropped into a hallucination while I was lost in thought?"
+      ]
+    },
+    {
+      "id": "b1e2e247",
+      "segments": [
+        "I look around. A place like this inside the Labyrinth...? No. That's impossible."
+      ]
+    },
+    {
+      "id": "a8dc84a2",
+      "segments": [
+        "The flagstone floor has given way to carpet; the bare stone walls have become an opulent corridor."
+      ]
+    },
+    {
+      "id": "a368d202",
+      "segments": [
+        "It looks like the inside of some grand mansion. ",
+        "The Hero keeps walking without a care in the world, but no matter how you slice it, this is completely abnormal."
+      ]
+    },
+    {
+      "id": "ec726439",
+      "segments": [
+        "<size=125%>\"Um, Hero! Hero?!\"</size>"
+      ]
+    },
+    {
+      "id": "f60145ea",
+      "segments": [
+        "The Hero doesn't seem bothered in the slightest. ",
+        "Am I hallucinating from exhaustion?"
+      ]
+    },
+    {
+      "id": "5e8c8e51",
+      "segments": [
+        "I take another look at our surroundings to be sure."
+      ]
+    },
+    {
+      "id": "e1af0a29",
+      "segments": [
+        "Right, then left. My eyes dart about, yet the result doesn't change."
+      ]
+    },
+    {
+      "id": "1722dd28",
+      "segments": [
+        "...Nothing seems to have changed. ",
+        "No―I suppose it'd be more accurate to say it's staying changed."
+      ]
+    },
+    {
+      "id": "3f6777f1",
+      "segments": [
+        "\"At the very least, it doesn't seem like I'm hallucinating.\""
+      ]
+    },
+    {
+      "id": "ba75cd55",
+      "segments": [
+        "The dim, opulent mansion corridor stretches on ahead of us. ",
+        "From here on, there's no telling what awaits us on this journey."
+      ]
+    },
+    {
+      "id": "9397fa33",
+      "segments": [
+        "That uncanny sight stretches on without end."
+      ]
+    },
+    {
+      "id": "5eb288c8",
+      "segments": [
+        "My legs freeze."
+      ]
+    },
+    {
+      "id": "914d6310",
+      "segments": [
+        "I knew. I already knew. ",
+        "This was never a road you could just turn back from on some naive whim. I knew that―or I should have."
+      ]
+    },
+    {
+      "id": "1fdeb042",
+      "segments": [
+        "Even so, the path ahead feels as though it's growing darker still. Involuntarily, I squeeze my eyes shut."
+      ]
+    },
+    {
+      "id": "bad1cdd",
+      "segments": [
+        "The Hero takes my hand and pulls me forward."
+      ]
+    },
+    {
+      "id": "435f64a6",
+      "segments": [
+        "Those gleaming eyes seem to be telling me, \"Don't be afraid―let's keep going.\""
+      ]
+    },
+    {
+      "id": "fcc47a71",
+      "segments": [
+        "Drawing a small measure of courage from the feel of their hand in mine, I begin walking down that \"corridor.\""
+      ]
+    },
+    {
+      "id": "8f1956bc",
+      "segments": [
+        "\"Splendidly done! Just as one would expect of those who defeated the Outcast.\""
+      ],
+      "note": "Villainess speaks in classic aristocratic 'ojou-sama' Japanese, rendered here with refined, theatrical formality."
+    },
+    {
+      "id": "22dab86",
+      "segments": [
+        "In an ordinary dungeon, someone looking like her would have been completely out of place. ",
+        "Here in this lavish mansion, though... she blends into the scenery with uncanny ease."
+      ]
+    },
+    {
+      "id": "e40aec5c",
+      "segments": [
+        "She appeared right after we defeated that doll-like enemy, and that impression must be why my guard slipped for a moment."
+      ]
+    },
+    {
+      "id": "de99be05",
+      "segments": [
+        "The Hero's cry jolts me back to my senses, and I tighten my slackened grip once more."
+      ]
+    },
+    {
+      "id": "9f0b0710",
+      "segments": [
+        "\"Oh, dear me, how remiss of me not to introduce myself!! Terribly rude of me indeed!!\""
+      ]
+    },
+    {
+      "id": "5dd27503",
+      "segments": [
+        "\"At present, I go by the 'Villainess'!! ...And what might your name be?\""
+      ]
+    },
+    {
+      "id": "f75cbc29",
+      "segments": [
+        "\"U-Um... I'm {TranslateCharacterName(\"player\")}.\""
+      ]
+    },
+    {
+      "id": "16d5df4f",
+      "segments": [
+        "\"...{TranslateCharacterName(\"player\")}... is it...?\""
+      ]
+    },
+    {
+      "id": "7da6030d",
+      "segments": [
+        "\"What a lovely name!! It's easily my fifth-favorite name I've ever heard!\""
+      ]
+    },
+    {
+      "id": "a1bddcad",
+      "segments": [
+        "\"Uh, r-right... thank you...\""
+      ]
+    },
+    {
+      "id": "be389c89",
+      "segments": [
+        "She has to be an enemy. Those swirling eyes, glowing faintly green. ",
+        "Just like the Outcast―another one saved by this \"Evil God.\""
+      ]
+    },
+    {
+      "id": "3bcead17",
+      "segments": [
+        "Yet for now, I don't sense any hostility in her demeanor. ",
+        "Nor is there any of that piercing glare I felt from the Outcast."
+      ]
+    },
+    {
+      "id": "cac3d4fa",
+      "segments": [
+        "<B>\"No!! No!!! Nooooo!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "91b1bdc3",
+      "segments": [
+        "Swinging their sword one-handed, the Hero hops up and down in protest. ",
+        "\"She's the enemy―let's cut her down right now!\" Maybe that's what they're trying to say."
+      ]
+    },
+    {
+      "id": "9e913ba6",
+      "segments": [
+        "Unfazed, she glides lightly right up to the Hero and peers into their face."
+      ]
+    },
+    {
+      "id": "e17ba860",
+      "segments": [
+        "\"And this must be the Hero, then.\""
+      ]
+    },
+    {
+      "id": "4b7a200e",
+      "segments": [
+        "\"...Hmm,",
+        " my, my,",
+        " it seems you have a different scent from that detestable Hero.\""
+      ]
+    },
+    {
+      "id": "fd8bacb0",
+      "segments": [
+        "After sniffing around the Hero, the Villainess spins on her heel and turns her gaze to me."
+      ]
+    },
+    {
+      "id": "e8561d06",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}! I have a proposal for you!\""
+      ]
+    },
+    {
+      "id": "92a9092b",
+      "segments": [
+        "\"A-A proposal?\""
+      ]
+    },
+    {
+      "id": "39c914d9",
+      "segments": [
+        "\"Yes, a very simple one, truly... ",
+        "<size=125%>Please allow me to accompany you on your journey for a little while!\"</size>"
+      ]
+    },
+    {
+      "id": "f1cdc294",
+      "segments": [
+        "\"After all―yes, this is none other than my very own mansion.\""
+      ]
+    },
+    {
+      "id": "dc4800dc",
+      "segments": [
+        "\"It would hardly do for the mistress of the house to leave her guests without a proper guide, wouldn't you agree?\""
+      ]
+    },
+    {
+      "id": "fa8e84ab",
+      "segments": [
+        "\"...Agreed. Having the apparent master of this dungeon offer to guide us is blatantly suspicious.\""
+      ]
+    },
+    {
+      "id": "fb5194f3",
+      "segments": [
+        "\"H-How could you...!!!\""
+      ]
+    },
+    {
+      "id": "680b4842",
+      "segments": [
+        "<wave a=0.5><size=125%>\"How could youuuuuuu!!!!!!\"</size></wave>"
+      ]
+    },
+    {
+      "id": "97d57466",
+      "segments": [
+        "\"Even if you say that...\""
+      ]
+    },
+    {
+      "id": "7367ee9c",
+      "segments": [
+        "When the master of a dungeon waltzes out on her own and offers to show you around, suspecting a trap is only common sense."
+      ]
+    },
+    {
+      "id": "8d2382a0",
+      "segments": [
+        "Besides, anyone enthralled by this \"Evil God\" seems to have lost their sanity."
+      ]
+    },
+    {
+      "id": "d83ea905",
+      "segments": [
+        "This Villainess is probably no different. She calls herself a \"villain\" right to our faces, for starters."
+      ]
+    },
+    {
+      "id": "4237f223",
+      "segments": [
+        null,
+        "Well, no matter what you say, I shall simply tag along on my own accord.\""
+      ]
+    },
+    {
+      "id": "5089a2d",
+      "segments": [
+        "\"Truly, there is something about your Hero over there that has me terribly curious.\""
+      ]
+    },
+    {
+      "id": "cb585152",
+      "segments": [
+        "\"Please, I'm begging you―actually listen to what I'm saying.\""
+      ]
+    },
+    {
+      "id": "2156764e",
+      "segments": [
+        "\"Oh, do not fret―I am quite capable of protecting myself...\""
+      ]
+    },
+    {
+      "id": "aa140819",
+      "segments": [
+        "\"And I shan't interfere in your battles at all!\""
+      ]
+    },
+    {
+      "id": "9c0f6502",
+      "segments": [
+        "\"...Haaah...\""
+      ]
+    },
+    {
+      "id": "ee7bb016",
+      "segments": [
+        "I can't help letting out a sigh. ",
+        "This strangely cheerful, pushy energy somehow reminds me of the Warrior."
+      ]
+    },
+    {
+      "id": "1bd095a1",
+      "segments": [
+        "Though I can't shake the feeling that you could at least hold a proper conversation with the Warrior."
+      ]
+    },
+    {
+      "id": "ff7be8dc",
+      "segments": [
+        "\"Well then, 'The Villainess has joined the party!' I look forward to traveling with you!\""
+      ],
+      "note": "Playful nod to the classic JRPG 'X joined the party!' message."
+    },
+    {
+      "id": "caddb69b",
+      "segments": [
+        "\"No―!\""
+      ]
+    },
+    {
+      "id": "46d9905c",
+      "segments": [
+        "The Hero still looks thoroughly unhappy about this, but the Villainess clearly knows them from somewhere."
+      ]
+    },
+    {
+      "id": "fc1c0ed",
+      "segments": [
+        "The battle with the Outcast―and what passed between them afterward―is still burned into my mind, impossible to shake."
+      ]
+    },
+    {
+      "id": "8bc9a229",
+      "segments": [
+        "The truth is, I need every scrap of information I can get to clear up these lingering doubts about the Hero."
+      ]
+    },
+    {
+      "id": "d78ac664",
+      "segments": [
+        "The Villainess has clearly lost her sanity, yet there's no mistaking that she knows the Hero."
+      ]
+    },
+    {
+      "id": "823bdecc",
+      "segments": [
+        "If she's going to trail us in secret anyway, we're better off keeping her where we can see her. ",
+        "We'll have to stay on our guard... but for now, I'll let her come along."
+      ]
+    },
+    {
+      "id": "5992b06a",
+      "segments": [
+        "\"Very well. Pleased to have you along.\""
+      ]
+    },
+    {
+      "id": "b7156897",
+      "note": "In Japanese, 'hai?!' can also mean 'What?! / Excuse me?!' in disbelief, letting the Hero express shock while sticking to their yes/no vocabulary."
+    },
+    {
+      "id": "fff93c9",
+      "segments": [
+        "\"How delightful to deal with someone so sensible.\""
+      ]
+    },
+    {
+      "id": "bf301966",
+      "segments": [
+        "Laughing brightly, the Villainess really does fall in at the rear of our line. ",
+        "With this bizarre new companion in tow, the Hero and I press deeper into the mansion."
+      ]
+    },
+    {
+      "id": "7ca51c1c",
+      "segments": [
+        "\"Had you chosen the Warrior instead, we would have been 'rivals in love,' you know.\""
+      ]
+    },
+    {
+      "id": "c1d8430d",
+      "segments": [
+        "\"Since that isn't the case, however, don't you think the two of us could be friends?\""
+      ]
+    },
+    {
+      "id": "5e8a13ba",
+      "segments": [
+        "\"I can't quite see that happening.\""
+      ]
+    },
+    {
+      "id": "543846f0",
+      "segments": [
+        "Expecting me to feel any camaraderie toward someone who refuses to lift a finger and just watches safely from the sidelines as we fight through the dungeon is asking far too much."
+      ]
+    },
+    {
+      "id": "7f98bc6e",
+      "segments": [
+        "If anything, she's been reacting like an excited audience member watching a play. ",
+        "That is hardly the way you react to a friend."
+      ]
+    },
+    {
+      "id": "2a3ca90f",
+      "segments": [
+        null,
+        "And here I was cheering for you with all my heart.\""
+      ]
+    },
+    {
+      "id": "7dce7f0d",
+      "segments": [
+        "\"Oh, since this is a good stopping point, allow me to present you with a little gift.\""
+      ]
+    },
+    {
+      "id": "4758cd59",
+      "segments": [
+        "\"To celebrate overcoming a formidable foe!! How about some tea and sweets?\""
+      ]
+    },
+    {
+      "id": "2d4e59a6",
+      "en_text": "The Villainess claps her hands twice,"
+    },
+    {
+      "id": "9164fd86",
+      "en_text": " and a table laid out with a tea set materializes right before us."
+    },
+    {
+      "id": "41a1d20e",
+      "en_text": " Wisps of rising steam, and cookies that look like they'd snap with a crisp crunch."
+    },
+    {
+      "id": "28430f22",
+      "segments": [
+        "Strangely, they carry a tangible presence far too real to be a hallucination."
+      ]
+    },
+    {
+      "id": "eafd2d00",
+      "segments": [
+        "\"...What is that?\""
+      ]
+    },
+    {
+      "id": "8e1d5d6c",
+      "segments": [
+        "Something that could never possibly exist, appearing out of nowhere inside the Labyrinth. Just like this mansion, an impossible anomaly with no place here."
+      ]
+    },
+    {
+      "id": "2dbd8aab",
+      "segments": [
+        "\"This is black tea brewed from only the finest leaves, ordered straight from the famed tea quarter!\""
+      ]
+    },
+    {
+      "id": "c413b35e",
+      "segments": [
+        "\"And homemade cookies I baked myself, with utmost care and affection!!\""
+      ]
+    },
+    {
+      "id": "55d38d20",
+      "segments": [
+        "\"No, I wasn't asking about the brand of tea or the provenance of the cookies. ",
+        "Wait―you actually baked them yourself?\""
+      ]
+    },
+    {
+      "id": "18addb58",
+      "segments": [
+        "\"There's no poison in them, and they aren't a hallucination, either.\""
+      ]
+    },
+    {
+      "id": "13d89434",
+      "segments": [
+        "\"What do you say? Care to take a seat for a spell and chat over a cup of tea?\""
+      ]
+    },
+    {
+      "id": "f60d1843",
+      "segments": [
+        "\"Oh, but of course! The Hero can only speak in 'yes' and 'no', after all...\""
+      ]
+    },
+    {
+      "id": "620ce9c1",
+      "segments": [
+        "<B>\"Why, they can't even hold a conversation at aaaall!!!\"</B>"
+      ]
+    },
+    {
+      "id": "aa45b602",
+      "segments": [
+        "An invitation from an enemy―an inexplicable tea party."
+      ]
+    },
+    {
+      "id": "bbe868e3",
+      "segments": [
+        "And yet, I haven't tasted anything like this since entering the Labyrinth―no, since the world was swallowed by darkness. To me, it's unbearably tempting."
+      ]
+    },
+    {
+      "id": "1000fd6",
+      "segments": [
+        "Besides, she's offering to talk of her own accord. ",
+        "Even if it is a trap, playing along to pry some information out of her might not be a bad idea."
+      ]
+    },
+    {
+      "id": "5fc27939",
+      "segments": [
+        "Keeping that in the back of my mind, I weigh how to answer the Villainess."
+      ]
+    },
+    {
+      "id": "b32ea29c",
+      "segments": [
+        "The Hero, naturally, is tugging at my cloak and shaking their head..."
+      ]
+    },
+    {
+      "id": "f6cc9139",
+      "en_text": "Might as well take her up on the offer"
+    },
+    {
+      "id": "267a1930",
+      "en_text": "Better decline"
+    }
+  ]
+}

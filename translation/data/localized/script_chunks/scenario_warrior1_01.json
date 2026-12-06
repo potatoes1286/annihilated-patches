@@ -1,0 +1,977 @@
+{
+  "chunk_name": "scenario_warrior1_01",
+  "entries": [
+    {
+      "id": "d20fa0e2",
+      "segments": [
+        "\"All right. That's taken care of.\""
+      ]
+    },
+    {
+      "id": "12f9ca28",
+      "segments": [
+        "\"Already taken care of, huh...\""
+      ]
+    },
+    {
+      "id": "d7ccdae6",
+      "segments": [
+        "\"Yes."
+      ]
+    },
+    {
+      "id": "38b04348",
+      "segments": [
+        "I let out a quiet breath and look down at the fallen \"moving corpse.\" ",
+        "Something has felt off the whole way here."
+      ]
+    },
+    {
+      "id": "4da1f202",
+      "segments": [
+        "Where did all the traces of my comrades' deaths go? ",
+        "Naturally, no bodies remained―only blood spattered across the walls to prove they'd ever been there."
+      ]
+    },
+    {
+      "id": "aefc396e",
+      "segments": [
+        null,
+        "Was that one of your buddies from the rescue squad?\""
+      ]
+    },
+    {
+      "id": "2d4881ce",
+      "segments": [
+        "\"...No, I don't recognize the build...\""
+      ]
+    },
+    {
+      "id": "d5970a73",
+      "segments": [
+        "It's hard to picture who it used to be with its eyes bulging right out like that, yet even so, if there were a trace or two of someone I knew, I'd surely recognize them."
+      ]
+    },
+    {
+      "id": "2ad162a6",
+      "segments": [
+        "\"Besides, a human corpse doesn't rot that fast.\""
+      ]
+    },
+    {
+      "id": "8d656794",
+      "segments": [
+        "\"Hey, it felt pretty fresh when I cut into it.\""
+      ]
+    },
+    {
+      "id": "32f04f3b",
+      "segments": [
+        "Not knowing how to respond to a remark that could only come from someone who's sliced into fresh flesh, I can only let out a wry smile."
+      ]
+    },
+    {
+      "id": "9ff8a202",
+      "segments": [
+        "\"Well, good thing it wasn't, then. ",
+        "You've been looking around for 'em the whole way here, haven't ya?\""
+      ]
+    },
+    {
+      "id": "fce72b74",
+      "segments": [
+        "\"Well... yes, I noticed there weren't any. Any corpses...\""
+      ]
+    },
+    {
+      "id": "718f79cd",
+      "segments": [
+        "\"Down in a dungeon, monsters eat 'em, and sometimes the dungeon itself swallows 'em up, so bodies left lying around disappearing isn't exactly unheard of...\""
+      ]
+    },
+    {
+      "id": "56653844",
+      "segments": [
+        "\"Still, vanishing clean into thin air like that is pretty weird, huh.\""
+      ]
+    },
+    {
+      "id": "881d7b1f",
+      "segments": [
+        null,
+        "Well."
+      ]
+    },
+    {
+      "id": "3e3e0e00",
+      "en_text": " Setting the reason aside.\""
+    },
+    {
+      "id": "f61e7b6a",
+      "segments": [
+        "\"What do you wanna do if you find 'em?\""
+      ]
+    },
+    {
+      "id": "63f2e32a",
+      "segments": [
+        "...What do I want to do? ",
+        "Even when he asks me that, I don't know where to settle my own feelings."
+      ]
+    },
+    {
+      "id": "faea8d9c",
+      "segments": [
+        "My fallen comrades won't come back no matter what, and all I could possibly do is..."
+      ]
+    },
+    {
+      "id": "2111c6be",
+      "segments": [
+        null,
+        "I think I want to lay them to rest. But...\""
+      ]
+    },
+    {
+      "id": "643c3e9a",
+      "segments": [
+        "\"When we need to escape as soon as we can, I can't help wondering if we really have time for that.\""
+      ]
+    },
+    {
+      "id": "a5aa39e3",
+      "segments": [
+        "\"Getting you back to the surface as quickly as possible is supposed to be my duty.\""
+      ]
+    },
+    {
+      "id": "84567cee",
+      "segments": [
+        "I was weak, so I never had the breathing room to think about it. ",
+        "Reaching the depths of the Labyrinth came before everything else, and I threw myself desperately into that alone."
+      ]
+    },
+    {
+      "id": "2db79297",
+      "segments": [
+        "Yet now that I finally have a little room to look back..."
+      ]
+    },
+    {
+      "id": "fde32ceb",
+      "segments": [
+        null,
+        " I wanted to give my comrades",
+        " a proper send-off."
+      ]
+    },
+    {
+      "id": "8cc22548",
+      "segments": [
+        "Without realizing it, my hand clenches tight."
+      ]
+    },
+    {
+      "id": "5aa7d235",
+      "segments": [
+        "\"Really wrestling with it, huh.\""
+      ]
+    },
+    {
+      "id": "2161a38e",
+      "segments": [
+        "\"If you wanna do it, just do it. ",
+        "If you don't wanna, then don't. ",
+        "It can be that simple.\""
+      ]
+    },
+    {
+      "id": "33e589d",
+      "segments": [
+        "\"No matter what you do, nobody knows how the future's gonna turn out. Sure, maybe stopping here means we're too late for something.\""
+      ]
+    },
+    {
+      "id": "918c9afc",
+      "segments": [
+        "\"On the flip side, maybe not laying 'em to rest means the dead rise up as undead, hold a grudge, and kill ya...\""
+      ]
+    },
+    {
+      "id": "484308e8",
+      "segments": [
+        "\"That's just how it goes. If you don't know what the future holds... ",
+        "all you can do is whatever you can in the moment.\""
+      ]
+    },
+    {
+      "id": "63d4ac05",
+      "segments": [
+        "\"...",
+        "But it would just be a detour.\""
+      ]
+    },
+    {
+      "id": "2119b1cf",
+      "segments": [
+        "Even after he goes out of his way to nudge me toward what I want, the words that slip from my mouth reject his kindness."
+      ]
+    },
+    {
+      "id": "f7e748c2",
+      "segments": [
+        "My heart wants to do it, yet my head shoots it down, asking whether we really have the time."
+      ]
+    },
+    {
+      "id": "3bb9f193",
+      "segments": [
+        "\"...Well, sure, giving proper rites to a few hundred people ain't exactly realistic.\""
+      ]
+    },
+    {
+      "id": "29f7d228",
+      "segments": [
+        "\"Still, at least showing our faces and letting 'em know we're about to make it out thanks to them... ain't that worth doing?\""
+      ]
+    },
+    {
+      "id": "615b1f",
+      "segments": [
+        "\"If they think it was all for nothing and turn into undead, there's no peace in that.\""
+      ]
+    },
+    {
+      "id": "573f0d0d",
+      "segments": [
+        "\"I don't wanna dress up sacrifice as something pretty, ",
+        "but the ones who've already made it at least deserve to rest in peace.\""
+      ],
+      "note": "JP repeats the Japanese wording (kirei, clean/pretty) across both halves: refusing to make sacrifice \"pretty\" while wishing the fallen a \"clean\" (peaceful) rest."
+    },
+    {
+      "id": "d2c17d6",
+      "segments": [
+        "\"Leave it to me. I'll help you see that detour through.\""
+      ]
+    },
+    {
+      "id": "6045f011",
+      "segments": [
+        "His words are calm and gentle."
+      ]
+    },
+    {
+      "id": "251bbc21",
+      "segments": [
+        "The Warrior may be an odd man, yet he must truly be kind and considerate at heart. ",
+        "It feels as though warm light spills from every small fragment of his words."
+      ]
+    },
+    {
+      "id": "41fe1465",
+      "segments": [
+        "\"...Yes, thank you.\" ",
+        "Just as I'm about to reply..."
+      ]
+    },
+    {
+      "id": "370bdca1",
+      "segments": [
+        "\"...",
+        "By the way...\""
+      ]
+    },
+    {
+      "id": "11bce603",
+      "segments": [
+        "\"Sure this corpse over here ain't one of 'em?\""
+      ]
+    },
+    {
+      "id": "add1b6c4",
+      "segments": [
+        "What he lifts up as he speaks isn't a corpse, but bones. ",
+        "The darkness inside those sunken eye sockets lets out a hollow whistle."
+      ]
+    },
+    {
+      "id": "cdf2cbf5",
+      "segments": [
+        "\"That's already nothing but bones.\""
+      ]
+    },
+    {
+      "id": "1c375849",
+      "segments": [
+        "\"Guess not, huh...\""
+      ]
+    },
+    {
+      "id": "94ed771e",
+      "segments": [
+        "He lets the bones he picked up roll off somewhere across the floor. ",
+        "Without thinking, I offer a quiet prayer for the skeletal remains."
+      ]
+    },
+    {
+      "id": "9438f49f",
+      "segments": [
+        "Maybe a sentiment that simple is all it takes. ",
+        "With that thought in mind, I step forward again."
+      ]
+    },
+    {
+      "id": "c3d5f7cd",
+      "segments": [
+        "\"Spiders, huh...\""
+      ]
+    },
+    {
+      "id": "2b01aea2",
+      "segments": [
+        "The Warrior pushes himself up from the floor, speaking as he pops an arm that had rolled nearby back into place."
+      ]
+    },
+    {
+      "id": "c91f8aad",
+      "segments": [
+        "He'd fallen completely to pieces, yet he seems unharmed. I let out a sigh of relief."
+      ]
+    },
+    {
+      "id": "34f163fc",
+      "segments": [
+        "\"Don't tell me you can't stand spiders?\""
+      ]
+    },
+    {
+      "id": "6493e930",
+      "segments": [
+        "Spiders are notorious―some people simply can't handle them at all."
+      ]
+    },
+    {
+      "id": "b9ce81f8",
+      "segments": [
+        "Apparently, they've even developed an illusion spell lately for severely arachnophobic adventurers, one that turns spiders into other, cuter creatures."
+      ],
+      "note": "Tongue-in-cheek nod to \"arachnophobia mode\" accessibility settings in modern video games."
+    },
+    {
+      "id": "43fd2f8f",
+      "segments": [
+        "If I viewed this spider through that spell, maybe it would've looked at least a little cute."
+      ]
+    },
+    {
+      "id": "6406e875",
+      "segments": [
+        "\"Nah, it ain't that.\""
+      ]
+    },
+    {
+      "id": "fc38afdc",
+      "segments": [
+        "\"Just reminds me, that's all. The one who turned me into this also looked like a spider.\""
+      ]
+    },
+    {
+      "id": "113fe43d",
+      "segments": [
+        "\"Oh, now that you mention it, you did say that.\""
+      ]
+    },
+    {
+      "id": "9b4e4c80",
+      "segments": [
+        "\"And 'the one' would be...?\""
+      ]
+    },
+    {
+      "id": "f37936a4",
+      "segments": [
+        "\"One of the ones who ambushed us―the Hero's Party―and turned me into a doll. Looked just like that.\""
+      ]
+    },
+    {
+      "id": "81789347",
+      "segments": [
+        "\"Oh, right, what's the word for it again? Like a spider version of a centaur, with a spider's lower half.\""
+      ]
+    },
+    {
+      "id": "572390e2",
+      "segments": [
+        "\"An arachne, maybe? I've heard collectors trade their silk for a small fortune―or maybe they don't.\""
+      ]
+    },
+    {
+      "id": "6ae46b9a",
+      "segments": [
+        "\"Ah, that's it, that's it! Feels good to remember.\""
+      ]
+    },
+    {
+      "id": "ade87368",
+      "segments": [
+        "The Warrior is breezy as ever, but another thought takes hold of me."
+      ]
+    },
+    {
+      "id": "a104f996",
+      "segments": [
+        "Just like the spiderwebs I slash away cling in sticky strands to my blade, it sticks fast to my mind."
+      ]
+    },
+    {
+      "id": "cdeeea74",
+      "segments": [
+        "The two of us have to fight the very enemies who annihilated the Hero's Party."
+      ]
+    },
+    {
+      "id": "6f8c5925",
+      "segments": [
+        "\"Um, Warrior... those people were strong, weren't they? Strong enough to defeat you at your full strength, and the Mage too.\""
+      ]
+    },
+    {
+      "id": "2bd3d35",
+      "segments": [
+        "...If I could wish for anything, I'd wish they wouldn't notice us at all, let us slip right past, and leave us with nothing worse than the slog of climbing back out of the Labyrinth."
+      ]
+    },
+    {
+      "id": "cf91ac64",
+      "segments": [
+        "In a mess bad enough to make even that absurd wish cross my mind, words far too late to matter rise in my throat―and stop there."
+      ]
+    },
+    {
+      "id": "61eed13d",
+      "segments": [
+        "\"...Wait, does that mean...\""
+      ]
+    },
+    {
+      "id": "8c81e046",
+      "segments": [
+        "\"We've gone and signed up for somethin' pretty damn impossible―!\""
+      ]
+    },
+    {
+      "id": "d64a2972",
+      "segments": [
+        "The Warrior says it with a bright laugh, as if it's nothing at all. ",
+        "He's so out of step with the situation that I can only tilt my head in bewilderment."
+      ]
+    },
+    {
+      "id": "af6d3971",
+      "segments": [
+        "\"Well, sure, makes total sense you'd feel that way. Still, no need to sweat it.\""
+      ]
+    },
+    {
+      "id": "a3646a72",
+      "segments": [
+        "\"Maybe you already heard, but the biggest reason we lost was 'cause we walked into a trap.\""
+      ]
+    },
+    {
+      "id": "fad3114",
+      "segments": [
+        "\"Rigging traps on the treasure we were hunting for―that's the kinda stunt only a cheap bastard pulls.\""
+      ]
+    },
+    {
+      "id": "fe72b8c9",
+      "segments": [
+        "\"So you mean they're the type to plan ahead and act on a strategy?\""
+      ]
+    },
+    {
+      "id": "49fbc935",
+      "segments": [
+        "\"Sorta, yeah.\""
+      ]
+    },
+    {
+      "id": "1430a3d3",
+      "segments": [
+        "\"Still, at the end of the day they're just a disorderly rabble―nothing like a real army like the one you belong to.\""
+      ]
+    },
+    {
+      "id": "5ce6a33b",
+      "segments": [
+        "\"Each of 'em just does whatever they wanna do, however they wanna do it―that's the vibe.\""
+      ]
+    },
+    {
+      "id": "79d2a16",
+      "segments": [
+        "\"A 'Four Heavenly Kings-style army,' you know―just a bunch of massive egos. Even if they come after us, they'll probably show up one by one.\""
+      ],
+      "note": "The Japanese wording (Shitenno-style army) playfully references the classic JRPG/anime \"Four Heavenly Kings\" trope, where a villain's elite lieutenants conveniently fight the heroes one at a time instead of teaming up."
+    },
+    {
+      "id": "be27b121",
+      "segments": [
+        "\"Sure, they joined forces to annihilate the Hero's Party, but right now each of 'em is probably putting their own goals and feelings first.\""
+      ]
+    },
+    {
+      "id": "77f04578",
+      "segments": [
+        "\"Is that really called a 'Four Heavenly Kings-style army'?\""
+      ]
+    },
+    {
+      "id": "20168f7",
+      "segments": [
+        "\"Just made it up. 'Four Kings style' for short.\""
+      ]
+    },
+    {
+      "id": "12166a4",
+      "segments": [
+        "A handful of enemies, each acting on their own emotions first."
+      ]
+    },
+    {
+      "id": "131754ce",
+      "segments": [
+        "Looking at it that way, maybe that explains why the Hero's Party wasn't killed outright―and was even left able to move around."
+      ]
+    },
+    {
+      "id": "7b5f337",
+      "segments": [
+        "...Or maybe something unexpected happened on their end."
+      ]
+    },
+    {
+      "id": "6340afa8",
+      "en_text": "Just as I'm about to sink into another pointless spiral of thought,"
+    },
+    {
+      "id": "81c14708",
+      "en_text": " the Warrior's hand slaps my back and jolts me out of it."
+    },
+    {
+      "id": "879b05d2",
+      "segments": [
+        "\"Ow!!\""
+      ]
+    },
+    {
+      "id": "2ab7c4a0",
+      "segments": [
+        "When a blow no human hand could ever deliver digs into your back, your thoughts cut off right along with your voice."
+      ]
+    },
+    {
+      "id": "df6c75ae",
+      "segments": [
+        "There wasn't much force behind it, yet it felt like accidentally walking into a hard wooden rod."
+      ]
+    },
+    {
+      "id": "fc92bf5",
+      "segments": [
+        "\"Hey, don't go making a face like the Mage's.\""
+      ]
+    },
+    {
+      "id": "d979ab52",
+      "segments": [
+        "\"Besides, if the enemy had everything locked down tight, we wouldn't even be in a spot to try breaking out.\""
+      ]
+    },
+    {
+      "id": "7d8d2d5f",
+      "segments": [
+        "\"The Mage is a pessimist, so she seemed to think this was the worst-case scenario, but as worst cases go, it's on the better side. At least they've left us an opening.\""
+      ]
+    },
+    {
+      "id": "662ddbad",
+      "segments": [
+        "\"If they were really stopping at nothing, they'd have wrecked us so bad we could never get back up.\""
+      ]
+    },
+    {
+      "id": "37da9",
+      "segments": [
+        null,
+        "So, well, y'know,\""
+      ]
+    },
+    {
+      "id": "79f40b3c",
+      "segments": [
+        "\"Long shot or not, we've still got a fighting chance. Better to look ahead and keep moving than stare at the floor till you grow moss!\""
+      ]
+    },
+    {
+      "id": "a4d1486b",
+      "segments": [
+        "Silently cursing the lingering sting in my back, we press onward once more."
+      ]
+    },
+    {
+      "id": "2dbb1d63",
+      "segments": [
+        "He's right―there's no point agonizing over it. After all, that's the kind of adventure we're on right now."
+      ]
+    },
+    {
+      "id": "4b47b3b7",
+      "segments": [
+        "\"Now that one was tough.\""
+      ]
+    },
+    {
+      "id": "999cf9",
+      "segments": [
+        "\"It really was...\""
+      ]
+    },
+    {
+      "id": "c70b7027",
+      "segments": [
+        "Shaking off a pressure unlike anything the earlier enemies had, I quietly sheathe my sword."
+      ]
+    },
+    {
+      "id": "b9ff3dff",
+      "segments": [
+        "Once the tension breaks, sweat suddenly pours from me, driving home just how tightly wound I'd been."
+      ]
+    },
+    {
+      "id": "9cd8cbbe",
+      "segments": [
+        "\"Even took me down, too―can't say I'm proud of that. Jeez.\""
+      ]
+    },
+    {
+      "id": "734aaf20",
+      "segments": [
+        "\"Still, that ain't the one who trapped us down here. Just a mid-boss, really.\""
+      ]
+    },
+    {
+      "id": "ddb21123",
+      "segments": [
+        "\"You mean there's something even worse waiting ahead?\""
+      ]
+    },
+    {
+      "id": "f12ac55e",
+      "segments": [
+        "\"Yeah. ...Well, I say 'worse,' though it's probably someone we know.\""
+      ]
+    },
+    {
+      "id": "6054ba17",
+      "en_text": "\"...Someone you know?"
+    },
+    {
+      "id": "e30c080b",
+      "en_text": " The spider fiancée you mentioned?\""
+    },
+    {
+      "id": "2995ec42",
+      "segments": [
+        "The more I think about it, the more absurd it sounds. ",
+        "A spider and a fiancée―what on earth could possibly connect those two?"
+      ]
+    },
+    {
+      "id": "89db5918",
+      "segments": [
+        "\"Yep. Far as I'm concerned, two of 'em were people I knew.\""
+      ]
+    },
+    {
+      "id": "903db2cd",
+      "segments": [
+        "\"The one who turned me into this doll was the one with the spider lower half... my ex-fiancée.\""
+      ]
+    },
+    {
+      "id": "91e27090",
+      "segments": [
+        "\"And the guy who beat me down while I was weakened and hurled every insult in the book at me before taking off―that was our old party member, the Thief.\""
+      ]
+    },
+    {
+      "id": "746ee6",
+      "segments": [
+        "\"W-Wait a second."
+      ]
+    },
+    {
+      "id": "c164dee9",
+      "en_text": " This is the first I'm hearing about a former party member.\""
+    },
+    {
+      "id": "fa625b14",
+      "en_text": " That's a whole lot of news to me.\""
+    },
+    {
+      "id": "554661ae",
+      "segments": [
+        "\"You mean the one who attacked you was actually your fiancée?\""
+      ]
+    },
+    {
+      "id": "33b29f92",
+      "segments": [
+        "\"And a former comrade, too...\""
+      ]
+    },
+    {
+      "id": "1c4a225b",
+      "segments": [
+        "Unable to let that slide, the words tumble out of me before I can stop to think."
+      ]
+    },
+    {
+      "id": "5dc2c4fd",
+      "segments": [
+        "If a former comrade has come back for revenge, there might be some awkward history behind it they'd rather not talk about."
+      ]
+    },
+    {
+      "id": "3b9b9677",
+      "segments": [
+        "At the very least, that's probably part of why the Mage never brought it up."
+      ]
+    },
+    {
+      "id": "5c0d26e5",
+      "segments": [
+        "...Then again, if I'd come with the Hero, who never says a word, I might've struck him down without ever knowing a thing."
+      ]
+    },
+    {
+      "id": "6e3242a1",
+      "segments": [
+        "\"Huh? Nobody told you that part? Man, it's a real pain when you talk to us one at a time―I got no idea what you've already heard.\""
+      ]
+    },
+    {
+      "id": "f1f65803",
+      "segments": [
+        "\"We really should've huddled up and talked it all out together, huh!?\""
+      ]
+    },
+    {
+      "id": "a2be6ad4",
+      "segments": [
+        "\"Ah, no, that's... well, that sounds like a handful...\""
+      ]
+    },
+    {
+      "id": "bbcae5d7",
+      "segments": [
+        "If I tried talking to such an intense bunch of personalities all at once, I'd just get swept along without ever making sense of anything."
+      ]
+    },
+    {
+      "id": "2a6b08b4",
+      "segments": [
+        "Even one or two of them is already a bit much to handle. Talking to all four at once is out of the question."
+      ]
+    },
+    {
+      "id": "bf377e22",
+      "segments": [
+        "\"See, when I first joined the Hero's Party, it was still a three-person squad.\""
+      ]
+    },
+    {
+      "id": "613bf9ad",
+      "segments": [
+        "\"The Hero, the Thief, and the Priest. ",
+        "Then I joined, then the Mage joined, and after that, the Thief left.\""
+      ]
+    },
+    {
+      "id": "e3b1e005",
+      "segments": [
+        "A fifth member of the Hero's Party―I've never even heard of that. ",
+        "Still, a long journey brings plenty of meetings and partings, so I suppose their lineup changed along the way."
+      ]
+    },
+    {
+      "id": "663ab63",
+      "segments": [
+        "Even in the fairy tales told of heroes and champions, there must always have been characters left out of the story."
+      ]
+    },
+    {
+      "id": "37eebd88",
+      "segments": [
+        "\"Um, why did he leave? ...If he's come for revenge, did something happen to make him resent you?\""
+      ]
+    },
+    {
+      "id": "a529fc6",
+      "segments": [
+        null,
+        "What?\"</B>"
+      ]
+    },
+    {
+      "id": "be73af41",
+      "segments": [
+        "\"Well, it's a bit of a long story...\""
+      ]
+    },
+    {
+      "id": "9fa345a4",
+      "segments": [
+        "\"Yes.\""
+      ]
+    },
+    {
+      "id": "e9ac8936",
+      "segments": [
+        "\"Originally, he was the one picking locks on treasure chests, hauling our gear, stuff like that.\""
+      ]
+    },
+    {
+      "id": "e8dedef9",
+      "segments": [
+        "\"Then the Mage's unlocking spell and me carrying the gear ended up covering all of that...\""
+      ]
+    },
+    {
+      "id": "a79bb322",
+      "segments": [
+        "\"And with the monsters getting tougher, it was getting rough for him to hold his own in a fight, so...\""
+      ]
+    },
+    {
+      "id": "a4601da4",
+      "segments": [
+        "\"'See ya!' Just like that.\""
+      ]
+    },
+    {
+      "id": "45c90311",
+      "segments": [
+        "Could anyone really accept being cast out of a party they'd risked their life with over a breezy \"See ya!\"?"
+      ]
+    },
+    {
+      "id": "2861a859",
+      "segments": [
+        "A thought crosses my mind: to him, that must have been no small thing."
+      ]
+    },
+    {
+      "id": "c329a9ac",
+      "segments": [
+        "Between that Hero's Party and this Warrior, it's hardly unthinkable."
+      ]
+    },
+    {
+      "id": "1da979b4",
+      "segments": [
+        null,
+        "Was he really okay with that?\""
+      ]
+    },
+    {
+      "id": "117609db",
+      "segments": [
+        "\"Me, if I got cast out, I'd just go do whatever I felt like. Guess if he'd been okay with it, things wouldn't have ended up like this.\""
+      ]
+    },
+    {
+      "id": "5e20e621",
+      "segments": [
+        "\"Of course that'd be a shock. Generally speaking, nobody wants to be told they're not needed.\""
+      ]
+    },
+    {
+      "id": "5af96b1c",
+      "segments": [
+        "\"Well, when you put it like that, I guess I can kinda see it.\""
+      ]
+    },
+    {
+      "id": "30652b2e",
+      "segments": [
+        "\"The Mage was saying he's not stupid enough to miss the reason why, though.\""
+      ]
+    },
+    {
+      "id": "7af8583c",
+      "segments": [
+        "\"Still beats sticking around just to get killed or put through hell, don't it?\""
+      ]
+    },
+    {
+      "id": "2661cdc6",
+      "segments": [
+        "\"Alright then... what about you?\""
+      ]
+    },
+    {
+      "id": "e13377",
+      "segments": [
+        "\"Say right this second, some hyper-mega-strong ultimate human shows up...\""
+      ],
+      "note": "The Japanese wording is Warrior's playful coinage blending English loanwords with internet slang \"tsuyo-tsuyo\" (super-duper strong)."
+    },
+    {
+      "id": "ef900e8d",
+      "segments": [
+        "\"And they go, 'Great job on the rescue! I'll take care of everything from here, so use this ultimate teleportation spell to head home and live however you want!' How'd you feel?\""
+      ]
+    },
+    {
+      "id": "61c613eb",
+      "segments": [
+        "It's a pretty far-fetched comparison, yet I suppose that really is what it comes down to."
+      ]
+    },
+    {
+      "id": "73cc9017",
+      "segments": [
+        "A new party member joins, and even without me putting myself in danger or struggling through it, they take care of the role I was supposed to fill."
+      ]
+    },
+    {
+      "id": "a52bf1c7",
+      "segments": [
+        "The enemies I couldn't defeat, the hardships I couldn't overcome―they overcome them in my place."
+      ]
+    },
+    {
+      "id": "6314dcca",
+      "segments": [
+        "Maybe that would be easier on my comrades, too. I might even catch myself thinking that."
+      ]
+    },
+    {
+      "id": "69fee195",
+      "en_text": "I'd hate it, and I'd hold a grudge"
+    },
+    {
+      "id": "a36964a",
+      "en_text": "I'd hate it, but I'd accept there's no helping it"
+    },
+    {
+      "id": "d9f8092c",
+      "en_text": "I wouldn't mind―I'd be glad to be free of the danger"
+    }
+  ]
+}

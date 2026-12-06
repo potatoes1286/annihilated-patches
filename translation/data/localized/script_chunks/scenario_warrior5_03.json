@@ -1,0 +1,314 @@
+{
+  "chunk_name": "scenario_warrior5_03",
+  "entries": [
+    {
+      "id": "71849df8",
+      "segments": [
+        null,
+        "Hey, wasn't I told I wouldn't have to fight anymore?\""
+      ]
+    },
+    {
+      "id": "2d1912eb",
+      "segments": [
+        "\"It can't be helped. Even with the Demon King defeated, there's still the Four Heavenly Kings, the Seven-whatever, and all sorts of others.\""
+      ],
+      "note": "The Japanese wording ('the Four Heavenly Kings, the Seven-whatever') playfully spoofs classic JRPG/anime villain-faction naming tropes (Four Heavenly Kings, Seven Deadly Sins/Heroes/etc.)."
+    },
+    {
+      "id": "5ac95e5f",
+      "segments": [
+        null,
+        "Haaah―...\""
+      ]
+    },
+    {
+      "id": "51f3ad8a",
+      "segments": [
+        "\"...I have to take responsibility too.\""
+      ]
+    },
+    {
+      "id": "d35f52e4",
+      "segments": [
+        "\"I chose not to forget my comrades' bitter regrets.\""
+      ]
+    },
+    {
+      "id": "70468b64",
+      "segments": [
+        "\"Because I shouldered that burden and chose to kill people.\""
+      ]
+    },
+    {
+      "id": "9dbd7667",
+      "segments": [
+        null,
+        "Yeah, I guess you're right.\""
+      ]
+    },
+    {
+      "id": "42673926",
+      "segments": [
+        "\"I made you choose too―and I actually killed.\""
+      ]
+    },
+    {
+      "id": "55807c0d",
+      "segments": [
+        "\"Whining now about how 'I didn't actually want to' doesn't change what I did.\""
+      ]
+    },
+    {
+      "id": "850a190",
+      "segments": [
+        "\"Then me too―",
+        "I've gotta take at least that much responsibility.\""
+      ]
+    },
+    {
+      "id": "269a8707",
+      "segments": [
+        "\"Once all this is over, you can become a pop idol or whatever else you want.\""
+      ]
+    },
+    {
+      "id": "eea16182",
+      "segments": [
+        null,
+        "Yeah, I'll do just that.\""
+      ]
+    },
+    {
+      "id": "f9a08aa9",
+      "segments": [
+        "\"And when that time comes, you're gonna be my manager―!!!!\""
+      ]
+    },
+    {
+      "id": "9363d8fe",
+      "segments": [
+        "\"'The Strongest Hero Who Saved the World Becomes a Pop Idol in the Royal Capital!!!' Curtains up!!!!\""
+      ]
+    },
+    {
+      "id": "f3b6046",
+      "segments": [
+        "\"Let's do our best, so we can raise that curtain.\""
+      ]
+    },
+    {
+      "id": "ae7dbf61",
+      "segments": [
+        null,
+        "I see!\""
+      ]
+    },
+    {
+      "id": "dd01024c",
+      "segments": [
+        "\"I'm glad you understand.\""
+      ]
+    },
+    {
+      "id": "7112808d",
+      "segments": [
+        "\"All right, then. No time like the present.<BR>",
+        "Let's go save the world―faster than any other despair!\""
+      ]
+    },
+    {
+      "id": "3983e9ed",
+      "segments": [
+        "The Demon King ",
+        "was defeated."
+      ],
+      "note": "From this line through the end of WarriorGlitchEndCore, the Japanese shifts entirely into spaced all-hiragana with choppy pauses, evoking both 8-bit Famicom JRPG victory narration (e.g., early Dragon Quest) and a childlike, glitched-out rewriting of reality."
+    },
+    {
+      "id": "945c54df",
+      "segments": [
+        "All the monsters ",
+        "vanished too,"
+      ]
+    },
+    {
+      "id": "a62cb484",
+      "segments": [
+        "and peace ",
+        "came ",
+        null
+      ]
+    },
+    {
+      "id": "48024583",
+      "segments": [
+        "Even the scars of battle ",
+        "left across the world"
+      ]
+    },
+    {
+      "id": "6cea9476",
+      "segments": [
+        "gradually ",
+        "returned to their ",
+        null
+      ]
+    },
+    {
+      "id": "d1f6fb80",
+      "segments": [
+        null,
+        "are ruined and ",
+        "there's no food?\""
+      ]
+    },
+    {
+      "id": "9206a13c",
+      "segments": [
+        null,
+        null,
+        "some food appear!\""
+      ]
+    },
+    {
+      "id": "8183cb97",
+      "segments": [
+        null,
+        "burned down? ",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "2d6413c0",
+      "segments": [
+        null,
+        "I'll make ",
+        "a house appear! ",
+        "I'll hook it ",
+        "right up ",
+        "to town for ya!\""
+      ]
+    },
+    {
+      "id": "721b24f2",
+      "segments": [
+        "\"You almost ",
+        "fell ",
+        "just now, huh? ",
+        "I made it ",
+        "so you won't!\""
+      ]
+    },
+    {
+      "id": "c86cdeb0",
+      "segments": [
+        null,
+        "turn ",
+        null
+      ]
+    },
+    {
+      "id": "548d31bd",
+      "segments": [
+        null,
+        "connect ",
+        null
+      ]
+    },
+    {
+      "id": "59bd0c3",
+      "segments": [
+        null,
+        "are undone, ",
+        "like they never ",
+        null
+      ]
+    },
+    {
+      "id": "c701e804",
+      "segments": [
+        null,
+        "ever ",
+        "goes hungry."
+      ]
+    },
+    {
+      "id": "3145dbc3",
+      "segments": [
+        "If anyone ",
+        "gets hurt, they're treated ",
+        "right away."
+      ]
+    },
+    {
+      "id": "2cae8bb3",
+      "segments": [
+        "No more ",
+        "tragedies of ",
+        "never escaping the Labyrinth ",
+        "either!"
+      ]
+    },
+    {
+      "id": "d43e9e27",
+      "segments": [
+        "\"Now ",
+        "nobody ",
+        "ever ",
+        "has to be ",
+        null
+      ]
+    },
+    {
+      "id": "91c3badb",
+      "segments": [
+        null,
+        "maybe nobody'll ",
+        "even have to ",
+        "die anymore.\""
+      ]
+    },
+    {
+      "id": "ea83fbf3",
+      "segments": [
+        null,
+        null,
+        "what's wrong?\""
+      ]
+    },
+    {
+      "id": "3a2daad7",
+      "segments": [
+        "\"No need ",
+        "to make ",
+        "a face like that, ",
+        "right?\""
+      ]
+    },
+    {
+      "id": "78cd6f5d",
+      "segments": [
+        "\"Sure, the way things look ",
+        "changed, ",
+        null
+      ]
+    },
+    {
+      "id": "40d7a8f5",
+      "segments": [
+        "\"Just like ",
+        "me. ",
+        "It's okay.\""
+      ],
+      "note": "The Japanese wording (all-hiragana for the Japanese wording) carries a chilling double meaning: both 'just like me' (echoing how the Warrior's own appearance changed into a doll, yet he still got by) and 'together with me.'"
+    },
+    {
+      "id": "2d5ddb24",
+      "segments": [
+        "<shake a=2 d=4><size=125%>The curse flooding the world rewrites the ending―</size></shake>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+{
+  "chunk_name": "dungeon_02",
+  "entries": [
+    {
+      "id": "d134cfc2",
+      "segments": [
+        "I'm not reckless enough to open a chest sitting in a place like this."
+      ]
+    },
+    {
+      "id": "649ad451",
+      "segments": [
+        "Leaving the chest behind, I press on through the dungeon."
+      ]
+    },
+    {
+      "id": "12e6d122",
+      "segments": [
+        "A flickering light crosses right in front of me."
+      ]
+    },
+    {
+      "id": "946aa444",
+      "segments": [
+        "It drifts right, then left, as if beckoning me on."
+      ]
+    },
+    {
+      "id": "90af3602",
+      "segments": [
+        "Will I find something if I follow it?"
+      ]
+    },
+    {
+      "id": "54e18923",
+      "en_text": "Chase after it[chase][agi:6;success:2/failure:2]"
+    },
+    {
+      "id": "dab783cc",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Don't follow it"
+    },
+    {
+      "id": "a07059b4",
+      "segments": [
+        "Having lured me this far, the light seems to have reached its destination."
+      ]
+    },
+    {
+      "id": "c646efcc",
+      "segments": [
+        "Could what's waiting here aid me in this dark adventure?"
+      ]
+    },
+    {
+      "id": "bff115be",
+      "segments": [
+        "Or is it completely useless?"
+      ]
+    },
+    {
+      "id": "1b8c7fe9",
+      "segments": [
+        "What was that light, in the end?"
+      ]
+    },
+    {
+      "id": "87b5b019",
+      "segments": [
+        "Was it my adventurer's instincts taking shape as an illusion?"
+      ]
+    },
+    {
+      "id": "fd458d70",
+      "segments": [
+        "Or perhaps a fairy that guides adventurers really does dwell down here."
+      ]
+    },
+    {
+      "id": "96252b95",
+      "segments": [
+        "Only after losing sight of the glowing creature do I realize it was nothing more than a convenient illusion."
+      ]
+    },
+    {
+      "id": "b0259940",
+      "segments": [
+        "There is no light in this dark Labyrinth. ",
+        "With nothing to guide me, all I can do is keep moving forward."
+      ]
+    },
+    {
+      "id": "71e2a9b6",
+      "segments": [
+        "What was that light I thought I saw? ",
+        "Am I even still sane?"
+      ]
+    },
+    {
+      "id": "d256a8a4",
+      "segments": [
+        "That unease alone whittles my mind down like a pencil sharpener."
+      ]
+    },
+    {
+      "id": "2de2dd9a",
+      "segments": [
+        "\"...NO!!!!!!!!!!!\""
+      ]
+    },
+    {
+      "id": "33cc2338",
+      "segments": [
+        "Out of the middle of the darkness, a voice rings out. ",
+        "Eyes glowing bright blue are staring straight at me. ",
+        "...I force my frozen feet forward, toward that light."
+      ]
+    },
+    {
+      "id": "314295",
+      "segments": [
+        "There's no way a light exists in this darkness."
+      ]
+    },
+    {
+      "id": "a05c4093",
+      "segments": [
+        "I can't cling to a convenient illusion like that―I have to press on through the descending pitch-blackness."
+      ]
+    },
+    {
+      "id": "1d344e71",
+      "segments": [
+        "I stop dead in my tracks. ",
+        "Right ahead of me, a dark, dark pit yawns open."
+      ]
+    },
+    {
+      "id": "d0f8cd98",
+      "segments": [
+        "I toss a pebble down, and wait―no answer ever comes back up. ",
+        "Does it lead all the way to the bottom of the earth?"
+      ]
+    },
+    {
+      "id": "deec0226",
+      "en_text": "Go down[go_down][agi:6.5;success:2/death:2]"
+    },
+    {
+      "id": "75f0d7e7",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Look for a detour"
+    },
+    {
+      "id": "4b8c23b7",
+      "segments": [
+        "For some reason, I feel like I have to go down this pit. ",
+        "My goal is upward―there's absolutely no reason to go down."
+      ]
+    },
+    {
+      "id": "a1b661ba",
+      "segments": [
+        "Has this endless darkness finally made me lose my mind? ",
+        "Has fear made me want to just throw myself down?"
+      ]
+    },
+    {
+      "id": "b59842a8",
+      "segments": [
+        "It's neither of those."
+      ]
+    },
+    {
+      "id": "d628e935",
+      "segments": [
+        "Somehow, I'm certain of it. ",
+        "Going down this pit is the right answer―going down is the way forward."
+      ]
+    },
+    {
+      "id": "5c3794b",
+      "segments": [
+        "Like swinging a sword believing it can strike a ghost, or believing my hand can reach the stars shining in the night sky."
+      ]
+    },
+    {
+      "id": "bfb44911",
+      "segments": [
+        "With the innocent heart of a child, I leap headlong into the pit."
+      ]
+    },
+    {
+      "id": "e46b3259",
+      "segments": [
+        "With a sensation as if space itself is warping, my body drops into an unfamiliar place..."
+      ]
+    },
+    {
+      "id": "87e2b845",
+      "segments": [
+        "Before I know it, a strange laugh slips out."
+      ]
+    },
+    {
+      "id": "ffabc435",
+      "segments": [
+        "The moment I start descending into the pit, I regret my own stupidity."
+      ]
+    },
+    {
+      "id": "96e2e9bd",
+      "segments": [
+        "Why am I even doing this?"
+      ]
+    },
+    {
+      "id": "b0632b2c",
+      "segments": [
+        "My feet scramble for a foothold; my hands slip off the slick rock face. ",
+        "Wrapped in weightlessness, my body keeps dropping through the darkness with no end in sight."
+      ]
+    },
+    {
+      "id": "5499aac6",
+      "segments": [
+        "Right around the time I lose all sense of which way is up and which is down―"
+      ]
+    },
+    {
+      "id": "5bcddcb3",
+      "segments": [
+        "My body hits the bottom and crumples flat with a sickening, final sound."
+      ]
+    },
+    {
+      "id": "6b2a3850",
+      "segments": [
+        "\"My, my, how careless of you. What a handful you are.\""
+      ]
+    },
+    {
+      "id": "c613934",
+      "segments": [
+        "My squashed-flat body and consciousness reinflate back to normal, as if someone were pumping air into them."
+      ]
+    },
+    {
+      "id": "2e322aee",
+      "segments": [
+        "No matter how many times I check myself over, there isn't a single scratch on my body."
+      ]
+    },
+    {
+      "id": "8facc4ea",
+      "segments": [
+        "Was that an illusion just now, or was it real?"
+      ]
+    },
+    {
+      "id": "f02db47d",
+      "segments": [
+        "That distrust of the world unmistakably carves away at my mind."
+      ]
+    },
+    {
+      "id": "d526cc5e",
+      "segments": [
+        "What point is there in going down a bottomless pit?"
+      ]
+    },
+    {
+      "id": "d3f7aa54",
+      "segments": [
+        "A path around this vast pit... ",
+        "It'll take time to find one, but I have no other choice."
+      ]
+    },
+    {
+      "id": "fb2eb96f",
+      "segments": [
+        "Every now and then in this dungeon, you run into a trap so absurd you can't help but laugh. ",
+        "This is one of those, I think to myself."
+      ]
+    },
+    {
+      "id": "d4ee78ee",
+      "segments": [
+        "Right in front of me, a mass of spinning blades sways left and right."
+      ]
+    },
+    {
+      "id": "54192d8e",
+      "segments": [
+        "What on earth is the point of a contraption like this? ",
+        "I can't imagine any explorer would go out of their way to take a path this dangerous."
+      ]
+    },
+    {
+      "id": "92613689",
+      "en_text": "Dodge[avoid][dex:7;success:2/death:2]"
+    },
+    {
+      "id": "f0137783",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Find another way"
+    },
+    {
+      "id": "5cd29d80",
+      "segments": [
+        "I dash through the gaps between the swaying rollers."
+      ]
+    },
+    {
+      "id": "dd06eb63",
+      "segments": [
+        "One brush against them, and I'd be minced so fine there'd be nothing left to chew."
+      ],
+      "note": "JP literally says the Japanese wording ('a body with no bite/chew left to it'), darkly joking about being ground too fine to eat."
+    },
+    {
+      "id": "b2b8e87a",
+      "segments": [
+        "It's precisely because of that terror that I manage to dodge them."
+      ]
+    },
+    {
+      "id": "4eee08eb",
+      "segments": [
+        "All the way to the end of the corridor, that dread never becomes reality."
+      ]
+    },
+    {
+      "id": "5cd29d80#1",
+      "segments": [
+        "I dash through the gaps between the swaying rollers."
+      ]
+    },
+    {
+      "id": "42b94445",
+      "segments": [
+        "The instant the thought crosses my mind, searing agony tears through my charging body."
+      ]
+    },
+    {
+      "id": "5666fb52",
+      "segments": [
+        "Why did I ever choose this path?"
+      ]
+    },
+    {
+      "id": "52e62d",
+      "segments": [
+        "Before I even have time to regret it, my body is reduced to countless scraps of flesh."
+      ]
+    },
+    {
+      "id": "a4409614",
+      "segments": [
+        "\"It is impossible for you to reach such an ending.\""
+      ]
+    },
+    {
+      "id": "120d64a7",
+      "segments": [
+        "The scraps of flesh that were my body blur and shudder―then, as if rewinding, pull back into my original form."
+      ]
+    },
+    {
+      "id": "5942c0cd",
+      "segments": [
+        "Even so, the searing agony that tore through me―and the feeling of consciousness slipping away as I died―refuses to fade."
+      ]
+    },
+    {
+      "id": "a6ca6aec",
+      "segments": [
+        "...Only my wounded mind doesn't mend."
+      ]
+    },
+    {
+      "id": "572c5358",
+      "segments": [
+        "How could anyone possibly walk down a path like this?"
+      ]
+    },
+    {
+      "id": "3dca0d3d",
+      "segments": [
+        "I turn on my heel to look for another way."
+      ]
+    },
+    {
+      "id": "4af719ad",
+      "segments": [
+        "The light of my torch reflects off the floor ahead of me."
+      ]
+    },
+    {
+      "id": "a4ae7a5f",
+      "segments": [
+        "Water―the passage ahead is flooded."
+      ]
+    },
+    {
+      "id": "1aaf45e0",
+      "segments": [
+        "The gently rippling water is pitch-dark, with no way to tell how deep it goes."
+      ]
+    },
+    {
+      "id": "b58bb4f0",
+      "en_text": "Swim across[swim][agi:6;success:2/death:2]"
+    },
+    {
+      "id": "2b3933a4",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Look for a detour"
+    },
+    {
+      "id": "318de318",
+      "segments": [
+        "Swimming across without a plan― ",
+        "no explorer reckless enough to try that could ever survive."
+      ]
+    },
+    {
+      "id": "55427eb",
+      "segments": [
+        "To cross the water takes proper preparation."
+      ]
+    },
+    {
+      "id": "86c22582",
+      "segments": [
+        "Build a raft, hunt down a scroll for crossing water, ",
+        "or pick out the shallower stretches to wade through."
+      ]
+    },
+    {
+      "id": "c2a8fa56",
+      "segments": [
+        "\"Or just march right on through 'cause I don't even need to breathe―!!!!!!!\""
+      ]
+    },
+    {
+      "id": "f1bf42d1",
+      "segments": [
+        "...With him scouting ahead for us, we manage to advance safely."
+      ]
+    },
+    {
+      "id": "f821ca21",
+      "segments": [
+        "We follow that rule ourselves and cross the dark water."
+      ]
+    },
+    {
+      "id": "e1560aba",
+      "segments": [
+        "I step into the water and wade forward."
+      ]
+    },
+    {
+      "id": "417be27e",
+      "segments": [
+        "Once my feet leave the bottom, all I can do is swim."
+      ]
+    },
+    {
+      "id": "2cf15d5",
+      "segments": [
+        "The cold, dark water stirs up the fear inside me."
+      ]
+    },
+    {
+      "id": "6522625a",
+      "segments": [
+        "Suddenly, someone grabs my ankle."
+      ]
+    },
+    {
+      "id": "972dc7b1",
+      "segments": [
+        "No―not someone. Something."
+      ]
+    },
+    {
+      "id": "446e3185",
+      "segments": [
+        "Before I can even process what's happening, water floods into my body."
+      ]
+    },
+    {
+      "id": "3d7c3917",
+      "segments": [
+        "Splashes echo hollowly in the darkness, yet my body never rises to the surface again."
+      ]
+    },
+    {
+      "id": "e8a482",
+      "segments": [
+        "\"It is not yet time for you to die, you know.\""
+      ]
+    },
+    {
+      "id": "4c004077",
+      "segments": [
+        "As my consciousness fades, that gentle voice makes the world waver, as though it's being shattered apart."
+      ]
+    },
+    {
+      "id": "e05edb7",
+      "segments": [
+        "I cough up a little water, and my breathing returns at once."
+      ]
+    },
+    {
+      "id": "fcc14ae8",
+      "segments": [
+        "...A body that should have died is still moving. The sheer wrongness of it wears my mind down a little more."
+      ]
+    },
+    {
+      "id": "4f545e46",
+      "segments": [
+        "All that remains is a single bubble on the surface―and soon enough, that too will vanish."
+      ]
+    },
+    {
+      "id": "e22be242",
+      "segments": [
+        "What on earth is lurking at the bottom of all that water?"
+      ]
+    },
+    {
+      "id": "1a460fce",
+      "segments": [
+        "There's no need to defy that fear just to hurry along."
+      ]
+    },
+    {
+      "id": "915f5704",
+      "segments": [
+        "Inside a cell-like room, someone hangs suspended. ",
+        "Hearing that figure cry out for help, I stop short without thinking."
+      ]
+    },
+    {
+      "id": "3f88a29c",
+      "segments": [
+        "There couldn't possibly be any survivors."
+      ]
+    },
+    {
+      "id": "322dfcd7",
+      "en_text": "Help them"
+    },
+    {
+      "id": "46972c6d",
+      "en_text": "Turn away"
+    },
+    {
+      "id": "502ecbe6",
+      "segments": [
+        "Even knowing that, I can't bring myself to walk away."
+      ]
+    },
+    {
+      "id": "473db6a0",
+      "segments": [
+        "I've seen this exact sight before. The outcome was just what I expected."
+      ]
+    },
+    {
+      "id": "52e17433",
+      "segments": [
+        "Even so, it's still better than living with the regret."
+      ]
+    },
+    {
+      "id": "3d769cba",
+      "segments": [
+        "Even if it turns out to be a trap, it's better than living with the regret."
+      ]
+    },
+    {
+      "id": "eee03b9",
+      "segments": [
+        "I rush over and undo the bindings on their hands."
+      ]
+    },
+    {
+      "id": "b033c243",
+      "segments": [
+        "There are no words of thanks. ",
+        "Only a shadow lunging straight at me."
+      ]
+    },
+    {
+      "id": "1efaf894",
+      "segments": [
+        "Trusting that thought, I turn my back on the figure."
+      ]
+    },
+    {
+      "id": "d57195b4",
+      "segments": [
+        "It's a trap―definitely a trap."
+      ]
+    },
+    {
+      "id": "768d1b31",
+      "segments": [
+        "Checking last time was a mistake. Leaving it alone this time is the right call."
+      ]
+    },
+    {
+      "id": "20629e02",
+      "segments": [
+        "There are no survivors besides us."
+      ]
+    },
+    {
+      "id": "a3f5a90f",
+      "segments": [
+        "Even knowing that― ",
+        "that gaze and those pleas feel as if they're still burning into my back."
+      ]
+    },
+    {
+      "id": "4d3391e1",
+      "segments": [
+        "The instant I open the door, crimson sears my eyes."
+      ]
+    },
+    {
+      "id": "2fcb95cc",
+      "segments": [
+        "The room is filled with roaring crimson flames. ",
+        "With a fire like this filling the room, why hasn't that iron door burned away?"
+      ]
+    },
+    {
+      "id": "e71f1368",
+      "segments": [
+        "The blaze is intense enough to make a question like that cross my mind."
+      ]
+    },
+    {
+      "id": "750e1db",
+      "en_text": "Move forward[forward][sanity:60;success:2/failure:2]"
+    },
+    {
+      "id": "3ae5a5d",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Turn back"
+    },
+    {
+      "id": "f53c018",
+      "segments": [
+        "\"...What are you standing there dazed for? Come―let us walk into this hellfire together.\""
+      ]
+    },
+    {
+      "id": "9eedda74",
+      "segments": [
+        "\"Our very spirits are sure to blaze up―quite literally.\""
+      ]
+    },
+    {
+      "id": "574ac0bc",
+      "segments": [
+        "The door isn't burning. ",
+        "Even with fire raging like this, there isn't a single wisp of smoke."
+      ]
+    },
+    {
+      "id": "79b47e75",
+      "segments": [
+        "Even with all this fire, the handle was cold to the touch. ",
+        "These flames, this searing heat, this light―all of it is an illusion."
+      ]
+    },
+    {
+      "id": "36a73d81",
+      "segments": [
+        "Even knowing that, my legs still freeze up―all I can do is talk myself into stepping forward."
+      ]
+    },
+    {
+      "id": "ed24681e",
+      "segments": [
+        "Because the moment my mind gives in to what my eyes see, my body really will burst into flames."
+      ]
+    },
+    {
+      "id": "499ea08f",
+      "segments": [
+        "\"Even this body can actually feel the heaaat―that's so weeeird―\""
+      ]
+    },
+    {
+      "id": "1ceee777",
+      "segments": [
+        "...My steps feel a little lighter."
+      ]
+    },
+    {
+      "id": "7d7c943d",
+      "segments": [
+        "...It has to be an illusion."
+      ]
+    },
+    {
+      "id": "d2e55185",
+      "segments": [
+        "Yet the Priest's presence beside me won't let me truly believe it."
+      ]
+    },
+    {
+      "id": "8255b05b",
+      "segments": [
+        "Is the Priest's power the only reason I can walk through these flames?"
+      ]
+    },
+    {
+      "id": "4798fcd",
+      "segments": [
+        "Or if I take a single step away from him, will my body burst into flames?"
+      ]
+    },
+    {
+      "id": "24452d0f",
+      "segments": [
+        "That dread makes me unconsciously tighten my grip as I cling to the Priest beside me."
+      ]
+    },
+    {
+      "id": "9a147ad6",
+      "segments": [
+        "At least for now, I won't burn. ",
+        "Not by this flame-red hair. Not by these flames."
+      ]
+    },
+    {
+      "id": "db2939f",
+      "segments": [
+        "The flames might be an illusion. ",
+        "None of that matters."
+      ]
+    },
+    {
+      "id": "1b224646",
+      "segments": [
+        "The blistering heat, the crimson glare that forces my eyes shut― ",
+        "all of it becomes the illusion of burning alive, scorching my body."
+      ]
+    },
+    {
+      "id": "1537d3b3",
+      "segments": [
+        "Once the mind burns, the body follows. ",
+        "All over me, skin peels back and melts together."
+      ]
+    },
+    {
+      "id": "544f77c8",
+      "segments": [
+        "That pain is no longer an illusion―just plain fact."
+      ]
+    },
+    {
+      "id": "f3dc683c",
+      "segments": [
+        "There's no way I can cross a room like this. ",
+        "I turn on my heel and head for another room."
+      ]
+    },
+    {
+      "id": "2b342be3",
+      "segments": [
+        "A mist of a troubling hue blankets the way ahead."
+      ]
+    },
+    {
+      "id": "b92283d9",
+      "segments": [
+        "I don't even have to imagine what will happen if I take this path."
+      ]
+    }
+  ]
+}

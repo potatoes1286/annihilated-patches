@@ -1,0 +1,787 @@
+{
+  "chunk_name": "scenario_mage2_02",
+  "entries": [
+    {
+      "id": "ab1d8f2d",
+      "segments": [
+        "After defeating the formidable foe, the Mage and I catch our breath. ",
+        "The Labyrinth has transformed into something else entirely―a complete anomaly."
+      ]
+    },
+    {
+      "id": "bb72548a",
+      "segments": [
+        "An anomaly it may be, yet navigating the Labyrinth isn't much different from before."
+      ]
+    },
+    {
+      "id": "9c8fca49",
+      "segments": [
+        "Fend off any threats in our path, disarm any traps, and press forward one step at a time."
+      ]
+    },
+    {
+      "id": "dce7fea0",
+      "segments": [
+        "\"Doesn't look like anything completely out of the ordinary is happening after all.\""
+      ]
+    },
+    {
+      "id": "14349c41",
+      "segments": [
+        "Perhaps thinking the same thing, the Mage murmurs as she looks down at the fallen enemy."
+      ]
+    },
+    {
+      "id": "c418a1f7",
+      "segments": [
+        "That faint, hesitant sigh―was she choosing her words, or waiting for the right moment?"
+      ]
+    },
+    {
+      "id": "9c1f35b4",
+      "segments": [
+        "\"While we have a moment, there's something I want to talk to you about.\""
+      ]
+    },
+    {
+      "id": "928a9a8d",
+      "segments": [
+        "\"...The real reason I suggested the 'two of us' head out on our own.\""
+      ]
+    },
+    {
+      "id": "2fc9f8b5",
+      "segments": [
+        "The Mage's demeanor as she brings it up is dead serious."
+      ]
+    },
+    {
+      "id": "51d3f2c5",
+      "segments": [
+        "I give a quiet nod, step into a corner of the room out of sight of any monsters, and wait for her to go on."
+      ]
+    },
+    {
+      "id": "95df5f9f",
+      "segments": [
+        "\"...No point sugarcoating it, so I'll cut straight to the chase. I think the mastermind behind this attack is someone inside the party.\""
+      ]
+    },
+    {
+      "id": "61b6ac9b",
+      "segments": [
+        "\"The Warrior wouldn't bother with anything this roundabout, and obviously I'm ruled out. That leaves the Hero or the Priest... or maybe both.\""
+      ]
+    },
+    {
+      "id": "dff934e9",
+      "segments": [
+        "\"Wha―\""
+      ]
+    },
+    {
+      "id": "ee8804ef",
+      "segments": [
+        "\"Hey, now, don't ask me 'why.'\""
+      ]
+    },
+    {
+      "id": "a2472cdb",
+      "segments": [
+        "\"Every last one of the people who ambushed us is someone we know.\""
+      ]
+    },
+    {
+      "id": "67d25233",
+      "segments": [
+        "\"If the last one whose identity we didn't know really is the Warrior's fiancée, then every single major player in this is an acquaintance of ours.\""
+      ]
+    },
+    {
+      "id": "62c7a7a5",
+      "segments": [
+        "\"It's only natural to figure that whoever riled them up and led them to us is one of our own, isn't it?\""
+      ]
+    },
+    {
+      "id": "badc2bcc",
+      "en_text": "You have a point."
+    },
+    {
+      "id": "413e62c",
+      "segments": [
+        "\"...I suppose... you're right. ",
+        "I just don't want to believe someone would sic attackers on their own traveling companions.\""
+      ]
+    },
+    {
+      "id": "694be045",
+      "segments": [
+        "\"...I don't exactly want to believe it either. ",
+        "Still, both the Hero and the Priest have changed a lot.\""
+      ]
+    },
+    {
+      "id": "bda344f0",
+      "segments": [
+        "\"No, that's not the 'why' I wanted to ask...\""
+      ]
+    },
+    {
+      "id": "bb70fefb",
+      "segments": [
+        "\"Even assuming that's true, I was wondering why they'd have the Hero's Party attacked in the first place.\""
+      ]
+    },
+    {
+      "id": "6ef5e350",
+      "segments": [
+        "\"Knowing that wouldn't mean a thing. All we need to know is―\""
+      ]
+    },
+    {
+      "id": "74edbc0d",
+      "segments": [
+        "\"There's a traitor in our midst, and it looks like they're after our lives. That's all.\""
+      ]
+    },
+    {
+      "id": "ffe4430b",
+      "segments": [
+        "\"Honestly, in this situation, we've got no way of finding out anyway. Thinking about it is just a waste of time.\""
+      ]
+    },
+    {
+      "id": "906b9def",
+      "segments": [
+        "\"Well, you get it now, right?\""
+      ]
+    },
+    {
+      "id": "5a851818",
+      "segments": [
+        "\"Get what?\""
+      ]
+    },
+    {
+      "id": "c877a720",
+      "segments": [
+        "\"Don't play dumb with me. It's not like we're out for a leisurely stroll across some peaceful meadow, spacing out at the waterfowl.\""
+      ]
+    },
+    {
+      "id": "683eea25",
+      "segments": [
+        "\"The reason I didn't suggest we all leave together.\""
+      ]
+    },
+    {
+      "id": "88d6d47d",
+      "segments": [
+        "In short, we couldn't risk making the trip back with a traitor still in the party."
+      ]
+    },
+    {
+      "id": "ced93b9d",
+      "segments": [
+        "Leaving the suspicious Hero and Priest behind means giving up our two most reliable fighters."
+      ]
+    },
+    {
+      "id": "9cb1b37a",
+      "segments": [
+        "The Warrior would have to track down a weapon that fits his hands, and the Mage can't fight without a vanguard."
+      ]
+    },
+    {
+      "id": "943b9582",
+      "segments": [
+        "\"Then what would you have done if I'd ended up going with that 'traitor'?\""
+      ]
+    },
+    {
+      "id": "9776e002",
+      "segments": [
+        "\"Well, I figured if I were the 'traitor,' I'd sweet-talk you or win your trust―at least long enough to get back to the surface.\""
+      ]
+    },
+    {
+      "id": "31598453",
+      "segments": [
+        "\"If they went out of their way to trap us at the bottom of the earth, whatever they're after has to be up on the surface.\""
+      ]
+    },
+    {
+      "id": "8a7669a8",
+      "segments": [
+        "\"And hey, even if I guessed wrong, all that happens is you get killed by them. Hardly a huge loss.\""
+      ]
+    },
+    {
+      "id": "288f979b",
+      "segments": [
+        "\"That's just cruel.\""
+      ]
+    },
+    {
+      "id": "23f85421",
+      "segments": [
+        "Judging by her teasing tone, she probably never seriously thought it would come to that."
+      ]
+    },
+    {
+      "id": "b2ae230b",
+      "segments": [
+        "Still, if her read on this is right, then the ones left behind underground are down there with the \"traitor\" right now."
+      ]
+    },
+    {
+      "id": "951087ed",
+      "segments": [
+        "\"...I hope they're all right.\""
+      ]
+    },
+    {
+      "id": "a613a590",
+      "segments": [
+        "\"You're the oddball who chose to climb out of this dungeon with me of all people. ",
+        "Put the others out of your mind.\""
+      ]
+    },
+    {
+      "id": "3d69c00f",
+      "segments": [
+        "\"...If nothing else, we're spared having to wonder whether an enemy is hiding in our own ranks.\""
+      ]
+    },
+    {
+      "id": "3f29bb1",
+      "en_text": "I'm not giving up on the rest of the party."
+    },
+    {
+      "id": "1f376223",
+      "en_text": "...We'll make it back to the surface, no matter what."
+    },
+    {
+      "id": "1ecb6f61",
+      "en_text": "There's still a chance you're the traitor, you know."
+    },
+    {
+      "id": "26b7346a",
+      "segments": [
+        "\"Hah. Didn't I tell you? Adventuring is just leaving things behind, over and over.\""
+      ]
+    },
+    {
+      "id": "255203d2",
+      "segments": [
+        "With that, the Mage shoots down my words, just like she always does."
+      ]
+    },
+    {
+      "id": "986fe3f",
+      "segments": [
+        "The same words she spoke back when our journey began."
+      ]
+    },
+    {
+      "id": "49415a46",
+      "segments": [
+        "Maybe she said them because, in her own way, she has mixed feelings about the plan she proposed."
+      ]
+    },
+    {
+      "id": "9951a0f1",
+      "segments": [
+        "\"Even so, I don't want to let anyone else die.\""
+      ]
+    },
+    {
+      "id": "be714813",
+      "segments": [
+        "\"Once I get you safely outside, I'm going back for the rest of the Hero's Party, too.\""
+      ]
+    },
+    {
+      "id": "2a58963e",
+      "segments": [
+        "\"Do whatever you want. I've told you plenty of times―people like that die young.\""
+      ]
+    },
+    {
+      "id": "3547e754",
+      "segments": [
+        "If we've sacrificed them to get here, then at the very least, the Mage and I have to make it back."
+      ]
+    },
+    {
+      "id": "e6cb5bfd",
+      "segments": [
+        "Already giving up on the others without realizing it, I speak my mind―my resolve―to the Mage."
+      ]
+    },
+    {
+      "id": "f80d040d",
+      "segments": [
+        "For a split second, the Mage's dim eyes darken even further."
+      ]
+    },
+    {
+      "id": "ccf60f97",
+      "segments": [
+        "She may have been the one to propose this plan, but from everything she's said so far, I already know she cares about the rest of the Hero's Party in her own way."
+      ]
+    },
+    {
+      "id": "fdd85b82",
+      "segments": [
+        "She must have her own tangled feelings about leaving them behind."
+      ]
+    },
+    {
+      "id": "8c818274",
+      "segments": [
+        "The thought crosses my mind only now―and just as quickly, the shadow vanishes, replaced by her usual faint smile."
+      ]
+    },
+    {
+      "id": "8b4f0439",
+      "segments": [
+        "\"No need to say it now. That was the whole point from the start, wasn't it?\""
+      ]
+    },
+    {
+      "id": "ce534712",
+      "segments": [
+        "Unable to swear I won't give up, yet unable to give up on the party members left behind either, I deflect with a half-joke."
+      ]
+    },
+    {
+      "id": "2e261de8",
+      "segments": [
+        "Maybe it's a cop-out, yet in a way, it's the most fitting answer for someone as ordinary as me."
+      ]
+    },
+    {
+      "id": "a1ce6d71",
+      "segments": [
+        "\"Give me a break. You think I'm going to suddenly stab you in the back with a stiletto or something?\""
+      ]
+    },
+    {
+      "id": "6efacc4e",
+      "segments": [
+        "\"Plots and schemes just seem like your style.\""
+      ]
+    },
+    {
+      "id": "51a0c95",
+      "segments": [
+        "\"Fair enough. Playing clever little schemes does suit the way I am now.\""
+      ]
+    },
+    {
+      "id": "be43d2c2",
+      "segments": [
+        "\"Even so... I'm still a member of the Hero's Party, no question about it, and I carry the duty of saving the world.\""
+      ]
+    },
+    {
+      "id": "e03d7bab",
+      "segments": [
+        "\"...And because I can't fulfill it―because I lost the power to see it through―I'm useless now, anyway.\""
+      ]
+    },
+    {
+      "id": "1e4fc48c",
+      "segments": [
+        "The Mage lets the words out bitterly, as though grinding them between her teeth."
+      ]
+    },
+    {
+      "id": "3379cf1d",
+      "segments": [
+        "You can always doubt someone's words, or write off the emotion spilling through their mannerisms as an act."
+      ]
+    },
+    {
+      "id": "a8151525",
+      "segments": [
+        "Do that to everything, though, and soon enough you won't be able to believe anything at all."
+      ]
+    },
+    {
+      "id": "4734d4b8",
+      "segments": [
+        "\"I know. It was just a joke.\""
+      ]
+    },
+    {
+      "id": "5fb0adbc",
+      "segments": [
+        "Did it really just slip out as a joke, or has the dread of navigating the Labyrinth warped me―planting the seed of a weakness that makes me doubt everything?"
+      ]
+    },
+    {
+      "id": "8b312a4d",
+      "segments": [
+        "I don't know right now, though..."
+      ]
+    },
+    {
+      "id": "da23e14d",
+      "segments": [
+        "With our talk finished, I put my hand on the next door."
+      ]
+    },
+    {
+      "id": "89b6f70e",
+      "segments": [
+        "Whoever attacked the Hero's Party, whatever the reason the two of us have to go on together... ",
+        "That isn't what I should be dwelling on right now."
+      ]
+    },
+    {
+      "id": "2469c44",
+      "segments": [
+        "Right now, all I need to think about is getting the one person beside me back to the surface."
+      ]
+    },
+    {
+      "id": "ce805f0",
+      "segments": [
+        "We open the door and step into the next room, only to stop in our tracks at the sight inside."
+      ]
+    },
+    {
+      "id": "954c0e13",
+      "segments": [
+        "\"Um... is this... a game room?\""
+      ]
+    },
+    {
+      "id": "fb9aa10a",
+      "segments": [
+        "\"Looks like it. I've heard rich folks keep a whole room just for playing around, but I didn't expect that to apply to this bizarre mansion too.\""
+      ]
+    },
+    {
+      "id": "943697c3",
+      "segments": [
+        "The room is packed with all kinds of games and amusements."
+      ]
+    },
+    {
+      "id": "900c4c47",
+      "segments": [
+        "Darts and billiards, tables laid out with playing cards, a roulette wheel."
+      ]
+    },
+    {
+      "id": "132eeaef",
+      "segments": [
+        "...You could practically call it a miniature casino."
+      ]
+    },
+    {
+      "id": "f13ada32",
+      "segments": [
+        "A doll standing in the dealer's spot doesn't lunge at me like the others; it just stands there coolly, shuffling a deck of cards in silence."
+      ]
+    },
+    {
+      "id": "4405fb6c",
+      "segments": [
+        "\"Come to think of it, you were playing Doubt down at the bottom of the Labyrinth, too. ...Do you like card games?\""
+      ],
+      "note": "The Japanese wording (Doubt) is the standard Japanese name for the card game known in English as Cheat, I Doubt It, or BS."
+    },
+    {
+      "id": "6191fea1",
+      "segments": [
+        "\"Yeah, I don't mind games that make you use your head.\""
+      ]
+    },
+    {
+      "id": "84c091f6",
+      "segments": [
+        "\"...Brings back memories. Once, the Hero fell in love at first sight with a prize sword and stayed in a casino town for days, playing nothing but poker.\""
+      ]
+    },
+    {
+      "id": "59e7b20",
+      "segments": [
+        "As she says this, the Mage takes a seat across from the card-shuffling doll, so I sit down beside her."
+      ]
+    },
+    {
+      "id": "24e48fab",
+      "segments": [
+        "There's no sign of monsters, and while we should still keep an eye on the dolls, there doesn't seem to be any immediate danger. A short breather wouldn't hurt."
+      ]
+    },
+    {
+      "id": "5be4d360",
+      "segments": [
+        "That was the idea, anyway―but it seems sitting down was a mistake."
+      ]
+    },
+    {
+      "id": "af02a052",
+      "segments": [
+        "\"Heeey!! Hello, hello!! Players!!!!\""
+      ],
+      "note": "Dealer bursts into loud katakana-English, abruptly breaking its silent, cool demeanor."
+    },
+    {
+      "id": "67a6d131",
+      "segments": [
+        "\"Whoa!\""
+      ]
+    },
+    {
+      "id": "cabb367d",
+      "segments": [
+        "The doll right in front of us bursts into wildly upbeat chatter. ",
+        "Since this is a game room, maybe its job is to liven up the place."
+      ]
+    },
+    {
+      "id": "a962efa2",
+      "segments": [
+        "I throw up both hands in a defensive guard on reflex, though it doesn't actually seem hostile."
+      ]
+    },
+    {
+      "id": "158809f1",
+      "segments": [
+        "From the top of the shuffled deck, it deals one card, then two, until five cards each lie neatly in front of us."
+      ]
+    },
+    {
+      "id": "7f0d8439",
+      "segments": [
+        "\"Good luck, yeah!\""
+      ]
+    },
+    {
+      "id": "30d6726",
+      "segments": [
+        "\"Don't 'good luck' me...\""
+      ]
+    },
+    {
+      "id": "a5c83873",
+      "segments": [
+        "Still having no clue what's going on, I look down at the cards dealt in front of me."
+      ]
+    },
+    {
+      "id": "75dac1c",
+      "segments": [
+        "Five cards―the standard starting hand for poker, just like the Mage was talking about."
+      ]
+    },
+    {
+      "id": "7cc5aea0",
+      "segments": [
+        "\"Looks like it's inviting us to a hand of poker.\""
+      ]
+    },
+    {
+      "id": "69a714c8",
+      "segments": [
+        "\"Why not? We were going to take a break anyway, and it'll kill a little time.\""
+      ]
+    },
+    {
+      "id": "69a14c21",
+      "segments": [
+        "\"This isn't one of those 'lose and you die' deals, is it?\""
+      ]
+    },
+    {
+      "id": "97e61fa0",
+      "segments": [
+        "\"I doubt it. Right, pal?\""
+      ]
+    },
+    {
+      "id": "abfe630d",
+      "segments": [
+        "The doll shakes its head furiously. Taking an enemy at its word is questionable at best, yet it doesn't seem eager to kill us, at least."
+      ]
+    },
+    {
+      "id": "82c0f1b2",
+      "segments": [
+        "\"Five cards each means draw poker―practically all luck. ",
+        "Still, I guess that works out better for you.\""
+      ]
+    },
+    {
+      "id": "7fbf9c73",
+      "segments": [
+        "The Mage chuckles with amusement and turns over her cards."
+      ]
+    },
+    {
+      "id": "72092c80",
+      "segments": [
+        "Unlike me, completely at a loss, she carries herself like a seasoned adventurer―a true member of the Hero's Party."
+      ]
+    },
+    {
+      "id": "436dc1f6",
+      "segments": [
+        "Little curveballs like this are probably par for the course on an adventure."
+      ]
+    },
+    {
+      "id": "4857abf1",
+      "segments": [
+        "\"...All right, fine.\""
+      ]
+    },
+    {
+      "id": "464450d1",
+      "segments": [
+        "Somewhat reluctantly, I turn over my own hand."
+      ]
+    },
+    {
+      "id": "a27c7026",
+      "segments": [
+        "\"Still, with nothing on the line, there's no real mind game to it.\""
+      ]
+    },
+    {
+      "id": "3a28a0f0",
+      "segments": [
+        "\"On that front, I'm afraid this dealer isn't very thoughtful.\""
+      ]
+    },
+    {
+      "id": "999d1b26",
+      "segments": [
+        "\"Aww...\""
+      ]
+    },
+    {
+      "id": "95ec2d3f",
+      "segments": [
+        "It actually looks crushed. Poor thing."
+      ]
+    },
+    {
+      "id": "d9d0d268",
+      "segments": [
+        "\"Tell you what... If you win, I'll do one thing you ask―anything at all.\""
+      ]
+    },
+    {
+      "id": "7b4ed48e",
+      "segments": [
+        "\"In return, if you lose, you do one thing I ask.\""
+      ]
+    },
+    {
+      "id": "d73a32d9",
+      "segments": [
+        "\"...If you fold, the match is off―neither of us owes the other anything.\""
+      ]
+    },
+    {
+      "id": "4df976f",
+      "segments": [
+        "\"Sure. If you're not up for it, you can just fold.\""
+      ]
+    },
+    {
+      "id": "bed2362f",
+      "segments": [
+        "\"Worst that happens is I'll think you're no fun, and that'll be the end of it.\""
+      ]
+    },
+    {
+      "id": "ba52c58c",
+      "segments": [
+        "The Mage taunts me with a sly grin. ",
+        "Maybe the game has already started."
+      ]
+    },
+    {
+      "id": "bcb6f5cc",
+      "segments": [
+        "To talk this big, she must be pretty confident in the hand she was dealt―or is it all a bluff?"
+      ]
+    },
+    {
+      "id": "4e2f416c",
+      "segments": [
+        "Before I start psyching myself out, I set that thought aside and narrow my eyes at my own hand."
+      ]
+    },
+    {
+      "id": "204eb799",
+      "segments": [
+        "Right now I have one pair. If I swap out one card from the pair, I can go for a flush―though that means giving up the pair."
+      ]
+    },
+    {
+      "id": "d0cf295c",
+      "segments": [
+        "If I draw, should I trade the three unpaired cards, swap one to chase the flush, or gamble on replacing the whole hand?"
+      ]
+    },
+    {
+      "id": "adf85cc4",
+      "segments": [
+        "In stark contrast to my agonizing, the Mage has already laid her five cards face down and flashes a fearless smirk."
+      ]
+    },
+    {
+      "id": "4d586fa",
+      "segments": [
+        "\"I'm standing pat with these five―no draws. ...And of course I'm staying in.\""
+      ]
+    },
+    {
+      "id": "91891a77",
+      "segments": [
+        "Her brazen confidence makes my nerve falter."
+      ]
+    },
+    {
+      "id": "29bc0f9",
+      "segments": [
+        "She hasn't even seen how many cards I'll trade, doesn't even know whether I'm staying in or folding, and she can still say that."
+      ]
+    },
+    {
+      "id": "aea81ed4",
+      "segments": [
+        "Maybe she drew a hand so strong she figures this is the perfect chance to toy with me."
+      ]
+    },
+    {
+      "id": "4fe0b571",
+      "segments": [
+        "The more I think about it, the harder it gets to decide, but I..."
+      ]
+    },
+    {
+      "id": "7531fe6",
+      "en_text": "Swap 3 cards"
+    },
+    {
+      "id": "13b5b5fd",
+      "en_text": "Swap 1 card"
+    },
+    {
+      "id": "a8a92302",
+      "en_text": "Swap 5 cards"
+    }
+  ]
+}

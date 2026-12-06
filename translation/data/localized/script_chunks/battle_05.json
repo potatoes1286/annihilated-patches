@@ -1,0 +1,870 @@
+{
+  "chunk_name": "battle_05",
+  "entries": [
+    {
+      "id": "15e6b2a1",
+      "segments": [
+        "\"...Compared to those feelings, a mere staff is nothing!\""
+      ],
+      "note": "JP glosses the Japanese wording (\"staff\") with the ateji ruby the Japanese wording (\"a thing like this\"), underscoring Dropout's disdain for relying on a mage's staff."
+    },
+    {
+      "id": "d096095b#1",
+      "segments": [
+        null,
+        " Even empty-handed... ",
+        null
+      ]
+    },
+    {
+      "id": "a8c0254b#1",
+      "segments": [
+        "\"Yeah, enough with the tricks. <B>It's all absurd!</B> ",
+        "I've got the power, don't I? Crushing it all with brute force...\""
+      ]
+    },
+    {
+      "id": "56fb7eb7#1",
+      "segments": [
+        "<size=150%>\"...suits my mood right now!!\"</size>"
+      ]
+    },
+    {
+      "id": "491bcf5",
+      "segments": [
+        "<B>\"That's right―this way suits my mood better right now!\"</B>"
+      ]
+    },
+    {
+      "id": "6a2d85b2",
+      "segments": [
+        "<shake d=1.5><B><size=120%>\"With these fists, with sheer power, I'll smash you flat!!!\"</size></B></shake>"
+      ]
+    },
+    {
+      "id": "399967d",
+      "segments": [
+        "\"...So in the end, we just have to keep going until they've had their fill.\""
+      ]
+    },
+    {
+      "id": "831d5f08",
+      "segments": [
+        "\"Big, hulking power and a body built for fighting, huh.\""
+      ]
+    },
+    {
+      "id": "1115d75",
+      "segments": [
+        "\"Everyone's second form always has to get big and bulky... If you ask me...\""
+      ]
+    },
+    {
+      "id": "e3f77feb",
+      "segments": [
+        "<B>\"Cute is obviously way better, y'knoooow!\"</B>"
+      ]
+    },
+    {
+      "id": "e0b1dd4b",
+      "segments": [
+        "\"Um, I'm really not sure about that.\""
+      ]
+    },
+    {
+      "id": "1ef84da1",
+      "segments": [
+        "\"...The power of a 'curse'...\""
+      ]
+    },
+    {
+      "id": "94581260",
+      "segments": [
+        "\"So it was precisely by losing their staff that they brought it out to its fullest?\""
+      ]
+    },
+    {
+      "id": "bda1d0f7",
+      "segments": [
+        "\"Yes, a truly splendid thing. ",
+        null
+      ]
+    },
+    {
+      "id": "f94e645",
+      "segments": [
+        "\"So long as I am here, defeat is quite out of the question.\""
+      ]
+    },
+    {
+      "id": "944f2130",
+      "segments": [
+        "\"...Even after casting aside my pride... ",
+        "am I still just a Dropout...?\""
+      ]
+    },
+    {
+      "id": "b977ac",
+      "segments": [
+        null,
+        null,
+        "<size=110%>I―!!!\"</size>"
+      ]
+    },
+    {
+      "id": "af54bdc0",
+      "segments": [
+        "\"I know full well that one isn't the kind who can kill anyone.\""
+      ]
+    },
+    {
+      "id": "95f13460",
+      "segments": [
+        "\"You're the one who killed the Outcast and the Villainess yourself, aren't you, Hero?\""
+      ]
+    },
+    {
+      "id": "91f0988f",
+      "segments": [
+        "\"Don't think what I did earlier was enough to settle my vengeance.\""
+      ]
+    },
+    {
+      "id": "ea67346c",
+      "segments": [
+        "\"Ugh, ",
+        "this is...!\""
+      ]
+    },
+    {
+      "id": "f09c7bd5",
+      "segments": [
+        "\"I have nothing but bad memories of fire.\""
+      ]
+    },
+    {
+      "id": "fcffb9f7",
+      "segments": [
+        "\"...That's why I like water.\""
+      ]
+    },
+    {
+      "id": "a68f049a",
+      "segments": [
+        "\"Guess we poked the hornet's nest. Honestly, this is the last thing we need right now.\""
+      ]
+    },
+    {
+      "id": "586e5fab",
+      "segments": [
+        "\"Just as it looks. ",
+        "A big spell is coming. ",
+        "Somehow we have to shatter their barrier and kill its momentum... ",
+        null
+      ]
+    },
+    {
+      "id": "5aaa5535",
+      "segments": [
+        "\"What do you think you're doing? ",
+        "Now that you've lost your magic, taking this spell will simply kill you.\""
+      ]
+    },
+    {
+      "id": "9a79a3cf",
+      "segments": [
+        "\"That staff is nothing more than a decoration. Nothing's going to happen.\""
+      ]
+    },
+    {
+      "id": "79332a9e",
+      "segments": [
+        "\"Rationally, the two of you should go all-out and try to break through this barrier...",
+        " You should be throwing everything you have at that gamble.\""
+      ]
+    },
+    {
+      "id": "c6cc28ae",
+      "segments": [
+        "\"That's the choice I'd expect from you.",
+        " ...You, who always stayed calm and chose the path that had to be taken.\""
+      ]
+    },
+    {
+      "id": "ac8902c5",
+      "segments": [
+        "\"Rational... ",
+        "Rational, huh.\""
+      ]
+    },
+    {
+      "id": "f1a1b60f",
+      "segments": [
+        "\"Was I ever really rational, I wonder?\""
+      ]
+    },
+    {
+      "id": "1824b36b",
+      "segments": [
+        "\"When I drove the Thief―the Outcast―out of the party, and...\""
+      ]
+    },
+    {
+      "id": "f8adae9f",
+      "segments": [
+        "\"When I took this stake from you. Back then, too.\""
+      ]
+    },
+    {
+      "id": "c4770968",
+      "segments": [
+        "\"I should have just died back then, ",
+        "instead of using magic to keep death at bay.\""
+      ]
+    },
+    {
+      "id": "29f75098",
+      "segments": [
+        "\"Yet precisely because you endured and didn't die, the Hero's Party made it through alive.\""
+      ]
+    },
+    {
+      "id": "6078290",
+      "segments": [
+        "\"After all, you were the one who defeated the monsters we brought along.\""
+      ]
+    },
+    {
+      "id": "2ef2933e",
+      "segments": [
+        "\"Yeah, but... we would've been better off getting killed.\""
+      ]
+    },
+    {
+      "id": "d5195c56",
+      "segments": [
+        "\"Yeah, that really was the last opening―born from you losing your composure.\""
+      ]
+    },
+    {
+      "id": "de715a0b",
+      "segments": [
+        "\"Isn't that obvious? ",
+        "We don't really die anyway―we just go back.\""
+      ]
+    },
+    {
+      "id": "e35d0efa",
+      "segments": [
+        null,
+        "Even I...",
+        " wouldn't have ended up reviving in 'this state'.\""
+      ]
+    },
+    {
+      "id": "3cc01df",
+      "segments": [
+        "Lost in confusion, I listen as their conversation continues, just between the two of them."
+      ]
+    },
+    {
+      "id": "a5c3806b",
+      "segments": [
+        "Still, I feel like I finally understand what they mean."
+      ]
+    },
+    {
+      "id": "a9548108",
+      "segments": [
+        "The Mage made the wrong call because she didn't want the Hero's Party to die. ",
+        "...Rationally speaking, that should have been for the best."
+      ]
+    },
+    {
+      "id": "9cc6e722",
+      "segments": [
+        "As if confirming the thought in my head, the Mage speaks her final words."
+      ]
+    },
+    {
+      "id": "f2c6e8b0",
+      "segments": [
+        "\"In the end, I just don't want my companions to die.\""
+      ]
+    },
+    {
+      "id": "cad67c0f",
+      "segments": [
+        "\"We were strong, we were special―that's the only reason it ever passed for the rational choice.\""
+      ]
+    },
+    {
+      "id": "a623f4ef",
+      "segments": [
+        "\"...That irrational way of thinking",
+        " is what truly annihilated the Hero's Party.\""
+      ],
+      "note": "JP writes the Japanese wording (\"annihilated\") in hiragana rather than kanji for eerie emphasis, echoing the game's title."
+    },
+    {
+      "id": "dfb59e17",
+      "segments": [
+        "\"Mage, wait―that's...\""
+      ]
+    },
+    {
+      "id": "c7436edb",
+      "segments": [
+        "\"Even back then, you could've used me as a shield, couldn't you?\""
+      ]
+    },
+    {
+      "id": "90ec3a21",
+      "segments": [
+        "\"You've saved me more times than I can count.\""
+      ]
+    },
+    {
+      "id": "5a41322",
+      "segments": [
+        "\"You never once treated me lightly.",
+        " I know how you feel―more than well enough.\""
+      ]
+    },
+    {
+      "id": "ae9ec0ef",
+      "segments": [
+        null,
+        "Still.\""
+      ]
+    },
+    {
+      "id": "c55a53f0",
+      "segments": [
+        "\"Steel yourself. Weather that attack, and they're guaranteed to leave an opening.\""
+      ]
+    },
+    {
+      "id": "807398ea",
+      "segments": [
+        "\"Hey, we'll see each other again soon enough.\""
+      ]
+    },
+    {
+      "id": "14a7cc6d",
+      "segments": [
+        null,
+        "That's not like you... ",
+        "It's not rational...\"</shake>"
+      ]
+    },
+    {
+      "id": "b698141f",
+      "segments": [
+        "\"Hah, ",
+        "what counts as 'rational' is always just hindsight in the end.\""
+      ]
+    },
+    {
+      "id": "cb197f57",
+      "segments": [
+        "\"Whether this turns out to be the 'rational choice' depends on what {SoldierEnHe} does.\""
+      ]
+    },
+    {
+      "id": "be0211fc",
+      "segments": [
+        "\"Understood. If that's what you say, Mage.\""
+      ]
+    },
+    {
+      "id": "19cf6498",
+      "segments": [
+        "\"The Dropout and I... ",
+        "I think you and I are a lot alike, you know.\""
+      ]
+    },
+    {
+      "id": "22b2cb38",
+      "segments": [
+        "\"If you stopped putting up a front and were just honest with yourself, you'd probably have an easier time of it.\""
+      ]
+    },
+    {
+      "id": "6ba57c26",
+      "segments": [
+        "\"Don't you think?\""
+      ]
+    },
+    {
+      "id": "e98c65c8",
+      "segments": [
+        null,
+        "Shut up... ",
+        "<B><size=110%>Fine! I get it!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "5c333696",
+      "segments": [
+        "\"With that useless staff and body, on nothing but sheer pride...\""
+      ]
+    },
+    {
+      "id": "c06c9ec5",
+      "segments": [
+        null,
+        " <size=125%>Let's find out!!!\"</size>"
+      ]
+    },
+    {
+      "id": "ec89d906",
+      "segments": [
+        null,
+        "just one person!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "d7ff4cb0",
+      "segments": [
+        "<B>\"It can't even pierce a single person",
+        " with no magic left?! ",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "52c82a6a",
+      "segments": [
+        "\"But, ",
+        "that's exactly why...!!\""
+      ]
+    },
+    {
+      "id": "cb059ad4",
+      "segments": [
+        "\"I've got your staff... ",
+        "This fight is over!\""
+      ]
+    },
+    {
+      "id": "19ba53a6",
+      "segments": [
+        "\"You have no reason left to fight―and no way to fight, either.\""
+      ]
+    },
+    {
+      "id": "c345d98",
+      "segments": [
+        "\"Ha... ",
+        null
+      ]
+    },
+    {
+      "id": "b7ae86e8",
+      "segments": [
+        "\"Yeah... the battle as a 'mage' really is over.\""
+      ]
+    },
+    {
+      "id": "fc9bd3aa",
+      "segments": [
+        "\"...That much is true. ",
+        null
+      ]
+    },
+    {
+      "id": "edea375a",
+      "segments": [
+        "\"Sorry, but ",
+        "there's one more score ",
+        "I have to settle.\""
+      ]
+    },
+    {
+      "id": "5baa3407",
+      "segments": [
+        "\"Yeah, ",
+        "that's right―",
+        "there was no point putting up a front.\""
+      ]
+    },
+    {
+      "id": "d80fd28d",
+      "segments": [
+        "\"My duel with the Mage, ",
+        "my wish to stand beside her―",
+        "by now, ",
+        "all of it's just the past tugging me back.\""
+      ],
+      "note": "JP uses the idiom the Japanese wording (from the Japanese wording, literally \"having the hair at the back of one's neck pulled\"), expressing lingering regret and attachment to the past."
+    },
+    {
+      "id": "f61a69d1",
+      "segments": [
+        "\"What matters to me now ",
+        "is something else.",
+        " Even if it's ",
+        "an irrational feeling.\""
+      ]
+    },
+    {
+      "id": "69c4a425",
+      "segments": [
+        "\"It's you. ",
+        "I still haven't settled things with you.\""
+      ]
+    },
+    {
+      "id": "a33a5f43",
+      "segments": [
+        "\"You, who brought down my comrades―",
+        "both of my 'current' comrades―",
+        "and now stand before me.\""
+      ]
+    },
+    {
+      "id": "d5823f5b",
+      "segments": [
+        "\"If I just admit defeat ",
+        "without fighting you, ",
+        null
+      ]
+    },
+    {
+      "id": "cfac6eff",
+      "en_text": "<size=120%>\"I could never</size>"
+    },
+    {
+      "id": "31b832b3",
+      "en_text": "<size=120%> face my comrades again,</size>"
+    },
+    {
+      "id": "2e602005",
+      "en_text": "<size=120%> could I!!\"</size>"
+    },
+    {
+      "id": "806fc76f",
+      "segments": [
+        "\"From here on, ",
+        "it's nothing but pride... ",
+        "That's what you're saying, isn't it?\""
+      ]
+    },
+    {
+      "id": "c6c912f3",
+      "segments": [
+        null,
+        "That's right, ",
+        "I don't need a staff for this fight!!!\"</B>"
+      ]
+    },
+    {
+      "id": "14e4a8e1",
+      "segments": [
+        "<B>\"Come on, let's slug it out,",
+        " <size=150%>until I've had my fill!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "89f66f33",
+      "segments": [
+        "\"...Ngh... ",
+        "There's no opening to counterattack...\""
+      ]
+    },
+    {
+      "id": "983088f9",
+      "segments": [
+        "<B>\"Impossible... ",
+        "You're back ",
+        "already...!!\"</B>"
+      ]
+    },
+    {
+      "id": "618c976a",
+      "segments": [
+        "\"...Ngh... ",
+        "―save the emotional reunion―",
+        " for later. ",
+        "<size=110%>Finish them!!</size>\""
+      ]
+    },
+    {
+      "id": "cca99b3f",
+      "segments": [
+        "\"...Still, I figured as much...",
+        " Even when my whole body gets blown to smithereens... this stake still won't go away, huh.\""
+      ]
+    },
+    {
+      "id": "7ce42b75",
+      "segments": [
+        "\"Well, then again...\""
+      ]
+    },
+    {
+      "id": "ec038794",
+      "segments": [
+        "\"At this point, it's not so bad. I'm even starting to feel that way.\""
+      ]
+    },
+    {
+      "id": "27499540",
+      "segments": [
+        null,
+        "Aaaall of 'em are ",
+        "your former comrades.\""
+      ]
+    },
+    {
+      "id": "4aac86f2",
+      "segments": [
+        "\"Savor your little reunion, ",
+        "and one by one,",
+        " <size=110%>run your sword right through 'em!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "98d36caa",
+      "segments": [
+        "\"You don't have to force yourself to fight them.\""
+      ]
+    },
+    {
+      "id": "65b8703e",
+      "segments": [
+        "\"...Go after that thing itself.\""
+      ]
+    },
+    {
+      "id": "9aaa3a48",
+      "segments": [
+        "\"...You okay?\""
+      ]
+    },
+    {
+      "id": "a755b339",
+      "segments": [
+        "\"I'm fine. For your sake, Mage...",
+        " I already made up my mind to see this through.\""
+      ]
+    },
+    {
+      "id": "93bdcff5",
+      "segments": [
+        "\"My, my... for a head-on confrontation, this is in terribly poor taste.\""
+      ]
+    },
+    {
+      "id": "82b4e26",
+      "segments": [
+        "\"...None of them matter to me anymore.\""
+      ]
+    },
+    {
+      "id": "75a1a4cb",
+      "segments": [
+        "\"Right now, I have to―to lay them all to rest.\""
+      ]
+    },
+    {
+      "id": "9c9f6597",
+      "segments": [
+        "\"Whoa, ",
+        "close call, close call... ",
+        "Almost had me there.\""
+      ]
+    },
+    {
+      "id": "71e81af7",
+      "segments": [
+        "\"Good thing ",
+        "there's plenty of food lying around right here!\""
+      ]
+    },
+    {
+      "id": "da45e7d0",
+      "segments": [
+        "\"Back then... ",
+        "<B><size=110%>and now, too!!! Hahaha!!!!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "c81f5455",
+      "segments": [
+        null,
+        "it actually healed itself...\""
+      ]
+    },
+    {
+      "id": "e3b444e7",
+      "segments": [
+        null,
+        " Unforgivable.\""
+      ]
+    },
+    {
+      "id": "46b1243a",
+      "segments": [
+        "\"My comrades' deaths aren't something to be treated so lightly.\""
+      ]
+    },
+    {
+      "id": "7e4ee546",
+      "segments": [
+        null,
+        "Yeah. ",
+        "Every death ",
+        "is equal. ",
+        "And every one carries weight.\""
+      ]
+    },
+    {
+      "id": "14b07a8a",
+      "segments": [
+        "\"...It healed itself.\""
+      ]
+    },
+    {
+      "id": "fdea82f4",
+      "segments": [
+        "\"I won't let you toy with my comrades any longer.\""
+      ]
+    },
+    {
+      "id": "ece39cfd",
+      "segments": [
+        "\"...For your sake, Mage, ",
+        "I can't afford to hesitate, and yet...\""
+      ]
+    },
+    {
+      "id": "51e65494",
+      "segments": [
+        null,
+        "Feelings for your comrades aren't something you can sever with your head alone.\""
+      ]
+    },
+    {
+      "id": "e5136f5c",
+      "segments": [
+        "\"It healed itself, I see.",
+        " Perhaps we had better put down the ones around it first.\""
+      ]
+    },
+    {
+      "id": "4bc10240",
+      "segments": [
+        "\"It's only put off its death a little longer. There's no need to worry.\""
+      ]
+    },
+    {
+      "id": "a6c7be19",
+      "segments": [
+        "\"Unforgivable... doing that to my comrades.\""
+      ]
+    },
+    {
+      "id": "235154a7",
+      "segments": [
+        null,
+        "Nothing left to eat, huh?\""
+      ]
+    },
+    {
+      "id": "cb5e685e",
+      "segments": [
+        "\"Still, how's it feel―cutting down your old comrades one after another?\""
+      ]
+    },
+    {
+      "id": "b5207bab",
+      "segments": [
+        "\"I'll enjoy watching how long that heart of yours holds out,",
+        " <size=110%>eh, {TranslateCharacterName(\"player\")}――!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "282e2c1d",
+      "segments": [
+        "\"I'm all right, Hero. ",
+        "...I can do this.\""
+      ]
+    },
+    {
+      "id": "89b3d7ce",
+      "segments": [
+        "\"...Yes!\""
+      ]
+    },
+    {
+      "id": "63daf36b",
+      "segments": [
+        "\"Same sick taste as ever, this bastard.\""
+      ]
+    },
+    {
+      "id": "6785990e",
+      "segments": [
+        "\"If it's too tough, leave 'em to me. You just keep wailing on that infuriating slime bastard.\""
+      ]
+    },
+    {
+      "id": "66fe47c6",
+      "segments": [
+        "\"Thank you. I'm all right, though.\""
+      ]
+    },
+    {
+      "id": "99831ff0",
+      "segments": [
+        "\"...Let's keep pressing the attack. And you...\""
+      ]
+    },
+    {
+      "id": "80c1f4dd",
+      "segments": [
+        "\"I know. I won't push myself too hard.\""
+      ]
+    },
+    {
+      "id": "e2f88ee",
+      "segments": [
+        "\"I'm quite curious about that myself. How does it feel, {TranslateCharacterName(\"player\")}?\""
+      ]
+    },
+    {
+      "id": "72263cb3",
+      "segments": [
+        "\"On the contrary, I feel wonderfully refreshed.\""
+      ]
+    },
+    {
+      "id": "7f4a62ba",
+      "segments": [
+        "\"As long as I have you, Priest, I don't need anyone else.\""
+      ]
+    },
+    {
+      "id": "9494276f",
+      "segments": [
+        "\"You're asking that out of concern for me... right?\""
+      ]
+    },
+    {
+      "id": "eaa4e676",
+      "segments": [
+        "\"I can't say it feels good, but it couldn't be helped. I understand that much.\""
+      ]
+    },
+    {
+      "id": "1203d5f6",
+      "segments": [
+        null,
+        "this sickening feeling―",
+        "I know who I need to direct them at, too.\""
+      ]
+    }
+  ]
+}

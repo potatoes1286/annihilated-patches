@@ -1,0 +1,767 @@
+{
+  "chunk_name": "scenario_hero3_02",
+  "entries": [
+    {
+      "id": "215a7967",
+      "segments": [
+        "Fish swim through the air as if it has turned to water. Whenever I move, bubbling sounds echo around me, just like wading underwater."
+      ]
+    },
+    {
+      "id": "be2a9898",
+      "segments": [
+        "The Labyrinth has changed its face―quiet and dark, like the deep sea."
+      ]
+    },
+    {
+      "id": "e9b02bbc",
+      "segments": [
+        "I'm no longer as shocked as I was at the mansion earlier."
+      ]
+    },
+    {
+      "id": "b2d3d4dc",
+      "segments": [
+        "This adventure was only supposed to be a trip back, yet one unthinkable thing keeps happening after another. ",
+        "I resent how used to it I've become, and miss the self who wasn't."
+      ]
+    },
+    {
+      "id": "a5c6e578",
+      "segments": [
+        "Maybe this is how people slip outside the bounds of normal."
+      ]
+    },
+    {
+      "id": "aaef28d3",
+      "segments": [
+        "A path we descended in a company of hundreds."
+      ]
+    },
+    {
+      "id": "a30c84c6",
+      "segments": [
+        "I didn't survive because I was anyone special among them. ",
+        "Someone drew one lot out of a hundred, and it just happened to be me."
+      ]
+    },
+    {
+      "id": "28bdfe68",
+      "segments": [
+        "And the rope of hope I went to such lengths to grasp and climb is made of slime that simply slumps and falls apart."
+      ]
+    },
+    {
+      "id": "7c5d0f3e",
+      "segments": [
+        "What am I supposed to do? How can I ever repay the comrades who died?"
+      ]
+    },
+    {
+      "id": "1f9a5bca",
+      "segments": [
+        "The one person I chose to save―the Hero―was already a corpse long ago, having given up on saving the world. ",
+        "And their brain is filled with clear blue slime."
+      ]
+    },
+    {
+      "id": "e1472dd5",
+      "segments": [
+        "No matter how much I think, my thoughts never reach the light. ",
+        "It's like swimming for the surface from the deep sea, only for the sunlight to keep drifting farther away."
+      ]
+    },
+    {
+      "id": "4d423763",
+      "segments": [
+        "\"...<wave a=0.4>(glance)</wave>\""
+      ]
+    },
+    {
+      "id": "5345fdf",
+      "segments": [
+        "\"...<wave a=0.4>(glance, glance, glance, glance)</wave>\""
+      ]
+    },
+    {
+      "id": "9cda8996",
+      "segments": [
+        "The Hero keeps looking over at me. Every now and then, they even spin their whole body around."
+      ]
+    },
+    {
+      "id": "15ffbc3a",
+      "segments": [
+        "They keep peeking at me with jerky, unnatural motions that defy all reason, as if they ought to be making some unearthly clunking noise."
+      ]
+    },
+    {
+      "id": "e3b2b349",
+      "segments": [
+        "If they just want to look at me, couldn't they just turn their neck, or glance back over their shoulder, or something?"
+      ]
+    },
+    {
+      "id": "367d3e5e",
+      "segments": [
+        "\"Um, you're making some, uh... really wild movements there.\""
+      ]
+    },
+    {
+      "id": "9b8152ef",
+      "segments": [
+        "So they're actually aware they're making wild movements. Okay then."
+      ]
+    },
+    {
+      "id": "7710d9cc",
+      "segments": [
+        "If they're trying to tell me something, is there any way I can find out what it is?"
+      ]
+    },
+    {
+      "id": "2e69b6a0",
+      "segments": [
+        "\"Um, is there... something you need?\""
+      ]
+    },
+    {
+      "id": "8bf5e924",
+      "segments": [
+        "<bounce a=0.2><size=130%>\"YES!!!!!!!!!!!!!!!!!!!!\"</size></bounce>"
+      ]
+    },
+    {
+      "id": "b6cb7ba5",
+      "segments": [
+        "<bounce a=0.4><size=150%>\"Yes!!!! YES!!!!!! YES!!!!!!!!! Yes yes yes yes!!!!!!!\"</size></bounce>"
+      ]
+    },
+    {
+      "id": "44c88b91",
+      "segments": [
+        "Well, one thing's clear―they definitely have something to tell me. ",
+        "The problem is, we have no way to actually get it across. What am I supposed to do?"
+      ]
+    },
+    {
+      "id": "dd3a28e5",
+      "segments": [
+        "I rack my brains for a moment before it hits me, and I pull out paper and a pen. ",
+        "Mapping your route is essential in the Labyrinth, so naturally they're standard gear in any exploration pack."
+      ]
+    },
+    {
+      "id": "1e1428b6",
+      "segments": [
+        "Even if they can only say \"yes\" and \"no\" out loud... ",
+        "maybe they can get their point across with writing, or a drawing?"
+      ]
+    },
+    {
+      "id": "2b5a425",
+      "segments": [
+        "\"Hero, please put what you want to tell me on this.\""
+      ]
+    },
+    {
+      "id": "d0c16d4c",
+      "segments": [
+        "I hand them the paper and pen. They seem to have at least basic intelligence, and it's not like they can't understand speech at all."
+      ]
+    },
+    {
+      "id": "263d8f37",
+      "segments": [
+        "Then maybe only being able to say \"yes\" and \"no\" is due to something else― ",
+        "some kind of... slime-related reason."
+      ]
+    },
+    {
+      "id": "d82c1709",
+      "segments": [
+        "They take the paper, nod, and start writing on it. ",
+        "With this, I might manage to grasp at least a shred of what the Hero is trying to say."
+      ]
+    },
+    {
+      "id": "808fdaa5",
+      "segments": [
+        "\"Oh, looks like you're done. Let's see...\""
+      ]
+    },
+    {
+      "id": "e6e48b6",
+      "en_text": "I watch the Hero eagerly,"
+    },
+    {
+      "id": "63b6a080",
+      "en_text": " and with a beaming smile, they flip around the paper they've been writing on."
+    },
+    {
+      "id": "6ef0e917",
+      "segments": [
+        "...Well, I certainly knew things wouldn't go that smoothly."
+      ]
+    },
+    {
+      "id": "7e66a223",
+      "segments": [
+        "I let out a sigh, and it breaks into bubbles that gurgle upward."
+      ]
+    },
+    {
+      "id": "cafb43",
+      "note": "Perspective shifts to the Hero/slime rendered in all-hiragana, spaced-out text, evoking classic 8-bit JRPG message windows to convey its simple, game-like cognition."
+    },
+    {
+      "id": "50222fa7",
+      "segments": [
+        "{TranslateCharacterName(\"player\")} ",
+        "spoke to me."
+      ]
+    },
+    {
+      "id": "a1c04911",
+      "en_text": "Yes"
+    },
+    {
+      "id": "4e60b29f",
+      "en_text": "No"
+    },
+    {
+      "id": "657898a",
+      "segments": [
+        null,
+        null,
+        "troubled."
+      ]
+    },
+    {
+      "id": "e3bb0199",
+      "segments": [
+        null,
+        null,
+        "you say it, ",
+        "that doesn't ",
+        "really ",
+        "help.\""
+      ]
+    },
+    {
+      "id": "d4a9858c",
+      "segments": [
+        "{TranslateCharacterName(\"player\")} ",
+        "is ",
+        "smiling."
+      ]
+    },
+    {
+      "id": "31ae1e59",
+      "segments": [
+        "Handed ",
+        "a moss ball ",
+        null,
+        null,
+        null
+      ],
+      "note": "The Japanese wording (kokedama, moss ball) ― the dungeon moss the Hero eats and offers as medicine or a gift."
+    },
+    {
+      "id": "c5498949",
+      "segments": [
+        "{TranslateCharacterName(\"player\")} ",
+        "is ",
+        "making a ",
+        "sour ",
+        "face..."
+      ]
+    },
+    {
+      "id": "cbe93c7b",
+      "segments": [
+        "Looks like ",
+        "I got ",
+        "something ",
+        "wrong."
+      ]
+    },
+    {
+      "id": "ef0f93c3",
+      "segments": [
+        "I am ",
+        "reflected ",
+        "in the ",
+        "water."
+      ]
+    },
+    {
+      "id": "4939e4ab",
+      "segments": [
+        null,
+        "nodded",
+        null
+      ]
+    },
+    {
+      "id": "7ff09d6f",
+      "segments": [
+        "\"Well then...\""
+      ]
+    },
+    {
+      "id": "85724da2",
+      "segments": [
+        null,
+        "...",
+        null
+      ]
+    },
+    {
+      "id": "3632ff9d",
+      "segments": [
+        null,
+        "fell ",
+        "silent."
+      ]
+    },
+    {
+      "id": "cd4af9a",
+      "segments": [
+        "Maybe ",
+        "I got ",
+        "something wrong."
+      ]
+    },
+    {
+      "id": "ef0f93c3#1",
+      "segments": [
+        "I am ",
+        "reflected ",
+        "in the ",
+        "water."
+      ]
+    },
+    {
+      "id": "f2f2c71f",
+      "segments": [
+        null,
+        "am not ",
+        "bad."
+      ],
+      "note": "The Japanese wording ('I am not bad') paired with 'I am a slime' subtly echoes the classic JRPG 'I'm not a bad slime' trope."
+    },
+    {
+      "id": "2de44919",
+      "segments": [
+        "Not ",
+        "me, ",
+        "anyway."
+      ]
+    },
+    {
+      "id": "654a3e70",
+      "segments": [
+        null,
+        "{TranslateCharacterName(\"player\")}, ",
+        "I ",
+        "must be ",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "4a12a936",
+      "segments": [
+        null,
+        null,
+        "clouded ",
+        "over ",
+        "deeply."
+      ]
+    },
+    {
+      "id": "99708c27",
+      "segments": [
+        "\"I thought so.\""
+      ]
+    },
+    {
+      "id": "2bb1ac6e",
+      "segments": [
+        null,
+        "looks ",
+        "relieved."
+      ]
+    },
+    {
+      "id": "9be56a3a",
+      "segments": [
+        "Looks like ",
+        "I picked ",
+        "the right ",
+        "answer."
+      ]
+    },
+    {
+      "id": "ef0f93c3#2",
+      "segments": [
+        "I am ",
+        "reflected ",
+        "in the ",
+        "water."
+      ]
+    },
+    {
+      "id": "f9e719a3",
+      "segments": [
+        null,
+        "welled ",
+        null
+      ]
+    },
+    {
+      "id": "998c4823",
+      "segments": [
+        "My modest little exchange with the Hero comes to an end."
+      ]
+    },
+    {
+      "id": "c6d71091",
+      "segments": [
+        "I can't help wishing this Hero could hold even a little more of a conversation."
+      ]
+    },
+    {
+      "id": "a584f2ab",
+      "segments": [
+        "All they can do is answer \"yes\" or \"no\"―and \"fight.\""
+      ],
+      "note": "The Japanese wording is written in hiragana rather than kanji, referencing the classic JRPG 'Fight' battle command."
+    },
+    {
+      "id": "b0262551",
+      "segments": [
+        "Since their staple food seems to be moss, they're probably not a carnivorous slime, at least."
+      ]
+    },
+    {
+      "id": "9fb3eb21",
+      "segments": [
+        "Even so, thinking about what lies ahead for this world makes my head spin."
+      ]
+    },
+    {
+      "id": "1b208975",
+      "segments": [
+        "I'd come into this Labyrinth looking for hope."
+      ]
+    },
+    {
+      "id": "3db395d",
+      "segments": [
+        "Yet all I managed to pick up was a counterfeit hope―nothing but the Hero's corpse."
+      ]
+    },
+    {
+      "id": "c08fb6f3",
+      "segments": [
+        "Before I realize it, the Hero is holding my hand and shaking their head."
+      ]
+    },
+    {
+      "id": "c96e37e6",
+      "segments": [
+        "Come to think of it, they were like this even before we entered the Labyrinth. ",
+        "Whenever I was feeling down, they'd take my hand like this to cheer me up."
+      ]
+    },
+    {
+      "id": "28ae0a30",
+      "segments": [
+        "The heroes of storybooks, the protagonists of legends― ",
+        "they're always people of few words, overcoming every trial, striking down their foes, and pressing onward."
+      ]
+    },
+    {
+      "id": "dbafe2af",
+      "segments": [
+        "I remember thinking as a child: how could anyone ever know what's really in the heart of someone like that?"
+      ]
+    },
+    {
+      "id": "da476e8e",
+      "segments": [
+        "Maybe they're just a butcher who revels in cutting down foes."
+      ]
+    },
+    {
+      "id": "2d4c06ed",
+      "segments": [
+        "Or maybe regret piles up inside them with every enemy they kill."
+      ]
+    },
+    {
+      "id": "877e124b",
+      "segments": [
+        "Or maybe they're secretly in love with one of the companions traveling beside them."
+      ]
+    },
+    {
+      "id": "f889c404",
+      "segments": [
+        "People took the tales of distant heroes they never truly knew, painted them in whatever colors they pleased, and spread them far and wide."
+      ]
+    },
+    {
+      "id": "fe35a0b3",
+      "segments": [
+        "Only now do I realize how selfish, carefree, and enjoyable that used to be."
+      ]
+    },
+    {
+      "id": "c3f284d1",
+      "segments": [
+        "The Hero who was supposed to save this world piled up nothing but despair, and died."
+      ]
+    },
+    {
+      "id": "fb1c9559",
+      "segments": [
+        "And as for the heart of the thing calling itself the Hero inside the body left behind― ",
+        "I have to paint it in carefully, without getting the colors wrong."
+      ]
+    },
+    {
+      "id": "1d665a1a",
+      "segments": [
+        "I draw a deep breath, then let it out. ",
+        "By all appearances we're underwater, yet no water rushes into my mouth. ",
+        "Even so, my breath turns to bubbles, rises, and vanishes."
+      ]
+    },
+    {
+      "id": "cee2431b",
+      "segments": [
+        "Without exchanging words, there's no way to know what's inside someone's heart. ",
+        "Yet down in this sea, even a sigh turns to bubbles and disappears."
+      ]
+    },
+    {
+      "id": "eac718f",
+      "segments": [
+        "\"Thank you. ",
+        "...Shall we go?\""
+      ]
+    },
+    {
+      "id": "56a473a",
+      "segments": [
+        "This deep blue Labyrinth leaves my heart swaying, whether I want it to or not."
+      ]
+    },
+    {
+      "id": "40824b9d",
+      "segments": [
+        "The dim seabed stretches on into the distance, terrifyingly vast, as if pulling me in to swallow me whole."
+      ]
+    },
+    {
+      "id": "7056a4c0",
+      "segments": [
+        "The real Hero died long ago, tossing aside even their own role. ",
+        "So then―who on earth is supposed to save this world?"
+      ]
+    },
+    {
+      "id": "d3540ef9",
+      "segments": [
+        "That loneliness I once felt―the feeling of being the only person left in the world― ",
+        "these ocean depths seem to dredge it all back up."
+      ]
+    },
+    {
+      "id": "bbf9dcbb",
+      "segments": [
+        "\"This is a shipwreck... ",
+        "isn't it?\""
+      ]
+    },
+    {
+      "id": "eb8e7a17",
+      "segments": [
+        "A ship that once set out under fair winds and full sails now lies sunk on the ocean floor, quietly rotting away."
+      ]
+    },
+    {
+      "id": "7dc9a31f",
+      "segments": [
+        "When I smash open a nearby chest, no treasure spills out―just a mountain of books."
+      ]
+    },
+    {
+      "id": "9e4e3c8c",
+      "segments": [
+        "I pick up a few of them and lightly wipe their covers."
+      ]
+    },
+    {
+      "id": "4f7cb8b4",
+      "segments": [
+        "They range from storybooks for little kids to grimoires whose contents I can't make sense of at all."
+      ]
+    },
+    {
+      "id": "2c9b62d1",
+      "segments": [
+        "\"These are... ",
+        "the books the Dropout has read up until now... ",
+        "I guess?\""
+      ]
+    },
+    {
+      "id": "ef79be94",
+      "segments": [
+        "This must be the Dropout's shattered ambitions given form. ",
+        "Staring at the broken mast that will never sail the open sea again, I can't help thinking so."
+      ]
+    },
+    {
+      "id": "8b80b0aa",
+      "segments": [
+        null,
+        "Shall we go?\""
+      ]
+    },
+    {
+      "id": "82e25cda",
+      "segments": [
+        "This doesn't feel like a place we should linger in."
+      ]
+    },
+    {
+      "id": "90629995",
+      "segments": [
+        "Because this must be somewhere deep and private in a person's heart. ",
+        "I call out to the Hero, who as usual is smashing every chest in sight, and turn to leave."
+      ]
+    },
+    {
+      "id": "b840f6e5",
+      "segments": [
+        "\"Did you find something that might be a clue?\""
+      ]
+    },
+    {
+      "id": "82afb5a2",
+      "segments": [
+        "I look down at what the Hero is holding as they bounce up and down to get my attention―it's a remarkably famous, commonplace book."
+      ]
+    },
+    {
+      "id": "4e328df",
+      "segments": [
+        "The Demon King descends upon the world, and countless people sink into despair."
+      ]
+    },
+    {
+      "id": "ab988de3",
+      "segments": [
+        "Into that world appears a Hero to save them all. ",
+        "It's an ordinary sort of story―yet one that still draws the longing and admiration of so many."
+      ]
+    },
+    {
+      "id": "17341ea9",
+      "segments": [
+        "Warm, gentle memories from long ago rise to the surface, and a smile slips across my face."
+      ]
+    },
+    {
+      "id": "9dcd9e16",
+      "segments": [
+        "\"That brings back memories. I used to read this all the time.\""
+      ]
+    },
+    {
+      "id": "f8beb2a",
+      "segments": [
+        "On the way to defeating the Demon King, the Hero journeys across the land, vanquishing mighty foes and freeing those held captive. ",
+        "In a dying world, people lose their compassion for one another."
+      ]
+    },
+    {
+      "id": "a608fea1",
+      "segments": [
+        "Instead of striving for everyone's future, they pour everything into simply surviving today for themselves."
+      ]
+    },
+    {
+      "id": "33ac56c9",
+      "segments": [
+        "To such a world, the Hero sacrifices themselves to teach people what it means to care for and love others."
+      ]
+    },
+    {
+      "id": "6379faca",
+      "segments": [
+        "\"...I wonder if the Dropout read this book too...\""
+      ]
+    },
+    {
+      "id": "66c8db4d",
+      "segments": [
+        "As if waiting for the very moment I sink into thought, the shipwreck's hull is smashed clean through."
+      ]
+    },
+    {
+      "id": "ba6bbc",
+      "segments": [
+        "Half dragon, half fish, the monster lets out a crackling, rattling cry straight at us."
+      ]
+    },
+    {
+      "id": "8cc57f13",
+      "segments": [
+        "My lips draw back in a sharp grimace as every hair on my body stands on end. It's a formidable foe."
+      ]
+    },
+    {
+      "id": "db0bbff8",
+      "segments": [
+        "I don't even want to imagine those clashing teeth shredding my body to bits and swallowing me whole."
+      ]
+    },
+    {
+      "id": "f10e5862",
+      "segments": [
+        "\"...Hero, let's run! There's no way we can fight that thing!\""
+      ]
+    },
+    {
+      "id": "3175e41",
+      "segments": [
+        "On pure instinct, I hurl the book in my hand at it and bolt―while in stark contrast, the Hero sprints desperately straight toward the monster."
+      ]
+    },
+    {
+      "id": "309d2ba",
+      "segments": [
+        "Right in front of the shrieking, thrashing beast, the Hero reaches out desperately for the book tumbling through the water."
+      ]
+    },
+    {
+      "id": "14c81758",
+      "segments": [
+        "\"Hero, what are you doing?! Hurry, let's get out of here!\""
+      ]
+    },
+    {
+      "id": "de98b64d",
+      "segments": [
+        "Just shy of catching it, their hand knocks the book aside. ",
+        "A gaping maw of body-crushing fangs tears straight through the space where they had just been."
+      ]
+    }
+  ]
+}

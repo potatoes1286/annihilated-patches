@@ -1,0 +1,934 @@
+{
+  "chunk_name": "scenario_warrior3_03",
+  "entries": [
+    {
+      "id": "c1255ec5",
+      "segments": [
+        null,
+        null,
+        "I'm glad you made it this far.\""
+      ]
+    },
+    {
+      "id": "f6964439",
+      "segments": [
+        "\"If you're gonna try recruiting someone, you could've at least made the trip here a little smoother.\""
+      ]
+    },
+    {
+      "id": "37a2d548",
+      "segments": [
+        "\"Haha, my bad. ",
+        "Even if I can change how the Labyrinth looks, I can't change everything about it.\""
+      ]
+    },
+    {
+      "id": "def844f8",
+      "segments": [
+        null,
+        "To the point that even sights I never wanted end up taking shape.\""
+      ]
+    },
+    {
+      "id": "96fdfaba",
+      "segments": [
+        "\"If I could change everything, I could turn you two into fish as well. ",
+        "But I haven't done that, have I?\""
+      ]
+    },
+    {
+      "id": "523a9d68",
+      "segments": [
+        "\"Now then... ",
+        "No more putting it off. Have you decided on your answer?\""
+      ]
+    },
+    {
+      "id": "d7ccbdce",
+      "segments": [
+        "\"Before I give you my answer, there's one thing I want to confirm.\""
+      ]
+    },
+    {
+      "id": "5c6b315b",
+      "segments": [
+        "\"You're one of the people responsible for the deaths of my comrades, aren't you?\""
+      ]
+    },
+    {
+      "id": "eecc7049",
+      "segments": [
+        "\"And yet, you're trying to recruit me as your Hero.\""
+      ]
+    },
+    {
+      "id": "e83b437b",
+      "segments": [
+        null,
+        "If you're on the side of ordinary people, then why didn't you save us?\""
+      ]
+    },
+    {
+      "id": "d0483fe",
+      "segments": [
+        "\"Yeah, seriously. If you really wanted {SoldierEnHim} on your side, you could've at least tried to save the rescue squad.\""
+      ]
+    },
+    {
+      "id": "b9f2f403",
+      "segments": [
+        "\"Since you didn't... ",
+        "you're just making crap up to trick {SoldierEnHim}, aren't ya? Well?\""
+      ]
+    },
+    {
+      "id": "8592e1f4",
+      "segments": [
+        "\"Fair enough―that's a reasonable question. ",
+        "First, let me shut down the Warrior's claim: I'm dead serious.\""
+      ]
+    },
+    {
+      "id": "d304dc10",
+      "segments": [
+        "\"I genuinely want to become the new Hero's Party and save the world, and there wasn't a single lie in my invitation to you.\""
+      ]
+    },
+    {
+      "id": "57926433",
+      "segments": [
+        "\"The sunken ship... ",
+        "you saw what used to be my room, didn't you? This has been my deepest wish.\""
+      ]
+    },
+    {
+      "id": "c7038f53",
+      "en_text": "The book of the Hero's story I saw in the sunken ship."
+    },
+    {
+      "id": "4072f43a",
+      "en_text": " I recall its soot-stained cover, and the distant light where that ship was meant to sail."
+    },
+    {
+      "id": "4577f7bf",
+      "en_text": " If the Dropout looks up, that light is still right there, even now."
+    },
+    {
+      "id": "9e9651ab",
+      "segments": [
+        null,
+        "Still, as the Warrior said, it's a fact that I didn't save you all.\""
+      ]
+    },
+    {
+      "id": "9c3c18de",
+      "segments": [
+        "\"Though that's only natural, isn't it?",
+        " The fact is, your side and ours were enemies.\""
+      ]
+    },
+    {
+      "id": "e32a2905",
+      "segments": [
+        "\"Of course we were―we despise the Hero's Party.",
+        " What reason did we have to save the people rushing in to rescue them?\""
+      ]
+    },
+    {
+      "id": "2fb2d53c",
+      "segments": [
+        "\"Even so, none of us tried to stop your rescue mission. Every single member of the search squad died to traps already in the Labyrinth and ordinary monsters, didn't they?\""
+      ]
+    },
+    {
+      "id": "f20157f3",
+      "segments": [
+        "\"The Labyrinth you saw on the way in hadn't warped into what it is now, had it?\""
+      ]
+    },
+    {
+      "id": "51e103cc",
+      "segments": [
+        "\"That was the least we could offer―",
+        "a bit of courtesy between fellow ordinary people.\""
+      ],
+      "note": "The Japanese wording (giri) denotes a sense of honor or social obligation among peers—here, the bare minimum respect owed from one ordinary person to another."
+    },
+    {
+      "id": "56c67963",
+      "segments": [
+        "\"If I'd used the unknown power of a 'curse' to trample you all, I'd have become no different from the Hero's Party―looking down on ordinary people and swinging power around.\""
+      ]
+    },
+    {
+      "id": "c827ded6",
+      "segments": [
+        null,
+        "And if I had, you'd obviously be dead too. Far more easily than now.\""
+      ]
+    },
+    {
+      "id": "3767a5b0",
+      "segments": [
+        "\"That's my side of it, more or less.\""
+      ]
+    },
+    {
+      "id": "60225433",
+      "segments": [
+        null,
+        "Well, I guess the logic holds up.\""
+      ]
+    },
+    {
+      "id": "16964e80",
+      "segments": [
+        "Maybe the logic really does hold up."
+      ]
+    },
+    {
+      "id": "493f693d",
+      "segments": [
+        "Just as I hold no small grudge against them, they hold one of their own against the Hero's Party."
+      ]
+    },
+    {
+      "id": "a1e18770",
+      "segments": [
+        "There's no denying they had no reason to save the people who came to rescue them."
+      ]
+    },
+    {
+      "id": "56961dba",
+      "segments": [
+        "No matter how much we think this over, argue, and talk in circles, ",
+        "we'll probably never reach an answer."
+      ],
+      "note": "The Japanese wording alludes to the Japanese wording (mizukakeron, lit. 'splashing water on each other'), an idiom for a fruitless back-and-forth argument, while subtly echoing the undersea setting."
+    },
+    {
+      "id": "7df9f7bf",
+      "segments": [
+        "...",
+        "So, yes."
+      ]
+    },
+    {
+      "id": "b72d19ca",
+      "segments": [
+        "\"Now that we've all said our piece, ",
+        "I want you to make your choice.\""
+      ]
+    },
+    {
+      "id": "cfbaa310",
+      "segments": [
+        "In the end, I'm the only one who can choose."
+      ]
+    },
+    {
+      "id": "cbbafd3a",
+      "en_text": "Just as I chose before the Dropout at the very beginning,"
+    },
+    {
+      "id": "f42933c7",
+      "en_text": " and just as I chose before the Villainess."
+    },
+    {
+      "id": "44d773b7",
+      "segments": [
+        "\"Let me ask you again. Will you join us and form a new Hero's Party?\""
+      ]
+    },
+    {
+      "id": "687fa5e9",
+      "segments": [
+        "\"And defeat the Demon King with us? ",
+        "If you say yes, I'll let go of my grudge, too.\""
+      ]
+    },
+    {
+      "id": "329feebb",
+      "en_text": "Refuse"
+    },
+    {
+      "id": "92c9dc33",
+      "en_text": "Abandon rescuing the Hero's Party and defeat the Demon King with the Dropout"
+    },
+    {
+      "id": "6927bb6e",
+      "segments": [
+        null,
+        "I still can't accept that.\""
+      ]
+    },
+    {
+      "id": "c77a0549",
+      "segments": [
+        "\"I'm part of the Hero's Party rescue squad. I came here to save the Warrior.\""
+      ]
+    },
+    {
+      "id": "c337955d",
+      "segments": [
+        "\"As the only one left, I want to see the rescue squad's wishes through―and fulfill our duty.\""
+      ]
+    },
+    {
+      "id": "79127e40",
+      "segments": [
+        "\"Our duty is to bring back this world's hope.\""
+      ]
+    },
+    {
+      "id": "136d90af",
+      "segments": [
+        null,
+        "And that's why I can't let go of my grudge against you.\""
+      ]
+    },
+    {
+      "id": "4346ede5",
+      "segments": [
+        "\"Even if we're gonna take down the Demon King, why not just do it with me?\""
+      ]
+    },
+    {
+      "id": "b82f6751",
+      "segments": [
+        "\"No need to make a new Hero's Party―just join the original one instead. Simple as that, right?\""
+      ]
+    },
+    {
+      "id": "5917e45d",
+      "segments": [
+        null,
+        "It's because we can't do that that I want to form a new party.\""
+      ]
+    },
+    {
+      "id": "7b192c1c",
+      "segments": [
+        "\"Don't you get it? We hate you people. We can't just swallow that for the sake of some goal.\""
+      ]
+    },
+    {
+      "id": "37e25cf3",
+      "segments": [
+        "\"That's why you people piss me off―acting all saintly, living life all bright, happy, and full of energy.\""
+      ],
+      "note": "The Japanese wording ('bright, fun, and full of energy') is a stock Japanese school/club-motto triad used mockingly here."
+    },
+    {
+      "id": "3c9f01c",
+      "segments": [
+        "\"I already told ya. I'm not doing it 'cause it's fun―I just happened to be able to do it.\""
+      ]
+    },
+    {
+      "id": "95d0efce",
+      "segments": [
+        "\"That's what I'm calling a luxury!",
+        " I wanted to be ",
+        "a Hero―",
+        "someone special!\""
+      ]
+    },
+    {
+      "id": "149baa52",
+      "segments": [
+        "\"All of it was blocked by the limits on what I could even wish for, ",
+        "by innate talent, ",
+        "by nothing but things I couldn't choose―and it never came true.\""
+      ]
+    },
+    {
+      "id": "ebf1921c",
+      "segments": [
+        "\"I―we did the best we could in our own way,",
+        " fighting desperately for what we wished for.\""
+      ]
+    },
+    {
+      "id": "7b88a876",
+      "segments": [
+        "\"And yet, ",
+        "you people...\""
+      ]
+    },
+    {
+      "id": "8b9e7aa5",
+      "segments": [
+        "An anguished cry, and words of bitter resentment."
+      ]
+    },
+    {
+      "id": "546794ed",
+      "segments": [
+        "All of it must be resentment aimed at someone already standing in the place they longed to reach."
+      ]
+    },
+    {
+      "id": "ef5761b0",
+      "segments": [
+        "The resentment of someone who can't accept their station in life, and never stops struggling against it."
+      ]
+    },
+    {
+      "id": "71b95c1",
+      "segments": [
+        "\"I won't deny I've longed for it, too.",
+        " But I could never be that arrogant.\""
+      ]
+    },
+    {
+      "id": "9a1c232d",
+      "segments": [
+        "Just a little, the sight of them felt dazzling to me."
+      ]
+    },
+    {
+      "id": "b0038039",
+      "segments": [
+        "In the end, I never chose to reach beyond my station―never chose to aim to be a Hero."
+      ]
+    },
+    {
+      "id": "5c768ee3",
+      "segments": [
+        "Because I truly chose to fulfill my own role―to do only what I had to do."
+      ]
+    },
+    {
+      "id": "99fe34d4",
+      "segments": [
+        "\"Ah, ",
+        "forget it―I'm done!\""
+      ]
+    },
+    {
+      "id": "e1f5b243",
+      "segments": [
+        "\"I knew it myself all along.\""
+      ]
+    },
+    {
+      "id": "5966af69",
+      "segments": [
+        "\"Even if you'd taken me up on it, there's no going back to how things were.\""
+      ]
+    },
+    {
+      "id": "be003288",
+      "segments": [
+        "\"Two of the members I had in mind for my new Hero's Party",
+        " have already been struck down by the two of you, after all.\""
+      ]
+    },
+    {
+      "id": "f204cc21",
+      "segments": [
+        null,
+        "<B>To hell with all of it.\"</B>"
+      ]
+    },
+    {
+      "id": "b4899fe0",
+      "segments": [
+        "\"I'm just going to smash the bastards I can't stand. ",
+        "For the two of them, too―no matter what.\""
+      ]
+    },
+    {
+      "id": "beb386c2",
+      "segments": [
+        "<shake a=0.5 d=2><size=125%><B>\"They were my comrades!\"</B></size></shake>"
+      ]
+    },
+    {
+      "id": "bceac9c8",
+      "segments": [
+        "<shake a=0.5 d=2.25><B>\"In a ruined life with no one by my side! Branded a Dropout, with nowhere to go, no place to belong, nothing to my name!\"</B></shake>"
+      ]
+    },
+    {
+      "id": "6be0103b",
+      "segments": [
+        "<shake a=0.5 d=2.5>\"In the middle of all that, ",
+        "they were the comrades ",
+        "I finally found.\"</shake>"
+      ]
+    },
+    {
+      "id": "2b3387c6",
+      "segments": [
+        "<shake a=0.5 d=2.75>\"I resent you, ",
+        "ah, ",
+        "how I hate you.\"</shake>"
+      ]
+    },
+    {
+      "id": "ac7cbccc",
+      "segments": [
+        "\"Now that's a better look on ya.\""
+      ]
+    },
+    {
+      "id": "5c4ef99c",
+      "segments": [
+        "\"If we're gonna fight and put you down anyway, I'd rather face someone baring their true feelings.\""
+      ]
+    },
+    {
+      "id": "cf1c1600",
+      "segments": [
+        "\"Let's go, {TranslateCharacterName(\"player\")}.\""
+      ]
+    },
+    {
+      "id": "56c08ee",
+      "segments": [
+        null,
+        "I see. ",
+        "If that's your choice... ",
+        "then I won't say ",
+        "a word.\""
+      ]
+    },
+    {
+      "id": "7c5deb37",
+      "segments": [
+        "\"You're taking this much more calmly than I expected.\""
+      ]
+    },
+    {
+      "id": "7a0c8dff",
+      "segments": [
+        "\"Everyone's got ",
+        "the right to choose, after all.\""
+      ]
+    },
+    {
+      "id": "bcc67788",
+      "segments": [
+        null,
+        "No. ",
+        "I just hope ",
+        "everyone does.\""
+      ]
+    },
+    {
+      "id": "c2183dac",
+      "segments": [
+        null,
+        "Lost... ",
+        "I lost, huh...\""
+      ]
+    },
+    {
+      "id": "3f6f1b5f",
+      "segments": [
+        "\"I really can't stand you Hero's Party types, after all.\""
+      ]
+    },
+    {
+      "id": "fd251cb",
+      "segments": [
+        "\"Even the power of the 'curse' we finally got our hands on―you still end up mastering it anyway.\""
+      ]
+    },
+    {
+      "id": "ab7ec94b",
+      "segments": [
+        "\"Hey. Don't go talking like you can't see straight.\""
+      ]
+    },
+    {
+      "id": "a45bad52",
+      "segments": [
+        "\"The one you lost to was {SoldierEnHim}, plain and simple. The very person you wanted to recruit.\""
+      ]
+    },
+    {
+      "id": "362dca6d",
+      "segments": [
+        null,
+        "At least half of that was the Warrior's... ",
+        null
+      ]
+    },
+    {
+      "id": "62e8ca31",
+      "segments": [
+        "\"You're right. In the end, the Warrior and I were equals. ",
+        null
+      ]
+    },
+    {
+      "id": "c699bb84",
+      "segments": [
+        "\"The Warrior ",
+        "isn't someone special ",
+        "anymore, either.\""
+      ]
+    },
+    {
+      "id": "f340227a",
+      "segments": [
+        null,
+        "You're right. I lost...\""
+      ]
+    },
+    {
+      "id": "d615724f",
+      "segments": [
+        null,
+        null,
+        "this is goodbye.\""
+      ]
+    },
+    {
+      "id": "7de9df97",
+      "segments": [
+        "\"Got any ",
+        null
+      ]
+    },
+    {
+      "id": "3404606",
+      "segments": [
+        "\"I don't think what I did was wrong.\""
+      ]
+    },
+    {
+      "id": "93efd697",
+      "segments": [
+        "\"Even if my methods got a failing grade, I don't think the answer I reached was wrong.\""
+      ],
+      "note": "The Japanese wording ('even if I failed as a process') plays on the Japanese wording ('failing a grade/exam'), the root of Dropout's title."
+    },
+    {
+      "id": "ccf9fd1d",
+      "segments": [
+        null,
+        "Still, I'm not clinging on hard enough to keep thrashing around pathetically...\""
+      ]
+    },
+    {
+      "id": "acf1d515",
+      "segments": [
+        null,
+        "I could never have.\""
+      ]
+    },
+    {
+      "id": "ef11a035",
+      "segments": [
+        "\"If you're doing this to me, ",
+        "then you did the same to the other two, didn't you?\""
+      ]
+    },
+    {
+      "id": "1ef108f1",
+      "segments": [
+        "I think back on the two I killed for the sake of my own convictions. ",
+        "I can't let go of my grudge―just as I said. ",
+        "I can never forgive them for the deaths of my comrades."
+      ]
+    },
+    {
+      "id": "93c3441a",
+      "segments": [
+        "Yet surely, the Dropout feels the exact same way."
+      ]
+    },
+    {
+      "id": "84f92d8e",
+      "segments": [
+        "Even if I had chosen to stand beside them, that pain would probably never have gone away."
+      ]
+    },
+    {
+      "id": "4eb68a65",
+      "segments": [
+        "If I want to erase it, this really is the best way after all."
+      ]
+    },
+    {
+      "id": "15df8cd3",
+      "segments": [
+        null,
+        "Make it quick.\""
+      ]
+    },
+    {
+      "id": "953a580e",
+      "segments": [
+        "\"You got it.\""
+      ]
+    },
+    {
+      "id": "888232d2",
+      "segments": [
+        "The crimson blooming through the sea looked a little like a jellyfish. ",
+        "Drifting upward, it reached toward the bright sunlight―"
+      ]
+    },
+    {
+      "id": "77cb77d9",
+      "segments": [
+        "only to drop onto the cold ground the moment the curse-warped scenery returned to normal. ",
+        "After that, it simply trickled slowly away, until nothing was left."
+      ]
+    },
+    {
+      "id": "1326ed9d",
+      "segments": [
+        "\"You're leaving this one to me too, alright?\""
+      ]
+    },
+    {
+      "id": "3f6477c2",
+      "segments": [
+        "\"I just can't bring myself to hate ya.\""
+      ]
+    },
+    {
+      "id": "3886e921",
+      "segments": [
+        "\"Yeah, I'm not gonna kill you after all.\""
+      ]
+    },
+    {
+      "id": "5d136b9f",
+      "segments": [
+        null,
+        "Walking around with the face of a cold warrior ",
+        "who cuts people down without mercy.\""
+      ]
+    },
+    {
+      "id": "769c91f",
+      "segments": [
+        "\"Turns out, ",
+        "you really don't like killing people after all.\""
+      ]
+    },
+    {
+      "id": "4eba87b1",
+      "segments": [
+        "Now that they mention it, maybe that really is true."
+      ]
+    },
+    {
+      "id": "1199148a",
+      "segments": [
+        "Up until now, I've left every one of these choices to the Warrior."
+      ]
+    },
+    {
+      "id": "98fbdd55",
+      "segments": [
+        "Yet every single time, he's found some excuse or another to choose not to kill them."
+      ]
+    },
+    {
+      "id": "b1a8d373",
+      "segments": [
+        "Even this time, with someone he barely has any history with. Even now."
+      ]
+    },
+    {
+      "id": "1fb357e6",
+      "segments": [
+        "\"You've got 'thank goodness' written all over your face.\""
+      ]
+    },
+    {
+      "id": "54322096",
+      "segments": [
+        "\"Dolls don't have expressions. Besides―\""
+      ]
+    },
+    {
+      "id": "fd771cd9",
+      "segments": [
+        "\"Not many folks out there actually want to go around killing people.\""
+      ]
+    },
+    {
+      "id": "161e2742",
+      "segments": [
+        "\"If someone says they really want somebody dead, I'll do it. ",
+        "But...\""
+      ]
+    },
+    {
+      "id": "b888f48a",
+      "segments": [
+        null,
+        "That's all there is to it.\""
+      ]
+    },
+    {
+      "id": "77384ec4",
+      "segments": [
+        "\"Is that right? Then I suppose I'll take you up on your kindness.\""
+      ]
+    },
+    {
+      "id": "12766cfc",
+      "segments": [
+        "The Dropout simply sinks into the water."
+      ]
+    },
+    {
+      "id": "9393be9a",
+      "segments": [
+        "\"Well then, ",
+        null
+      ]
+    },
+    {
+      "id": "38c20230",
+      "segments": [
+        "Just like before, leaving them behind still breathing."
+      ]
+    },
+    {
+      "id": "40a1e7b1",
+      "segments": [
+        "Leaving the Labyrinth shaped by their feelings untouched, the Warrior and I press onward."
+      ]
+    },
+    {
+      "id": "c9aac95a",
+      "segments": [
+        "After all the choices I've made, my heart no longer feels chained to the past."
+      ]
+    },
+    {
+      "id": "f3c508a0",
+      "segments": [
+        "\"If I'd chosen to kill them back at the start, I don't think I could ever have forgiven them.\""
+      ]
+    },
+    {
+      "id": "d8d5175b",
+      "segments": [
+        "\"Well, yeah. If you forgive someone after killing 'em, all you're left with is regret.\""
+      ]
+    },
+    {
+      "id": "21ebc189",
+      "segments": [
+        "\"That's why ",
+        "I still can't bring myself to like killing.\""
+      ]
+    },
+    {
+      "id": "a22ef996",
+      "segments": [
+        "\"...You're right.\""
+      ]
+    },
+    {
+      "id": "23b56131",
+      "segments": [
+        "\"More than that, I'd way rather think about bright, upbeat stuff, ya know!\""
+      ]
+    },
+    {
+      "id": "e03d3cab",
+      "segments": [
+        "\"Guess it's gotta be a pop idol after all, huh.\""
+      ]
+    },
+    {
+      "id": "340afdd5",
+      "segments": [
+        "With a small laugh at his attitude, I set foot on the stairs leading to the next floor."
+      ]
+    },
+    {
+      "id": "c5260f87",
+      "segments": [
+        "\"Hey. ",
+        "You alive?\""
+      ]
+    },
+    {
+      "id": "497ed24c",
+      "segments": [
+        null,
+        "That voice...\""
+      ]
+    },
+    {
+      "id": "b8b1e7c4",
+      "segments": [
+        "\"...They didn't kill you?\""
+      ]
+    },
+    {
+      "id": "97a58ad4",
+      "segments": [
+        "\"Same for you, right?\""
+      ]
+    },
+    {
+      "id": "e5123643",
+      "segments": [
+        "\"They didn't finish me off.\""
+      ]
+    },
+    {
+      "id": "58a38fc",
+      "segments": [
+        "\"Said they're putting it on hold, though.\""
+      ]
+    },
+    {
+      "id": "d3c08457",
+      "segments": [
+        "\"Said they couldn't pass judgment right now.\""
+      ]
+    },
+    {
+      "id": "7df8d9f8",
+      "segments": [
+        "\"Said I ought to be judged by the proper authorities.\""
+      ]
+    },
+    {
+      "id": "ced4ffcf",
+      "segments": [
+        "\"The Villainess is alive, too. Look.\""
+      ]
+    },
+    {
+      "id": "62608056",
+      "segments": [
+        "\"She's been like that the whole time, though.\""
+      ]
+    },
+    {
+      "id": "898b1e98",
+      "segments": [
+        null,
+        "I see... ",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "d95a6c90",
+      "segments": [
+        null,
+        "I'm glad... ",
+        "I'm so glad... ",
+        null
+      ]
+    }
+  ]
+}

@@ -1,0 +1,915 @@
+{
+  "chunk_name": "scenario_01",
+  "entries": [
+    {
+      "id": "9d3a6761",
+      "segments": [
+        "In the stillness left after everything has ended, footsteps echo―one step, then another."
+      ]
+    },
+    {
+      "id": "7ebec37b",
+      "segments": [
+        "A shadow appears beside the corpse and whispers theatrically."
+      ]
+    },
+    {
+      "id": "bcd52ff4",
+      "segments": [
+        "\"Oh, {TranslateCharacterName(\"player\")}, how pitiful of you to die.\""
+      ],
+      "note": "Allusion to the iconic Dragon Quest game-over line, delivered here with Priest's theatrical, mock-solemn cadence."
+    },
+    {
+      "id": "1c48e304",
+      "segments": [
+        "The shadow looks down, mocking the cold remains."
+      ]
+    },
+    {
+      "id": "7083b30b",
+      "segments": [
+        "\"Yet one could only call this the natural consequence of choosing wrongly from the start. ",
+        "To go adventuring with someone else, when you had me right here.\""
+      ]
+    },
+    {
+      "id": "c7577eed",
+      "segments": [
+        "\"It is my power that 'you' truly need, is it not?\""
+      ],
+      "note": "JP places quotation marks around the Japanese wording ('you'), hinting that Priest may be addressing the player directly as much as the protagonist."
+    },
+    {
+      "id": "53854763",
+      "segments": [
+        "\"Come, take my hand. Let us begin this adventure from the very start once more.\""
+      ],
+      "note": "JP writes the Japanese wording ('start from the beginning') in hiragana, evoking a classic JRPG 'New Game' menu option."
+    },
+    {
+      "id": "ad6b7c41",
+      "segments": [
+        "\"With none other than me. With this great power.\""
+      ]
+    },
+    {
+      "id": "1b1484ac",
+      "en_text": "Yes"
+    },
+    {
+      "id": "9d189b55",
+      "en_text": "No"
+    },
+    {
+      "id": "f1be552",
+      "segments": [
+        "\"My...? Oh my, my, my, my...?\""
+      ]
+    },
+    {
+      "id": "82a9a10c",
+      "segments": [
+        "\"How sly of you. Even so, it will not change the fact that you refused my hand, even once.\""
+      ]
+    },
+    {
+      "id": "a03924c1",
+      "segments": [
+        "\"Well, no matter. I shall simply say, 'Welcome back.' ...Now then.\""
+      ]
+    },
+    {
+      "id": "bc0fb6ec",
+      "segments": [
+        "\"...Yes, a wise choice.\""
+      ]
+    },
+    {
+      "id": "ce5b3988",
+      "en_text": "\"There is nothing left to fear, for I am here with you.\""
+    },
+    {
+      "id": "f82bc5ac",
+      "segments": [
+        "\"...Even in this dire predicament, you still refuse to take the hand of this great power?\""
+      ]
+    },
+    {
+      "id": "88c81dd3",
+      "segments": [
+        "\"Very well, then. I shall simply wait for the day you choose to take my hand.\""
+      ]
+    },
+    {
+      "id": "a735447c",
+      "segments": [
+        "\"I shall wait forever. For you.\""
+      ]
+    },
+    {
+      "id": "6685ac49",
+      "segments": [
+        "\"Yes, forever.\""
+      ]
+    },
+    {
+      "id": "c24f548f",
+      "en_text": "Memories shatter my mind. Only memories of the past keep rising to the surface, then fading away. I loved the Hero, walking through the dark dragging that massive sword. The Hero was a rotten scumbag through and through. Probably never even meant to save the world. Just hoarding money, leveling up, fighting strong foes. Sometimes pestering random passersby and playing weird pranks. Spouting insincere lies without blinking. They'd even slay legendary beasts just for the coin. Ransacking every dresser and smashing every pot in people's houses without a shred of shame. They probably could have defeated the Demon King anytime they wanted, yet they just kept dawdling around forever. Still, I loved that kind of adventure. And I loved the Hero too, always smiling like they were having the time of their life. Words shatter my mind. Clatter, clatter―the sword scrapes along with a hollow ring. As if chasing that echoing sound, memories of the past come flooding back. Happy memories of leaving the village together, just the Hero and me. Back then, my vision wasn't clouded like this. Because I truly believed the two of us could go anywhere together. Memories dance and flicker across my vision. Echoing voices sound somewhere far away. The rattling scrape of the sword pulls my heart back into the past. Why? Why? Why? Every role I had is gone. Everything I could do, the new companions can do better. A jack-of-all-trades, master of none, only useful at the start. That was my role in the Hero's Party. Even so, I believed it. I'm the Hero's friend. No matter how weak I was, no matter how useless, I thought I'd get to travel with you all the way to the end. So why? The overflowing tears never melted away the hatred. I loved the Hero so much. Even if I wasn't useful, I thought you'd still let me stay on the journey with you. Clatter, clatter―the sound of something huge being dragged echoes out. Through the deep, dark Labyrinth, I walk, chasing the shadow of an old dream. And then―ah, I found it. I found you. And the shadow walking beside you.",
+      "note": "In JP, this scroll text is written with zero punctuation as a breathless stream of consciousness. The Hero's antics (ransacking dressers and pots in people's homes, lying to NPCs, grinding instead of fighting the Demon King) parody classic JRPG player habits."
+    },
+    {
+      "id": "96c8e633",
+      "segments": [
+        "Somewhere in the Labyrinth, a voice echoes within the darkness."
+      ]
+    },
+    {
+      "id": "29507719",
+      "segments": [
+        "\"For all the awful things Master Outcast said about the Hero's Party, he was the very first to rush off the moment he heard someone was causing a commotion deep in the Labyrinth, wasn't he?\""
+      ],
+      "note": "Villainess uses aristocratic ojou-sama speech (~desu wa, ~masu no) throughout this scene, referring to Outcast in the third person with mocking deference ('Tsuihousha-sama')."
+    },
+    {
+      "id": "b4ba118e",
+      "segments": [
+        "\"Even claiming the Hero's Party hadn't given up and was still aiming for the surface.\""
+      ]
+    },
+    {
+      "id": "26c5b6c6",
+      "segments": [
+        "\"Going on and on about how he hated them, only to believe in the Hero's Party's comeback more than anyone here... ",
+        "Truly, what a peculiar man.\""
+      ]
+    },
+    {
+      "id": "1d5d621c",
+      "segments": [
+        "\"He was only that obsessed precisely because he loved the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "37b34cee",
+      "segments": [
+        "\"Even as he muttered bitter grievances about being mistreated and cast out, he never stopped following the Hero's Party's exploits.\""
+      ]
+    },
+    {
+      "id": "8593203e",
+      "segments": [
+        "\"To keep watching over the actions of people one despises... ",
+        "It scarcely seems the act of a sane mind. Is he a fool?\""
+      ]
+    },
+    {
+      "id": "e30aea3a",
+      "segments": [
+        "\"Haha, you're the one saying that? ",
+        "None of us are entirely sane, to one degree or another―isn't that right?\""
+      ]
+    },
+    {
+      "id": "d9210334",
+      "segments": [
+        "\"It's precisely because we have hearts like that that 'the Evil God' took notice of us. ",
+        "And that's how we were saved, after all.\""
+      ]
+    },
+    {
+      "id": "918dd41d",
+      "segments": [
+        "\"Please, do not lump me in with someone who keeps chasing after people he hates.\""
+      ]
+    },
+    {
+      "id": "56528851",
+      "segments": [
+        "\"Haha, still, we have him to thank for making this Labyrinth our place of revenge.\""
+      ]
+    },
+    {
+      "id": "f5c4e090",
+      "segments": [
+        "\"Information-gathering, scouting―in that regard, he really lived up to being a former Thief.\""
+      ]
+    },
+    {
+      "id": "e99cf491",
+      "segments": [
+        "\"And yet he went and asked for such an absurdly huge sword, which is why he lost. ",
+        "Truly, it is absurd in every sense of the word.\""
+      ],
+      "note": "JP wordplay linking 'bakka ookina ken' (absurdly/foolishly huge sword) with 'moji-doori bakabakashii' ('literally foolish/absurd')."
+    },
+    {
+      "id": "4a65b20f",
+      "segments": [
+        "\"That too was just his admiration for the Hero, I suppose.\""
+      ]
+    },
+    {
+      "id": "2084fb88",
+      "segments": [
+        "\"To him, that figure swinging a sword was the very image of the Hero. ",
+        "I can't say I don't understand clinging to that.\""
+      ]
+    },
+    {
+      "id": "2f47405c",
+      "segments": [
+        "\"The weapon one wields, the power one commands―to someone looking up to them, those things easily become a symbol.\""
+      ]
+    },
+    {
+      "id": "fb12c244",
+      "segments": [
+        "\"I cannot fathom it at all. The Hero, of all people! ",
+        "When the most wonderful person of all is someone else entirely.\""
+      ]
+    },
+    {
+      "id": "ac506b3e",
+      "segments": [
+        "\"However...\""
+      ]
+    },
+    {
+      "id": "66a25536",
+      "segments": [
+        "\"If Outcast actually lost, then this is no mere search-squad survivor who escaped by luck alone.\""
+      ]
+    },
+    {
+      "id": "ed2ed5e5",
+      "segments": [
+        "\"...True enough, though I do have a few thoughts on the matter.\""
+      ]
+    },
+    {
+      "id": "c85a20d4",
+      "segments": [
+        "\"Still, at the very least, {SoldierEnHe} must be borrowing power from someone in the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "cfd99a7e",
+      "segments": [
+        "One of the shadows hops lightly down and starts walking away."
+      ]
+    },
+    {
+      "id": "60c34cf2",
+      "segments": [
+        "\"...Where are you off to?\""
+      ]
+    },
+    {
+      "id": "c06f9c9e",
+      "segments": [
+        "\"I simply must see the face of whoever is making such a fuss.\""
+      ]
+    },
+    {
+      "id": "bcdfccd",
+      "segments": [
+        "\"After I went to all the trouble of turning him into a helpless, adorable doll, it would never do for him to go skipping merrily back to the outside world.\""
+      ]
+    },
+    {
+      "id": "ca6e8ae8",
+      "segments": [
+        "\"Out there under the bright, shining sun? Why, that would not suit him at all.\""
+      ]
+    },
+    {
+      "id": "9a0ab2ea",
+      "segments": [
+        "\"He is going to live here forever. That is my love.\""
+      ]
+    },
+    {
+      "id": "a452883c",
+      "segments": [
+        "\"...Love like a spider's. Gives me the chills.\""
+      ]
+    },
+    {
+      "id": "6ca3f80b",
+      "segments": [
+        "\"And if it turns out to be someone unrelated, I shall simply dispose of them and return.\""
+      ]
+    },
+    {
+      "id": "c1d823d7",
+      "segments": [
+        "Her footsteps fade into the distance. Once her figure vanishes, the shadow turns to address another."
+      ]
+    },
+    {
+      "id": "23bfee70",
+      "segments": [
+        "\"Now then.\""
+      ]
+    },
+    {
+      "id": "899eb38e",
+      "segments": [
+        "\"'Newcomer',",
+        " what exactly did 'the Evil God' whisper into your ear?\""
+      ]
+    },
+    {
+      "id": "114134d3",
+      "segments": [
+        null,
+        "Who knows.",
+        " Only 'destroy the world,' apparently.\""
+      ]
+    },
+    {
+      "id": "68c0256d",
+      "segments": [
+        "\"Well, that sounds a little different from what the rest of us are after. ",
+        "I wonder what our dear Evil God is thinking.\""
+      ]
+    },
+    {
+      "id": "afd36d5d",
+      "segments": [
+        "The shadow lurking in the dark murmurs its grievances. ",
+        "Listening to it, the other shadow wears a faint smile for some reason."
+      ]
+    },
+    {
+      "id": "2107e410",
+      "segments": [
+        "At the edge of that darkness―or perhaps its very depths."
+      ]
+    },
+    {
+      "id": "4f5f0268",
+      "segments": [
+        "The flickering, speaking shadows are down to two now, trading words side by side."
+      ]
+    },
+    {
+      "id": "1965f4b6",
+      "segments": [
+        "\"Now then, I suppose that girl's dead by now.\""
+      ]
+    },
+    {
+      "id": "428b96f",
+      "segments": [
+        "The mage-like shadow speaks matter-of-factly."
+      ]
+    },
+    {
+      "id": "2d1e4c25",
+      "segments": [
+        "As though they felt not a shred of affection for their comrade."
+      ]
+    },
+    {
+      "id": "ec844d48",
+      "segments": [
+        "\"...You saw her off knowing she'd die?\""
+      ]
+    },
+    {
+      "id": "82c3b67a",
+      "segments": [
+        "\"Who knows. Still, Outcast was beaten. They truly intend to escape this Labyrinth, and they're only climbing back up because they've worked out at least the bare minimum of a plan.\""
+      ]
+    },
+    {
+      "id": "f6c74689",
+      "segments": [
+        "\"She'd never draw up a completely reckless plan. Even without her magic, that sharp mind of hers is still intact.\""
+      ]
+    },
+    {
+      "id": "3c9675e",
+      "segments": [
+        "\"You sure rate her highly. Wasn't she someone you hated?\""
+      ]
+    },
+    {
+      "id": "b2a91242",
+      "segments": [
+        "\"I didn't want revenge because I hated her. Nor did I want to kill her because I despised her. ...I respect her. I envy her. I acknowledge her, too.\""
+      ]
+    },
+    {
+      "id": "ec78f4f3",
+      "segments": [
+        "\"And yet she won't do what she's capable of―so I'll just see it through in her place. That's truly all there is to it.\""
+      ]
+    },
+    {
+      "id": "8122f3aa",
+      "segments": [
+        "\"You sure overcomplicate things, unlike me.\""
+      ]
+    },
+    {
+      "id": "21f1344b",
+      "segments": [
+        "\"With you, it's pure hatred, then.\""
+      ]
+    },
+    {
+      "id": "924e37a5",
+      "segments": [
+        "\"Damn right. It's only natural to hate the one who killed you, isn't it?\""
+      ]
+    },
+    {
+      "id": "a253306d",
+      "segments": [
+        "\"...So you'll kill them.\""
+      ]
+    },
+    {
+      "id": "3df2bb1",
+      "segments": [
+        "\"I've gotten pretty used to this body now. Next, it's my turn...\""
+      ]
+    },
+    {
+      "id": "6d076e8b",
+      "segments": [
+        "Bone-chilling words answer back from the figure hidden in the dark."
+      ]
+    },
+    {
+      "id": "ea69be83",
+      "segments": [
+        "The ring of those words quivers with an unnatural grudge."
+      ]
+    },
+    {
+      "id": "a4801b03",
+      "segments": [
+        "\"Hold on.\""
+      ]
+    },
+    {
+      "id": "83d84b34",
+      "segments": [
+        "\"I want that kid too. I'd very much like to bring them into our ranks.\""
+      ]
+    },
+    {
+      "id": "11534447",
+      "segments": [
+        "\"That kid belongs on our side.\""
+      ]
+    },
+    {
+      "id": "d8ba194c",
+      "segments": [
+        "\"If I just talk to them, I'm sure they'll take our hand.\""
+      ]
+    },
+    {
+      "id": "a1d0beb6",
+      "segments": [
+        "Quiet fervor fills their voice, yet they speak with an unhurried calm."
+      ]
+    },
+    {
+      "id": "712aa3b0",
+      "segments": [
+        "Who did they mean by \"that kid\"―which of the two?"
+      ]
+    },
+    {
+      "id": "d9e0e272",
+      "segments": [
+        "Within this deep darkness, there is no fathoming what lies in their heart."
+      ]
+    },
+    {
+      "id": "1633b26e",
+      "segments": [
+        "\"If I go first, I'm definitely killing them, you know.\""
+      ]
+    },
+    {
+      "id": "5eef8ba1",
+      "segments": [
+        "\"True. If you step out first, my wish will never come true.\""
+      ]
+    },
+    {
+      "id": "6cf595e0",
+      "segments": [
+        "\"So I'll go next.\""
+      ]
+    },
+    {
+      "id": "2b772b07",
+      "segments": [
+        "\"You stay here and hold down the fort.\""
+      ]
+    },
+    {
+      "id": "794d6c16",
+      "segments": [
+        "\"If my negotiations don't work out, then...\""
+      ]
+    },
+    {
+      "id": "95d42692",
+      "segments": [
+        "\"You're free to fulfill your wish.\""
+      ]
+    },
+    {
+      "id": "eb695322",
+      "segments": [
+        "\"Once they join us, try to get along with them, okay?\""
+      ]
+    },
+    {
+      "id": "9f2ee98d",
+      "segments": [
+        "Having voiced their irreconcilable desires, the two slip back into the darkness."
+      ]
+    },
+    {
+      "id": "64474db8",
+      "segments": [
+        "\"To think the very last one to join us would be the last one left.\""
+      ]
+    },
+    {
+      "id": "90a47be3",
+      "segments": [
+        "Letting out a quiet laugh, their receding figure melts into the dark."
+      ]
+    },
+    {
+      "id": "4c534228",
+      "segments": [
+        "\"...With that, you don't have to stay hidden anymore, do you?\""
+      ]
+    },
+    {
+      "id": "91e79637",
+      "segments": [
+        "\"Indeed. There is no one left here who bears a grudge against me.\""
+      ]
+    },
+    {
+      "id": "6e2c1fa2",
+      "segments": [
+        "\"Mine is a personal grudge, not against the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "63536a6",
+      "segments": [
+        "Clack, clack―a third shadow steps out from the darkness."
+      ]
+    },
+    {
+      "id": "23489b",
+      "segments": [
+        "That figure is―"
+      ]
+    },
+    {
+      "id": "1a51807c",
+      "segments": [
+        "\"Now then... from here on, things should prove quite the spectacle.\""
+      ]
+    },
+    {
+      "id": "fd80771f",
+      "segments": [
+        "\"The Hero's Party has been annihilated.\" ...That was what I told the king."
+      ]
+    },
+    {
+      "id": "20258bec",
+      "segments": [
+        "The despair that fell over the king's eyes in that moment, and the crowd collapsing in tears on the spot―so many people, ",
+        "people, ",
+        "people."
+      ]
+    },
+    {
+      "id": "2d4b118c",
+      "segments": [
+        "I still remember that funeral-like scene, filled with nothing but grief."
+      ]
+    },
+    {
+      "id": "80b42d53",
+      "segments": [
+        "Because―"
+      ]
+    },
+    {
+      "id": "d8c4b4c4",
+      "segments": [
+        "\"...However, Your Majesty, ",
+        "a new Hero has been born right here.\""
+      ]
+    },
+    {
+      "id": "f7d2b858",
+      "segments": [
+        "\"A chosen miracle―the sole survivor to emerge from the Labyrinth that annihilated even the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "60bfe121",
+      "segments": [
+        "\"Yes. The Hero's name...",
+        " I... we will inherit it.\""
+      ]
+    },
+    {
+      "id": "96581f5",
+      "segments": [
+        "\"I swear we shall bring light back to this world.\""
+      ]
+    },
+    {
+      "id": "a2961f02",
+      "segments": [
+        "Because with those words, that place transformed into somewhere new hope could take root."
+      ]
+    },
+    {
+      "id": "1d67a7fd",
+      "segments": [
+        "All those expectations turning toward me felt so pleasant. Ah―so this is what it means to be special."
+      ]
+    },
+    {
+      "id": "91ee8672",
+      "segments": [
+        "Nothing but hopelessly shallow, petty thoughts spun round and round in the back of my head in that hall."
+      ]
+    },
+    {
+      "id": "2eeacd86",
+      "segments": [
+        "In truth, every bit of it is a lie."
+      ]
+    },
+    {
+      "id": "81e4e38e",
+      "segments": [
+        "I'm nothing special. All I did was make it back to the surface alive by joining hands with the very ones who destroyed the Hero's Party."
+      ]
+    },
+    {
+      "id": "c920faa7",
+      "segments": [
+        "Just gold plating, ",
+        "nothing but plating―",
+        "pasting \"special\" across my surface and pretending to be extraordinary."
+      ]
+    },
+    {
+      "id": "b5e2e923",
+      "segments": [
+        "It was only a little while later that it truly sank in."
+      ]
+    },
+    {
+      "id": "2f3ac3b9",
+      "segments": [
+        "\"...Are you all right?\""
+      ]
+    },
+    {
+      "id": "e248b00",
+      "segments": [
+        "<shake a=0.75 d=4>\"It was never... possible for me... from the start.\"</shake>"
+      ]
+    },
+    {
+      "id": "9e3ab48",
+      "segments": [
+        null,
+        "expects me to defeat the Demon King someday.\"</shake>"
+      ]
+    },
+    {
+      "id": "505061cd",
+      "segments": [
+        "<shake a=0.75 d=4>\"But... ",
+        "there's no way I could ever do that...",
+        " I couldn't even save a single member of the Hero's Party.\"</shake>"
+      ]
+    },
+    {
+      "id": "fc47c561",
+      "segments": [
+        "<shake a=0.75 d=4>\"Not someone like me, who only puts on a show of being special",
+        " and piles up empty word after empty word.\"</shake>"
+      ]
+    },
+    {
+      "id": "3df3ca12",
+      "segments": [
+        "My fingertips are freezing. My vision spins, crackling and flickering."
+      ]
+    },
+    {
+      "id": "68e0ba92",
+      "segments": [
+        "I'm freezing even though it isn't cold, and the pit of my stomach burns like molten lava even though it isn't hot."
+      ]
+    },
+    {
+      "id": "ce19d277",
+      "segments": [
+        "\"I told you, didn't I? You really are someone special. ",
+        "That's no lie.\""
+      ]
+    },
+    {
+      "id": "553798c",
+      "segments": [
+        null,
+        "even if it all started as a lie,",
+        " the moment you defeat the Demon King, you become the real thing.\""
+      ]
+    },
+    {
+      "id": "864a77aa",
+      "segments": [
+        "<shake a=1 d=4>\"The lie keeps chasing me, right at my back.\"</shake>"
+      ]
+    },
+    {
+      "id": "52194b82",
+      "segments": [
+        "<shake a=1 d=4>\"Expectations―expectations, expectations, expectations...",
+        " I have no confidence I can live up to them, yet I keep pretending I can.\"</shake>"
+      ]
+    },
+    {
+      "id": "7d14f27",
+      "segments": [
+        "<shake a=1 d=4>\"The Hero really was special after all. ",
+        "Anyone who can endure this weight isn't even human.\"</shake>"
+      ]
+    },
+    {
+      "id": "dd342505",
+      "segments": [
+        "Whichever inn we stop at, they let us stay for next to nothing because I'm the Hero."
+      ]
+    },
+    {
+      "id": "15c5df7c",
+      "segments": [
+        "They greet us with warm smiles, telling me to get plenty of rest and do my best."
+      ]
+    },
+    {
+      "id": "c6930fd7",
+      "segments": [
+        "They even greet us with a knowing, \"Looks like you enjoyed yourselves last night.\""
+      ],
+      "note": "Allusion to the famous Dragon Quest I innkeeper line (the Japanese wording / 'Looks like you had fun last night'), spoken when staying at an inn with a companion."
+    },
+    {
+      "id": "ef0f274c",
+      "segments": [
+        "Every bit of it is a crushing weight―demanding that I defeat the Demon King someday and bring light back to the world."
+      ]
+    },
+    {
+      "id": "cfc7fa72",
+      "segments": [
+        null,
+        "The only way to free yourself from that weight is to defeat the Demon King.\""
+      ]
+    },
+    {
+      "id": "c7e9d350",
+      "segments": [
+        "\"Become the Hero. Defeat the Demon King, even as ordinary people. ",
+        "That's what we decided, and we shook hands on it.\""
+      ]
+    },
+    {
+      "id": "f8b7fd1c",
+      "segments": [
+        "\"Isn't that right? I'm the only one who knows your lie.",
+        " ...So it's going to be all right.\""
+      ]
+    },
+    {
+      "id": "66c82e2",
+      "segments": [
+        null,
+        "Yes... ",
+        "I suppose so.\""
+      ]
+    },
+    {
+      "id": "38b3a37a",
+      "segments": [
+        "In the dark of night, atop the chilly sheets of a warm bed."
+      ]
+    },
+    {
+      "id": "acc2ec14",
+      "segments": [
+        "Every time dread washes over me, the Dropout patiently encourages me."
+      ]
+    },
+    {
+      "id": "5f309922",
+      "segments": [
+        "Choosing their words with care, they always end up giving my resolve that final push."
+      ]
+    },
+    {
+      "id": "c4d5943b",
+      "segments": [
+        null,
+        "Will tomorrow... ",
+        "finally put an end to living like this...?\""
+      ]
+    },
+    {
+      "id": "a527723f",
+      "segments": [
+        "Yes―driven onward by everyone's expectations, we had come right up to the Demon King's castle."
+      ]
+    },
+    {
+      "id": "2ac32133",
+      "segments": [
+        "When I raise my head, the oppressive Demon King's castle looms down over me."
+      ]
+    },
+    {
+      "id": "80d3b095",
+      "segments": [
+        "Even though I knew it was beyond me, as the Hero, I couldn't bring myself to run."
+      ]
+    },
+    {
+      "id": "acc4a196",
+      "segments": [
+        null,
+        "Because if I ran away now, a pitch-black guilt would finally crush my heart."
+      ]
+    },
+    {
+      "id": "b1f5b974",
+      "segments": [
+        "\"It'll end. ",
+        "I'm sure of it.\""
+      ]
+    },
+    {
+      "id": "506a1c36",
+      "segments": [
+        "All that remains are the two of us―the Dropout and me."
+      ]
+    },
+    {
+      "id": "e5c6b060",
+      "segments": [
+        "With a party made up of nothing but liars, the world's hope is surely doomed to die."
+      ]
+    },
+    {
+      "id": "5ec01fb3",
+      "segments": [
+        "And when it does, ",
+        "someone ",
+        "will say it for us."
+      ]
+    },
+    {
+      "id": "30016f4d",
+      "segments": [
+        "Even if we failed to achieve our goal―",
+        "even if we never left behind ",
+        "a story worthy of the name Hero."
+      ]
+    },
+    {
+      "id": "5280f3fa",
+      "segments": [
+        "Ironically, the very words that unmistakably recognize us as Heroes―"
+      ]
+    }
+  ]
+}

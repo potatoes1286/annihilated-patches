@@ -1,0 +1,1078 @@
+{
+  "chunk_name": "scenario_mage1_02",
+  "entries": [
+    {
+      "id": "2f0952c0",
+      "segments": [
+        "\"Our fighting strength has dropped sharply, so we ought to do whatever we can... That's what you're saying?\""
+      ]
+    },
+    {
+      "id": "6cd7b66e",
+      "segments": [
+        "\"Well, I suppose I don't mind.\""
+      ]
+    },
+    {
+      "id": "7edd9dd4",
+      "segments": [
+        "\"It strikes me as a little idealistic, but it's a rational plan.\""
+      ]
+    },
+    {
+      "id": "5050f1",
+      "segments": [
+        "\"Still, if you're calling it a rational plan, don't start saying you 'can't cut them down' once our lives are on the line.\""
+      ]
+    },
+    {
+      "id": "7410dbea",
+      "segments": [
+        "\"After all, losing their grasp on reason is probably why they came after the Hero's Party for 'revenge' in the first place.\""
+      ]
+    },
+    {
+      "id": "5fcce1eb",
+      "segments": [
+        "\"And I know that when sparks rain down on us, we have no choice but to brush them off.\""
+      ],
+      "note": "Idiomatic JP expression the Japanese wording ('brush off sparks falling on oneself'), meaning to fight back in self-defense when attacked."
+    },
+    {
+      "id": "2167de38",
+      "segments": [
+        "\"I see. At the very least, that's probably a perspective the old me never had.\""
+      ]
+    },
+    {
+      "id": "fbab2d1b",
+      "segments": [
+        "\"When you're facing a foe that has to be put down, it's rare to feel anything for them beyond 'enemy.'\""
+      ]
+    },
+    {
+      "id": "78b1582f",
+      "segments": [
+        "\"Whenever the Hero told me to fire a spell, I never once hesitated and held back, either.\""
+      ]
+    },
+    {
+      "id": "34223b53",
+      "segments": [
+        "She shrugs, looking mildly exasperated, then lets out a breath as if coming to terms with it."
+      ]
+    },
+    {
+      "id": "7b8c4b8f",
+      "segments": [
+        "It seems I got through to her. Relieved that she didn't just brush it off as nonsense, I breathe a quiet sigh of my own."
+      ]
+    },
+    {
+      "id": "4e335359",
+      "segments": [
+        "\"To begin with, I'm pretty skeptical about this whole idea that our intentions 'didn't get across properly.'\""
+      ]
+    },
+    {
+      "id": "a581fd76",
+      "segments": [
+        "\"I really don't think the 'Outcast' is that stupid, you know.\""
+      ]
+    },
+    {
+      "id": "c5a5d3ff",
+      "segments": [
+        "\"It only takes a little thought to realize his abilities weren't cut out for the party.\""
+      ]
+    },
+    {
+      "id": "e39cd3b0",
+      "segments": [
+        "\"People are a lot more foolish than you'd think. Most things just don't get through unless you put them into words.\""
+      ]
+    },
+    {
+      "id": "6c737157",
+      "en_text": " I really don't get it.\""
+    },
+    {
+      "id": "f20dd5dc",
+      "segments": [
+        "A sigh follows, and her halted steps start moving again."
+      ]
+    },
+    {
+      "id": "fa3264df",
+      "segments": [
+        "I suppose we have our approach settled now: talk things through whenever we can."
+      ]
+    },
+    {
+      "id": "47e09f6c",
+      "segments": [
+        "This must be a way through the Labyrinth that only the Mage and I could walk."
+      ]
+    },
+    {
+      "id": "f93a6a6d",
+      "segments": [
+        "A harsh Labyrinth that seems to stretch on forever. ",
+        "Even so, I keep gripping my sword on sheer stubbornness, forcing my feet forward by will alone."
+      ]
+    },
+    {
+      "id": "80505c51",
+      "segments": [
+        "Just having someone beside me to protect makes me surprisingly careful―and surprisingly desperate."
+      ]
+    },
+    {
+      "id": "c9212220",
+      "segments": [
+        "It's a strange thing. I've barely known the Mage any time at all. ",
+        "We're hardly friends, and certainly nothing more than that."
+      ]
+    },
+    {
+      "id": "21b36d67",
+      "segments": [
+        "Yet on top of my own life, another one rests on my shoulders. ",
+        "That alone is enough to make me face the terror head-on."
+      ]
+    },
+    {
+      "id": "cb314788",
+      "segments": [
+        "...Maybe keeping a pet feels something like this. ",
+        "The hopelessly out-of-place thought crosses my mind."
+      ]
+    },
+    {
+      "id": "da49ffbe",
+      "segments": [
+        "\"Things are working out better than I expected.\""
+      ]
+    },
+    {
+      "id": "93b7056c",
+      "segments": [
+        "\"That's all thanks to having you right behind me.\""
+      ]
+    },
+    {
+      "id": "20b94e3a",
+      "segments": [
+        "\"I'm not doing anything. All I can offer is a bit of advice about the dungeon.\""
+      ]
+    },
+    {
+      "id": "1b00f038",
+      "segments": [
+        "By now, I've grown used to that apologetic, self-mocking smile of hers. ",
+        "Even if I tell her that isn't true, she won't accept it anyway."
+      ],
+      "note": "JP uses the kanji (with ruby the Japanese wording) rather than the Japanese wording, giving her apologetic smile a bitter, self-mocking edge."
+    },
+    {
+      "id": "e6eb8561",
+      "segments": [
+        "\"If you weren't dragging dead weight like me around, you'd have a much easier time getting through this dungeon. You really are a glutton for punishment.\""
+      ]
+    },
+    {
+      "id": "a94ea1ae",
+      "en_text": "Should I push back this time, or maybe fire back a sharp remark?"
+    },
+    {
+      "id": "d95b07bf",
+      "en_text": " The instant the thought crosses my mind, a solid mass of killing intent tears past us like a howling gale."
+    },
+    {
+      "id": "1857e2fb",
+      "en_text": "<B><size=120%>\"Get back――</size></B>"
+    },
+    {
+      "id": "565be6a0",
+      "en_text": "<B><size=120%>!!!\"</size></B>"
+    },
+    {
+      "id": "c4933d2a",
+      "segments": [
+        "A shrill ring of metal. A crushing jolt. ",
+        "The sword in my hands has caught something swung down at us."
+      ]
+    },
+    {
+      "id": "7b8923e8",
+      "segments": [
+        "A dull, tingling numbness tells me just how heavy that blow was. My hands are screaming."
+      ]
+    },
+    {
+      "id": "ae98f6a6",
+      "segments": [
+        null,
+        "dead weight―",
+        "that's all you ever say, isn't it, Mage!!!\"</B>"
+      ]
+    },
+    {
+      "id": "ea0dc9ab",
+      "segments": [
+        "\"Oh, it's you. Kicked out of the Hero's Party, and look how lively you've gotten.\""
+      ]
+    },
+    {
+      "id": "e278a4f2",
+      "segments": [
+        "A cool, detached voice drifts past my straining back. ",
+        "Kicked out? Is this the former party member she told me about?"
+      ]
+    },
+    {
+      "id": "53e51800",
+      "segments": [
+        "\"I'll never forgive the Hero for kicking me out... ",
+        "but I haven't forgiven you either, Mage...!\""
+      ]
+    },
+    {
+      "id": "ecebb9a5",
+      "segments": [
+        "\"Lockpicking, danger sense―everything! ",
+        "You just go 'whoosh' with your magic, flick your wrist, and solve it all yourself!\""
+      ]
+    },
+    {
+      "id": "3cb745b8",
+      "segments": [
+        "<shake a=0.5 d=2><color=#DBBE77>\"'Thieves are obsolete, you know. ",
+        "It's magic―don't you think it's only natural it can do anything?'\"</color></shake>"
+      ],
+      "note": "Outcast sarcastically mimics Mage's calm, patronizing speech (indicated by the gold text color)."
+    },
+    {
+      "id": "c50d31bf",
+      "en_text": "<size=120%>\"With some moronic excuse like that...</size>"
+    },
+    {
+      "id": "d0ac4c6",
+      "en_text": "<B><size=120%> Like hell you get to wipe out someone's job―――!!!!\"</size></B>"
+    },
+    {
+      "id": "e76fec8c",
+      "segments": [
+        "\"Ghh―!!!\""
+      ]
+    },
+    {
+      "id": "cc5a2fc1",
+      "segments": [
+        "Weightlessness. My body is flying through the air."
+      ]
+    },
+    {
+      "id": "79bd999c",
+      "en_text": " The instant I realize it, I throw myself into a roll to kill the momentum."
+    },
+    {
+      "id": "755630f6",
+      "segments": [
+        "The taste of dirt―and seeping from my battered body, the taste of blood."
+      ]
+    },
+    {
+      "id": "87016aed",
+      "segments": [
+        "\"What force... ",
+        "Mage, is that...\""
+      ]
+    },
+    {
+      "id": "32d540e2",
+      "segments": [
+        "I follow the words that slipped out with a question. ",
+        "Is he one of the ones she told me about―one of the people who \"annihilated\" the Hero's Party?"
+      ],
+      "note": "JP puts the Japanese wording (zenmetsu, 'annihilated') in hiragana inside quotes, echoing the game's title the Japanese wording (Annihilated)."
+    },
+    {
+      "id": "dd4c9455",
+      "segments": [
+        "\"Yeah, that's the guy who used to be our party's Thief. ",
+        "We didn't have any more use for him, so we asked him to leave.\""
+      ]
+    },
+    {
+      "id": "73bcdb9",
+      "segments": [
+        "He holds his swung-out sword ready like a beast, fixing his bloodshot eyes on us."
+      ]
+    },
+    {
+      "id": "f7a368eb",
+      "segments": [
+        "Even if he has a human form, something like an indescribable madness bleeds from his eyes."
+      ]
+    },
+    {
+      "id": "bb2b6777",
+      "segments": [
+        "\"Yeah, that's right! You cast me out, and I became the 'Outcast.' ",
+        "I'll never forgive you. I'm going to...\""
+      ]
+    },
+    {
+      "id": "bf405f17",
+      "segments": [
+        "\"I'll―to them, to the Hero's Party, with this power―with this power!\""
+      ]
+    },
+    {
+      "id": "4ee1547f",
+      "segments": [
+        "Hatred, maledictions, a rambling litany of grievances. ",
+        "Muttering them endlessly, he keeps both his eyes and his blade trained on us."
+      ]
+    },
+    {
+      "id": "d35101b6",
+      "segments": [
+        "The hollow clanging carries pointlessly far through the empty Labyrinth."
+      ]
+    },
+    {
+      "id": "65ed0766",
+      "segments": [
+        "<B><shake a=2 d=0.5><size=200%>\"Aaaaaaaaaghhh!!!!!\"</size></shake></B>"
+      ]
+    },
+    {
+      "id": "f1a7b77f",
+      "segments": [
+        "A roar. I brace myself desperately against his wild, erratic swings."
+      ]
+    },
+    {
+      "id": "ad70e879",
+      "segments": [
+        "Still, I can't hold out for long."
+      ]
+    },
+    {
+      "id": "106f14d4",
+      "en_text": " Swept aside by the raw force of his slash, I'm sent flying."
+    },
+    {
+      "id": "ae64cbb3",
+      "segments": [
+        "At this rate, talking our way out isn't going to work. ",
+        "No words will ever reach those clouded eyes."
+      ]
+    },
+    {
+      "id": "39de6ddc",
+      "segments": [
+        "A person who has lost themselves completely to despair is no different from a beast."
+      ]
+    },
+    {
+      "id": "98573a2e",
+      "segments": [
+        "\"I'll make you admit it! Right here, right now, I'll make you admit it!!\""
+      ]
+    },
+    {
+      "id": "cdbe6693",
+      "segments": [
+        "\"Right now, I'm the strongest swordsman in the world!!\""
+      ]
+    },
+    {
+      "id": "97500e3",
+      "segments": [
+        "A stinging tension fills the air. ",
+        "With the crack of a lunging step, he drops into a stance so light it looks like he could take flight, betraying none of his massive weapon's weight."
+      ]
+    },
+    {
+      "id": "f78adc23",
+      "segments": [
+        "The first truly formidable foe since this journey began. ",
+        "The blade I parried aside―the blade I wrenched from his hands―now stands quietly embedded in the ground."
+      ]
+    },
+    {
+      "id": "3d23a82",
+      "segments": [
+        "His strength spent, he simply collapses, staring up toward the heavens."
+      ]
+    },
+    {
+      "id": "25ed954e",
+      "segments": [
+        "I draw a deep breath in and let it out, steadying my ragged panting. ",
+        "I wipe away the blood and dirt. ...I won."
+      ]
+    },
+    {
+      "id": "29b99f48",
+      "segments": [
+        "Only once that sinks in am I finally able to sheathe my sword."
+      ]
+    },
+    {
+      "id": "5c21df00",
+      "segments": [
+        null,
+        "Even after getting this power...\""
+      ]
+    },
+    {
+      "id": "14d12d39",
+      "segments": [
+        "\"Even when the Mage didn't have her magic...\""
+      ]
+    },
+    {
+      "id": "ebe54c75",
+      "segments": [
+        "\"Even then, ",
+        "I still can't win?\""
+      ]
+    },
+    {
+      "id": "11af1c60",
+      "segments": [
+        "\"That's right. Even when a useless piece of dead weight lashes out in desperation, this is all it amounts to in the end.\""
+      ]
+    },
+    {
+      "id": "ff239506",
+      "segments": [
+        "Having looked down at him coldly from start to finish, the Mage delivers the words with the quiet ease of flowing water."
+      ]
+    },
+    {
+      "id": "3ff86711",
+      "segments": [
+        "Still, I know those words aren't all aimed at the Outcast."
+      ]
+    },
+    {
+      "id": "c97f30d0",
+      "segments": [
+        "I know they're curse-like words turned inward on herself. ",
+        "I know that beneath the brim of her hat, her face is twisted with frustration."
+      ]
+    },
+    {
+      "id": "f46ef7c3",
+      "segments": [
+        "...Even if all of that is just an ordinary person jumping to conclusions."
+      ]
+    },
+    {
+      "id": "de4949fa",
+      "segments": [
+        "\"Um, Mage?\""
+      ]
+    },
+    {
+      "id": "3903fa68",
+      "segments": [
+        "\"What is it?\""
+      ]
+    },
+    {
+      "id": "4a416c3e",
+      "segments": [
+        "\"That thing you told me earlier... did you ever tell the Outcast?\""
+      ]
+    },
+    {
+      "id": "dd9a1732",
+      "segments": [
+        "\"Don't throw around vague words like 'that' and 'this.' I don't follow.\""
+      ]
+    },
+    {
+      "id": "9ec80342",
+      "segments": [
+        "\"Oh... right. About how there was no reason for him to risk his life pointlessly on a dangerous journey.\""
+      ]
+    },
+    {
+      "id": "ecc681c7",
+      "segments": [
+        "\"...About how it was because you were worried for his safety. That sort of thing.\""
+      ]
+    },
+    {
+      "id": "33b7b59f",
+      "segments": [
+        "\"I'd think he'd understand without being told. ",
+        "Just giving him the facts is enough―anyone thinking rationally ought to work out the reason, right?\""
+      ]
+    },
+    {
+      "id": "e006a089",
+      "segments": [
+        "\"'We have no more use for you. You're useless, so leave the party.'\""
+      ]
+    },
+    {
+      "id": "31f59973",
+      "segments": [
+        null,
+        " Haaah――\""
+      ]
+    },
+    {
+      "id": "583f8f15",
+      "segments": [
+        "An exasperated sigh escapes me. ",
+        "Really―if they actually kicked him out for a reason like that, if only they had spared just a few more words..."
+      ]
+    },
+    {
+      "id": "ec1f589e",
+      "segments": [
+        "...Well, no. I don't know what the other party members were thinking."
+      ]
+    },
+    {
+      "id": "a7963a1f",
+      "segments": [
+        "At the very least, the Mage here simply thought there was no reason for him to throw his life away for nothing."
+      ]
+    },
+    {
+      "id": "f16f4725",
+      "segments": [
+        "\"Outcast, please―just for a moment. Will you listen to me for a moment?\""
+      ]
+    },
+    {
+      "id": "f4e56a5e",
+      "segments": [
+        "He has no strength left to thrash around, just lying flat on the ground. ",
+        "So right now, I should be able to talk to him."
+      ]
+    },
+    {
+      "id": "9c729c60",
+      "segments": [
+        "Right now, there's time to unpack what the Mage really meant and explain it to him properly."
+      ]
+    },
+    {
+      "id": "d5787a04",
+      "segments": [
+        "\"...What's with the high-and-mighty act? ",
+        "Already gloating just because you won?\""
+      ]
+    },
+    {
+      "id": "8030e25c",
+      "segments": [
+        "\"The Mage didn't kick you out because you were useless and unwanted.\""
+      ]
+    },
+    {
+      "id": "54896b47",
+      "segments": [
+        "\"No, that part's actually true. This guy really is useless. ",
+        "And mentally, as you can see, he's a total weakling.\""
+      ],
+      "note": "Mage uses blunt slang the Japanese wording (lit. 'super-weak, total small-fry') to needle Outcast."
+    },
+    {
+      "id": "da6442d7",
+      "segments": [
+        "\"He's short-sighted, thoughtless, and a complete idiot who jumps to conclusions and goes on a rampage all by himself.\""
+      ]
+    },
+    {
+      "id": "9d2ed9ce",
+      "segments": [
+        "\"Mage, please be quiet for a minute.\""
+      ]
+    },
+    {
+      "id": "fd3a0805",
+      "segments": [
+        "She looks away off to the side, a little deflated. ",
+        "...Well, if she keeps talking, she'll only tangle things up worse, so I'll have her stay quiet for a bit."
+      ]
+    },
+    {
+      "id": "4681efdc",
+      "segments": [
+        "I walk over to the Outcast, still stretched out on the floor, and sit down beside him to bring myself closer to his eye level."
+      ]
+    },
+    {
+      "id": "898768c1",
+      "segments": [
+        "\"The Mage was thinking about how dangerous the journey was.\""
+      ]
+    },
+    {
+      "id": "171a230b",
+      "segments": [
+        "\"That's why she hated the thought of you tagging along pointlessly when you didn't have to be there.\""
+      ]
+    },
+    {
+      "id": "cb0936e6",
+      "segments": [
+        "\"Because compared to the rest of the Hero's Party, you were just a little too ordinary.\""
+      ]
+    },
+    {
+      "id": "a791a09b",
+      "segments": [
+        "\"Because she knew you were tossing and turning night after night from nightmares about how brutal the journey was.\""
+      ]
+    },
+    {
+      "id": "37b336a2",
+      "segments": [
+        "\"...Because she thought there was no reason for you to waste your spirit and your life for nothing.\""
+      ]
+    },
+    {
+      "id": "f0d173f3",
+      "segments": [
+        "\"That's why she cast you out.\""
+      ]
+    },
+    {
+      "id": "32c3c3b",
+      "segments": [
+        "It really is absurd. ",
+        "Just assuming he'd understand on his own and kicking him out without a word."
+      ]
+    },
+    {
+      "id": "82906451",
+      "segments": [
+        "And so the Outcast was hurt, misunderstood, and went through with this brutal attack."
+      ]
+    },
+    {
+      "id": "89586982",
+      "segments": [
+        "The one saving grace is that everyone in the Hero's Party has the Blessing of Immortality."
+      ]
+    },
+    {
+      "id": "11d37710",
+      "segments": [
+        "Right now, it can still be walked back as little more than a fight that got out of hand."
+      ]
+    },
+    {
+      "id": "d9d3160",
+      "segments": [
+        "\"Wh―",
+        "what...\""
+      ]
+    },
+    {
+      "id": "b4c8e45c",
+      "segments": [
+        "\"No way―",
+        "telling me that now, ",
+        "what am I supposed to do?! ",
+        "I already...\""
+      ]
+    },
+    {
+      "id": "5a3082e2",
+      "segments": [
+        null,
+        "I went and did it. ",
+        "I already crossed the line. ",
+        "No―",
+        "wait, even before that...\""
+      ]
+    },
+    {
+      "id": "e698d10e",
+      "segments": [
+        "\"That still doesn't erase the fact that you kicked me out! You called me useless and threw me away―so what about me?!\""
+      ]
+    },
+    {
+      "id": "ffd10dea",
+      "segments": [
+        "\"...Mage. That's the truth, isn't it?\""
+      ]
+    },
+    {
+      "id": "78ff6797",
+      "segments": [
+        "\"Tagging along in a state like that would've only made you feel miserable.\""
+      ],
+      "note": "Mage drops her usual the Japanese wording (kimi) and addresses Outcast directly as the Japanese wording (omae), reflecting her blunt familiarity with her former party member."
+    },
+    {
+      "id": "435d3499",
+      "segments": [
+        "\"Thinking of yourself as a burden, as some useless dead weight―I wouldn't want anyone dragging a gloomy mindset like that along on a life-or-death journey forever.\""
+      ]
+    },
+    {
+      "id": "ef5f8470",
+      "segments": [
+        "\"I sure wouldn't want that. Even now, I'm only tagging along reluctantly. ",
+        "I said I'd leave it all in this one's hands, and {SoldierEnHe} went and said, 'Then we'll go together.'\""
+      ]
+    },
+    {
+      "id": "f29237b9",
+      "segments": [
+        null,
+        null,
+        "haha... ",
+        "Yeah, ",
+        "that's just the kind of person you are.\""
+      ]
+    },
+    {
+      "id": "4f70f08c",
+      "segments": [
+        "For a while, the Outcast stares down at the ground, at the shadow he casts, lost in thought."
+      ]
+    },
+    {
+      "id": "7570f5b5",
+      "segments": [
+        null,
+        "Still, ",
+        "you think that's enough ",
+        "to make me accept it? ",
+        "Like hell I can.\""
+      ]
+    },
+    {
+      "id": "45c3c242",
+      "segments": [
+        "\"Me―",
+        "no matter how much I got looked down on, ",
+        "I still wanted to keep traveling with you guys.\""
+      ]
+    },
+    {
+      "id": "fa8e5e6b",
+      "segments": [
+        "\"I'm not like you. ",
+        "I'd have carried the bags, whatever it took. ",
+        "If there was nothing I could do, I'd have found something myself. And I didn't care about risking my life, either.\""
+      ]
+    },
+    {
+      "id": "b23a69c3",
+      "segments": [
+        "\"Sure, compared to amazing people like you, I must've looked pretty pathetic.\""
+      ]
+    },
+    {
+      "id": "e60acc36",
+      "segments": [
+        "\"Even so, ",
+        "I wanted to stay with you guys. ",
+        "You said plenty of things that made me resent you, and there was plenty of pain along the way.\""
+      ]
+    },
+    {
+      "id": "5039fc9c",
+      "segments": [
+        "\"Still, I couldn't forget. ",
+        "The good times―the days when we all traveled together.\""
+      ]
+    },
+    {
+      "id": "66e17e15",
+      "segments": [
+        "\"Stay with someone because they're useful. ",
+        "Stay with them because you get something out of it. ",
+        "Those cold reasons aren't the only ones that let people stay together, are they?\""
+      ]
+    },
+    {
+      "id": "f6a35c68",
+      "segments": [
+        "\"Just wanting to be together―",
+        "isn't that reason enough to stay by each other's side?\""
+      ]
+    },
+    {
+      "id": "58eca065",
+      "segments": [
+        "To all that he poured out, those are the only words the Mage gives in return. ",
+        "Still, I have a feeling those words will carry on into whatever comes next."
+      ]
+    },
+    {
+      "id": "a66fd032",
+      "segments": [
+        "\"... ",
+        "I'll think it over a bit more. All the bitterness I've built up isn't shallow enough to bend just from a few words from you―or a few words from the Mage.\""
+      ]
+    },
+    {
+      "id": "1f996af1",
+      "segments": [
+        "Leaving the Outcast behind us with those words, we slowly press deeper into the dark Labyrinth."
+      ]
+    },
+    {
+      "id": "db7b8fe0",
+      "segments": [
+        "After hearing everything he said, the Mage falls silent, seemingly lost in thought. ",
+        "Beneath the darkness hanging from the ceiling, only the steady clack of our footsteps echoes."
+      ]
+    },
+    {
+      "id": "d9cb466f",
+      "segments": [
+        "\"I―\""
+      ]
+    },
+    {
+      "id": "837aa241",
+      "segments": [
+        "The sudden voice from behind throws off my stride. ",
+        "Before I can stop, her staff nudges my back to keep me moving. ",
+        "Don't turn around, either―that's probably what she means."
+      ]
+    },
+    {
+      "id": "d0b876de",
+      "segments": [
+        "\"Even after thinking it over, I still don't get it.\""
+      ]
+    },
+    {
+      "id": "90b4ce73",
+      "segments": [
+        "\"If I got kicked out of the party right now, I'm sure I'd just think, 'Well, of course―I'm useless now'... and leave it at that.\""
+      ]
+    },
+    {
+      "id": "d1adba5f",
+      "segments": [
+        "\"I'm under no illusions that I have a pleasant personality, either. ",
+        "I didn't have many friends back home, and honestly, any elf who leaves for the outside world is usually a misfit to begin with.\""
+      ]
+    },
+    {
+      "id": "5e53030d",
+      "segments": [
+        "\"...I'm not the kind of person everyone warms up to. ",
+        "Come to think of it, pretty much everyone in the Hero's Party was like that in one way or another.\""
+      ]
+    },
+    {
+      "id": "fef2af29",
+      "segments": [
+        "\"If people put up with us anyway, it was surely because we had the strength to back it up.\""
+      ]
+    },
+    {
+      "id": "b01d856",
+      "segments": [
+        "\"Character aside, we had the power to be useful to people. That was our reason for being―our entire worth.\""
+      ]
+    },
+    {
+      "id": "3fa34b7",
+      "segments": [
+        "\"There was never any need to be upstanding or well-behaved.\""
+      ]
+    },
+    {
+      "id": "988b7477",
+      "segments": [
+        "\"Rummaging through strangers' houses uninvited, cracking open treasure chests without knowing whose they are, sending people flying...\""
+      ],
+      "note": "Tongue-in-cheek nod to classic JRPG Hero behavior (barging into NPC homes and looting chests without permission)."
+    },
+    {
+      "id": "71574d1f",
+      "segments": [
+        "\"As long as we had the strength to match and put our lives on the line to defeat the Demon King, nobody else cared about the rest.\""
+      ]
+    },
+    {
+      "id": "4813b5df",
+      "segments": [
+        "\"Right now, I don't have that worth anymore.\""
+      ]
+    },
+    {
+      "id": "c36b0f89",
+      "segments": [
+        "\"So it's only natural if no one wants to travel with me. ",
+        "That's how I see it, and I figured everyone else thought the same.\""
+      ]
+    },
+    {
+      "id": "61b95c37",
+      "segments": [
+        "\"And I'd rather not go on living while people pity me and look down on me, either.\""
+      ]
+    },
+    {
+      "id": "f8a7574",
+      "segments": [
+        "I wonder what kind of expression the Mage is wearing as she says all this. ",
+        "Though it doesn't seem like I'm allowed to turn around and check."
+      ]
+    },
+    {
+      "id": "5814f4b7",
+      "segments": [
+        "\"... ",
+        "That was an awfully pointless ramble for me. No punchline, no conclusion―maybe I lost my sense of reason right along with my magic.\""
+      ]
+    },
+    {
+      "id": "b7716c43",
+      "segments": [
+        "\"Hey... you irrationally chose someone as useless as me to come along on your adventure. So do you understand it?\""
+      ]
+    },
+    {
+      "id": "3c8fdf0",
+      "segments": [
+        "\"Even if someone isn't useful, even if they bring you no benefit at all―\""
+      ]
+    },
+    {
+      "id": "5be2f77",
+      "segments": [
+        "\"what goes through the mind of someone who still takes them in as a companion and brings them along on the journey?\""
+      ],
+      "note": "Mage refers to people with katakana (hito) rather than kanji, subtly underscoring her detached, analytical view of human feelings as an elf."
+    },
+    {
+      "id": "a43036f4",
+      "en_text": "You don't really need a reason"
+    },
+    {
+      "id": "f4186dac",
+      "en_text": "It's not true that you bring no benefit"
+    },
+    {
+      "id": "fc2fb106",
+      "segments": [
+        "\"I don't think you even need a reason.\""
+      ]
+    },
+    {
+      "id": "a0a4b41b",
+      "segments": [
+        "The Mage is always talking about being useless, about having no power. ",
+        "It's all she ever says―proof, no doubt, of how she's lived her life up to now."
+      ]
+    },
+    {
+      "id": "7862fa1c",
+      "segments": [
+        "Precisely because she had power, and because people kept demanding it of her, she probably never had a reason to rethink that belief."
+      ]
+    },
+    {
+      "id": "f3efa7f4",
+      "segments": [
+        "\"... ",
+        "Is that how it works?\""
+      ]
+    },
+    {
+      "id": "97af6f86",
+      "segments": [
+        "A brief silence settles between us, as if she's turning it over in her mind. ",
+        "In the end, she doesn't add anything more."
+      ]
+    },
+    {
+      "id": "d8cbef0a",
+      "segments": [
+        "Still, just drawing a moment of quiet reflection out of someone who's always so quick to dismiss herself has to mean something."
+      ]
+    },
+    {
+      "id": "fb060390",
+      "segments": [
+        "\"To begin with, you've already helped me out plenty.\""
+      ]
+    },
+    {
+      "id": "3c44c22f",
+      "segments": [
+        "\"Your advice about the dungeon, for one―and even in battle, you're still backing me up with magic.\""
+      ]
+    },
+    {
+      "id": "a86f96e1",
+      "segments": [
+        "\"And more than anything―\""
+      ]
+    },
+    {
+      "id": "1937f679",
+      "segments": [
+        "\"It's not nearly as lonely with two of us walking together.\""
+      ]
+    },
+    {
+      "id": "9994f58c",
+      "segments": [
+        "I think the Mage was simply too useful before."
+      ]
+    },
+    {
+      "id": "e1363a52",
+      "segments": [
+        "She handled the Thief's work too, and in battle she must have wielded that tremendous magic of hers to its fullest."
+      ]
+    },
+    {
+      "id": "467629eb",
+      "segments": [
+        "Judging by what the Hero's Party is like, she was probably the one planning their whole expedition, too."
+      ]
+    },
+    {
+      "id": "f463f5ce",
+      "segments": [
+        "She was almost absurdly capable―skilled enough to pull off an adventure all by herself."
+      ]
+    },
+    {
+      "id": "1b2e1c40",
+      "segments": [
+        "\"... ",
+        "I'm still not convinced.\""
+      ]
+    },
+    {
+      "id": "1117b2b2",
+      "segments": [
+        "Compared to back then, as a mage she really must feel \"miserable,\" just like she said."
+      ]
+    },
+    {
+      "id": "858f0fcc",
+      "segments": [
+        "Her reply carries a lingering bitterness, as though she still can't quite bring herself to accept it."
+      ]
+    }
+  ]
+}

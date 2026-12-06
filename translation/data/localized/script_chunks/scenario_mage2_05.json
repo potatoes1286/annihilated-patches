@@ -1,0 +1,832 @@
+{
+  "chunk_name": "scenario_mage2_05",
+  "entries": [
+    {
+      "id": "85a61e75",
+      "segments": [
+        "Looks. Nothing else even comes close. ",
+        "They say beauty gets old in three days, but if someone's got a good face, I'd say that settles everything. ",
+        "No matter how sketchy they might be, as long as they're easy on the eyes, I've got no complaints."
+      ],
+      "note": "Alludes to the Japanese proverb 'bijin wa mikka de akiru' ('you grow tired of a beauty in three days')."
+    },
+    {
+      "id": "45c60489",
+      "segments": [
+        "\"Quite right! A good face!! That is what matters most!!!\""
+      ]
+    },
+    {
+      "id": "34b40d05",
+      "segments": [
+        "Gazing in rapture at the face in her hands, she certainly does seem to value looks above all else."
+      ]
+    },
+    {
+      "id": "667949ef",
+      "segments": [
+        "Even so, that face―or rather, that severed head―looks far too disturbingly lifelike for a doll. ",
+        "There's no spark of life in it, sure, yet just looking at it sends a chill down my spine."
+      ]
+    },
+    {
+      "id": "be506ba1",
+      "segments": [
+        "Looking as though she knows more than she's letting on, the Mage watches her and mutters under her breath."
+      ]
+    },
+    {
+      "id": "9b2bdca7",
+      "segments": [
+        "Whether out of honesty or to hide my real thoughts, that's the answer I give."
+      ]
+    },
+    {
+      "id": "a39aea5a",
+      "segments": [
+        "Truth be told, trapped in this Labyrinth is hardly the time to be thinking about love or romance. I honestly don't have the bandwidth for it―making it back to the surface alive is all that matters to me right now."
+      ]
+    },
+    {
+      "id": "1a2b5713",
+      "segments": [
+        null,
+        "How dreadfully dull you are.\""
+      ]
+    },
+    {
+      "id": "87d5428d",
+      "segments": [
+        "The Villainess twirls a lock of hair around her fingertips as she says it. ",
+        "If I want her to tell us what we need to know, maybe I should have given an answer she'd like better."
+      ]
+    },
+    {
+      "id": "90536fe9",
+      "segments": [
+        "Still, I genuinely don't have the headspace for that right now, so there's nothing to be done about it."
+      ]
+    },
+    {
+      "id": "ba80fbdc",
+      "segments": [
+        "\"'Not interested' is a perfectly valid answer too, you know. They call that diversity.\""
+      ]
+    },
+    {
+      "id": "6dcda927",
+      "segments": [
+        "\"Alright, then it's our turn to ask a question, isn't it?\""
+      ]
+    },
+    {
+      "id": "8c9effd4",
+      "segments": [
+        "\"Since it was your companion who answered my question, the next question belongs to them!\""
+      ]
+    },
+    {
+      "id": "89e867cd",
+      "segments": [
+        "I always thought conversation was supposed to be looser and more free-flowing, but apparently we're playing by strict rules here."
+      ]
+    },
+    {
+      "id": "ed95335f",
+      "segments": [
+        "She's the polar opposite of that boy from earlier who just ranted nonstop―if anything, she gives the impression of someone who likes listening to others."
+      ]
+    },
+    {
+      "id": "c2f79cd4",
+      "segments": [
+        "A sheltered girl eager for stories of the outside world―",
+        "that's the image that crosses my mind."
+      ],
+      "note": "JP 'hakoiri' (lit. 'kept in a box') refers to a sheltered young lady raised in seclusion."
+    },
+    {
+      "id": "97f5411e",
+      "segments": [
+        "Then again, maybe this whole arrangement is only possible because the Mage isn't someone she holds a real grudge against."
+      ]
+    },
+    {
+      "id": "675feec5",
+      "segments": [
+        "Either way, this works in our favor. ",
+        "No sense wasting the opportunity... With that in mind, I open my mouth."
+      ]
+    },
+    {
+      "id": "1b2f95c0",
+      "segments": [
+        "What should I ask?"
+      ]
+    },
+    {
+      "id": "deaa2056",
+      "en_text": "About those dolls you command."
+    },
+    {
+      "id": "e3bfc91a",
+      "segments": [
+        "\"The mastermind? Ah, you mean something like our leader.\""
+      ]
+    },
+    {
+      "id": "eebd4337",
+      "segments": [
+        "\"Well, let me see―I would love to say we were saved by the 'Evil God' and are acting on its orders...\""
+      ]
+    },
+    {
+      "id": "59e0ec3",
+      "segments": [
+        "\"In truth, though, it's someone from the magic academy―calling themselves the 'Dropout'―who's been drawing up all the plans.\""
+      ]
+    },
+    {
+      "id": "e4d6693c",
+      "segments": [
+        "\"They're an awfully quiet sort, yet their eyes are just dreadful. ",
+        "They remind me of a shark or an octopus lurking on the ocean floor, waiting to gobble someone up.\""
+      ]
+    },
+    {
+      "id": "25aaa9be",
+      "segments": [
+        "\"Wouldn't the Mage beside you know them far better than I do?\""
+      ]
+    },
+    {
+      "id": "299ecfa9",
+      "segments": [
+        "Her gaze shifts toward the Mage alongside her curiosity. ",
+        "The Mage lowers her eyes in brief thought, and after a moment, opens them again."
+      ]
+    },
+    {
+      "id": "3b69655c",
+      "segments": [
+        "\"Them, huh.\""
+      ]
+    },
+    {
+      "id": "ec8b3e73",
+      "segments": [
+        "What emotion could I possibly read in a murmur spoken as if gazing into the distance?"
+      ]
+    },
+    {
+      "id": "b49e260a",
+      "segments": [
+        "Were they an old acquaintance―or perhaps a former rival?"
+      ]
+    },
+    {
+      "id": "e4d9bf05",
+      "segments": [
+        "\"That really does sound like their kind of scheme. Though I'd figured this 'Evil God' might be someone we knew, too.\""
+      ]
+    },
+    {
+      "id": "4dc91abf",
+      "segments": [
+        "\"So this 'Evil God' just handed you lot some power, ",
+        "dropped a few oh-so-gracious words of advice, and sat back in the shadows laughing.\""
+      ]
+    },
+    {
+      "id": "522873dd",
+      "segments": [
+        "\"I'm sure we'll run into them further ahead.\""
+      ]
+    },
+    {
+      "id": "4ae9d213",
+      "segments": [
+        "\"Now I'm already dreading what on earth we're supposed to talk about when we do. ",
+        "Something tells me it's definitely not going to be a cozy little tea party like this.\""
+      ]
+    },
+    {
+      "id": "7059c39",
+      "segments": [
+        "Even delivered like a joke, her words still carry an unmistakable note of resignation."
+      ]
+    },
+    {
+      "id": "82367a16",
+      "segments": [
+        "\"Hehe, what a question―you sound just like a detective.\""
+      ]
+    },
+    {
+      "id": "1b3a75b8",
+      "segments": [
+        "\"Well then, the reason is quite simple.\""
+      ]
+    },
+    {
+      "id": "a12d749d",
+      "segments": [
+        "The Villainess draws a deep breath. Bracing myself for some horrifying reason, I wait for her next words, yet―"
+      ]
+    },
+    {
+      "id": "544ad55a",
+      "segments": [
+        "<B><size=150%>\"For the sake of love!\"</size></B>"
+      ]
+    },
+    {
+      "id": "7d391861",
+      "segments": [
+        "She puffs out her chest with pride. ",
+        "There doesn't seem to be a trace of malice or ill will in it."
+      ]
+    },
+    {
+      "id": "1faebdba",
+      "segments": [
+        "\"Yes―to reclaim the beloved I once lost. ",
+        "And to keep him captive from now until forever.\""
+      ]
+    },
+    {
+      "id": "bfbfdd6f",
+      "segments": [
+        "\"...And that's why you attacked us and locked us away underground instead of killing us?\""
+      ]
+    },
+    {
+      "id": "36cfbd91",
+      "segments": [
+        "\"Yes. My goal and the others' methods meshed together ever so neatly, so we joined hands. That is all there is to it.\""
+      ]
+    },
+    {
+      "id": "6241ee1f",
+      "segments": [
+        "\"Which means if we try to leave, you're going to get in our way. Am I reading that right?\""
+      ]
+    },
+    {
+      "id": "c831ea35",
+      "segments": [
+        "The Mage asks the obvious question."
+      ]
+    },
+    {
+      "id": "6e57da63",
+      "segments": [
+        "Right. Even if we're sitting here chatting at some makeshift tea party, she's still an enemy―one of the Labyrinth's obstacles we have to defeat to move on."
+      ]
+    },
+    {
+      "id": "7baed7d7",
+      "segments": [
+        "\"...Yes, ",
+        "of course.\""
+      ]
+    },
+    {
+      "id": "69db0e3b",
+      "segments": [
+        "She answers with a matter-of-fact smile, as if it couldn't be more obvious."
+      ]
+    },
+    {
+      "id": "bbf5299c",
+      "segments": [
+        "First and foremost, I should ask for information that gives us an edge in battle. ",
+        "In other words, intelligence on the weapon right in front of us. ",
+        "In a deadly Labyrinth like this, I can't afford to waste breath asking pointless questions of an enemy we're about to fight."
+      ]
+    },
+    {
+      "id": "575a7a3d",
+      "segments": [
+        "\"Hmm, about my dolls, is it?\""
+      ]
+    },
+    {
+      "id": "1bdda9ac",
+      "segments": [
+        "I steal a glance at the Mage. ",
+        "...She gives a slightly exasperated shrug, though her reaction isn't all that bad."
+      ]
+    },
+    {
+      "id": "cf7e77b9",
+      "segments": [
+        "Not quite what she wanted me to ask, I guess, but not completely useless either."
+      ]
+    },
+    {
+      "id": "22a4dc1d",
+      "segments": [
+        "\"To be honest, I scarcely know myself. My dear dolls have simply always been there to protect me.\""
+      ]
+    },
+    {
+      "id": "6843c0be",
+      "segments": [
+        "\"Whether here in the Labyrinth or out in the world, that has never changed. That is all.\""
+      ]
+    },
+    {
+      "id": "e0fea9ca",
+      "segments": [
+        "\"So long as they are with me, no one could so much as lay a scratch on me!\""
+      ]
+    },
+    {
+      "id": "83d57a27",
+      "segments": [
+        null,
+        null,
+        "you.",
+        null
+      ]
+    },
+    {
+      "id": "c41b14d8",
+      "segments": [
+        "After racking my brain over what to ask, somehow that's the question that flew out of my mouth."
+      ]
+    },
+    {
+      "id": "92d6c3bc",
+      "segments": [
+        "I mean, she'd just asked us the exact same thing, and I genuinely couldn't come up with anything else."
+      ]
+    },
+    {
+      "id": "d0e619e0",
+      "segments": [
+        "Honestly, if someone suddenly tells you to ask whatever you want, how many people can actually come up with a good question on the spot?"
+      ]
+    },
+    {
+      "id": "a6f4fb9a",
+      "segments": [
+        "Hardly anyone, I'd bet. ",
+        "And in that case―well, all you can do is ask out of pure curiosity."
+      ]
+    },
+    {
+      "id": "5cf8bc1a",
+      "segments": [
+        "\"My type is, naturally, the one I adore above all else!\""
+      ]
+    },
+    {
+      "id": "ff484ea4",
+      "segments": [
+        "\"He was a little scatterbrained, yet always so dependable―the one who always came to talk to me when I did nothing but stay shut up at home day after day.\""
+      ]
+    },
+    {
+      "id": "7a7b6c6c",
+      "segments": [
+        "\"He had the most wonderful smile, such a strong, reassuring build, and he was always so kind... Yes.\""
+      ]
+    },
+    {
+      "id": "ef7fa79d",
+      "segments": [
+        "<B>\"Someone you know very well―the Warrior from your very own party!\"</B>"
+      ]
+    },
+    {
+      "id": "5b32c24b",
+      "segments": [
+        "I'd been nodding along to her impassioned speech, only for that final line to flip the whole mental picture on its head."
+      ]
+    },
+    {
+      "id": "5160a1e1",
+      "segments": [
+        "...The Warrior? That Warrior?"
+      ]
+    },
+    {
+      "id": "156886cf",
+      "segments": [
+        "\"I have never known anyone else half so wonderful. ",
+        "Naturally, I have to hold him tight so I never let him go, don't I?\""
+      ]
+    },
+    {
+      "id": "6470aaa8",
+      "segments": [
+        "Under that sheer intensity, I can't get a single word out. ",
+        "Even the Mage seems struck speechless, letting out nothing but a sigh."
+      ]
+    },
+    {
+      "id": "eecc20e6",
+      "segments": [
+        "Though she might just be exasperated by how absurd my question was."
+      ]
+    },
+    {
+      "id": "b9a76263",
+      "segments": [
+        "And so our strange tea party in this bizarre place carries on―until, several questions later, the tea in our cups has gone completely cold..."
+      ]
+    },
+    {
+      "id": "c5b70bd9",
+      "segments": [
+        "Just as abruptly as it began, the Villainess claps her hands."
+      ]
+    },
+    {
+      "id": "9cd4e2ef",
+      "segments": [
+        "\"My, how quickly the pleasant hours slip away...\""
+      ]
+    },
+    {
+      "id": "89db706e",
+      "segments": [
+        "\"I'm afraid it is about time we brought this to a close. ",
+        "If I linger too long, I'll only give the others needless cause to worry.\""
+      ]
+    },
+    {
+      "id": "76826f6a",
+      "segments": [
+        "\"...Finally over. Honestly, sitting down for tea with an enemy―the Hero would never have done anything like this.\""
+      ]
+    },
+    {
+      "id": "b5935ded",
+      "segments": [
+        "A heavy sigh sounds beside me. Still, getting to talk to her was huge. ",
+        "We have no way of knowing if whoever we run into next will even be willing to listen."
+      ]
+    },
+    {
+      "id": "abb445dd",
+      "segments": [
+        "\"It couldn't be helped. I'm not brave enough to push blindly through an uncanny dungeon like this without knowing a thing.\""
+      ]
+    },
+    {
+      "id": "e78eb15e",
+      "segments": [
+        "\"I'm not the Hero―just a run-of-the-mill soldier you could find anywhere.\""
+      ]
+    },
+    {
+      "id": "19d45f29",
+      "segments": [
+        "Midway through this endless Labyrinth, the answer slips right out of me. ",
+        "Strange and tense as it was, getting a chance to rest properly means a lot."
+      ]
+    },
+    {
+      "id": "3a596724",
+      "segments": [
+        "The Mage doesn't have much stamina to spare in the first place, and even through all her grumbling, she looks like some color's come back to her face."
+      ]
+    },
+    {
+      "id": "1863a376",
+      "segments": [
+        "It's fine for the two of us to take our journey slow. ",
+        "After all, we're both just ordinary people."
+      ]
+    },
+    {
+      "id": "3ec2efb",
+      "segments": [
+        "\"So? What happens now?\""
+      ]
+    },
+    {
+      "id": "483ec796",
+      "segments": [
+        "\"We're trying to make it back to the surface. If you'd just let us through, it'd save us the energy―and I'd really appreciate it.\""
+      ]
+    },
+    {
+      "id": "87ce7a7b",
+      "segments": [
+        "As we each rest a hand on staff and sword, the Mage calls out to her. ",
+        "We don't even need to ask to know what's coming next."
+      ]
+    },
+    {
+      "id": "5a947b08",
+      "segments": [
+        "I hesitate to fight someone we've just been talking with―not that we're in any position to feel squeamish."
+      ]
+    },
+    {
+      "id": "fe18537f",
+      "segments": [
+        "I was the one who chose to talk first and draw my sword after, and she's unmistakably an enemy blocking our way."
+      ]
+    },
+    {
+      "id": "11657ee4",
+      "segments": [
+        "\"Why, after our tea party, I must ask you to return to the depths below. ",
+        "Oh, though you are always welcome to come back for tea―I truly did enjoy our little chat.\""
+      ]
+    },
+    {
+      "id": "5853ef3d",
+      "segments": [
+        null,
+        "Well, figured as much. Sorry, but turning back isn't an option.\""
+      ]
+    },
+    {
+      "id": "662f95a",
+      "segments": [
+        "\"That's right. We have to make it back to the surface, so we're going through here.\""
+      ]
+    },
+    {
+      "id": "c7c92e5a",
+      "segments": [
+        "At my answer, the Villainess's face twists. ",
+        "Every trace of her gentle, smiling air vanishes."
+      ]
+    },
+    {
+      "id": "985d159a",
+      "segments": [
+        "\"So you mean to leave me behind and set off for the outside world too, do you? ",
+        "Is everyone in the Hero's Party like that?\""
+      ]
+    },
+    {
+      "id": "ff5823b3",
+      "en_text": "Murmuring those words into the distance, "
+    },
+    {
+      "id": "d1000789",
+      "en_text": "her body begins to twist with a sickening sound."
+    },
+    {
+      "id": "40e5eb44",
+      "en_text": " With a wet crunch, grotesque arms burst from her back.",
+      "note": "JP onomatopoeia 'megyo' evokes the visceral crunching and snapping of flesh and bone twisting out of shape."
+    },
+    {
+      "id": "fe2db315",
+      "en_text": "Her legs collapse, and she is reduced to a giant spider."
+    },
+    {
+      "id": "f25fa443",
+      "segments": [
+        null,
+        "How impressive...\""
+      ]
+    },
+    {
+      "id": "240a1d2a",
+      "segments": [
+        "She collapses. Once we broke past her defenses, the sheltered girl behind them was finished."
+      ]
+    },
+    {
+      "id": "75e681f9",
+      "segments": [
+        "I wipe my brow, though I still can't bring myself to loosen my grip on my sword."
+      ]
+    },
+    {
+      "id": "92eaf714",
+      "segments": [
+        "No matter how clearly the crimson scent hanging in the air and her limp body declare the battle over."
+      ]
+    },
+    {
+      "id": "fd110d0e",
+      "segments": [
+        "\"With you as you are now, ",
+        "I felt we could become friends.\""
+      ]
+    },
+    {
+      "id": "45e7f59c",
+      "segments": [
+        "Her dim eyes, flickering like a candle about to be blown out, are fixed on the Mage."
+      ]
+    },
+    {
+      "id": "86df5023",
+      "segments": [
+        "\"Losing all that near-almighty power you once held, ",
+        "reduced to one powerless soul.\""
+      ]
+    },
+    {
+      "id": "397c9915",
+      "segments": [
+        "\"Deep in the pitch-black depths of the Labyrinth, ",
+        "shut away inside a room.\""
+      ]
+    },
+    {
+      "id": "bcdffb32",
+      "segments": [
+        "\"Even with people around you, ",
+        "there isn't a single soul like you. ",
+        "The companions you could truly talk with―",
+        "all lost, ",
+        "annihilated.\""
+      ],
+      "note": "JP 'zenmetsu shite' ('annihilated') directly echoes the game's title, the Japanese wording / Annihilated."
+    },
+    {
+      "id": "57382960",
+      "segments": [
+        "\"The others will surely have plenty they can do once they get outside. ",
+        "Yet the magic you lost will never return―",
+        "even outside, you'll remain powerless.\""
+      ]
+    },
+    {
+      "id": "948b8d66",
+      "segments": [
+        "\"The journey you've come so far on―",
+        "there's no way you can keep going.\""
+      ]
+    },
+    {
+      "id": "9cc428be",
+      "segments": [
+        "\"All you'll be able to do out there ",
+        "is sit in some ordinary room, ",
+        "spending day after identical day forever.\""
+      ]
+    },
+    {
+      "id": "e784c20a",
+      "segments": [
+        null,
+        "Just like the old me, who couldn't do a thing―",
+        "the exact same",
+        ".",
+        ".",
+        ".\""
+      ]
+    },
+    {
+      "id": "facd4f25",
+      "segments": [
+        "The eyes that had been gazing up at us fall downward. ",
+        "Without even the strength left to sit up, the girl lies helplessly on the floor."
+      ]
+    },
+    {
+      "id": "4d0e710e",
+      "segments": [
+        "Before I even noticed, the Labyrinth had returned to its true form."
+      ]
+    },
+    {
+      "id": "13d41f9",
+      "segments": [
+        "I wonder what the Mage thought, hearing those words."
+      ]
+    },
+    {
+      "id": "d7da94cc",
+      "segments": [
+        "Somehow, I get the feeling the two of them weren't thinking so differently."
+      ]
+    },
+    {
+      "id": "1eb2bbd5",
+      "segments": [
+        "Because it was the very same powerlessness the Mage had spoken of not long ago."
+      ]
+    },
+    {
+      "id": "429d628e",
+      "segments": [
+        "\"We're just two ordinary girls, after all.",
+        " It wouldn't be strange for us to be friends,",
+        null
+      ]
+    },
+    {
+      "id": "7d4841d0",
+      "segments": [
+        "Shed of her spider form, the girl finishes those words lying face down on the floor. ",
+        "After that, not another word slips from her, nor does she ever move again."
+      ]
+    },
+    {
+      "id": "1d9a5bda",
+      "en_text": " Let's go. Nothing should hold us up now.\""
+    },
+    {
+      "id": "ee6cac58",
+      "segments": [
+        "Having paused a moment as if lost in thought, the other girl says only that and turns her back."
+      ]
+    },
+    {
+      "id": "bf32967b",
+      "segments": [
+        "We find the way to the next floor right away. ",
+        "Only natural, now that the Labyrinth isn't warped into some unfamiliar shape. ",
+        "After all, this adventure is just retracing the path we took down."
+      ]
+    },
+    {
+      "id": "1a934295",
+      "segments": [
+        "What am I supposed to say to her?"
+      ]
+    },
+    {
+      "id": "a27546ac",
+      "segments": [
+        "For a long stretch, only the dry clack of our footsteps echoes through the darkness. ",
+        "All the while, I just keep turning that question over in my head."
+      ]
+    },
+    {
+      "id": "12e25170",
+      "segments": [
+        "When the Mage feels like talking, she runs on at full speed, but when she clams up, she goes dead silent."
+      ]
+    },
+    {
+      "id": "dc09f24d",
+      "segments": [
+        "She probably won't let a single sound slip out until she's sorted everything out in her head."
+      ]
+    },
+    {
+      "id": "76fa88ef",
+      "segments": [
+        "Spending this much time with her, I run into these silences plenty. I keep telling myself I ought to get used to it, yet a touch of awkwardness always lingers."
+      ]
+    },
+    {
+      "id": "6f79030e",
+      "segments": [
+        "Even so, I have no idea how to get her to open up."
+      ]
+    },
+    {
+      "id": "be72c942",
+      "segments": [
+        null,
+        "Hey, listening to what those two said...\""
+      ]
+    },
+    {
+      "id": "83fa5806",
+      "segments": [
+        "From a step behind me along the corridor, her voice speaks up tentatively."
+      ]
+    },
+    {
+      "id": "b24cef68",
+      "segments": [
+        "I think about turning around to check her face, but if I stop walking, she'll probably walk straight into my back and complain―so for now, I just keep moving while I listen."
+      ]
+    },
+    {
+      "id": "febf2a45",
+      "segments": [
+        "\"The Outcast said he ended up alone because he didn't have any power.\""
+      ]
+    },
+    {
+      "id": "bcd54d59",
+      "segments": [
+        "\"Yet the Villainess said it's precisely because I have no power that we could be friends.\""
+      ]
+    },
+    {
+      "id": "7291c4c6",
+      "segments": [
+        "\"Those two are saying the exact opposite thing, so what do you think? ",
+        "Who's the one who ends up alone―someone with special power, or someone without it?\""
+      ]
+    },
+    {
+      "id": "bf338d0a",
+      "en_text": "I think special people end up alone."
+    },
+    {
+      "id": "6df01ba0",
+      "en_text": "I think people who aren't special end up alone."
+    }
+  ]
+}

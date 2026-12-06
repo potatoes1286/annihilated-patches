@@ -1,0 +1,731 @@
+{
+  "chunk_name": "battle_02",
+  "entries": [
+    {
+      "id": "24fd142d",
+      "en_text": "Skip Action"
+    },
+    {
+      "id": "8b853561",
+      "en_text": "Select Enemy"
+    },
+    {
+      "id": "8deb463f",
+      "segments": [
+        "When the cursor passes over the bar that appears, click (or press a button, the Enter key, etc.) to attack the enemy."
+      ]
+    },
+    {
+      "id": "79d0084f",
+      "segments": [
+        "When an enemy's Break Gauge hits 0 and it enters Break status, a yellow section is added to the bar. Hit that yellow bar to steal the enemy's weapon."
+      ]
+    },
+    {
+      "id": "6e3897d9",
+      "en_text": "Missed!"
+    },
+    {
+      "id": "d4c07afb",
+      "segments": [
+        "A glint of silver mingles within the enemy's crumbling body. ",
+        "It's the sword of the one who pushed me away, its hilt extending toward me."
+      ]
+    },
+    {
+      "id": "6d44214b",
+      "segments": [
+        "What I just saw still burns behind my eyes. I wipe away the blood and tears blurring my vision and lock my gaze on it."
+      ]
+    },
+    {
+      "id": "5371d701",
+      "segments": [
+        "Swallowed deep inside, it seems to stretch out a hand and cry, \"Pull me out.\""
+      ]
+    },
+    {
+      "id": "efca0e4a",
+      "segments": [
+        "<B><size=150%>\"Give it back! Please, give it back! Without it, I―!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "7720547c",
+      "segments": [
+        "She's visibly shaken. The Mage's strategy was right after all."
+      ]
+    },
+    {
+      "id": "9e5427",
+      "segments": [
+        "This \"head\" means everything to her. What's going on here? ",
+        "Wondering that, I take a close look at the \"thing\" I snatched from her."
+      ]
+    },
+    {
+      "id": "8d954d18",
+      "segments": [
+        "From a distance, it looked like a doll's head. In my hands, though, its unmistakably real texture and a coldness that speaks only of death make the truth impossible to deny."
+      ]
+    },
+    {
+      "id": "ab8ab39e",
+      "segments": [
+        "It's a severed head."
+      ]
+    },
+    {
+      "id": "2e30cf2f",
+      "segments": [
+        "From a distance, it looked like a doll's head. In my hands, though, its unmistakably real texture and a coldness that speaks only of death make the truth impossible to deny."
+      ]
+    },
+    {
+      "id": "cd852157",
+      "segments": [
+        "Once someone reaches this point, maybe there's no saving them after all."
+      ]
+    },
+    {
+      "id": "4f640e1b",
+      "segments": [
+        "Her unmistakable panic, and the cold feel in my hands. The raw touch of human skin gnaws at my chest. It's a sensation I felt countless times in the depths of hell."
+      ]
+    },
+    {
+      "id": "70496105",
+      "segments": [
+        "<B><size=150%>\"Lord Warrior―don't take Lord Warrior away from me!\"</size></B>"
+      ],
+      "note": "Villainess addresses Warrior as 'Senshi-sama' ('Lord Warrior'), preserving her aristocratic ojou-sama devotion even while clinging to his severed head."
+    },
+    {
+      "id": "45acbfb6",
+      "segments": [
+        "\"Ah, ",
+        "give it back, ",
+        "please, give it back!\""
+      ]
+    },
+    {
+      "id": "58ee9797",
+      "segments": [
+        "\"That belongs to me―",
+        "the only thing I have left in my hands!\""
+      ]
+    },
+    {
+      "id": "de04d571",
+      "segments": [
+        "\"My precious memories, ",
+        "Father and Mother who supported me...",
+        " it has all become the past.\""
+      ]
+    },
+    {
+      "id": "6e98e40c",
+      "segments": [
+        null,
+        "All burned to ashes.\""
+      ]
+    },
+    {
+      "id": "b33ec23f",
+      "segments": [
+        "\"So at least leave me that. ",
+        "The you I loved―the you who was mine alone.\""
+      ]
+    },
+    {
+      "id": "35b724cb",
+      "segments": [
+        "Yet, driven on by tragedy and madness, she was forced into a corner where she could only hate him."
+      ]
+    },
+    {
+      "id": "b06f3c93",
+      "segments": [
+        "...And so she hated everything in the Warrior's heart, hated it over and over. ",
+        "And yet, the one thing she could still say she \"loved\"―unchanged―was his face."
+      ]
+    },
+    {
+      "id": "24722249",
+      "segments": [
+        "She hated him, yet she still loved his face. ",
+        "Those were the only words she had left to love the Warrior."
+      ]
+    },
+    {
+      "id": "9df521ef",
+      "segments": [
+        null,
+        "This creepy little doll game―",
+        "let's end it already.\""
+      ]
+    },
+    {
+      "id": "e18fb12f",
+      "segments": [
+        null,
+        "Yes.\""
+      ]
+    },
+    {
+      "id": "9d03b929",
+      "segments": [
+        "\"...No. This is just an object.\""
+      ]
+    },
+    {
+      "id": "6cee775b",
+      "segments": [
+        "\"After all, you can't talk to a corpse anymore.\""
+      ]
+    },
+    {
+      "id": "f5462d0c",
+      "segments": [
+        "The Hero rises to their feet."
+      ]
+    },
+    {
+      "id": "ead33a05",
+      "en_text": "You are victorious."
+    },
+    {
+      "id": "92a32a7",
+      "en_text": "{temp} is petrified..."
+    },
+    {
+      "id": "b9f44e7b",
+      "en_text": "{temp} is off-balance!"
+    },
+    {
+      "id": "438457cf",
+      "segments": [
+        "A stinging tension fills the air."
+      ]
+    },
+    {
+      "id": "64c0ce4d",
+      "segments": [
+        "A sharp footstep rings out, yet he moves as though the massive weapon weighs nothing―poised as if to soar through the air."
+      ]
+    },
+    {
+      "id": "caa0adae",
+      "segments": [
+        "A sweeping blow. There's no dodging it. ",
+        "I have to decide―which of us will take this crushing strike?"
+      ]
+    },
+    {
+      "id": "2ec8ca1d",
+      "en_text": "You step forward"
+    },
+    {
+      "id": "da6642f9",
+      "segments": [
+        "\"I can't leave it all to the Hero.\""
+      ]
+    },
+    {
+      "id": "94624e57",
+      "segments": [
+        "Shaking off my fear, I step up to face the blade."
+      ]
+    },
+    {
+      "id": "96c2fa7e",
+      "segments": [
+        "I could have left it to the Hero. Still, we're fighting together right now."
+      ]
+    },
+    {
+      "id": "fde463ae",
+      "segments": [
+        "I can't put everything on their shoulders alone."
+      ]
+    },
+    {
+      "id": "518e61bf",
+      "segments": [
+        "\"...Damn it. Even I could at least protect the Hero...\""
+      ]
+    },
+    {
+      "id": "b53f69ef",
+      "segments": [
+        "\"Right now, to me... ",
+        "<B>you're nothing but an eyesore!!</B>\""
+      ]
+    },
+    {
+      "id": "638f6a65",
+      "segments": [
+        "Words shredded by madness spill from the Outcast's lips."
+      ]
+    },
+    {
+      "id": "ef16b72",
+      "segments": [
+        "While I falter before his sheer ferocity, the Hero steps forward to meet the blade."
+      ]
+    },
+    {
+      "id": "4d093dae",
+      "segments": [
+        "For a split second, their eyes glance back at me, as if to say, \"Leave this to me.\""
+      ]
+    },
+    {
+      "id": "f8ed7721",
+      "segments": [
+        "\"Damn it... Even with this sword, I still can't reach you?\""
+      ]
+    },
+    {
+      "id": "8a09c9d3",
+      "segments": [
+        "\"Can I really never stand beside you...?\""
+      ]
+    },
+    {
+      "id": "53656f77",
+      "segments": [
+        "Each time their blades grind against each other, a pained rasp escapes the Outcast's throat."
+      ]
+    },
+    {
+      "id": "9e533d60",
+      "segments": [
+        "A sweeping blow. There's no dodging it."
+      ]
+    },
+    {
+      "id": "7c77b109",
+      "segments": [
+        "I have to decide―which of us will take this crushing strike?"
+      ]
+    },
+    {
+      "id": "99db80ae",
+      "en_text": "Put the Mage in front",
+      "note": "JP deliberately uses transitive 'mae ni dasu' (push/put in front) rather than intransitive 'mae ni deru' (steps forward, used for Hero), reflecting that the protagonist uses the immortal Mage as a shield."
+    },
+    {
+      "id": "e6d51695",
+      "segments": [
+        "I step up to block the blow, looking straight up into his eyes. This is my pride―my own will. ",
+        "I won't let him hurt the Mage behind me."
+      ]
+    },
+    {
+      "id": "2b07a6f0",
+      "segments": [
+        "\"Damn it, ",
+        "move! ",
+        "Get out of the way!!",
+        " What's the point",
+        " of shielding dead weight like her!!\""
+      ]
+    },
+    {
+      "id": "4f3d17cd",
+      "segments": [
+        "\"I won't move.",
+        null,
+        " the Mage..."
+      ]
+    },
+    {
+      "id": "f4aa90d",
+      "en_text": " <B>she's not dead weight!\"</B>"
+    },
+    {
+      "id": "ba7fd128",
+      "en_text": "You really are a fool.\""
+    },
+    {
+      "id": "742bfbfc",
+      "segments": [
+        "On instinct, I pull the Mage in front of me as a shield. ",
+        "She's immortal. Even if she gets hurt, even if she takes a few wounds..."
+      ]
+    },
+    {
+      "id": "5eba24d3",
+      "segments": [
+        "...Or even if she dies. ",
+        "Unlike me, it won't be a real problem."
+      ]
+    },
+    {
+      "id": "b36a21f",
+      "segments": [
+        "\"Smart call. ",
+        "That's how it should be.\""
+      ]
+    },
+    {
+      "id": "39509211",
+      "segments": [
+        "\"It's a fitting role for dead weight like me.\""
+      ]
+    },
+    {
+      "id": "f36de368",
+      "segments": [
+        "Was that really the right choice? ",
+        "That doubt gnaws at my conscience, if only a little."
+      ]
+    },
+    {
+      "id": "cc7d71b7",
+      "en_text": "From poison,"
+    },
+    {
+      "id": "6b5d6f0d",
+      "en_text": "From fire,"
+    },
+    {
+      "id": "f6c04b56",
+      "en_text": "{TranslateName(tempTarget)} is no longer petrified!"
+    },
+    {
+      "id": "58737798",
+      "en_text": "{TranslateName(tempTarget)} broke free of Domination!"
+    },
+    {
+      "id": "c5d9b4",
+      "segments": [
+        "\"Love is boundless. So long as I think of you, strength will well up within me without end.\""
+      ]
+    },
+    {
+      "id": "7b111568",
+      "segments": [
+        "\"Even if it is twisted... ",
+        "love always prevails, after all.\""
+      ],
+      "note": "Echoes the Japanese phrase 'ai wa katsu' ('love conquers all'), punctuated by an eerie pause before Villainess's aristocratic ojou-sama copula 'no desu wa'."
+    },
+    {
+      "id": "ef02b656",
+      "segments": [
+        "The Villainess's wounds warp, then vanish."
+      ]
+    },
+    {
+      "id": "8a6a897d",
+      "segments": [
+        "\"You see it, don't you? That thing is the source of her magic.\""
+      ]
+    },
+    {
+      "id": "d640fff2",
+      "segments": [
+        "\"'Love' is an absurdly irrational wellspring, yet... just as she says, as long as she has that thing, her power really does seem limitless.\""
+      ]
+    },
+    {
+      "id": "e086e05c",
+      "segments": [
+        "\"You know what we have to do, right? Take it from her, smash it to pieces, and we win.\""
+      ]
+    },
+    {
+      "id": "ed55c9de",
+      "segments": [
+        "\"Though if you don't want to, you don't have to.\""
+      ]
+    },
+    {
+      "id": "94067fa9",
+      "segments": [
+        "\"...?\""
+      ]
+    },
+    {
+      "id": "318fdec",
+      "segments": [
+        "\"...What should we do, Hero?\""
+      ]
+    },
+    {
+      "id": "e0fcae89",
+      "segments": [
+        "The Hero never hesitates. To defeat an enemy, they'll resort to any means necessary. ",
+        "Their eyes are locked straight onto that \"head.\""
+      ]
+    },
+    {
+      "id": "f40dcda2",
+      "segments": [
+        "\"To think she truly meant to kiss it... How surprising.\""
+      ]
+    },
+    {
+      "id": "52b13932",
+      "segments": [
+        "\"Still, drawing power from thinking of someone else―that is indeed the very foundation of a curse.\""
+      ]
+    },
+    {
+      "id": "23d03a3f",
+      "segments": [
+        "\"After all, a person's strongest feelings are never turned inward―they are always directed at someone else.\""
+      ]
+    },
+    {
+      "id": "4c569f67",
+      "segments": [
+        "\"So unless we take that away from her, this battle won't end.\""
+      ]
+    },
+    {
+      "id": "ff10b09a",
+      "segments": [
+        "\"...So it would seem.\""
+      ]
+    },
+    {
+      "id": "572680cf",
+      "segments": [
+        "\"What you're holding is just an empty shell―it's not the person you loved!\""
+      ]
+    },
+    {
+      "id": "45187ff3",
+      "segments": [
+        "\"Why can't you see that?!\""
+      ]
+    },
+    {
+      "id": "b6b57f17",
+      "segments": [
+        "\"Words ain't gonna get through to her. We'll just have to show her―\""
+      ]
+    },
+    {
+      "id": "11170b3",
+      "segments": [
+        "\"That what she's got there is nothing but an object!\""
+      ]
+    },
+    {
+      "id": "875e7f0",
+      "en_text": "{temp} was defeated."
+    },
+    {
+      "id": "6c72dd8b",
+      "en_text": "{temp} exploded!"
+    },
+    {
+      "id": "5cf40a00",
+      "en_text": "From the explosion,"
+    },
+    {
+      "id": "5e7175ad",
+      "en_text": "{temp3} transformed into {temp4}!"
+    },
+    {
+      "id": "4cc4fb78",
+      "en_text": "You have been defeated."
+    },
+    {
+      "id": "f1d6b84",
+      "en_text": "The battle is over."
+    },
+    {
+      "id": "d2c57984",
+      "segments": [
+        "\"No... ",
+        "is my love... ",
+        "not enough...?\""
+      ]
+    },
+    {
+      "id": "5c12c0e0",
+      "segments": [
+        null,
+        "it hurts so much, ",
+        "and yet... ",
+        null
+      ]
+    },
+    {
+      "id": "bc0611b5",
+      "segments": [
+        "I can feel the wishes entrusted to me pushing me forward."
+      ]
+    },
+    {
+      "id": "16917ba6",
+      "segments": [
+        "\"...No, ",
+        "absurd... ",
+        "My power, ",
+        "so easily ",
+        "cleaved apart...\""
+      ]
+    },
+    {
+      "id": "ac08ed73",
+      "segments": [
+        "Flung violently back, he staggers and loses his footing. Gasping for breath, he still fixes his blazing eyes upon us..."
+      ]
+    },
+    {
+      "id": "1e1e14ed",
+      "segments": [
+        "\"No, I cannot give up yet.\""
+      ]
+    },
+    {
+      "id": "fe36ba14",
+      "segments": [
+        null,
+        "You, of all people.\""
+      ]
+    },
+    {
+      "id": "c638746",
+      "segments": [
+        "An overwhelming power converges on the Priest."
+      ]
+    },
+    {
+      "id": "be5996bf",
+      "segments": [
+        "\"This is the dividing line of fate...\""
+      ]
+    },
+    {
+      "id": "9981045c#1",
+      "segments": [
+        "\"...Just as I thought―simply slashing at it doesn't seem very effective.\""
+      ]
+    },
+    {
+      "id": "ee2cbfbd#1",
+      "segments": [
+        "The Hero points at the strings on the doll. ",
+        "They might be made of magic, yet if they're tied to the doll, there has to be a reason."
+      ]
+    },
+    {
+      "id": "ac733a6#1",
+      "segments": [
+        "...Sever those, and take away the Villainess's weapon―the doll."
+      ]
+    },
+    {
+      "id": "69992f4a#1",
+      "segments": [
+        "\"If these people used to be human too, it's better not to destroy them if we can avoid it.\""
+      ]
+    },
+    {
+      "id": "34184065#1",
+      "segments": [
+        "\"Let's save them no matter what, Hero.\""
+      ]
+    },
+    {
+      "id": "90c176c0",
+      "segments": [
+        "\"Stealing someone else's doll? My, what a naughty little friend you are.\""
+      ]
+    },
+    {
+      "id": "66a478b6",
+      "segments": [
+        "\"No matter, though. I shall simply turn you into a doll in its place.\""
+      ]
+    },
+    {
+      "id": "17b333c0",
+      "segments": [
+        "\"That way, you're sure to stay right here with me, aren't you?\""
+      ]
+    },
+    {
+      "id": "af20e21d",
+      "segments": [
+        "\"...I'll have to decline. I still have something I need to do.\""
+      ]
+    },
+    {
+      "id": "c3c2ed12",
+      "segments": [
+        "Its cold touch makes me hesitate. ",
+        "Should I really destroy this?"
+      ]
+    },
+    {
+      "id": "695eb4e7#1",
+      "segments": [
+        "While I hesitate, the Hero snatches it from beside me and winds up. ",
+        "For some reason, it reminds me of when we first entered the Labyrinth."
+      ]
+    },
+    {
+      "id": "49de4abc#2",
+      "segments": [
+        "...Back then, too, they hurled that pot before I even had time to stop them."
+      ]
+    },
+    {
+      "id": "a351a8c0#1",
+      "segments": [
+        "\"Hero, are you really sure it's alright to break that?!\""
+      ]
+    },
+    {
+      "id": "2106170d#1",
+      "segments": [
+        "Without the slightest hesitation, the Hero hefts the head at the ready. ",
+        "For some reason, it reminds me of when we first entered the Labyrinth."
+      ]
+    },
+    {
+      "id": "49de4abc#3",
+      "segments": [
+        "...Back then, too, they hurled that pot before I even had time to stop them."
+      ]
+    },
+    {
+      "id": "e6593b5d#1",
+      "segments": [
+        "\"...In the end, you're still nothing but an obstacle―that hasn't changed at all.\""
+      ]
+    },
+    {
+      "id": "f75e4a64#1",
+      "segments": [
+        "\"Kindly step aside. This time, I have no intention of letting you take what is mine.\""
+      ]
+    },
+    {
+      "id": "92518312#1",
+      "segments": [
+        "\"All of those dolls were once her servants, I imagine.\""
+      ]
+    },
+    {
+      "id": "b749eca0#1",
+      "segments": [
+        "\"Even so, they are nothing more than her 'weapons' now.\""
+      ]
+    },
+    {
+      "id": "51833042#1",
+      "segments": [
+        "\"Strike a fatal opening, and we should be able to wrest them from her.\""
+      ]
+    }
+  ]
+}

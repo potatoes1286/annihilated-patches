@@ -1,0 +1,819 @@
+[
+  {
+    "chunk_name": "utility_scripts_01",
+    "group": "utility",
+    "script_name": "__multi__",
+    "count": 132,
+    "path": "data/work/script_chunks/utility_scripts_01.json"
+  },
+  {
+    "chunk_name": "battle_01",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 1,
+    "total_chunks": 8,
+    "count": 144,
+    "path": "data/work/script_chunks/battle_01.json"
+  },
+  {
+    "chunk_name": "battle_02",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 2,
+    "total_chunks": 8,
+    "count": 142,
+    "path": "data/work/script_chunks/battle_02.json"
+  },
+  {
+    "chunk_name": "battle_03",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 3,
+    "total_chunks": 8,
+    "count": 132,
+    "path": "data/work/script_chunks/battle_03.json"
+  },
+  {
+    "chunk_name": "battle_04",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 4,
+    "total_chunks": 8,
+    "count": 133,
+    "path": "data/work/script_chunks/battle_04.json"
+  },
+  {
+    "chunk_name": "battle_05",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 5,
+    "total_chunks": 8,
+    "count": 147,
+    "path": "data/work/script_chunks/battle_05.json"
+  },
+  {
+    "chunk_name": "battle_06",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 6,
+    "total_chunks": 8,
+    "count": 131,
+    "path": "data/work/script_chunks/battle_06.json"
+  },
+  {
+    "chunk_name": "battle_07",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 7,
+    "total_chunks": 8,
+    "count": 131,
+    "path": "data/work/script_chunks/battle_07.json"
+  },
+  {
+    "chunk_name": "battle_08",
+    "group": "gameplay",
+    "script_name": "battle",
+    "chunk_index": 8,
+    "total_chunks": 8,
+    "count": 130,
+    "path": "data/work/script_chunks/battle_08.json"
+  },
+  {
+    "chunk_name": "dungeon_01",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 1,
+    "total_chunks": 6,
+    "count": 135,
+    "path": "data/work/script_chunks/dungeon_01.json"
+  },
+  {
+    "chunk_name": "dungeon_02",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 2,
+    "total_chunks": 6,
+    "count": 131,
+    "path": "data/work/script_chunks/dungeon_02.json"
+  },
+  {
+    "chunk_name": "dungeon_03",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 3,
+    "total_chunks": 6,
+    "count": 147,
+    "path": "data/work/script_chunks/dungeon_03.json"
+  },
+  {
+    "chunk_name": "dungeon_04",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 4,
+    "total_chunks": 6,
+    "count": 156,
+    "path": "data/work/script_chunks/dungeon_04.json"
+  },
+  {
+    "chunk_name": "dungeon_05",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 5,
+    "total_chunks": 6,
+    "count": 131,
+    "path": "data/work/script_chunks/dungeon_05.json"
+  },
+  {
+    "chunk_name": "dungeon_06",
+    "group": "gameplay",
+    "script_name": "dungeon",
+    "chunk_index": 6,
+    "total_chunks": 6,
+    "count": 61,
+    "path": "data/work/script_chunks/dungeon_06.json"
+  },
+  {
+    "chunk_name": "opening_01",
+    "group": "opening_shared",
+    "script_name": "opening",
+    "chunk_index": 1,
+    "total_chunks": 1,
+    "count": 47,
+    "path": "data/work/script_chunks/opening_01.json"
+  },
+  {
+    "chunk_name": "opening2_01",
+    "group": "opening_shared",
+    "script_name": "opening2",
+    "chunk_index": 1,
+    "total_chunks": 1,
+    "count": 88,
+    "path": "data/work/script_chunks/opening2_01.json"
+  },
+  {
+    "chunk_name": "opening3_01",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 1,
+    "total_chunks": 6,
+    "count": 159,
+    "path": "data/work/script_chunks/opening3_01.json"
+  },
+  {
+    "chunk_name": "opening3_02",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 2,
+    "total_chunks": 6,
+    "count": 134,
+    "path": "data/work/script_chunks/opening3_02.json"
+  },
+  {
+    "chunk_name": "opening3_03",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 3,
+    "total_chunks": 6,
+    "count": 145,
+    "path": "data/work/script_chunks/opening3_03.json"
+  },
+  {
+    "chunk_name": "opening3_04",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 4,
+    "total_chunks": 6,
+    "count": 136,
+    "path": "data/work/script_chunks/opening3_04.json"
+  },
+  {
+    "chunk_name": "opening3_05",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 5,
+    "total_chunks": 6,
+    "count": 132,
+    "path": "data/work/script_chunks/opening3_05.json"
+  },
+  {
+    "chunk_name": "opening3_06",
+    "group": "opening_shared",
+    "script_name": "opening3",
+    "chunk_index": 6,
+    "total_chunks": 6,
+    "count": 108,
+    "path": "data/work/script_chunks/opening3_06.json"
+  },
+  {
+    "chunk_name": "scenario_01",
+    "group": "opening_shared",
+    "script_name": "scenario",
+    "chunk_index": 1,
+    "total_chunks": 1,
+    "count": 148,
+    "path": "data/work/script_chunks/scenario_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero1_01",
+    "group": "hero",
+    "script_name": "scenario_hero1",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "count": 130,
+    "path": "data/work/script_chunks/scenario_hero1_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero1_02",
+    "group": "hero",
+    "script_name": "scenario_hero1",
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "count": 93,
+    "path": "data/work/script_chunks/scenario_hero1_02.json"
+  },
+  {
+    "chunk_name": "scenario_hero2_01",
+    "group": "hero",
+    "script_name": "scenario_hero2",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 157,
+    "path": "data/work/script_chunks/scenario_hero2_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero2_02",
+    "group": "hero",
+    "script_name": "scenario_hero2",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 146,
+    "path": "data/work/script_chunks/scenario_hero2_02.json"
+  },
+  {
+    "chunk_name": "scenario_hero2_03",
+    "group": "hero",
+    "script_name": "scenario_hero2",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 119,
+    "path": "data/work/script_chunks/scenario_hero2_03.json"
+  },
+  {
+    "chunk_name": "scenario_hero3_01",
+    "group": "hero",
+    "script_name": "scenario_hero3",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 143,
+    "path": "data/work/script_chunks/scenario_hero3_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero3_02",
+    "group": "hero",
+    "script_name": "scenario_hero3",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 136,
+    "path": "data/work/script_chunks/scenario_hero3_02.json"
+  },
+  {
+    "chunk_name": "scenario_hero3_03",
+    "group": "hero",
+    "script_name": "scenario_hero3",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 155,
+    "path": "data/work/script_chunks/scenario_hero3_03.json"
+  },
+  {
+    "chunk_name": "scenario_hero3_04",
+    "group": "hero",
+    "script_name": "scenario_hero3",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 79,
+    "path": "data/work/script_chunks/scenario_hero3_04.json"
+  },
+  {
+    "chunk_name": "scenario_hero4_01",
+    "group": "hero",
+    "script_name": "scenario_hero4",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 195,
+    "path": "data/work/script_chunks/scenario_hero4_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero4_02",
+    "group": "hero",
+    "script_name": "scenario_hero4",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 166,
+    "path": "data/work/script_chunks/scenario_hero4_02.json"
+  },
+  {
+    "chunk_name": "scenario_hero4_03",
+    "group": "hero",
+    "script_name": "scenario_hero4",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 102,
+    "path": "data/work/script_chunks/scenario_hero4_03.json"
+  },
+  {
+    "chunk_name": "scenario_hero5_01",
+    "group": "hero",
+    "script_name": "scenario_hero5",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 133,
+    "path": "data/work/script_chunks/scenario_hero5_01.json"
+  },
+  {
+    "chunk_name": "scenario_hero5_02",
+    "group": "hero",
+    "script_name": "scenario_hero5",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 130,
+    "path": "data/work/script_chunks/scenario_hero5_02.json"
+  },
+  {
+    "chunk_name": "scenario_hero5_03",
+    "group": "hero",
+    "script_name": "scenario_hero5",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 140,
+    "path": "data/work/script_chunks/scenario_hero5_03.json"
+  },
+  {
+    "chunk_name": "scenario_mage1_01",
+    "group": "mage",
+    "script_name": "scenario_mage1",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "count": 159,
+    "path": "data/work/script_chunks/scenario_mage1_01.json"
+  },
+  {
+    "chunk_name": "scenario_mage1_02",
+    "group": "mage",
+    "script_name": "scenario_mage1",
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "count": 177,
+    "path": "data/work/script_chunks/scenario_mage1_02.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_01",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 1,
+    "total_chunks": 6,
+    "count": 150,
+    "path": "data/work/script_chunks/scenario_mage2_01.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_02",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 2,
+    "total_chunks": 6,
+    "count": 137,
+    "path": "data/work/script_chunks/scenario_mage2_02.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_03",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 3,
+    "total_chunks": 6,
+    "count": 137,
+    "path": "data/work/script_chunks/scenario_mage2_03.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_04",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 4,
+    "total_chunks": 6,
+    "count": 130,
+    "path": "data/work/script_chunks/scenario_mage2_04.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_05",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 5,
+    "total_chunks": 6,
+    "count": 136,
+    "path": "data/work/script_chunks/scenario_mage2_05.json"
+  },
+  {
+    "chunk_name": "scenario_mage2_06",
+    "group": "mage",
+    "script_name": "scenario_mage2",
+    "chunk_index": 6,
+    "total_chunks": 6,
+    "count": 50,
+    "path": "data/work/script_chunks/scenario_mage2_06.json"
+  },
+  {
+    "chunk_name": "scenario_mage3_01",
+    "group": "mage",
+    "script_name": "scenario_mage3",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 158,
+    "path": "data/work/script_chunks/scenario_mage3_01.json"
+  },
+  {
+    "chunk_name": "scenario_mage3_02",
+    "group": "mage",
+    "script_name": "scenario_mage3",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 144,
+    "path": "data/work/script_chunks/scenario_mage3_02.json"
+  },
+  {
+    "chunk_name": "scenario_mage3_03",
+    "group": "mage",
+    "script_name": "scenario_mage3",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 59,
+    "path": "data/work/script_chunks/scenario_mage3_03.json"
+  },
+  {
+    "chunk_name": "scenario_mage4_01",
+    "group": "mage",
+    "script_name": "scenario_mage4",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 131,
+    "path": "data/work/script_chunks/scenario_mage4_01.json"
+  },
+  {
+    "chunk_name": "scenario_mage4_02",
+    "group": "mage",
+    "script_name": "scenario_mage4",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 130,
+    "path": "data/work/script_chunks/scenario_mage4_02.json"
+  },
+  {
+    "chunk_name": "scenario_mage4_03",
+    "group": "mage",
+    "script_name": "scenario_mage4",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 186,
+    "path": "data/work/script_chunks/scenario_mage4_03.json"
+  },
+  {
+    "chunk_name": "scenario_mage5_01",
+    "group": "mage",
+    "script_name": "scenario_mage5",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 162,
+    "path": "data/work/script_chunks/scenario_mage5_01.json"
+  },
+  {
+    "chunk_name": "scenario_mage5_02",
+    "group": "mage",
+    "script_name": "scenario_mage5",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 132,
+    "path": "data/work/script_chunks/scenario_mage5_02.json"
+  },
+  {
+    "chunk_name": "scenario_mage5_03",
+    "group": "mage",
+    "script_name": "scenario_mage5",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 169,
+    "path": "data/work/script_chunks/scenario_mage5_03.json"
+  },
+  {
+    "chunk_name": "scenario_mage5_04",
+    "group": "mage",
+    "script_name": "scenario_mage5",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 109,
+    "path": "data/work/script_chunks/scenario_mage5_04.json"
+  },
+  {
+    "chunk_name": "scenario_priest1_01",
+    "group": "priest",
+    "script_name": "scenario_priest1",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "count": 163,
+    "path": "data/work/script_chunks/scenario_priest1_01.json"
+  },
+  {
+    "chunk_name": "scenario_priest1_02",
+    "group": "priest",
+    "script_name": "scenario_priest1",
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "count": 157,
+    "path": "data/work/script_chunks/scenario_priest1_02.json"
+  },
+  {
+    "chunk_name": "scenario_priest2_01",
+    "group": "priest",
+    "script_name": "scenario_priest2",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 136,
+    "path": "data/work/script_chunks/scenario_priest2_01.json"
+  },
+  {
+    "chunk_name": "scenario_priest2_02",
+    "group": "priest",
+    "script_name": "scenario_priest2",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 130,
+    "path": "data/work/script_chunks/scenario_priest2_02.json"
+  },
+  {
+    "chunk_name": "scenario_priest2_03",
+    "group": "priest",
+    "script_name": "scenario_priest2",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 146,
+    "path": "data/work/script_chunks/scenario_priest2_03.json"
+  },
+  {
+    "chunk_name": "scenario_priest2_04",
+    "group": "priest",
+    "script_name": "scenario_priest2",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 150,
+    "path": "data/work/script_chunks/scenario_priest2_04.json"
+  },
+  {
+    "chunk_name": "scenario_priest3_01",
+    "group": "priest",
+    "script_name": "scenario_priest3",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 146,
+    "path": "data/work/script_chunks/scenario_priest3_01.json"
+  },
+  {
+    "chunk_name": "scenario_priest3_02",
+    "group": "priest",
+    "script_name": "scenario_priest3",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 131,
+    "path": "data/work/script_chunks/scenario_priest3_02.json"
+  },
+  {
+    "chunk_name": "scenario_priest3_03",
+    "group": "priest",
+    "script_name": "scenario_priest3",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 142,
+    "path": "data/work/script_chunks/scenario_priest3_03.json"
+  },
+  {
+    "chunk_name": "scenario_priest3_04",
+    "group": "priest",
+    "script_name": "scenario_priest3",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 90,
+    "path": "data/work/script_chunks/scenario_priest3_04.json"
+  },
+  {
+    "chunk_name": "scenario_priest4_01",
+    "group": "priest",
+    "script_name": "scenario_priest4",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 195,
+    "path": "data/work/script_chunks/scenario_priest4_01.json"
+  },
+  {
+    "chunk_name": "scenario_priest4_02",
+    "group": "priest",
+    "script_name": "scenario_priest4",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 165,
+    "path": "data/work/script_chunks/scenario_priest4_02.json"
+  },
+  {
+    "chunk_name": "scenario_priest4_03",
+    "group": "priest",
+    "script_name": "scenario_priest4",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 136,
+    "path": "data/work/script_chunks/scenario_priest4_03.json"
+  },
+  {
+    "chunk_name": "scenario_priest4_04",
+    "group": "priest",
+    "script_name": "scenario_priest4",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 134,
+    "path": "data/work/script_chunks/scenario_priest4_04.json"
+  },
+  {
+    "chunk_name": "scenario_priest5_01",
+    "group": "priest",
+    "script_name": "scenario_priest5",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "count": 141,
+    "path": "data/work/script_chunks/scenario_priest5_01.json"
+  },
+  {
+    "chunk_name": "scenario_priest5_02",
+    "group": "priest",
+    "script_name": "scenario_priest5",
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "count": 146,
+    "path": "data/work/script_chunks/scenario_priest5_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior1_01",
+    "group": "warrior",
+    "script_name": "scenario_warrior1",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "count": 164,
+    "path": "data/work/script_chunks/scenario_warrior1_01.json"
+  },
+  {
+    "chunk_name": "scenario_warrior1_02",
+    "group": "warrior",
+    "script_name": "scenario_warrior1",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "count": 180,
+    "path": "data/work/script_chunks/scenario_warrior1_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior1_03",
+    "group": "warrior",
+    "script_name": "scenario_warrior1",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "count": 140,
+    "path": "data/work/script_chunks/scenario_warrior1_03.json"
+  },
+  {
+    "chunk_name": "scenario_warrior1_04",
+    "group": "warrior",
+    "script_name": "scenario_warrior1",
+    "chunk_index": 4,
+    "total_chunks": 4,
+    "count": 89,
+    "path": "data/work/script_chunks/scenario_warrior1_04.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_01",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 1,
+    "total_chunks": 6,
+    "count": 195,
+    "path": "data/work/script_chunks/scenario_warrior2_01.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_02",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 2,
+    "total_chunks": 6,
+    "count": 166,
+    "path": "data/work/script_chunks/scenario_warrior2_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_03",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 3,
+    "total_chunks": 6,
+    "count": 182,
+    "path": "data/work/script_chunks/scenario_warrior2_03.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_04",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 4,
+    "total_chunks": 6,
+    "count": 143,
+    "path": "data/work/script_chunks/scenario_warrior2_04.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_05",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 5,
+    "total_chunks": 6,
+    "count": 136,
+    "path": "data/work/script_chunks/scenario_warrior2_05.json"
+  },
+  {
+    "chunk_name": "scenario_warrior2_06",
+    "group": "warrior",
+    "script_name": "scenario_warrior2",
+    "chunk_index": 6,
+    "total_chunks": 6,
+    "count": 84,
+    "path": "data/work/script_chunks/scenario_warrior2_06.json"
+  },
+  {
+    "chunk_name": "scenario_warrior3_01",
+    "group": "warrior",
+    "script_name": "scenario_warrior3",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 138,
+    "path": "data/work/script_chunks/scenario_warrior3_01.json"
+  },
+  {
+    "chunk_name": "scenario_warrior3_02",
+    "group": "warrior",
+    "script_name": "scenario_warrior3",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 167,
+    "path": "data/work/script_chunks/scenario_warrior3_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior3_03",
+    "group": "warrior",
+    "script_name": "scenario_warrior3",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 155,
+    "path": "data/work/script_chunks/scenario_warrior3_03.json"
+  },
+  {
+    "chunk_name": "scenario_warrior4_01",
+    "group": "warrior",
+    "script_name": "scenario_warrior4",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "count": 183,
+    "path": "data/work/script_chunks/scenario_warrior4_01.json"
+  },
+  {
+    "chunk_name": "scenario_warrior4_02",
+    "group": "warrior",
+    "script_name": "scenario_warrior4",
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "count": 60,
+    "path": "data/work/script_chunks/scenario_warrior4_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior5_01",
+    "group": "warrior",
+    "script_name": "scenario_warrior5",
+    "chunk_index": 1,
+    "total_chunks": 3,
+    "count": 139,
+    "path": "data/work/script_chunks/scenario_warrior5_01.json"
+  },
+  {
+    "chunk_name": "scenario_warrior5_02",
+    "group": "warrior",
+    "script_name": "scenario_warrior5",
+    "chunk_index": 2,
+    "total_chunks": 3,
+    "count": 171,
+    "path": "data/work/script_chunks/scenario_warrior5_02.json"
+  },
+  {
+    "chunk_name": "scenario_warrior5_03",
+    "group": "warrior",
+    "script_name": "scenario_warrior5",
+    "chunk_index": 3,
+    "total_chunks": 3,
+    "count": 45,
+    "path": "data/work/script_chunks/scenario_warrior5_03.json"
+  }
+]

@@ -1,0 +1,785 @@
+{
+  "chunk_name": "scenario_priest2_02",
+  "entries": [
+    {
+      "id": "c37fd4c3",
+      "segments": [
+        null,
+        "If you've resolved not to know her, then you mean to be utterly ruthless.\""
+      ]
+    },
+    {
+      "id": "240feb87",
+      "segments": [
+        "\"Indeed. Perhaps that is for the best.\""
+      ]
+    },
+    {
+      "id": "3f7329f0",
+      "segments": [
+        "\"Considering the many hardships waiting ahead of you, perhaps it is wise to cast away your heart while you can.\""
+      ]
+    },
+    {
+      "id": "54adde02",
+      "segments": [
+        "Cast away my heart, twist it out of shape―throw aside ethics and everyone else for my own sake alone."
+      ]
+    },
+    {
+      "id": "fb9e3e8a",
+      "segments": [
+        "Right now, there is no other choice. Amid a crisis like this, the truth is I can't afford such luxuries."
+      ]
+    },
+    {
+      "id": "47c568f9",
+      "segments": [
+        "\"Even if that's true, I can't do something like that.\""
+      ]
+    },
+    {
+      "id": "cd198620",
+      "segments": [
+        "\"Oh? Taking it from her?\""
+      ]
+    },
+    {
+      "id": "dc66edd2",
+      "segments": [
+        "\"Or is it throwing it back―or smashing her with it?\""
+      ]
+    },
+    {
+      "id": "38967491",
+      "segments": [
+        "The Priest says this with a dark smile. I give him no reply."
+      ]
+    },
+    {
+      "id": "219b006f",
+      "segments": [
+        "\"Curiosity is the most essential feeling when reaching out to someone else, isn't it?\""
+      ]
+    },
+    {
+      "id": "819ec902",
+      "segments": [
+        "\"I don't know what exactly caught your interest, but it makes me glad all the same.\""
+      ]
+    },
+    {
+      "id": "ec82af8b",
+      "segments": [
+        "With that preface, the Priest begins his tale―the different history he claims to have seen. Or perhaps, the countless twisted delusions of a man fallen into madness."
+      ]
+    },
+    {
+      "id": "2d45be9c",
+      "segments": [
+        "\"She was a girl living in a grand mansion in a certain town.\""
+      ]
+    },
+    {
+      "id": "879de9b0",
+      "segments": [
+        "\"...Back then, that boy―yes, the Dropout, who was our Thief―was with us too, as I recall.\""
+      ],
+      "note": "Although the Dropout is otherwise gender-unspecified (they/them), the Priest explicitly refers to the Dropout's past self here as the Japanese wording (the source wording), rendered faithfully."
+    },
+    {
+      "id": "2d81a38c",
+      "segments": [
+        "\"It was quite a lively place. Aside from the town where our journey began, it may have been the first real city we visited.\""
+      ]
+    },
+    {
+      "id": "b7a48640",
+      "segments": [
+        "\"How striking it was―the broad river flowing through the town, and the merchant ships plying its waters.\""
+      ]
+    },
+    {
+      "id": "d76eb13f",
+      "segments": [
+        "\"Even in a world slipping into despair, it makes you see just how resiliently people carry on.\""
+      ]
+    },
+    {
+      "id": "1a1b8d51",
+      "segments": [
+        "\"...That was near the start of our journey, though. The world had not yet fallen as deep into darkness as it has now.\""
+      ]
+    },
+    {
+      "id": "8931c56a",
+      "segments": [
+        "The \"current\"―though it feels strange to put it that way―the current Hero's Party must have passed through that town as well."
+      ]
+    },
+    {
+      "id": "6706b19d",
+      "segments": [
+        "That oddly vivid, uplifting glimpse of a distant place brightens my spirits just a little."
+      ]
+    },
+    {
+      "id": "ed946c43",
+      "segments": [
+        "Ah, that's right―it's been so long since I last saw the sun. I suddenly ache for the sight of a river shimmering in the sunlight."
+      ]
+    },
+    {
+      "id": "6eaf097f",
+      "segments": [
+        "\"The Hero hit it off immediately with the Warrior from that town.\""
+      ]
+    },
+    {
+      "id": "cc8cf462",
+      "segments": [
+        "\"The Warrior's heart leaped at the Hero's tales of our journey so far, and in return, he told us many stories of his own smaller, closer-to-home adventures.\""
+      ]
+    },
+    {
+      "id": "2e1d2c25",
+      "segments": [
+        "\"It was the eve before peace crumbled. Agents of the Demon King were already cleverly concealed in the town's shadows, pulling the strings.\""
+      ]
+    },
+    {
+      "id": "2ae342ee",
+      "segments": [
+        "\"We ended up staying in the town for a while, and during that time, the Warrior served as our guide―lending us his aid as a temporary companion.\""
+      ]
+    },
+    {
+      "id": "8c2471ba",
+      "segments": [
+        "\"And she was the Warrior's fiancée.\""
+      ]
+    },
+    {
+      "id": "d2b172c1",
+      "segments": [
+        "\"I heard the Warrior often visited her estate to tell her those same thrilling little tales of adventure close to home.\""
+      ]
+    },
+    {
+      "id": "5ee2b60c",
+      "segments": [
+        "\"She was what you'd call a sheltered young lady, surrounded by servants and without a shred of freedom to call her own.\""
+      ]
+    },
+    {
+      "id": "b534b5d3",
+      "segments": [
+        "\"She felt a deep yearning for that freedom of his―and genuine affection for him as well.\""
+      ]
+    },
+    {
+      "id": "d512c86f",
+      "segments": [
+        "\"Believe it or not, the Warrior was quite a handsome man back then.\""
+      ]
+    },
+    {
+      "id": "c89431fe",
+      "segments": [
+        "...Well, that's an unexpected piece of information. What kind of person was the Warrior originally, I wonder?"
+      ]
+    },
+    {
+      "id": "3041b95c",
+      "segments": [
+        "Not that affection comes down to looks alone. Still, to be engaged to a lady of that standing, he must have held considerable status of his own... Him, really?"
+      ]
+    },
+    {
+      "id": "a540a382",
+      "segments": [
+        "People always carry countless stories you could never guess from appearances alone."
+      ]
+    },
+    {
+      "id": "ee3f6a90",
+      "segments": [
+        "\"Yes, we stayed in that town for a time. Still, we could not linger there forever.\""
+      ]
+    },
+    {
+      "id": "106f0475",
+      "segments": [
+        "\"Once we had accomplished all we came to do, the day of our departure inevitably arrived.\""
+      ]
+    },
+    {
+      "id": "dcb5a925",
+      "segments": [
+        "\"Having exposed the Demon King's agent hiding in the town―one of the Four Generals―and crushed his ambitions, we at last prepared to depart for the next town.\""
+      ]
+    },
+    {
+      "id": "526c8347",
+      "segments": [
+        "\"It was then that the Hero invited the Warrior to join us as an official companion.\""
+      ]
+    },
+    {
+      "id": "d47a1d38",
+      "segments": [
+        "\"The two had grown quite close, and having reasons of his own as well, the Warrior accepted.\""
+      ]
+    },
+    {
+      "id": "dd4c72e3",
+      "segments": [
+        "\"In light of that, she came to me seeking advice.\""
+      ]
+    },
+    {
+      "id": "b81fe9c",
+      "segments": [
+        "\"She brought up the subject to me―saying that before the Warrior departed, she wanted at least to tell him how she felt.\""
+      ]
+    },
+    {
+      "id": "2ba9a3cf",
+      "segments": [
+        "\"Perhaps they were both simply too shy, or perhaps it was just the way the Warrior is.\""
+      ]
+    },
+    {
+      "id": "f7fcdda3",
+      "segments": [
+        "\"Neither of the two had ever once said 'I love you' to the other.\""
+      ]
+    },
+    {
+      "id": "9b316bcc",
+      "segments": [
+        "\"What an unfortunate missed connection―for while traveling with us, the Warrior had already spoken of how fond he was of her.\""
+      ]
+    },
+    {
+      "id": "1fe04b52",
+      "segments": [
+        "\"...Naturally, I gave her a gentle push.\""
+      ]
+    },
+    {
+      "id": "8e6d3565",
+      "segments": [
+        "\"I had no reason to stop her. After all, one needs no reason to wish for another's happiness, does one?\""
+      ]
+    },
+    {
+      "id": "8ba3299f",
+      "segments": [
+        "\"And so, before we set out, the two shared the feelings they had kept hidden, and the Warrior received a pendant from her as a token of their love.\""
+      ]
+    },
+    {
+      "id": "d1e29a6b",
+      "segments": [
+        "\"She made peace with the Warrior's departure and resolved to wait for his return at the mansion. With her seeing us off, we left the town behind.\""
+      ]
+    },
+    {
+      "id": "4572a18b",
+      "segments": [
+        "\"That sounds like a happy ending, doesn't it?\""
+      ]
+    },
+    {
+      "id": "f0d9caeb",
+      "segments": [
+        "\"Yes―if only the story had ended there.\""
+      ]
+    },
+    {
+      "id": "2c8dcd97",
+      "segments": [
+        "\"Yet tragedy, as a rule, is what follows after.\""
+      ]
+    },
+    {
+      "id": "6f2127b",
+      "segments": [
+        "\"A happy ending overturned―that is what makes a tragedy.\""
+      ]
+    },
+    {
+      "id": "8df2062a",
+      "segments": [
+        "\"After she was left alone, the Demon King's escaped agent marked her as a target.\""
+      ]
+    },
+    {
+      "id": "2ee06f5",
+      "segments": [
+        "\"Someone precious to the Warrior―the ideal hostage for a cowardly scheme, the perfect instrument of revenge.\""
+      ]
+    },
+    {
+      "id": "b9a23ff0",
+      "segments": [
+        "\"And so we―and the Warrior―reunited with her far sooner than expected.\""
+      ]
+    },
+    {
+      "id": "593104ee",
+      "segments": [
+        "\"She was held captive, and the Warrior was forced into an agonizing choice.\""
+      ]
+    },
+    {
+      "id": "a30546e2",
+      "segments": [
+        "\"Betray us, or leave her to die.\""
+      ]
+    },
+    {
+      "id": "82a44b40",
+      "segments": [
+        "\"A plot straight out of a cheap play. What a tragedy it was.\""
+      ]
+    },
+    {
+      "id": "b5f37e84",
+      "segments": [
+        "\"Heh, no hard feelings, Hero.\""
+      ]
+    },
+    {
+      "id": "fc7193e1",
+      "segments": [
+        "\"I've been itching to fight you for real at least once anyway. Perfect timing, ain't it?\""
+      ]
+    },
+    {
+      "id": "951761c",
+      "segments": [
+        "The Warrior chose to betray us. His duel with the Hero swung back and forth―either of them could have taken the victory."
+      ]
+    },
+    {
+      "id": "42be4d20",
+      "segments": [
+        "No―if anything, the Hero held a slight edge."
+      ]
+    },
+    {
+      "id": "25cfaf98",
+      "segments": [
+        "\"Man, this ain't good...\""
+      ]
+    },
+    {
+      "id": "325cf2b3",
+      "segments": [
+        "\"Warrior, please stop! If we keep this up...\""
+      ],
+      "note": "In this alternate history recounted by the Priest, the Hero speaks in full sentences rather than only \"Yes\"/\"No\"."
+    },
+    {
+      "id": "2fbfffd",
+      "segments": [
+        "\"Don't sweat it. Now that it's come to this, no grudges, alright?\""
+      ]
+    },
+    {
+      "id": "56296b1e",
+      "segments": [
+        "\"Hell, I don't even care if I wind up in the Demon King's army! Hyahaha!!\""
+      ]
+    },
+    {
+      "id": "b1f60991",
+      "segments": [
+        "Their blades clashed on and on, sparks from steel striking steel bright enough to light the darkness. And before long, the battle reached its end."
+      ]
+    },
+    {
+      "id": "172235aa",
+      "segments": [
+        "\"Aaaaaaaaaaahhh!!!!\""
+      ]
+    },
+    {
+      "id": "43d7e9ff",
+      "segments": [
+        "The Hero's blade grazed his throat. Distracted by the severed pendant, the Warrior left an opening for a single instant―and the Hero pinned him down."
+      ]
+    },
+    {
+      "id": "9d53b26d",
+      "segments": [
+        "\"Damn it... I lost, huh.\""
+      ]
+    },
+    {
+      "id": "c790eaee",
+      "segments": [
+        "\"Hey, Demon King's errand boy―I really did betray 'em.\""
+      ]
+    },
+    {
+      "id": "6bbf6a3f",
+      "segments": [
+        "\"So... let her go, alright?\""
+      ]
+    },
+    {
+      "id": "160c54b8",
+      "segments": [
+        "With the Hero's blade leveled at him, moments from death, the Warrior simply laughed in frustration and wished for nothing but her safety."
+      ]
+    },
+    {
+      "id": "9a93cb38",
+      "segments": [
+        "\"...No, you mustn't...\""
+      ],
+      "note": "Villainess uses refined ojou-sama speech, reflected here in formal aristocratic diction."
+    },
+    {
+      "id": "f49f9fba",
+      "segments": [
+        "Near her feet lay the Warrior's sword, knocked aside by the Hero. She ran to it, and..."
+      ]
+    },
+    {
+      "id": "f2aada72",
+      "segments": [
+        "\"I hardly need to spell out how it ended, but...\""
+      ]
+    },
+    {
+      "id": "ad1d5549",
+      "segments": [
+        "\"She took her own life with that sword, and the Hero and the Warrior lost all reason to fight.\""
+      ]
+    },
+    {
+      "id": "6a00b50e",
+      "segments": [
+        "\"After that, the two of them struck down that vile General for good, and we set out for the next town.\""
+      ]
+    },
+    {
+      "id": "fd1748d7",
+      "segments": [
+        null,
+        "Vowing in our hearts to slay the Demon King.\""
+      ]
+    },
+    {
+      "id": "ef44bc14",
+      "segments": [
+        "\"What a cheap resolve―a vow bought with the sacrifice of another's life.\""
+      ]
+    },
+    {
+      "id": "4cc666ce",
+      "segments": [
+        "\"Through that tragedy, the Hero's Party fixed their minds all the more firmly on defeating the Demon King.\""
+      ]
+    },
+    {
+      "id": "817904c2",
+      "segments": [
+        "\"Our journey must have pressed forward all the faster for it.\""
+      ]
+    },
+    {
+      "id": "76239b7b",
+      "segments": [
+        "\"And there, the girl's story ends.\""
+      ]
+    },
+    {
+      "id": "3acafd36",
+      "segments": [
+        "Having finished his tale of tragedy, the Priest spreads his hands with theatrical flourish."
+      ]
+    },
+    {
+      "id": "17c9c87b",
+      "segments": [
+        "\"I believed in that oracle. ",
+        "To change that fate, when she came to me for advice, I made certain to drive my warning home.\""
+      ]
+    },
+    {
+      "id": "696f1f60",
+      "segments": [
+        "\"I told her that the Warrior found the engagement burdensome―and that surely played a part in his decision to leave with the Hero.\""
+      ]
+    },
+    {
+      "id": "97acb30a",
+      "segments": [
+        "\"As a result, she never confessed to him. Instead, she nursed hatred and a twisted love for the Warrior.\""
+      ]
+    },
+    {
+      "id": "b9d694f9",
+      "segments": [
+        "\"Rumors spread that her engagement had been broken off, and in the end, it seems she was driven from her mansion and sent away to the borderlands.\""
+      ]
+    },
+    {
+      "id": "b88a83df",
+      "segments": [
+        "\"Still, at the very least, that tragic fate was averted.\""
+      ]
+    },
+    {
+      "id": "ffa0a330",
+      "segments": [
+        "\"Though, as a result, she did turn the Warrior into a doll and make off with his body.\""
+      ]
+    },
+    {
+      "id": "840df9f9",
+      "segments": [
+        "\"Even so, I hear she's happily cradling his head right now. Choosing the head of all things―perhaps she means to kiss it?\""
+      ]
+    },
+    {
+      "id": "80f30620",
+      "segments": [
+        "The story he just told might be nothing more than lies and ravings. Even so, it doesn't leave me completely unmoved."
+      ]
+    },
+    {
+      "id": "2191a95c",
+      "segments": [
+        "Even if it's a fabricated tale, there is still something to take from it. ",
+        "What lingers in my mind, above all, is how things ended for those two."
+      ]
+    },
+    {
+      "id": "bb5d50e9",
+      "segments": [
+        "To confess their feelings to one another and meet a tragic end―or to misunderstand each other, yet survive. If it came down to that..."
+      ]
+    },
+    {
+      "id": "6e18a63c",
+      "en_text": "It's better to die than never understand each other."
+    },
+    {
+      "id": "5985c3a7",
+      "en_text": "Even if you never understand each other, it's better if you both survive."
+    },
+    {
+      "id": "dd0cc918",
+      "segments": [
+        "\"...",
+        "It's better to die than never understand each other.\""
+      ]
+    },
+    {
+      "id": "2ff93891",
+      "segments": [
+        "At my words, a tremor flickers through the Priest's eyes―I'm sure I didn't imagine it."
+      ]
+    },
+    {
+      "id": "69d3f24e",
+      "segments": [
+        "Even if someone lectured him now on the right or wrong of what he did, nothing should penetrate that fanatical devotion."
+      ]
+    },
+    {
+      "id": "5d9bfb63",
+      "segments": [
+        "Yet for some reason, those words alone seemed to strike home―because his hand shoots out in sudden panic, gripping my arm as if to hold me back."
+      ]
+    },
+    {
+      "id": "caaeef6",
+      "segments": [
+        "\"Please, don't ever say it's better to die.\""
+      ]
+    },
+    {
+      "id": "81417e4d",
+      "segments": [
+        "\"Yes―out of hundreds, you are the one chosen by me... by the Great God.\""
+      ]
+    },
+    {
+      "id": "3541f420",
+      "segments": [
+        null,
+        "It's not like I asked to be chosen.\""
+      ]
+    },
+    {
+      "id": "97896291",
+      "segments": [
+        "When I look back, all I see is a world where countless corpses lie scattered around me, staring at me coldly."
+      ]
+    },
+    {
+      "id": "857ae76e",
+      "segments": [
+        "Scraps of flesh that were once my comrades lie scattered everywhere―in the very depths of despair, at the farthest north of the world."
+      ]
+    },
+    {
+      "id": "950eb21a",
+      "segments": [
+        "\"...",
+        "Whether you wish for it or not, you will not die.\""
+      ]
+    },
+    {
+      "id": "6caa7e32",
+      "segments": [
+        "\"After all, that is why I am here.\""
+      ]
+    },
+    {
+      "id": "84166abd",
+      "segments": [
+        "Right into that scene of despair, the Priest steps without a shred of hesitation."
+      ]
+    },
+    {
+      "id": "d418286a",
+      "segments": [
+        "Why on earth does the Priest keep reaching out to me like this?"
+      ]
+    },
+    {
+      "id": "c552ffb6",
+      "segments": [
+        "\"Even if you never understand each other, it's better if you both survive.\""
+      ]
+    },
+    {
+      "id": "e005635e",
+      "segments": [
+        "At my answer, the Priest nods in quiet satisfaction."
+      ]
+    },
+    {
+      "id": "35542e8c",
+      "segments": [
+        "\"Yes, of course.\""
+      ]
+    },
+    {
+      "id": "500bec3c",
+      "segments": [
+        "\"Rather than meet a tragic end, it is far better never to know what the other truly feels.\""
+      ]
+    },
+    {
+      "id": "6da10e9e",
+      "segments": [
+        "\"Even if they come to hate one another―or if one comes to hate the other.\""
+      ]
+    },
+    {
+      "id": "90930401",
+      "segments": [
+        "\"Surely that, too, is a kind of bond―another form that feelings can take.\""
+      ]
+    },
+    {
+      "id": "14a44d60",
+      "segments": [
+        "In a single fluid motion, the Priest takes my hand."
+      ]
+    },
+    {
+      "id": "92582e",
+      "segments": [
+        "As I stand frozen in a daze, his hand slowly traces each of my fingertips one by one, as though checking their shape."
+      ]
+    },
+    {
+      "id": "4546d115",
+      "segments": [
+        "\"Ah... you still hold your own exact shape, don't you?\""
+      ]
+    },
+    {
+      "id": "b507eaad",
+      "segments": [
+        "\"Warm, filled with living blood, and even the shape of your nails is so lovely.\""
+      ]
+    },
+    {
+      "id": "dfe75d6d",
+      "segments": [
+        "\"Oh, but what a shame―it seems your hands have grown a little rough during your exploration.\""
+      ]
+    },
+    {
+      "id": "5eff0bbc",
+      "segments": [
+        "When I try to pull my hand away, he only grips it tighter, laying his other hand over mine."
+      ]
+    },
+    {
+      "id": "8c34aec2",
+      "segments": [
+        "The smooth fabric of his gloves feels eerily like ice-cold bedsheets."
+      ]
+    },
+    {
+      "id": "60215874",
+      "segments": [
+        "It feels like the scales of a snake, and I stiffen involuntarily."
+      ]
+    },
+    {
+      "id": "196126aa",
+      "segments": [
+        "\"Will you be able to keep this shape until the very end, I wonder?\""
+      ]
+    },
+    {
+      "id": "d11602ee",
+      "segments": [
+        "\"Will you remain something steadfast―not so fragile as to warp the moment I breathe a curse and flick you with my fingertips?\""
+      ]
+    },
+    {
+      "id": "5635b7f9",
+      "segments": [
+        "\"No matter what despair surrounds you, no matter what doubt?\""
+      ]
+    },
+    {
+      "id": "611cadac",
+      "segments": [
+        "\"...I am looking forward to it―to the day you are warped beyond recognition, and step beneath the shelter of the curse that is me.\""
+      ]
+    },
+    {
+      "id": "a0f8eb37",
+      "segments": [
+        "\"To the moment your spirit is utterly spent, and you lean on me at last.\""
+      ]
+    },
+    {
+      "id": "7b0f974d",
+      "segments": [
+        "The eyes peering into mine are swirling green spirals."
+      ]
+    },
+    {
+      "id": "8838663f",
+      "segments": [
+        "What the Priest desires, what he prays for, what he is thinking―I still have no idea."
+      ]
+    }
+  ]
+}

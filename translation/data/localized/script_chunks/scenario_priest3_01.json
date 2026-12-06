@@ -1,0 +1,857 @@
+{
+  "chunk_name": "scenario_priest3_01",
+  "entries": [
+    {
+      "id": "cffbbbba",
+      "segments": [
+        null,
+        "I knew the fate of the one shaking me awake―to fall, drenched in blood. ",
+        "I even knew that we would just \"start from the beginning\" all over again."
+      ],
+      "note": "JP uses all-hiragana (\"start from the beginning\"), evoking a classic retro RPG \"New Game\" menu command."
+    },
+    {
+      "id": "85f9ea22",
+      "segments": [
+        null,
+        "We don't even have to defeat the Demon King, do we?\""
+      ]
+    },
+    {
+      "id": "46135abd",
+      "segments": [
+        "\"What's gotten into you? There's no way we could do something like that.\""
+      ]
+    },
+    {
+      "id": "8f671835",
+      "segments": [
+        "A world where I alone know everything to come. The future where a carriage overturns with a child caught in its path, the monsters' hidden passage that should have taken days to find―I know it all."
+      ]
+    },
+    {
+      "id": "da55f97d",
+      "segments": [
+        "\"Did you have a nightmare or something? You're such a worrier, as always.\""
+      ]
+    },
+    {
+      "id": "80a82258",
+      "segments": [
+        "\"...Did he lose his mind or something? What do you think, Hero?\""
+      ]
+    },
+    {
+      "id": "e82e6ecf",
+      "segments": [
+        "How I wish it had all been a dream―the feel of blood clinging to my hands back then, that final breath exhaled."
+      ]
+    },
+    {
+      "id": "54edebe3",
+      "segments": [
+        "No matter how earnestly, how desperately I pleaded with them, the world would never change. ",
+        "How sharply that deepened my loneliness."
+      ]
+    },
+    {
+      "id": "778e4411",
+      "segments": [
+        null,
+        "Me, I think I can trust you.\""
+      ]
+    },
+    {
+      "id": "d597e81c",
+      "segments": [
+        "Static tears past; scenes flash by like shooting stars."
+      ]
+    },
+    {
+      "id": "24314163",
+      "segments": [
+        "\"...That ain't what you told us! You said if we followed your lead, we wouldn't get attacked...\""
+      ]
+    },
+    {
+      "id": "72394c0c",
+      "segments": [
+        "\"No, that's not it―the future truly did change...\""
+      ]
+    },
+    {
+      "id": "a9eef7d0",
+      "segments": [
+        "Fate so easily forces me to betray even the allies who trusted me. I knew everything―I should have been able to avoid that future―yet the harder I struggled, the tighter it ensnared me."
+      ]
+    },
+    {
+      "id": "bb10673e",
+      "segments": [
+        "Only my companions' looks of doubt and suspicion become the reality that pierces my heart."
+      ]
+    },
+    {
+      "id": "81918f10",
+      "segments": [
+        "<shake a=0.8 d=5>\"Ahaha, haha...\"</shake>"
+      ]
+    },
+    {
+      "id": "8e66fde1",
+      "segments": [
+        "It's easier to cling to madness. ",
+        "No matter how many suspicious stares I endure, the ending we reach never changes."
+      ]
+    },
+    {
+      "id": "a7b7bc29",
+      "segments": [
+        "Fresh blood raining down on me, and lukewarm, wet scraps of flesh. ",
+        "...Only the color of an eye that flew out and rolled away lingers behind."
+      ]
+    },
+    {
+      "id": "785274cd",
+      "segments": [
+        "And then, it all \"starts from the beginning\" once again."
+      ]
+    },
+    {
+      "id": "23b4f9c3",
+      "segments": [
+        null,
+        "Ah, please, listen to me―I...\""
+      ]
+    },
+    {
+      "id": "7e5b3df4",
+      "segments": [
+        "At the top of the dark stairs, the sea stretches out before us. Not a coastal shore, but literally the sea itself."
+      ]
+    },
+    {
+      "id": "1f7eecd",
+      "segments": [
+        "\"Once again, what a magnificent depth to this curse.\""
+      ]
+    },
+    {
+      "id": "69ff0474",
+      "segments": [
+        "\"...This doesn't look like a sight you can just explain away with 'longing' or anything like that.\""
+      ]
+    },
+    {
+      "id": "19768cd3",
+      "segments": [
+        "Fish swim through the sky―an impossibly surreal sight. Every breath I exhale turns to bubbles that rise and vanish. Even so, our words never dissolve into bubbles, and we never drown."
+      ]
+    },
+    {
+      "id": "9d61f7c5",
+      "segments": [
+        "\"Why does the thought of scenery made from human longing fill me with such dread?\""
+      ]
+    },
+    {
+      "id": "82e92ce6",
+      "segments": [
+        "\"Natural scenery forms all on its own―nobody thought it up or built it.\""
+      ]
+    },
+    {
+      "id": "830c640c",
+      "segments": [
+        "\"But with scenery born from human longing, the moment you see one detail, ten or twenty theories about what it means go racing through your head.\""
+      ]
+    },
+    {
+      "id": "3659577f",
+      "segments": [
+        "\"Even this place should just be an ordinary view of the ocean floor, and yet...\""
+      ]
+    },
+    {
+      "id": "700671f2",
+      "segments": [
+        "The shadow of a massive fish glides past. Even that feels like proof of the hatred and murderous intent hidden within this deep blue vista."
+      ]
+    },
+    {
+      "id": "b3edb2ce",
+      "segments": [
+        "\"It is precisely because you came to know those we've defeated so well that you can imagine such things.\""
+      ]
+    },
+    {
+      "id": "4990d2c8",
+      "segments": [
+        "The Priest's voice, coming from behind me as we walk, sounds slightly different than usual. Not the words of madness, but the words of a companion―I stop in my tracks and turn around."
+      ]
+    },
+    {
+      "id": "13c3b95a",
+      "segments": [
+        "\"Waiting up ahead is someone who was meant to become the Mage's friend.\""
+      ]
+    },
+    {
+      "id": "aeaf940c",
+      "segments": [
+        "Colorful fish drift through the sea, deep in the gently swaying water."
+      ]
+    },
+    {
+      "id": "be6ce522",
+      "segments": [
+        "\"And you went and meddled with them too, didn't you.\""
+      ]
+    },
+    {
+      "id": "2cacab8",
+      "segments": [
+        "For a fleeting moment, an image of the two of them chatting happily together surfaces in my mind. The eccentric genius Mage who left the distant elven forests, and the star student of the magic academy."
+      ]
+    },
+    {
+      "id": "22325220",
+      "segments": [
+        "As friends, they must have spent wonderful days together."
+      ]
+    },
+    {
+      "id": "c54f626b",
+      "segments": [
+        "...And yet, how it ended..."
+      ]
+    },
+    {
+      "id": "5c92f604",
+      "segments": [
+        null,
+        "...Wait.\""
+      ]
+    },
+    {
+      "id": "5322c37b",
+      "segments": [
+        "It doesn't stay inside my head―the word slips out aloud before I realize it. I shouldn't know the details of that revelation. Yet everything I've been told so far rises to the surface of my mind."
+      ]
+    },
+    {
+      "id": "7bee9c87",
+      "segments": [
+        "Even so, the figure I'm picturing is strangely vivid. ...Even though I shouldn't even know what their face looks like."
+      ]
+    },
+    {
+      "id": "e0f182e2",
+      "segments": [
+        "\"What is the matter? Could it be you're starting to believe the words of the Great God―of <shake>■■■■</shake>?\""
+      ]
+    },
+    {
+      "id": "49f4bb70",
+      "en_text": "{zyouken1}No way."
+    },
+    {
+      "id": "e027ca5d",
+      "en_text": "{zyouken2}...Just a little."
+    },
+    {
+      "id": "20a26d60",
+      "segments": [
+        "It's a reflexive denial. I shake my head hard to drive out the image that surfaced in my mind."
+      ]
+    },
+    {
+      "id": "b18dac22",
+      "segments": [
+        "Just like the scenery of a dream bleeding into reality. His mad words and reality have simply been churned together in my head."
+      ]
+    },
+    {
+      "id": "bcfce97d",
+      "segments": [
+        "His words almost sound like the truth. But they aren't―the Priest is just peddling lies."
+      ]
+    },
+    {
+      "id": "a8d50624",
+      "segments": [
+        "\"These revelations of yours―this future you speak of―it's all in far too poor taste.\""
+      ]
+    },
+    {
+      "id": "95cf5271",
+      "segments": [
+        "\"...An adventure where everyone loses someone dear to them.\""
+      ]
+    },
+    {
+      "id": "382711a",
+      "segments": [
+        "The shadow of the passing fish lifts, and beneath it, the Priest's face―"
+      ]
+    },
+    {
+      "id": "d038b37e",
+      "segments": [
+        "Just a little, I tell myself, and nod at his words."
+      ]
+    },
+    {
+      "id": "2440798",
+      "segments": [
+        "This must be the \"revelation\" the Priest claims to have seen. By coming to know someone, by picturing the story that lies ahead of them―I really can see the fate to come, the shape of that future."
+      ]
+    },
+    {
+      "id": "f9813715",
+      "segments": [
+        "\"If that's the future waiting for us, then we definitely have to change it―by any means necessary.\""
+      ]
+    },
+    {
+      "id": "30c895f",
+      "segments": [
+        "\"Even for the people we've met so far―anything is better than dying...\""
+      ]
+    },
+    {
+      "id": "c1791ac8",
+      "segments": [
+        "That hellish sight I once witnessed flashes across my mind."
+      ]
+    },
+    {
+      "id": "e4fe89f7",
+      "segments": [
+        "Once you're dead, that's the end of it."
+      ]
+    },
+    {
+      "id": "a6667755",
+      "segments": [
+        "But as long as you hold onto your life, there's still a next time."
+      ]
+    },
+    {
+      "id": "d97d594e",
+      "segments": [
+        "Even if you have to cling to dark feelings just to stay alive."
+      ]
+    },
+    {
+      "id": "44c7e41",
+      "segments": [
+        "\"Even if they end up hating someone, nobody actually died.\""
+      ]
+    },
+    {
+      "id": "11d99754",
+      "segments": [
+        "\"As for <ruby=\"that person\">the Hero</ruby> and the others―no matter how many times they die, they come right back to life.\""
+      ],
+      "note": "JP uses double-meaning ateji the Japanese gloss, writing the source wording with the reading \"that person\"."
+    },
+    {
+      "id": "c9f4e707",
+      "segments": [
+        "\"...Then maybe the fate you changed is better after all.\""
+      ]
+    },
+    {
+      "id": "a77d9d25",
+      "segments": [
+        "The words keep tumbling out of my mouth in a rush, as if they aren't even my own."
+      ]
+    },
+    {
+      "id": "d5e6f53b",
+      "segments": [
+        "Words that sound like an excuse meant for someone, disguised as words of trust in another."
+      ]
+    },
+    {
+      "id": "2fcf9d03",
+      "segments": [
+        "\"Yes, yes―surely, hope still lies ahead.\""
+      ]
+    },
+    {
+      "id": "4d3daf23",
+      "segments": [
+        "\"I believe so as well.\""
+      ]
+    },
+    {
+      "id": "90b9547e",
+      "segments": [
+        "His face warps askew, his eyes narrowing into dark slits―like a window just before the darkness of night shuts it away."
+      ]
+    },
+    {
+      "id": "2f985ded",
+      "segments": [
+        "A voice suddenly rings out from the swaying water and shadows of seaweed, and I leap back on instinct."
+      ]
+    },
+    {
+      "id": "91cef4e5",
+      "segments": [
+        "The presence of the curse's master―who normally waits at the very top of the Labyrinth―is radiating from the figure standing right before me."
+      ]
+    },
+    {
+      "id": "67395f51",
+      "segments": [
+        null,
+        "the master of this Labyrinth?\""
+      ]
+    },
+    {
+      "id": "b2fa556c",
+      "segments": [
+        "\"That's right. I suppose I'll introduce myself as the Dropout. You caught my interest, so I came to say hello.\""
+      ]
+    },
+    {
+      "id": "c8fa6026",
+      "segments": [
+        "\"And besides...\""
+      ]
+    },
+    {
+      "id": "b7900b6c",
+      "segments": [
+        "\"Priest―our esteemed 'Evil God'―I have a question for you, too. Just what are you playing at?\""
+      ]
+    },
+    {
+      "id": "2026ea04",
+      "segments": [
+        "\"Everything is proceeding according to plan, is it not? Defeat the other two to heighten the power of the curse.\""
+      ]
+    },
+    {
+      "id": "89d0bf58",
+      "segments": [
+        "\"And then bring the Hero here.\""
+      ]
+    },
+    {
+      "id": "d74cfedc",
+      "segments": [
+        "\"Though the 'Hero' you brought along seems a bit different from the one we planned on.\""
+      ]
+    },
+    {
+      "id": "a44d3fc",
+      "segments": [
+        "\"...An acquaintance of yours?\""
+      ]
+    },
+    {
+      "id": "c87889f",
+      "segments": [
+        "\"Yes, an acquaintance. The Dropout of the magic academy. The Mage's friend.\""
+      ]
+    },
+    {
+      "id": "d6a93403",
+      "segments": [
+        "\"...And likewise, an old friend of mine.\""
+      ]
+    },
+    {
+      "id": "c8c6ed88",
+      "segments": [
+        "Just as I thought―the person mentioned at the entrance to the sea, one of those whose fate the Priest twisted."
+      ]
+    },
+    {
+      "id": "98e2c997",
+      "segments": [
+        "\"...That's right. The Priest here is the one who taught me about the 'curse.'\""
+      ]
+    },
+    {
+      "id": "ef817149",
+      "segments": [
+        "\"What a relief. Looks like you aren't the kind of fool who climbed all the way up here still believing in 'our pure, spotless Priest!'\""
+      ]
+    },
+    {
+      "id": "564ab0c1",
+      "segments": [
+        "\"I never had any intention of hiding it from the start.\""
+      ]
+    },
+    {
+      "id": "f0910ec3",
+      "segments": [
+        "\"The Dropout did an admirable job keeping those two difficult personalities in line.\""
+      ]
+    },
+    {
+      "id": "93f92a46",
+      "segments": [
+        "\"They were a quick study with the 'curse' as well. A truly exemplary follower.\""
+      ]
+    },
+    {
+      "id": "e4c7f6d4",
+      "segments": [
+        "\"...You sure don't hesitate to spill everything, do you.\""
+      ]
+    },
+    {
+      "id": "b457ee34",
+      "segments": [
+        "I rest my hand on the hilt of my sword and fix a wary gaze on the two of them."
+      ]
+    },
+    {
+      "id": "829ead65",
+      "segments": [
+        "\"So you led me all the way here just so the two of you could corner me and take me down?\""
+      ]
+    },
+    {
+      "id": "de357075",
+      "segments": [
+        "\"You were suspicious from the very beginning, sure, but now I can't make sense of your actions at all.\""
+      ]
+    },
+    {
+      "id": "ed4b6687",
+      "segments": [
+        "\"Wasn't the plan for us to save the world? Why are you so invested in this one?\""
+      ]
+    },
+    {
+      "id": "d5852fa6",
+      "segments": [
+        "\"And on top of that, it looks like you're giving 'that thing' orders to 'destroy the world,' aren't you?\""
+      ]
+    },
+    {
+      "id": "99a33962",
+      "segments": [
+        "Stunned by those words, I catch my breath. ",
+        "That flies completely in the face of the goal the Priest told me about."
+      ]
+    },
+    {
+      "id": "33054c7",
+      "segments": [
+        "\"...What do you mean, 'destroy the world'?\""
+      ]
+    },
+    {
+      "id": "5df0e31e",
+      "segments": [
+        "\"Oh dear... It seems that little one is more talkative than I thought.\""
+      ]
+    },
+    {
+      "id": "c33cafb4",
+      "segments": [
+        "\"Being a slime and all, I thought it could only manage 'yes' and 'no.'\""
+      ]
+    },
+    {
+      "id": "62bbd590",
+      "segments": [
+        "\"Well now, this does put me in a bit of a bind.\""
+      ]
+    },
+    {
+      "id": "58febd0f",
+      "segments": [
+        "\"Well... even if you do whatever you please behind the scenes, I'm going to see my own plan through. I have no intention of changing course.\""
+      ]
+    },
+    {
+      "id": "fbd594a4",
+      "segments": [
+        "\"You wouldn't dare get in my way openly, would you? That would practically be a confession that you've been deceiving us too.\""
+      ]
+    },
+    {
+      "id": "fd54e9fa",
+      "segments": [
+        "\"Of course not. I need you to stay just as you are.\""
+      ]
+    },
+    {
+      "id": "5ef91cc9",
+      "segments": [
+        "\"Besides, though this wasn't what we planned, I don't think they're lacking in the slightest as a 'new Hero.'\""
+      ]
+    },
+    {
+      "id": "2d9275aa",
+      "segments": [
+        "\"No argument from me on that point.\""
+      ]
+    },
+    {
+      "id": "dcf7f273",
+      "segments": [
+        "\"Compared to a mere puppet of a Hero, this one is far more to my taste.\""
+      ]
+    },
+    {
+      "id": "5bff0b66",
+      "segments": [
+        "The Priest turns toward me and smiles warmly, as though he feels not a shred of guilt for anything he's done."
+      ]
+    },
+    {
+      "id": "ec854f66",
+      "segments": [
+        "\"...Won't you hear the Dropout out for a moment?\""
+      ]
+    },
+    {
+      "id": "6b242965",
+      "segments": [
+        "\"Once you have, you need only come to your own conclusion.\""
+      ]
+    },
+    {
+      "id": "5fa11d2e",
+      "segments": [
+        "Invited to a corner of the hall, I pick out a rock to sit on with my back against the wall. Even so, I can't quite relax, keeping part of my attention on my sword."
+      ]
+    },
+    {
+      "id": "4437cc61",
+      "segments": [
+        "\"Still, I don't think we need to drag this out with anything overly complicated.\""
+      ]
+    },
+    {
+      "id": "30058e7a",
+      "segments": [
+        "\"I want you to join our side... No, I want you to become the 'protagonist' of this world.\""
+      ]
+    },
+    {
+      "id": "3eef88",
+      "segments": [
+        "\"We are the Outcast, the Villainess, and the Dropout. A gathering of fallen misfits in this world.\""
+      ]
+    },
+    {
+      "id": "f80cac5e",
+      "segments": [
+        "\"We've strayed from the righteous path to walk the wicked road together. And we're looking for companions to join us.\""
+      ]
+    },
+    {
+      "id": "6be6b82",
+      "segments": [
+        "\"Why me?\""
+      ]
+    },
+    {
+      "id": "ff79dacc",
+      "segments": [
+        "\"I already told you―you're simply to my taste.\""
+      ]
+    },
+    {
+      "id": "d6efe467",
+      "segments": [
+        "\"This isn't the age of the Hero anymore―it's the age of ordinary people.\""
+      ]
+    },
+    {
+      "id": "781fd177",
+      "segments": [
+        "\"Anyone can hold power. Anyone can be the protagonist.\""
+      ]
+    },
+    {
+      "id": "6f0a8841",
+      "segments": [
+        "\"The power the Priest discovered... A curse answers longing and grants power to everyone equally.\""
+      ]
+    },
+    {
+      "id": "32102801",
+      "segments": [
+        "\"When people like us defeat the Demon King, this world's fate will finally set out down an entirely different path.\""
+      ]
+    },
+    {
+      "id": "55a0e18e",
+      "segments": [
+        "\"In that world, you're the protagonist. ",
+        "The world will be saved. Your wish will come true.\""
+      ]
+    },
+    {
+      "id": "1b6de8d3",
+      "segments": [
+        "\"You survived among the common run of ordinary people and climbed this Labyrinth by your own strength.\""
+      ]
+    },
+    {
+      "id": "c5c71bf5",
+      "segments": [
+        "\"That's why you're the one who's worthy. You're the one who's earned the right to become special, just like us.\""
+      ]
+    },
+    {
+      "id": "98cfbe92",
+      "segments": [
+        "\"You get it, don't you? You can become the protagonist―you can become special.\""
+      ]
+    },
+    {
+      "id": "a8d2fb5c",
+      "segments": [
+        "\"Us... defeat the Demon King...\""
+      ]
+    },
+    {
+      "id": "963fedc6",
+      "segments": [
+        "\"Isn't it a wonderful story? Let's trample <ruby=\"classic hero's tale\">the Hero's story</ruby> underfoot. Let's jeer at it and make a mockery of it.\""
+      ],
+      "note": "JP uses double-meaning ateji the Japanese gloss, writing the source wording with the reading \"classic/orthodox story\"."
+    },
+    {
+      "id": "851bfcd8",
+      "segments": [
+        "\"A tale written like that―isn't that the true adventure story for the age to come?\""
+      ]
+    },
+    {
+      "id": "7dc7e8b9",
+      "segments": [
+        "My mind churns in turmoil. What am I supposed to think? Could I really become the Hero?"
+      ]
+    },
+    {
+      "id": "4f8de62d",
+      "segments": [
+        "\"In place of the Hero's Party that was 'annihilated,' we'll become the Hero's Party of a new age.\""
+      ],
+      "note": "JP writes the Japanese wording (\"annihilated\") in hiragana and quotes as a direct title drop referencing the game's title, the Japanese wording (Annihilated)."
+    },
+    {
+      "id": "1898fe90",
+      "segments": [
+        "\"Save the world with me.\""
+      ]
+    },
+    {
+      "id": "1282946",
+      "segments": [
+        "In a single breath, they pour out words like magma blazing even on the ocean floor. Speaking as though caught in a fever, they hardly seem to be doing this on a whim."
+      ]
+    },
+    {
+      "id": "d8bc2d2c",
+      "segments": [
+        "Even if their motive is a madness stoked by the Priest, there is no lie in their goal."
+      ]
+    },
+    {
+      "id": "36ae9d07",
+      "segments": [
+        "\"You can become the protagonist.\" At those words, my resolve wavers, just a little."
+      ]
+    },
+    {
+      "id": "2981b5e7",
+      "segments": [
+        "...Along with my own regrets, and my own weakness."
+      ]
+    },
+    {
+      "id": "5b364340",
+      "segments": [
+        "\"With that power, could I save the Mage, the Hero, and the Warrior?\""
+      ]
+    },
+    {
+      "id": "4be3d827",
+      "segments": [
+        "\"Of course. It's a power that can do anything, after all.\""
+      ]
+    },
+    {
+      "id": "19b4f402",
+      "segments": [
+        "\"...That said.\""
+      ]
+    },
+    {
+      "id": "534b0417",
+      "segments": [
+        "\"You probably can't decide right away. Go ahead and take your time thinking it over.\""
+      ]
+    },
+    {
+      "id": "b1c09515",
+      "segments": [
+        "\"Will you aim to become the Hero who saves the world alongside us, or walk another path?\""
+      ]
+    },
+    {
+      "id": "4741c0e0",
+      "segments": [
+        "\"For you, this is a choice that will decide your fate.\""
+      ]
+    },
+    {
+      "id": "d5db5767",
+      "segments": [
+        "\"I'll wait patiently up ahead for your decision.\""
+      ]
+    },
+    {
+      "id": "212acb53",
+      "segments": [
+        "With that, the figure who spoke those words fades into the shimmering currents of the sea."
+      ]
+    },
+    {
+      "id": "e40e1043",
+      "segments": [
+        "Left behind, I can only watch them go in a daze."
+      ]
+    },
+    {
+      "id": "8d26361d",
+      "segments": [
+        "I knew I couldn't trust him, yet part of me had still believed in him."
+      ]
+    },
+    {
+      "id": "e8411b24",
+      "segments": [
+        "That the Priest was a member of the Hero's Party too, giving everything he had to save this world... to save someone."
+      ]
+    },
+    {
+      "id": "3671c4e0",
+      "segments": [
+        "Amid my growing doubt, a new choice is cast before me―as if to test me."
+      ]
+    },
+    {
+      "id": "7293cbf4",
+      "segments": [
+        "The swaying Labyrinth of water seems to mirror my own wavering heart."
+      ]
+    }
+  ]
+}

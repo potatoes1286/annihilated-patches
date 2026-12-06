@@ -1,0 +1,1118 @@
+{
+  "chunk_name": "scenario_priest4_01",
+  "entries": [
+    {
+      "id": "4c187e8f",
+      "segments": [
+        "Entrust everything to him."
+      ]
+    },
+    {
+      "id": "c58c4802",
+      "segments": [
+        "Once I made up my mind to do that, everything else was easy."
+      ]
+    },
+    {
+      "id": "7ff0d4bd",
+      "segments": [
+        "My feelings, what is right―the Priest will decide all of it for me."
+      ]
+    },
+    {
+      "id": "35f0905e",
+      "segments": [
+        "What to cry over, what to be angry about, what to do―every last bit of it."
+      ]
+    },
+    {
+      "id": "c68ffa89",
+      "segments": [
+        "So I don't need to think about anything anymore."
+      ]
+    },
+    {
+      "id": "2ee5a64",
+      "segments": [
+        "I only need to think about the man beside me."
+      ]
+    },
+    {
+      "id": "d6199565",
+      "segments": [
+        "Or so I thought―yet for a long while, the Priest didn't say a word to me."
+      ]
+    },
+    {
+      "id": "aabb1a05",
+      "segments": [
+        "\"Oh, I was just wondering... what we should do from here.\""
+      ]
+    },
+    {
+      "id": "d0f8627d",
+      "segments": [
+        "\"Like, if we keep climbing out of the Labyrinth... what happens after that.\""
+      ]
+    },
+    {
+      "id": "44dc9d61",
+      "segments": [
+        "\"Let's see... How about we go to some remote borderland and live quietly together until the world ends?\""
+      ]
+    },
+    {
+      "id": "8db0cd06",
+      "segments": [
+        "\"...Me, with you, Priest?\""
+      ]
+    },
+    {
+      "id": "afcf4ffd",
+      "segments": [
+        "\"Yes. You would have to give up on saving the world, and on saving the Hero's Party as well.\""
+      ]
+    },
+    {
+      "id": "409faa55",
+      "segments": [
+        "\"At the very least, you can stay by my side until the final hour.\""
+      ]
+    },
+    {
+      "id": "a67eeb8d",
+      "segments": [
+        "Weren't you trying to save the world? The thought crosses my mind, just for an instant."
+      ]
+    },
+    {
+      "id": "593c919d",
+      "segments": [
+        "Right now, instead of dwelling on that doubt, I cling to his convenient words."
+      ]
+    },
+    {
+      "id": "48449577",
+      "segments": [
+        "\"No, you're right. I think that sounds truly wonderful.\""
+      ]
+    },
+    {
+      "id": "81209b25",
+      "segments": [
+        "At my answer, a look of displeasure crosses the Priest's face for some reason."
+      ]
+    },
+    {
+      "id": "5fad1e20",
+      "segments": [
+        "It fills me with unbearable dread, convincing me I must have said something wrong."
+      ]
+    },
+    {
+      "id": "872c842a",
+      "segments": [
+        "Was it wrong of me to even try talking back? I don't know, but..."
+      ]
+    },
+    {
+      "id": "e0766f70",
+      "segments": [
+        "\"I'm sorry.\""
+      ]
+    },
+    {
+      "id": "d5938115",
+      "segments": [
+        "\"Why are you apologizing? I don't mind at all.\""
+      ]
+    },
+    {
+      "id": "b2172158",
+      "segments": [
+        "\"Now our course is decided. First, we must make our way out of this Labyrinth.\""
+      ]
+    },
+    {
+      "id": "eb4a3ae5",
+      "segments": [
+        "\"Yes, you're right.\""
+      ]
+    },
+    {
+      "id": "438addb9",
+      "segments": [
+        "\"Please keep doing your best from here on―for the sake of our future.\""
+      ]
+    },
+    {
+      "id": "e0a1e471",
+      "segments": [
+        "Saying that, the Priest strokes my head."
+      ]
+    },
+    {
+      "id": "86ddb063",
+      "segments": [
+        "From his gentle, smooth hand came the scent of blood and comfort."
+      ]
+    },
+    {
+      "id": "73e0f478",
+      "segments": [
+        "\"If I were to follow their example, I should call myself the 'Reincarnated One.'\""
+      ],
+      "note": "The Japanese wording (Tenseisha, 'Reincarnated One') parallels the other curse-borne enemy titles (Outcast, Villainess, Dropout) and matches the Priest's battle name in I2Languages."
+    },
+    {
+      "id": "39ffa2e7",
+      "segments": [
+        "As he readies things for a rest before we enter the next floor, the Priest begins by giving himself that title."
+      ]
+    },
+    {
+      "id": "5d53c3ef",
+      "segments": [
+        "Just as those who strayed from the world through their \"curses\" defined themselves by that very deviation."
+      ]
+    },
+    {
+      "id": "f76dce20",
+      "segments": [
+        "\"...I once saved this world.\""
+      ]
+    },
+    {
+      "id": "6b855ba",
+      "segments": [
+        "\"Each of us in the Hero's Party lost someone precious, and turned that sorrow into the strength to defeat the Demon King.\""
+      ]
+    },
+    {
+      "id": "fba75bb2",
+      "segments": [
+        "The Priest lowers his narrow eyes and pauses, as though gazing into the distance."
+      ]
+    },
+    {
+      "id": "410adea9",
+      "segments": [
+        "As though drawing forth a cherished memory."
+      ]
+    },
+    {
+      "id": "f86b5e5f",
+      "segments": [
+        "\"Good morning, Priest.\""
+      ],
+      "note": "JP uses the formal honorific the Japanese wording (Souryo-sama) here in the village flashback, shifting to the Japanese wording (Souryo-san) a few lines later."
+    },
+    {
+      "id": "f3e0d88d",
+      "segments": [
+        null,
+        "Yes, good morning.\""
+      ]
+    },
+    {
+      "id": "6aafad08",
+      "segments": [
+        "\"It's lovely weather again today.\""
+      ]
+    },
+    {
+      "id": "583140db",
+      "segments": [
+        "\"Oh, I handled the cooking today, so you'd better look forward to it!\""
+      ]
+    },
+    {
+      "id": "4dc1be01",
+      "segments": [
+        "\"Yes, of course I will.\""
+      ]
+    },
+    {
+      "id": "5e8d7f29",
+      "segments": [
+        "Pulling back the drawn curtains reveals a peaceful village outside, without a single trace of the scent of blood."
+      ]
+    },
+    {
+      "id": "2022e2c4",
+      "segments": [
+        "...A memory from before the journey to defeat the Demon King―of myself and my dear childhood friend."
+      ]
+    },
+    {
+      "id": "88fe3106",
+      "segments": [
+        "\"Have you finished your training for today?\""
+      ]
+    },
+    {
+      "id": "e6a5ba51",
+      "segments": [
+        "\"Yes, of course! Even out here in the farthest borderlands where things are peaceful, if there are people suffering somewhere...\""
+      ]
+    },
+    {
+      "id": "b5bb98ab",
+      "segments": [
+        "\"I always hope that someday, I'll be able to save them with this sword.\""
+      ]
+    },
+    {
+      "id": "dbf603c6",
+      "segments": [
+        "\"You mean to leave the village and become a soldier in the city, wasn't it?\""
+      ]
+    },
+    {
+      "id": "b99656ea",
+      "segments": [
+        "\"Yes, that's the plan.\""
+      ]
+    },
+    {
+      "id": "26b18926",
+      "segments": [
+        "\"What's that look for? I've already told you―if you're lonely, you're welcome to come with me.\""
+      ]
+    },
+    {
+      "id": "ebe7e787",
+      "segments": [
+        "\"Heh, whatever shall I do? I could hardly leave you on your own, and coming along doesn't sound so bad either.\""
+      ]
+    },
+    {
+      "id": "22ab33d6",
+      "segments": [
+        "\"What kind of answer is that?\""
+      ]
+    },
+    {
+      "id": "bcf47575",
+      "segments": [
+        "\"Still, I really would feel much more at ease if you came along.\""
+      ]
+    },
+    {
+      "id": "4b0f94b4",
+      "segments": [
+        "\"With your healing arts, even if monsters attack us on the road to the city, I know we'll be all right.\""
+      ]
+    },
+    {
+      "id": "e9c0485f",
+      "segments": [
+        "\"I'll think about it.\""
+      ]
+    },
+    {
+      "id": "14a96ae8",
+      "segments": [
+        "\"...You prepared a meal, didn't you? Let's eat before it gets cold.\""
+      ]
+    },
+    {
+      "id": "e89192ba",
+      "segments": [
+        "\"I'll go fetch it, then. I already handed out portions to everyone who stopped by the church, so all that's left is yours and mine.\""
+      ]
+    },
+    {
+      "id": "97279313",
+      "segments": [
+        "\"...The one I lost was my childhood friend from the same village. Yes―it was you.\""
+      ]
+    },
+    {
+      "id": "77cda971",
+      "segments": [
+        "\"Indeed. Because if we remained childhood friends, you would end up setting out on that journey with me.\""
+      ]
+    },
+    {
+      "id": "2183448c",
+      "segments": [
+        "\"The very first thing I did after receiving the oracle was leave the village before we ever met.\""
+      ]
+    },
+    {
+      "id": "89020daa",
+      "segments": [
+        "\"...Let me continue.\""
+      ]
+    },
+    {
+      "id": "2d0752b",
+      "segments": [
+        "\"You seemed a little timid at a glance, yet you had a core of steel―carrying your own purpose of saving the world as though it were only natural.\""
+      ]
+    },
+    {
+      "id": "8de3b75b",
+      "segments": [
+        "\"Yes, the exact opposite of someone as easily broken as me. You never lost your light in any sorrow―you shone like platinum.\""
+      ]
+    },
+    {
+      "id": "9a637731",
+      "segments": [
+        "\"You always upheld my heart and shielded my body. ...To me, you were the closest thing to a 'god.'\""
+      ]
+    },
+    {
+      "id": "c3af21f0",
+      "segments": [
+        "The Priest's gaze pierces deep, deep into me."
+      ]
+    },
+    {
+      "id": "4aeba44d",
+      "segments": [
+        "...It looks like clinging, like pleading. Somehow, like a child on the verge of being abandoned."
+      ]
+    },
+    {
+      "id": "a0ab41",
+      "segments": [
+        "\"And yet, for the sake of saving the world, you died―'saving the Hero's Party.'\""
+      ]
+    },
+    {
+      "id": "7dda5d8e",
+      "segments": [
+        "\"Without your death, we could never have slain the Demon King... ",
+        "nor would our victory ever have come to pass.\""
+      ]
+    },
+    {
+      "id": "a575962a",
+      "segments": [
+        "\"When I returned to my hometown and lay down in bed, the reality that I had been left utterly alone in this world washed over me, and I wept.\""
+      ]
+    },
+    {
+      "id": "759bd1c2",
+      "segments": [
+        "\"Those dark, cold sheets were unbearably lonely.\""
+      ]
+    },
+    {
+      "id": "9fd564ad",
+      "segments": [
+        "\"The world was saved, yet everyone's precious loved ones remained lost. That was our ending.\""
+      ]
+    },
+    {
+      "id": "6021b200",
+      "segments": [
+        "\"This was the <ruby=\"scenario\">fate</ruby> of this world, and I had no choice but to accept it. Or so it was supposed to be.\""
+      ],
+      "note": "JP uses ateji the Japanese gloss ('fate' glossed as 'scenario'), casting destiny as a scripted story."
+    },
+    {
+      "id": "1591a0ac",
+      "segments": [
+        null,
+        "Yet that isn't what happened.\""
+      ]
+    },
+    {
+      "id": "9653086b",
+      "segments": [
+        "\"When I woke, I had returned to my childhood―with all of my memories intact.\""
+      ]
+    },
+    {
+      "id": "727fbd08",
+      "segments": [
+        "\"It must have been because I 'prayed' so earnestly. I found myself tracing this world all over again from the very beginning.\""
+      ],
+      "note": "JP writes the Japanese wording (praying) in hiragana and quotes, evoking classic JRPG church save/reload mechanics."
+    },
+    {
+      "id": "61c6013a",
+      "segments": [
+        "\"The very first time, I thought it was merely a bad dream.\""
+      ]
+    },
+    {
+      "id": "9397e5a8",
+      "segments": [
+        "\"Yet as the world unfolded just as in that 'dream,' it slowly began to terrify me.\""
+      ]
+    },
+    {
+      "id": "cf22aa0d",
+      "segments": [
+        "\"In that world too, you...\""
+      ]
+    },
+    {
+      "id": "a6ff8e23",
+      "segments": [
+        "\"Even when I pleaded desperately for you to give up the journey, you wouldn't listen and turn back.\""
+      ]
+    },
+    {
+      "id": "8c0906ff",
+      "segments": [
+        "\"Fate did not change, and you went to your death all the same.\""
+      ]
+    },
+    {
+      "id": "f7d570",
+      "segments": [
+        "\"After that, I tried again and again, searching for a fate on our journey to defeat the Demon King where as few as possible―no one at all―would have to die.\""
+      ]
+    },
+    {
+      "id": "569f5341",
+      "segments": [
+        "\"Yet it was no use. As long as we set out on that journey, the others―and above all, you―always died.\""
+      ]
+    },
+    {
+      "id": "be6cae7b",
+      "segments": [
+        "\"That must be the fate decreed for our journey to defeat the Demon King.\""
+      ]
+    },
+    {
+      "id": "5ca71a2",
+      "segments": [
+        "\"And our being here now is the clearest proof of it.\""
+      ]
+    },
+    {
+      "id": "16fa2b71",
+      "segments": [
+        "\"The indescribable feeling I had when you came to rescue us after we were annihilated...\""
+      ]
+    },
+    {
+      "id": "de660ca5",
+      "segments": [
+        "\"No matter how far I tried to keep you away, 'you' still appeared before us to save the Hero's Party, and died to save the Hero's Party.\""
+      ]
+    },
+    {
+      "id": "bc624f12",
+      "segments": [
+        "\"Across these repeating worlds, I ran several tests. And through them, I learned something.\""
+      ]
+    },
+    {
+      "id": "937622e0",
+      "segments": [
+        "\"...Learned what?\""
+      ]
+    },
+    {
+      "id": "948961c8",
+      "segments": [
+        "At my question, the Priest draws a deep breath, as if reclaiming the air spent on his long tale, and lets a silence settle."
+      ]
+    },
+    {
+      "id": "2829899",
+      "segments": [
+        "\"Possibility.\""
+      ]
+    },
+    {
+      "id": "1420e584",
+      "segments": [
+        "\"Yes―a curse. A power that twists the laws of the world to grant human desires.\""
+      ]
+    },
+    {
+      "id": "a46fcc8f",
+      "segments": [
+        "\"Through each repetition, I tested that power, one step at a time.\""
+      ]
+    },
+    {
+      "id": "d1efe727",
+      "segments": [
+        "\"After repeating it several times... seven times, I believe. I decided to bend fate drastically.\""
+      ]
+    },
+    {
+      "id": "7429aaaa",
+      "segments": [
+        "\"I had the Hero's Party annihilated, intent on overturning this script called fate from its very roots.\""
+      ]
+    },
+    {
+      "id": "80f954a6",
+      "segments": [
+        "\"Because I realized that without going that far, my wish would never be granted.\""
+      ]
+    },
+    {
+      "id": "873d4d9a",
+      "segments": [
+        "\"...And what came after is just as you know.\""
+      ]
+    },
+    {
+      "id": "761aec75",
+      "segments": [
+        "\"It may seem you've made it this far without dying once, simply by good fortune.\""
+      ]
+    },
+    {
+      "id": "65dfd0eb",
+      "segments": [
+        "\"That is not the case.\""
+      ]
+    },
+    {
+      "id": "5f61f29c",
+      "segments": [
+        "\"There were times you died along the way.\""
+      ]
+    },
+    {
+      "id": "d9d1c9db",
+      "segments": [
+        "\"And each time, I turned back to the past.\""
+      ]
+    },
+    {
+      "id": "37fbf729",
+      "segments": [
+        "\"There were times you bound yourself to someone other than me and cut me down. That simply cannot be.\""
+      ]
+    },
+    {
+      "id": "7d447886",
+      "segments": [
+        "\"...You must leave this Labyrinth together with me.\""
+      ]
+    },
+    {
+      "id": "f9471bd0",
+      "segments": [
+        "\"There were also times you broke beyond repair, and I had to kill you myself. That thing was not you.\""
+      ]
+    },
+    {
+      "id": "93cd6cf3",
+      "segments": [
+        "<B>\"This is world number {G_gameLoopCount}, you see.\"</B>"
+      ]
+    },
+    {
+      "id": "71960cdb",
+      "segments": [
+        "\"And now, the you standing right here...\""
+      ]
+    },
+    {
+      "id": "7b9b6a63",
+      "segments": [
+        "\"You, whose mind remains unbroken, who stand here alive just as I wished...\""
+      ]
+    },
+    {
+      "id": "7d68fdb9",
+      "segments": [
+        "\"You are the miracle I prayed for, even at the cost of cursing this entire world.\""
+      ]
+    },
+    {
+      "id": "b6a5d46a",
+      "segments": [
+        "I don't think I can swallow everything the Priest just told me."
+      ]
+    },
+    {
+      "id": "93ed4fb0",
+      "segments": [
+        "After the Priest―having finally laid it all bare―falls asleep,"
+      ]
+    },
+    {
+      "id": "f8eb2748",
+      "segments": [
+        "I keep thinking, even as I watch his hand―his fingertips reaching for the edge of my clothes even in sleep."
+      ]
+    },
+    {
+      "id": "3caab23c",
+      "segments": [
+        "Why did he choose to tell me everything only now?"
+      ]
+    },
+    {
+      "id": "b7276fd6",
+      "segments": [
+        "Is that really the whole of his plan?"
+      ]
+    },
+    {
+      "id": "4f21c225",
+      "segments": [
+        "Completely trusting someone I've doubted from the start―it's hopelessly difficult."
+      ]
+    },
+    {
+      "id": "1672ea08",
+      "segments": [
+        "And besides, even if every word of it is true..."
+      ]
+    },
+    {
+      "id": "2d744870",
+      "segments": [
+        "Some part of me that can't forgive the Priest will surely never change."
+      ]
+    },
+    {
+      "id": "19130dee",
+      "segments": [
+        "No matter how much he says it was all to save me."
+      ]
+    },
+    {
+      "id": "7d69e975",
+      "segments": [
+        "\"'It was all for you.'\""
+      ]
+    },
+    {
+      "id": "39af5f52",
+      "segments": [
+        "\"Even if you say that, what's done is already done, isn't it?\""
+      ]
+    },
+    {
+      "id": "ca7fc6e1",
+      "segments": [
+        "\"Our comrades―and those whose fates were twisted by the Evil God... ...The Hero, and all the others...\""
+      ]
+    },
+    {
+      "id": "35b8658b",
+      "segments": [
+        "As if trying to force these feelings down, I mutter to myself and clench my fist tight."
+      ]
+    },
+    {
+      "id": "cdc953c4",
+      "segments": [
+        "The crackling campfire mirrors the thoughts smoldering inside me."
+      ]
+    },
+    {
+      "id": "a1ac6452",
+      "segments": [
+        "A flash."
+      ]
+    },
+    {
+      "id": "2c5b856",
+      "segments": [
+        "I casually sweep aside the presence closing in on me with my sword."
+      ]
+    },
+    {
+      "id": "a4be31f8",
+      "segments": [
+        "Interrupting my walk through the Labyrinth with the Priest is already unforgivable."
+      ]
+    },
+    {
+      "id": "46024b67",
+      "segments": [
+        "\"...Who are you? You're in the way.\""
+      ]
+    },
+    {
+      "id": "a354e9c3",
+      "segments": [
+        "\"Haha, sharp eyes! And hey, did you get stronger climbing this dungeon?\""
+      ]
+    },
+    {
+      "id": "edef885a",
+      "segments": [
+        "A raspy, jarring voice speaks, as though grating out the words by force."
+      ]
+    },
+    {
+      "id": "9091dcea",
+      "segments": [
+        "It's someone who once saved me... though by now, they mean nothing to me."
+      ]
+    },
+    {
+      "id": "aee010a4",
+      "segments": [
+        "\"Wandering back out after all this time―do you mean to tell me you hold a grudge?\""
+      ]
+    },
+    {
+      "id": "ebd47aa7",
+      "segments": [
+        "\"It doesn't matter anymore. All I need is the Priest.\""
+      ]
+    },
+    {
+      "id": "9863bce0",
+      "segments": [
+        "I level my sword at it and spit the words out."
+      ]
+    },
+    {
+      "id": "d06069bc",
+      "segments": [
+        "\"You're an actor this stage no longer needs. Kindly disappear already.\""
+      ]
+    },
+    {
+      "id": "a46e5620",
+      "segments": [
+        "\"Haha, I crawled right back from hell on nothing but my grudge against you!\""
+      ]
+    },
+    {
+      "id": "4a06f229",
+      "segments": [
+        "\"You could at least die with me, couldn't you? Don't you think?\""
+      ]
+    },
+    {
+      "id": "131bcaa7",
+      "segments": [
+        "<size=150%><B>\"Riiight?! {TranslateCharacterName(\"player\")}―――!!!\"</B></size>"
+      ]
+    },
+    {
+      "id": "643aacf",
+      "en_text": "Another lunge."
+    },
+    {
+      "id": "87f6c66b",
+      "en_text": " I catch the blade, swung in an inhuman arc, with the flat of my sword."
+    },
+    {
+      "id": "aeb1d7a6",
+      "segments": [
+        "Twisting my body without a trace of hesitation, I fall smoothly into a counter stance."
+      ]
+    },
+    {
+      "id": "f33588f5",
+      "segments": [
+        "\"How unpleasant. How revolting. I'm going to live with the Priest. Die with you? Not even if heaven and earth flipped upside down.\""
+      ]
+    },
+    {
+      "id": "87dd8e56",
+      "segments": [
+        null,
+        "You're purely in the way.\""
+      ]
+    },
+    {
+      "id": "565833ed",
+      "segments": [
+        "My foot swings through without mercy, slamming straight into its gut."
+      ]
+    },
+    {
+      "id": "6feebcc2",
+      "segments": [
+        "<size=125%>\"Gyaaaagh―――――!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "d4f66e32",
+      "segments": [
+        "It tumbles far across the floor, writhing, as crimson fluid ripples and binds together into a grotesque lump holding a human shape."
+      ]
+    },
+    {
+      "id": "be43282c",
+      "segments": [
+        "From a mouth floating like vegetable scraps, a grating shriek rings out."
+      ]
+    },
+    {
+      "id": "b1a2b917",
+      "segments": [
+        "\"Haha! Hey, Priest―this one's lost it!\""
+      ]
+    },
+    {
+      "id": "9617be0c",
+      "segments": [
+        "\"Don't you get it? It's a forgery―a defective knockoff. A fake. A fabrication.\""
+      ]
+    },
+    {
+      "id": "e8bf6a5c",
+      "segments": [
+        "\"Just like this Labyrinth that's only changed its skin!\""
+      ]
+    },
+    {
+      "id": "57cbe23f",
+      "segments": [
+        "\"Ain't that right, Priest...!\""
+      ]
+    },
+    {
+      "id": "79e0565c",
+      "segments": [
+        "\"...What nonsense are you spouting?\""
+      ]
+    },
+    {
+      "id": "80e18c8b",
+      "segments": [
+        "\"From now on, forever, I'll never leave the Priest alone.\""
+      ]
+    },
+    {
+      "id": "593cd813",
+      "segments": [
+        "\"Ah... so it seems.\""
+      ]
+    },
+    {
+      "id": "abe1878b",
+      "segments": [
+        "The Priest gazes at the corpse blocking our path."
+      ]
+    },
+    {
+      "id": "a37b301",
+      "segments": [
+        "At \"that thing carrying an air somehow like my own,\" he narrows his eyes from afar."
+      ]
+    },
+    {
+      "id": "5797d871",
+      "segments": [
+        "\"So you have died, then―the you of this world whom I wished to save.\""
+      ]
+    },
+    {
+      "id": "c1c7679f",
+      "segments": [
+        "That expression, those words―an unbearable irritation surges up in me, and I kick off the ground and lunge."
+      ]
+    },
+    {
+      "id": "bed2622c",
+      "segments": [
+        "The sword I thrust with all my might runs straight through that foe who should have died long ago."
+      ]
+    },
+    {
+      "id": "95a5ddcd",
+      "segments": [
+        "\"...I'm not... a fake!\""
+      ]
+    },
+    {
+      "id": "cbf41431",
+      "segments": [
+        "\"You're the fake, wearing that wretched skin of flesh!\""
+      ]
+    },
+    {
+      "id": "91d42657",
+      "segments": [
+        "\"What on earth are you playing at? You make me sick.\""
+      ]
+    },
+    {
+      "id": "d8bfec7a",
+      "segments": [
+        "\"What am I playing at? What am I playing at, you ask?\""
+      ]
+    },
+    {
+      "id": "cf7a399a",
+      "segments": [
+        "\"I just want my revenge on you. That's all there is to it.\""
+      ]
+    },
+    {
+      "id": "d4c9a4de",
+      "segments": [
+        "\"Forgotten everything, don't even care about your old comrades anymore, only able to think about one single person―suits you just fine, doesn't it?\""
+      ]
+    },
+    {
+      "id": "8065e588",
+      "segments": [
+        "\"...Shut up already.\""
+      ]
+    },
+    {
+      "id": "1f1d71b6",
+      "segments": [
+        "I send it flying with a kick."
+      ]
+    },
+    {
+      "id": "95488163",
+      "segments": [
+        "That gushing, rippling crimson, that form swallowing human flesh―I recognize it."
+      ]
+    },
+    {
+      "id": "e496279d",
+      "segments": [
+        "That's right―it's that red slime I cut down at the very beginning. ",
+        "What's it wandering back out for now?"
+      ]
+    },
+    {
+      "id": "1f6688c7",
+      "segments": [
+        "Whispering strange things to my Priest, too. How dare it."
+      ]
+    },
+    {
+      "id": "87031d19",
+      "segments": [
+        null,
+        "<shake>hehehehehehe!!!!!</shake>\""
+      ]
+    },
+    {
+      "id": "e24f0ab7",
+      "segments": [
+        "\"Remember this―don't you forget it! I'll never forgive you!\""
+      ]
+    },
+    {
+      "id": "baea949b",
+      "segments": [
+        "<B>\"I am Red. ",
+        "Remember it as you climb―all the way to me.\"</B>"
+      ]
+    },
+    {
+      "id": "b3c96639",
+      "segments": [
+        "Boiled-apart scraps of flesh bobbing in crimson glide along the edge of the Labyrinth, as though borne by a current of blood."
+      ]
+    },
+    {
+      "id": "9f158af8",
+      "segments": [
+        "Following a path no human could take, its form vanishes into the darkness."
+      ]
+    },
+    {
+      "id": "5b38fadf",
+      "segments": [
+        "\"Ruining my time with you like that... Unforgivable.\""
+      ]
+    },
+    {
+      "id": "655d903a",
+      "segments": [
+        "I take the Priest's hand and squeeze it tight, as if to reassure myself."
+      ]
+    },
+    {
+      "id": "ab172104",
+      "segments": [
+        "Even in this crimson Labyrinth, dyed as if in the flames of someone's grudge and rage, my absolute trust and sense of safety never waver."
+      ]
+    },
+    {
+      "id": "f77d9a86",
+      "segments": [
+        "Once, I thought this hand was cool and smooth, yet now it feels hotter and warmer than anything―the hand of the person I love most."
+      ]
+    },
+    {
+      "id": "3f63e27b",
+      "segments": [
+        "\"I should have known... that a curse can even twist a person themselves.\""
+      ]
+    },
+    {
+      "id": "f03e3035",
+      "segments": [
+        "\"Still, I thought a little might be fine. That was what I told myself.\""
+      ]
+    },
+    {
+      "id": "b731d8e9",
+      "segments": [
+        "What is reflected in the Priest's swirling eyes?"
+      ]
+    },
+    {
+      "id": "6aab9939",
+      "segments": [
+        "He's looking right at my face, yet for some reason our eyes don't meet."
+      ]
+    },
+    {
+      "id": "cc69b0d3",
+      "segments": [
+        "\"...It's that fake's fault, isn't it? Trying to lead you astray, Priest.\""
+      ]
+    },
+    {
+      "id": "6092dc84",
+      "segments": [
+        "\"Then you won't mind if I kill it, will you?\""
+      ]
+    },
+    {
+      "id": "84b145b9",
+      "segments": [
+        "\"All you need is me, Priest.\""
+      ]
+    },
+    {
+      "id": "438e636b",
+      "segments": [
+        "\"For the sake of a future spent with you, I don't mind killing a fake like that at all. ",
+        "After all, you're right about everything.\""
+      ]
+    },
+    {
+      "id": "f48256d9",
+      "segments": [
+        "In stark contrast to my beaming smile, the Priest wears a look of utter displeasure, unlike any he has ever shown me before."
+      ]
+    },
+    {
+      "id": "310e43e0",
+      "segments": [
+        "Before I can even wonder why he's making such a face, the pit of my stomach flips upside down."
+      ]
+    },
+    {
+      "id": "69e49936",
+      "segments": [
+        "A sensation like clinging to a rope on a cliff's edge just before it snaps grips me, making my whole body shrink inward."
+      ]
+    },
+    {
+      "id": "e78dc264",
+      "segments": [
+        null,
+        "I-I'm sorry.\""
+      ]
+    }
+  ]
+}

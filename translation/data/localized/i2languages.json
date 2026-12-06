@@ -1,0 +1,3339 @@
+{
+  "total_localized": 809,
+  "items": [
+    {
+      "index": 1,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 2,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 4,
+      "en": "Heal"
+    },
+    {
+      "index": 5,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 6,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 7,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 8,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 9,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 10,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 11,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 14,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 15,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 16,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 17,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 20,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 21,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 22,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 23,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 25,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 26,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 27,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 28,
+      "en": "Double Action"
+    },
+    {
+      "index": 29,
+      "en": "Copy"
+    },
+    {
+      "index": 30,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 31,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 35,
+      "en": "Amplify Poison"
+    },
+    {
+      "index": 37,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 40,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 41,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 42,
+      "en": "Double Fire"
+    },
+    {
+      "index": 43,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 44,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 45,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 46,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 47,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 48,
+      "en": "Steal Weapon"
+    },
+    {
+      "index": 50,
+      "en": "Death"
+    },
+    {
+      "index": 51,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 52,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 53,
+      "en": "Killing Strike"
+    },
+    {
+      "index": 56,
+      "en": "Apply {[STATE_NAME]}"
+    },
+    {
+      "index": 57,
+      "en": "Remove Status"
+    },
+    {
+      "index": 58,
+      "en": "Block Strike"
+    },
+    {
+      "index": 59,
+      "en": "Deal {[ACTION_VALUE]} damage to the target."
+    },
+    {
+      "index": 60,
+      "en": "Gain {[ACTION_VALUE]} Block."
+    },
+    {
+      "index": 61,
+      "en": "Inflict {[ACTION_VALUE]} stack(s) of Poison on the target."
+    },
+    {
+      "index": 62,
+      "en": "Deal {[ACTION_VALUE]} damage to the target. Ignores {[STATE_SPIKE]} damage."
+    },
+    {
+      "index": 63,
+      "en": "Restore {[ACTION_VALUE]} HP to the target."
+    },
+    {
+      "index": 64,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 65,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 66,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 67,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 68,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 69,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 70,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 71,
+      "en": "Increase weapon uses by {[ACTION_VALUE]}."
+    },
+    {
+      "index": 72,
+      "en": "Summon."
+    },
+    {
+      "index": 73,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 74,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 75,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 76,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 77,
+      "en": "Summon rain across the battlefield. While it is raining, {[STATE_FIRE]} applied is halved and resets to 0 at the end of the turn. {[Group_ActionAttack]} with {[STATE_FREEZE]} or {[STATE_PARALYSIS]} effects deal 1.2× damage."
+    },
+    {
+      "index": 78,
+      "en": "Change the target's position."
+    },
+    {
+      "index": 79,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 80,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 81,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 82,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 83,
+      "en": "Reduce the target's Break gauge by {[ACTION_VALUE]}."
+    },
+    {
+      "index": 84,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 85,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 86,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 87,
+      "en": "Allow the target to act twice."
+    },
+    {
+      "index": 88,
+      "en": "Copy the target's action onto this weapon."
+    },
+    {
+      "index": 89,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 90,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 91,
+      "en": "Pull the target closer."
+    },
+    {
+      "index": 92,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 93,
+      "en": "Apply the Cover status to shield allies."
+    },
+    {
+      "index": 94,
+      "en": "Double the target's Poison stacks."
+    },
+    {
+      "index": 95,
+      "en": "Flee from battle."
+    },
+    {
+      "index": 96,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 100,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 101,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 102,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 103,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 104,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 105,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 106,
+      "en": "Deal {[ACTION_VALUE]} damage to the target and steal their weapon."
+    },
+    {
+      "index": 107,
+      "en": "Transform into a different form."
+    },
+    {
+      "index": 108,
+      "en": "Instantly kill the target."
+    },
+    {
+      "index": 109,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 110,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 111,
+      "en": "Ignore all defenses and interruptions, deal {[ACTION_VALUE]} damage to the target, and kill them."
+    },
+    {
+      "index": 112,
+      "en": "Double the target's Fire stacks."
+    },
+    {
+      "index": 113,
+      "en": "Absorb damage."
+    },
+    {
+      "index": 114,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 115,
+      "en": "Apply {[ACTION_VALUE]} stack(s) of {[STATE_NAME]} to the target."
+    },
+    {
+      "index": 116,
+      "en": "Reduce each {[Group_Temporary]} on the target by {[ACTION_VALUE]}."
+    },
+    {
+      "index": 117,
+      "en": "Deal damage equal to {[ACTION_VALUE_ADD]}{[STATE_BLOCK]} to the target."
+    },
+    {
+      "index": 119,
+      "en": "When HP is {[VALUE]}% or lower:"
+    },
+    {
+      "index": 121,
+      "en": "When the target is in Break:"
+    },
+    {
+      "index": 122,
+      "en": "When the target's next action is not an attack:"
+    },
+    {
+      "index": 124,
+      "en": "When in Form {[VALUE]}:"
+    },
+    {
+      "index": 125,
+      "en": "When AGI is {[VALUE]} or lower:"
+    },
+    {
+      "index": 126,
+      "en": "When the target is severely injured:"
+    },
+    {
+      "index": 127,
+      "en": "When partnered with the Hero:"
+    },
+    {
+      "index": 128,
+      "en": "When partnered with the Mage:"
+    },
+    {
+      "index": 129,
+      "en": "When partnered with the Warrior:"
+    },
+    {
+      "index": 130,
+      "en": "When partnered with the Priest:"
+    },
+    {
+      "index": 137,
+      "en": "When no enemy's next action is {[OPTION]}:"
+    },
+    {
+      "index": 138,
+      "en": "If a weapon broke within the last {[VALUE]} turn(s):"
+    },
+    {
+      "index": 139,
+      "en": "If you broke a weapon in this battle:"
+    },
+    {
+      "index": 140,
+      "en": "If no damage was taken in the last {[VALUE]} turn(s):"
+    },
+    {
+      "index": 141,
+      "en": "When the target does not have {[OPTION]}:"
+    },
+    {
+      "index": 142,
+      "en": "If already used in this battle:"
+    },
+    {
+      "index": 143,
+      "en": "While an ally is alive:"
+    },
+    {
+      "index": 144,
+      "en": "When all allies are dead:"
+    },
+    {
+      "index": 149,
+      "en": "On odd turns:"
+    },
+    {
+      "index": 150,
+      "en": "On even turns:"
+    },
+    {
+      "index": 161,
+      "en": "When an enemy is in Break:"
+    },
+    {
+      "index": 162,
+      "en": "When the target plans to attack:"
+    },
+    {
+      "index": 164,
+      "en": "If unused in this battle:"
+    },
+    {
+      "index": 165,
+      "en": "On next use after fully blocking an attack:"
+    },
+    {
+      "index": 166,
+      "en": "If unused for {[VALUE]} or more turns (currently {[PROPERTY_unusedTurnCount]}):"
+    },
+    {
+      "index": 167,
+      "en": "When HP is below {[VALUE]}%:"
+    },
+    {
+      "index": 169,
+      "en": "If an enemy has been defeated:"
+    },
+    {
+      "index": 170,
+      "en": "While it is raining:"
+    },
+    {
+      "index": 173,
+      "en": "If unused this turn"
+    },
+    {
+      "index": 174,
+      "en": "When the target plans to use {[OPTION]}:"
+    },
+    {
+      "index": 175,
+      "en": "When you have {[OPTION]}:"
+    },
+    {
+      "index": 176,
+      "en": "When you have {[VALUE]} or more {[OPTION]}:"
+    },
+    {
+      "index": 177,
+      "en": "When you have {[VALUE]} or less {[OPTION]}:"
+    },
+    {
+      "index": 178,
+      "en": "When the target has {[VALUE]} or more {[OPTION]}:"
+    },
+    {
+      "index": 179,
+      "en": "When the target's Break value is 0:"
+    },
+    {
+      "index": 180,
+      "en": "When using this item, you may select and consume another weapon:"
+    },
+    {
+      "index": 181,
+      "en": "When BREAK is {[VALUE]}% or lower:"
+    },
+    {
+      "index": 182,
+      "en": "When the number of surviving allies (including you) with {[OPTION]} is {[VALUE]}:"
+    },
+    {
+      "index": 184,
+      "en": "When the target's HP is {[VALUE]}% or lower:"
+    },
+    {
+      "index": 186,
+      "note": "Developer circle name (literally 'Death Union/Guild'); kept romanized as a proper name."
+    },
+    {
+      "index": 213,
+      "en": "Flashlight Games"
+    },
+    {
+      "index": 214,
+      "en": "Neverland Entertainment"
+    },
+    {
+      "index": 215,
+      "en": "Ruri Kougen",
+      "note": "Romanized from JP credit name the Japanese wording (left blank in original EN) for consistency with other romanized creator names."
+    },
+    {
+      "index": 218,
+      "en": "Freesound"
+    },
+    {
+      "index": 219,
+      "en": "Unity"
+    },
+    {
+      "index": 220,
+      "note": "The Japanese wording is playfully rough/affectionate ('my buddies/friends'); rendered cleanly as the source wording for credits."
+    },
+    {
+      "index": 238,
+      "en": "Status Value"
+    },
+    {
+      "index": 245,
+      "en": "Giant Spider"
+    },
+    {
+      "index": 250,
+      "en": "Angel Cactus",
+      "note": "The Japanese wording (term ID: angelactus) is a portmanteau of 'saboten' (cactus) and 'tenshi' (angel)."
+    },
+    {
+      "index": 259,
+      "note": "The Japanese wording (Graus / grouse) begins the game's bird-named boss motif alongside Pigeon, Harrier, and Crane."
+    },
+    {
+      "index": 269,
+      "en": "Mandragora"
+    },
+    {
+      "index": 270,
+      "en": "Bomb Flame"
+    },
+    {
+      "index": 272,
+      "en": "Steel Golem"
+    },
+    {
+      "index": 273,
+      "en": "Death Nest"
+    },
+    {
+      "index": 274,
+      "en": "Mini Death Nest"
+    },
+    {
+      "index": 275,
+      "en": "Chandelien",
+      "note": "The Japanese wording (term ID: chandelien) plays on the source wording with a creature/alien suffix."
+    },
+    {
+      "index": 282,
+      "en": "Writhing Bloom Vase",
+      "note": "The Japanese wording literally means 'a vase that blooms and writhes.'"
+    },
+    {
+      "index": 283,
+      "en": "Doll"
+    },
+    {
+      "index": 284,
+      "en": "Bloody Pot"
+    },
+    {
+      "index": 285,
+      "en": "Mocking Pigeon",
+      "note": "The Japanese wording uses 'ganrou' (toying with / treating as a plaything) paired with the bird name Pigeon, unified across both 'eliteDoll' and 'dealer' entries."
+    },
+    {
+      "index": 286,
+      "en": "Sprite Archer"
+    },
+    {
+      "index": 290,
+      "en": "Pufferbomb",
+      "note": "The Japanese wording is a pun combining 'harisenbon' (porcupinefish/pufferfish) and 'bomb'."
+    },
+    {
+      "index": 291,
+      "en": "Mackerel Sahuagin",
+      "note": "The Japanese wording is a portmanteau of 'saba' (mackerel) and 'sahuagin'."
+    },
+    {
+      "index": 297,
+      "note": "The Japanese wording echoes 'hyoumon-dako' (blue-ringed octopus), substituting 'kyuu' (nine)."
+    },
+    {
+      "index": 298,
+      "note": "The Japanese wording plays on 'Kirakira-boshi' (Twinkle, Twinkle, Little Star) for a starfish enemy."
+    },
+    {
+      "index": 299,
+      "en": "Slider"
+    },
+    {
+      "index": 300,
+      "en": "Armaknight",
+      "note": "The Japanese wording blends 'arma/armor' + 'knight' with a nod to 'ammonite' in the sea-themed enemy set."
+    },
+    {
+      "index": 301,
+      "note": "The Japanese wording references 'fukubukuro' (Japanese New Year mystery lucky bags)."
+    },
+    {
+      "index": 302,
+      "en": "Jar of Boon and Bane",
+      "note": "The Japanese wording pairs 'kou' (fortune/blessing) and 'sai' (calamity/disaster)."
+    },
+    {
+      "index": 303,
+      "en": "Head-Hider",
+      "note": "The Japanese wording alludes to the Japanese proverb 'atama kakushite shiri kakusazu' (hiding one's head while leaving one's rear exposed), matching its weak-point gimmick."
+    },
+    {
+      "index": 304,
+      "en": "Sludge Pillar"
+    },
+    {
+      "index": 306,
+      "en": "Striking Squid",
+      "note": "The Japanese wording puns on 'ataru' (both 'to strike/hit' and 'to get food poisoning from seafood') and 'aori-ika' (reef squid)."
+    },
+    {
+      "index": 307,
+      "en": "Kraken Part"
+    },
+    {
+      "index": 309,
+      "en": "Turbid Harrier",
+      "note": "The Japanese wording combines 'dakuran' (turbid, overflowing floodwaters) with the bird name Harrier, continuing the bird-named boss motif."
+    },
+    {
+      "index": 310,
+      "en": "Chasing Flame",
+      "note": "The Japanese wording ('oibi', pursuing fire/flame) reflects its mechanic of targeting whoever last took damage."
+    },
+    {
+      "index": 313,
+      "en": "Goblin Guardian"
+    },
+    {
+      "index": 317,
+      "en": "Bombast"
+    },
+    {
+      "index": 318,
+      "en": "Goblin Bomber"
+    },
+    {
+      "index": 319,
+      "en": "Copy-Paster"
+    },
+    {
+      "index": 320,
+      "en": "Odd Card Soldier",
+      "note": "The Japanese wording uses Japanese 'toranpu' (playing cards in general, not specifically poker)."
+    },
+    {
+      "index": 321,
+      "en": "Even Card Soldier",
+      "note": "The Japanese wording uses Japanese 'toranpu' (playing cards in general, not specifically poker)."
+    },
+    {
+      "index": 323,
+      "en": "Oil Nessie",
+      "note": "The Japanese wording riffs on Nessie (the Loch Ness Monster) with an '-er' agent suffix."
+    },
+    {
+      "index": 324,
+      "en": "Greater Skeleton"
+    },
+    {
+      "index": 325,
+      "en": "Greater Bat"
+    },
+    {
+      "index": 326,
+      "en": "Greater Zombie"
+    },
+    {
+      "index": 329,
+      "en": "Illusory Crane",
+      "note": "The Japanese wording pairs 'kyozou' (phantom/virtual image) with the bird name Crane, matching the bird-named boss motif."
+    },
+    {
+      "index": 330,
+      "en": "Former Comrade"
+    },
+    {
+      "index": 344,
+      "en": "Mocking Pigeon"
+    },
+    {
+      "index": 350,
+      "en": "Limb of the Evil God"
+    },
+    {
+      "index": 351,
+      "en": "Limb of the Evil God"
+    },
+    {
+      "index": 352,
+      "en": "Illusory Crane"
+    },
+    {
+      "index": 353,
+      "en": "Illusory Crane"
+    },
+    {
+      "index": 379,
+      "en": "Cursed Ooze"
+    },
+    {
+      "index": 384,
+      "en": "Remains of the Past"
+    },
+    {
+      "index": 385,
+      "en": "Remains of the Past"
+    },
+    {
+      "index": 386,
+      "en": "Iron Maiden"
+    },
+    {
+      "index": 387,
+      "en": "This item consumes Uses equal to the number of attacks landed."
+    },
+    {
+      "index": 388,
+      "en": "Reduces HP by {[EFFECT_VALUE]} before use"
+    },
+    {
+      "index": 389,
+      "en": "Increases cursor speed"
+    },
+    {
+      "index": 390,
+      "en": "Decreases cursor speed"
+    },
+    {
+      "index": 392,
+      "en": "Upgrades upon defeating an enemy"
+    },
+    {
+      "index": 393,
+      "en": "Upgrades into: {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 394,
+      "en": "Absorbs damage (max: {[EFFECT_VALUE]})"
+    },
+    {
+      "index": 395,
+      "en": "Ignores target's Block (max: {[EFFECT_VALUE]})"
+    },
+    {
+      "index": 396,
+      "en": "Summons: {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 397,
+      "en": "Increases damage by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 398,
+      "en": "When another item breaks, this item's effect increases by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 399,
+      "en": "Effect randomly changes to another item's effect each turn"
+    },
+    {
+      "index": 400,
+      "en": "Knocks the enemy to a random position"
+    },
+    {
+      "index": 401,
+      "en": "On use, select another weapon and reduce its remaining Uses to increase damage by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 404,
+      "en": "Cursor pauses briefly on the Weapon Seizure gauge"
+    },
+    {
+      "index": 405,
+      "en": "Can be used without consuming a turn"
+    },
+    {
+      "index": 406,
+      "en": "Enemy gauges appear in random positions"
+    },
+    {
+      "index": 407,
+      "en": "Landing an attack does not consume attack count"
+    },
+    {
+      "index": 409,
+      "en": "When taking damage in battle, overwrites this weapon's value with the damage taken"
+    },
+    {
+      "index": 410,
+      "en": "Gains +1 attack count for each turn this weapon goes unused in battle (max {[EFFECT_OPTION]}; current: +{[PROPERTY_chargedIdleTurnBoost]})"
+    },
+    {
+      "index": 411,
+      "en": "Sets the target's {[EFFECT_OPTION]} to {[EFFECT_VALUE]}%"
+    },
+    {
+      "index": 412,
+      "en": "Receives {[EFFECT_VALUE]} {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 413,
+      "en": "Weapon value equals {[EFFECT_VALUE]}% of current HP"
+    },
+    {
+      "index": 414,
+      "en": "Increases effect by {[EFFECT_VALUE]} if the target has {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 415,
+      "en": "Increases effect by {[EFFECT_VALUE]} for each type of {[EFFECT_OPTION]} on the target"
+    },
+    {
+      "index": 416,
+      "en": "Increases effect by {[EFFECT_VALUE]} and applies 1 stack of {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 417,
+      "en": "Stores {[EFFECT_OPTION]}% of damage taken to boost effect. Resets on use or at battle end"
+    },
+    {
+      "index": 418,
+      "en": "Multiplies effect by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 419,
+      "en": "Removes all {[Group_Debuff]} from the target"
+    },
+    {
+      "index": 420,
+      "en": "When this weapon breaks, creates a copy with +{[EFFECT_VALUE]} effect (once)"
+    },
+    {
+      "index": 423,
+      "en": "Cursor bounces back {[EFFECT_VALUE]} time(s)"
+    },
+    {
+      "index": 424,
+      "en": "Cursor can be steered left and right"
+    },
+    {
+      "index": 425,
+      "en": "Increases effect by {[EFFECT_VALUE]} per hit landed <size=75%>(Max: {[EFFECT_OPTION]})</size>"
+    },
+    {
+      "index": 426,
+      "en": "Increases effect by {[EFFECT_VALUE]} for each target"
+    },
+    {
+      "index": 429,
+      "en": "Automatically activates when an enemy is defeated"
+    },
+    {
+      "index": 431,
+      "en": "Cooldown: usable in {[MAGIC_COOLDOWN]} turn(s)"
+    },
+    {
+      "index": 432,
+      "en": "At the start of the next turn, grants {[PLAYER_NAME]} 5 {[STATE_STRENGTH]} and 1 {[STATE_ACTION_PLUS]}. Does not trigger if the Mage takes damage while waiting."
+    },
+    {
+      "index": 433,
+      "en": "Restores {[EFFECT_VALUE]} HP upon defeating an enemy"
+    },
+    {
+      "index": 435,
+      "en": "On use, consumes {[EFFECT_VALUE]}% of max HP and adds that amount to attack effect"
+    },
+    {
+      "index": 436,
+      "en": "Multiplies the first attack hit's effect by {[EFFECT_VALUE]}; cancelled if it misses"
+    },
+    {
+      "index": 437,
+      "en": "Can be used any number of times per turn"
+    },
+    {
+      "index": 438,
+      "en": "If all attacks hit, the final hit's effect gains +{[EFFECT_VALUE]}× per total hit"
+    },
+    {
+      "index": 439,
+      "en": "Splits into two cursors"
+    },
+    {
+      "index": 440,
+      "en": "Effect ×{[EFFECT_VALUE]} when hitting an enemy planning to attack"
+    },
+    {
+      "index": 441,
+      "en": "Effect ×{[EFFECT_VALUE]} when hitting an enemy not planning to attack"
+    },
+    {
+      "index": 442,
+      "en": "Effect ×{[EFFECT_VALUE]} when performing a Weapon Seizure attack"
+    },
+    {
+      "index": 443,
+      "en": "On attack miss, applies {[EFFECT_VALUE]} {[EFFECT_OPTION]} to all enemies"
+    },
+    {
+      "index": 444,
+      "en": "When dealing damage, multiplies enemy Break Gauge reduction by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 445,
+      "en": "Effect +{[EFFECT_VALUE]}% upon defeating an enemy ({[REMAINING_COUNT]} remaining)"
+    },
+    {
+      "index": 446,
+      "en": "Does not consume Uses"
+    },
+    {
+      "index": 447,
+      "en": "Expands cursor range"
+    },
+    {
+      "index": 448,
+      "en": "Attack count +{[EFFECT_VALUE]}"
+    },
+    {
+      "index": 451,
+      "en": "{[PLAYER_NAME]}'s Sanity erodes."
+    },
+    {
+      "index": 454,
+      "en": "Gains {[EFFECT_OPTION]} equal to {[EFFECT_VALUE]}× the target's {[STATE_OPTION]}"
+    },
+    {
+      "index": 455,
+      "en": "Additionally performs {[ACTION_OPTION]} {[EFFECT_VALUE]} -> {[TARGET_OPTION]}"
+    },
+    {
+      "index": 457,
+      "en": "Seizes the enemy's weapon on defeat, but multiplies its Uses by {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 458,
+      "en": "Gains {[EFFECT_OPTION]} equal to {[EFFECT_VALUE]}% of the target's planned action value (once per target)"
+    },
+    {
+      "index": 459,
+      "en": "Reduces {[Group_Buff]} by {[EFFECT_VALUE]} on damaged targets"
+    },
+    {
+      "index": 460,
+      "en": "Summons the last regular enemy defeated: {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 461,
+      "en": "Inherits the abilities of the last broken weapon"
+    },
+    {
+      "index": 463,
+      "en": "Critical attacks only: Accuracy +{[EFFECT_VALUE]}%"
+    },
+    {
+      "index": 466,
+      "en": "Ends this battle"
+    },
+    {
+      "index": 467,
+      "en": "Discarded after {[EFFECT_OPTION]} turn(s)"
+    },
+    {
+      "index": 468,
+      "en": "Something the Villainess is obsessed with. If it's destroyed..."
+    },
+    {
+      "index": 469,
+      "en": "Consumes 1 Use to advance down an otherwise impassable path."
+    },
+    {
+      "index": 470,
+      "en": "[Debug] Enter damage value to attack"
+    },
+    {
+      "index": 471,
+      "en": "Activates {[EFFECT_VALUE]} times in a row"
+    },
+    {
+      "index": 472,
+      "en": "Changes the effect's target to {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 474,
+      "en": "Each turn in battle, gains {[STATE_OPTION]} equal to items broken × {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 475,
+      "en": "When {[playerName]} would die, breaks this item instead to survive with 1 HP"
+    },
+    {
+      "index": 476,
+      "en": "On use, consumes up to {[EFFECT_VALUE]} Curse to gain twice that much {[STATE_OPTION]}"
+    },
+    {
+      "index": 477,
+      "en": "Summons a Golem that uses this item's normal effect"
+    },
+    {
+      "index": 478,
+      "en": "On hit, transfers negative status effects to the target"
+    },
+    {
+      "index": 479,
+      "en": "Cursor also appears from the opposite side"
+    },
+    {
+      "index": 480,
+      "en": "Increases power by {[EFFECT_VALUE]} for each type of {[EFFECT_OPTION]} on the target"
+    },
+    {
+      "index": 481,
+      "en": "Converts all of the target's {[EFFECT_OPTION]} into {[DESTINATION]}"
+    },
+    {
+      "index": 482,
+      "en": "Converts up to {[EFFECT_VALUE]} total {[EFFECT_OPTION]} on the target into {[DESTINATION]}"
+    },
+    {
+      "index": 483,
+      "en": "Increases effect by the target's total {[EFFECT_OPTION]} × {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 484,
+      "en": "Increases effect by your total {[EFFECT_OPTION]} × {[EFFECT_VALUE]}"
+    },
+    {
+      "index": 485,
+      "en": "Ignores target's {[STATE_Block]}"
+    },
+    {
+      "index": 486,
+      "en": "Removes {[EFFECT_VALUE]} from each {[EFFECT_OPTION]} on the target"
+    },
+    {
+      "index": 487,
+      "en": "Removes all {[EFFECT_OPTION]} from the target"
+    },
+    {
+      "index": 488,
+      "en": "Steals up to {[EFFECT_VALUE]} total {[EFFECT_OPTION]} from the target"
+    },
+    {
+      "index": 489,
+      "en": "Steals up to {[EFFECT_VALUE]} of each {[EFFECT_OPTION]} from the target"
+    },
+    {
+      "index": 490,
+      "en": "Converts all of your {[EFFECT_OPTION]} into {[DESTINATION]}"
+    },
+    {
+      "index": 491,
+      "en": "Converts up to {[EFFECT_VALUE]} total of your {[EFFECT_OPTION]} into {[DESTINATION]}"
+    },
+    {
+      "index": 492,
+      "en": "Consumes up to {[EFFECT_VALUE]} total of your {[EFFECT_OPTION]} and transfers it to the target"
+    },
+    {
+      "index": 493,
+      "en": "Consumes up to {[EFFECT_VALUE]} total of your {[EFFECT_OPTION]}, converts it into {[DESTINATION]}, and distributes it to the target"
+    },
+    {
+      "index": 494,
+      "en": "Gains {[EFFECT_OPTION]} equal to {[EFFECT_VALUE]}% of damage dealt"
+    },
+    {
+      "index": 495,
+      "en": "Receives {[EFFECT_VALUE]}× the effect of {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 497,
+      "en": "Sets the target's planned {[EFFECT_OPTION]} effect to {[EFFECT_VALUE]}%"
+    },
+    {
+      "index": 498,
+      "en": "Sets all of the target's planned action effects to {[EFFECT_VALUE]}%"
+    },
+    {
+      "index": 499,
+      "en": "Ignores target's {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 500,
+      "en": "Ignores your own {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 501,
+      "en": "Decreases Accuracy"
+    },
+    {
+      "index": 503,
+      "en": "Randomly gains {[EFFECT_VALUE]} from {[EFFECT_OPTION]}"
+    },
+    {
+      "index": 504,
+      "en": "Randomly applies {[EFFECT_VALUE]} from {[EFFECT_OPTION]} to the target"
+    },
+    {
+      "index": 507,
+      "en": "Target"
+    },
+    {
+      "index": 509,
+      "note": "Stylized English-style coined button label in JP (likely Destroy + Crush/Rush) for Item Break mode; preserved verbatim."
+    },
+    {
+      "index": 532,
+      "en": "CONFIRM"
+    },
+    {
+      "index": 533,
+      "en": "Incident!"
+    },
+    {
+      "index": 534,
+      "en": "Who will act?"
+    },
+    {
+      "index": 535,
+      "en": "It's safe here..."
+    },
+    {
+      "index": 536,
+      "en": "Choose an item"
+    },
+    {
+      "index": 540,
+      "en": "Prefer to gather info<BR>before diving in? Pick this!"
+    },
+    {
+      "index": 542,
+      "en": "Confident in your skills?<BR>Jump right in and<BR>learn as you play!"
+    },
+    {
+      "index": 547,
+      "en": "The number of times this weapon can be used. Using it with 1 use left breaks and destroys it. If it has an on-break effect, that effect triggers when it breaks."
+    },
+    {
+      "index": 548,
+      "en": "Because this weapon is upgraded, it can be used [{EXTRA_LIMIT}] extra time(s) without breaking."
+    },
+    {
+      "index": 549,
+      "en": "Are you sure you want to overwrite this save slot?"
+    },
+    {
+      "index": 550,
+      "en": "Are you sure you want to delete this save slot?"
+    },
+    {
+      "index": 555,
+      "en": "Health. If it drops to 0 or below, the character is incapacitated."
+    },
+    {
+      "index": 557,
+      "en": "Maximum Health. HP cannot exceed this value."
+    },
+    {
+      "index": 559,
+      "en": "Stats increase in proportion to this value. Rises once enough EXP is earned."
+    },
+    {
+      "index": 561,
+      "en": "EXP required to reach the next level."
+    },
+    {
+      "index": 563,
+      "en": "Mental state. Causes negative effects when low. Recovers when resting."
+    },
+    {
+      "index": 565,
+      "en": "Dexterity. Affects the effectiveness of some weapons, as well as the attack success zone."
+    },
+    {
+      "index": 566,
+      "en": "Agility. Affects the effectiveness of a few weapons, and slows down the attack cursor."
+    },
+    {
+      "index": 567,
+      "en": "Magic power. Affects the effectiveness of magical weapons."
+    },
+    {
+      "index": 568,
+      "en": "Cannot save during an important choice."
+    },
+    {
+      "index": 570,
+      "en": "Search..."
+    },
+    {
+      "index": 571,
+      "en": "Order Obtained"
+    },
+    {
+      "index": 572,
+      "en": "Curse Cost"
+    },
+    {
+      "index": 573,
+      "en": "Floor Found"
+    },
+    {
+      "index": 574,
+      "en": "Recently Used"
+    },
+    {
+      "index": 575,
+      "en": "Recently Converted"
+    },
+    {
+      "index": 582,
+      "en": "Opens the list of healing items usable while exploring."
+    },
+    {
+      "index": 583,
+      "en": "No usable healing items available."
+    },
+    {
+      "index": 589,
+      "en": "No items available."
+    },
+    {
+      "index": 593,
+      "en": "(Gain Curse <sprite name=\"curse\">{[VALUE]})"
+    },
+    {
+      "index": 594,
+      "en": "This will ignore the item's break-prevention effect and destroy it anyway. Continue?"
+    },
+    {
+      "index": 596,
+      "en": "(max: {0})"
+    },
+    {
+      "index": 598,
+      "en": "Don't select"
+    },
+    {
+      "index": 602,
+      "en": "Recovery Actions"
+    },
+    {
+      "index": 606,
+      "en": "Defense Statuses"
+    },
+    {
+      "index": 612,
+      "en": "Nimble Cloak"
+    },
+    {
+      "index": 613,
+      "en": "Guardian Staff"
+    },
+    {
+      "index": 617,
+      "en": "Blood Magic Blade"
+    },
+    {
+      "index": 623,
+      "en": "Battered Staff"
+    },
+    {
+      "index": 625,
+      "en": "Broken Plate"
+    },
+    {
+      "index": 635,
+      "en": "Captain's Sword"
+    },
+    {
+      "index": 639,
+      "en": "Curse-Rune Staff"
+    },
+    {
+      "index": 641,
+      "en": "Magic Blade of Death"
+    },
+    {
+      "index": 642,
+      "en": "Shard Shield"
+    },
+    {
+      "index": 643,
+      "en": "Shard Spear"
+    },
+    {
+      "index": 645,
+      "en": "Axe of Annihilation"
+    },
+    {
+      "index": 646,
+      "en": "Magic Blade of Annihilation"
+    },
+    {
+      "index": 648,
+      "en": "Doll's Weapon"
+    },
+    {
+      "index": 652,
+      "en": "Predator's Fang"
+    },
+    {
+      "index": 655,
+      "en": "Even Card"
+    },
+    {
+      "index": 659,
+      "en": "Fire Magic Crystal (L)",
+      "note": "The Japanese wording (and the Ice/Thunder sets) use the Japanese wording as shorthand for the Japanese wording 'magic crystal' (matching the enemy the Japanese wording 'Fire Magic Crystal'), not 'demon'."
+    },
+    {
+      "index": 660,
+      "en": "Fire Magic Crystal (M)"
+    },
+    {
+      "index": 661,
+      "en": "Fire Magic Crystal (S)"
+    },
+    {
+      "index": 665,
+      "en": "Greatsword"
+    },
+    {
+      "index": 677,
+      "en": "Hunter's Bow"
+    },
+    {
+      "index": 678,
+      "en": "Hunter's Dagger"
+    },
+    {
+      "index": 679,
+      "en": "Ice Magic Crystal (L)"
+    },
+    {
+      "index": 680,
+      "en": "Ice Magic Crystal (M)"
+    },
+    {
+      "index": 681,
+      "en": "Ice Magic Crystal (S)"
+    },
+    {
+      "index": 682,
+      "en": "Frost Rod"
+    },
+    {
+      "index": 685,
+      "en": "Combo Bash Club",
+      "note": "The Japanese wording (lit. 'consecutive beating stick') pairs humorously in colloquial hiragana with the Japanese wording ('Massacre Club')."
+    },
+    {
+      "index": 686,
+      "en": "Massacre Club"
+    },
+    {
+      "index": 691,
+      "en": "Shard Hammer"
+    },
+    {
+      "index": 695,
+      "en": "King's Club"
+    },
+    {
+      "index": 696,
+      "en": "King's Tail Sword"
+    },
+    {
+      "index": 701,
+      "en": "Cross Dreak"
+    },
+    {
+      "index": 704,
+      "note": "The Japanese wording combines 'Magia' with the Japanese wording (from German Taktstock, a conductor's baton), matching its flavor line about conducting the battlefield."
+    },
+    {
+      "index": 709,
+      "en": "Medusa's Eye"
+    },
+    {
+      "index": 713,
+      "en": "None"
+    },
+    {
+      "index": 716,
+      "en": "Odd Card"
+    },
+    {
+      "index": 717,
+      "en": "Black Sludge Oil"
+    },
+    {
+      "index": 718,
+      "en": "Telekinetic Magic Blade"
+    },
+    {
+      "index": 726,
+      "en": "Priest's Light"
+    },
+    {
+      "index": 727,
+      "en": "Priest's Staff"
+    },
+    {
+      "index": 736,
+      "en": "Ricochet Bow",
+      "note": "The Japanese wording uses the Japanese wording (kyu, 'vault/arch', containing the bow radical the Japanese wording) as a homophonic/stylized variant of the Japanese wording ('bow'), paralleling the Japanese wording ('Scatter Bow')."
+    },
+    {
+      "index": 738,
+      "en": "Rusted Magic Blade"
+    },
+    {
+      "index": 742,
+      "en": "Scatter Bow"
+    },
+    {
+      "index": 743,
+      "en": "Folded Iron Sword",
+      "note": "The Japanese wording literally refers to iron repeatedly hammered and folded over itself during forging."
+    },
+    {
+      "index": 752,
+      "en": "Manifestation Brush"
+    },
+    {
+      "index": 755,
+      "en": "Homing Arrow Scroll"
+    },
+    {
+      "index": 760,
+      "en": "Thunder Magic Crystal (L)"
+    },
+    {
+      "index": 761,
+      "en": "Thunder Magic Crystal (M)"
+    },
+    {
+      "index": 762,
+      "en": "Thunder Magic Crystal (S)"
+    },
+    {
+      "index": 768,
+      "en": "Warrior's Twin Blades"
+    },
+    {
+      "index": 774,
+      "en": "Gold Coin Pouch"
+    },
+    {
+      "index": 775,
+      "en": "Shattered Mirror Shard"
+    },
+    {
+      "index": 776,
+      "en": "Stone Tablet"
+    },
+    {
+      "index": 777,
+      "en": "Safe Shimeji Mushroom",
+      "note": "The Japanese wording is a pun on bunan ('safe/playing it safe') and bunashimeji (brown beech mushroom)."
+    },
+    {
+      "index": 780,
+      "en": "Hollow One's Sword",
+      "note": "The Japanese wording literally means 'sword of a hollow/empty person' (an uncanny simulacrum or phantom self)."
+    },
+    {
+      "index": 782,
+      "en": "???'s Body",
+      "note": "JP uses the archaic/literary kanji (body/corpse/frame) rather than the Japanese wording."
+    },
+    {
+      "index": 785,
+      "note": "The Japanese wording is a coined spell name blending 'Aura' with the Japanese wording (likely 'shell/helm' or German Schirm, 'shield/ward')."
+    },
+    {
+      "index": 796,
+      "en": "Phantom Twin Blades"
+    },
+    {
+      "index": 797,
+      "en": "Phantom Twin Blades of Old"
+    },
+    {
+      "index": 799,
+      "en": "Sea Dragon's Eye"
+    },
+    {
+      "index": 804,
+      "en": "Magic Blade"
+    },
+    {
+      "index": 806,
+      "en": "Accumulated Curses"
+    },
+    {
+      "index": 807,
+      "en": "Power-Down Tester"
+    },
+    {
+      "index": 808,
+      "note": "Redacted square counts mirror the letter lengths of the obscured words: JP ■■ -> EN ■■■■■ (Bread), JP ■ -> EN ■■■■■ (House), JP ■■■■ -> EN ■■■■■■■."
+    },
+    {
+      "index": 811,
+      "en": "Curse Fragment"
+    },
+    {
+      "index": 815,
+      "en": "Shiny Ultimate Sword"
+    },
+    {
+      "index": 816,
+      "en": "Slowly hoists the hammer..."
+    },
+    {
+      "index": 817,
+      "en": "Splashes out acid that inflicts Vulnerable."
+    },
+    {
+      "index": 818,
+      "en": "Readies the blade out of sight."
+    },
+    {
+      "index": 819,
+      "en": "Whips the cloak around, cutting the wind."
+    },
+    {
+      "index": 821,
+      "en": "Aim... for a home run!!!"
+    },
+    {
+      "index": 822,
+      "en": "Takes a reckless, all-or-nothing stance."
+    },
+    {
+      "index": 823,
+      "en": "Slash, then shift to parry―all in one fluid motion."
+    },
+    {
+      "index": 824,
+      "en": "Grips the sword tightly."
+    },
+    {
+      "index": 825,
+      "en": "Let them have a taste of this blood sauce."
+    },
+    {
+      "index": 826,
+      "en": "Clutches the bomb tight―3, 2, 1..."
+    },
+    {
+      "index": 827,
+      "en": "Feels immense energy converging..."
+    },
+    {
+      "index": 828,
+      "en": "Grips the sword tightly."
+    },
+    {
+      "index": 829,
+      "en": "Grips the wand tightly."
+    },
+    {
+      "index": 831,
+      "en": "Grips the stone,"
+    },
+    {
+      "index": 832,
+      "en": "A soul-resonating glow flickers unsteadily."
+    },
+    {
+      "index": 833,
+      "en": "One plate! Two plates!",
+      "note": "Alludes to the Japanese ghost story Bancho Sarayashiki, in which the ghost Okiku counts broken plates ('One plate... two plates...')."
+    },
+    {
+      "index": 834,
+      "en": "Grips the sword tightly."
+    },
+    {
+      "index": 835,
+      "en": "Takes careful aim... to finish it in one more blow."
+    },
+    {
+      "index": 836,
+      "en": "Hurls the knife."
+    },
+    {
+      "index": 837,
+      "en": "Flings that phosphorescent thing..."
+    },
+    {
+      "index": 838,
+      "en": "Whirls the chain around. Whoosh, whoosh."
+    },
+    {
+      "index": 839,
+      "en": "Grips the club tightly."
+    },
+    {
+      "index": 840,
+      "en": "Draining vitality, the flower blooms in full."
+    },
+    {
+      "index": 842,
+      "en": "Grips the sword tightly."
+    },
+    {
+      "index": 843,
+      "en": "Brandishes the large sword."
+    },
+    {
+      "index": 844,
+      "en": "Grips the rod tightly."
+    },
+    {
+      "index": 846,
+      "en": "The cursed painting reflects the enemy's form."
+    },
+    {
+      "index": 847,
+      "en": "A curse whispers to me."
+    },
+    {
+      "index": 848,
+      "en": "A chilling light bursts forth and pierces through."
+    },
+    {
+      "index": 849,
+      "en": "Wounds piece themselves back together like a puzzle..."
+    },
+    {
+      "index": 850,
+      "en": "Draws in the power of death..."
+    },
+    {
+      "index": 851,
+      "en": "Improvises reinforcement with weapon fragments."
+    },
+    {
+      "index": 852,
+      "en": "Points the spearhead forward."
+    },
+    {
+      "index": 853,
+      "en": "Raises the sword."
+    },
+    {
+      "index": 855,
+      "en": "Offers blood. The power of Annihilation settles into the palm."
+    },
+    {
+      "index": 856,
+      "en": "It is a hollow, lightweight shell,<BR>harboring a power unlike the original's."
+    },
+    {
+      "index": 858,
+      "en": "Pull the strings, and the sword moves on its own."
+    },
+    {
+      "index": 859,
+      "en": "Come, offer up your soul."
+    },
+    {
+      "index": 860,
+      "en": "VRRRRRRRRRRRR!!!!"
+    },
+    {
+      "index": 861,
+      "en": "Readies a blade in each hand."
+    },
+    {
+      "index": 862,
+      "en": "Ferocious fangs strike."
+    },
+    {
+      "index": 863,
+      "en": "Nature lends me its strength."
+    },
+    {
+      "index": 864,
+      "en": "Hoists the treasure chest overhead."
+    },
+    {
+      "index": 865,
+      "en": "Now's the chance."
+    },
+    {
+      "index": 866,
+      "en": "Energy condenses inward."
+    },
+    {
+      "index": 867,
+      "en": "Flames rise in a swirling vortex, then surge forth."
+    },
+    {
+      "index": 868,
+      "en": "When the candle's flame goes out, your life goes with it..."
+    },
+    {
+      "index": 869,
+      "en": "O flame."
+    },
+    {
+      "index": 870,
+      "en": "O flame."
+    },
+    {
+      "index": 871,
+      "en": "O flame."
+    },
+    {
+      "index": 872,
+      "en": "Searing heat arcs outward in a blazing ring."
+    },
+    {
+      "index": 873,
+      "en": "Grips the stone,"
+    },
+    {
+      "index": 874,
+      "en": "Siphons away the soul."
+    },
+    {
+      "index": 875,
+      "en": "Hefts the greatsword into stance."
+    },
+    {
+      "index": 876,
+      "en": "Practically a solid lump of stone."
+    },
+    {
+      "index": 877,
+      "en": "Concentrates gravity at the wand's tip."
+    },
+    {
+      "index": 878,
+      "en": "Maid Killing Art: Kick.",
+      "note": "The Japanese wording ('one of the Maid Killing Arts') uses classical martial-arts phrasing; the original EN mistakenly rendered the Japanese wording as Roman numeral 'I' on both Maid attacks."
+    },
+    {
+      "index": 879,
+      "en": "Maid Killing Art: Knife-Hand.",
+      "note": "The Japanese wording (shuto) refers to a karate-style knife-hand chop; pairs with the kick under the Japanese wording ('one of the Maid Killing Arts')."
+    },
+    {
+      "index": 880,
+      "en": "Raises the shield."
+    },
+    {
+      "index": 881,
+      "en": "Aiming for an opening..."
+    },
+    {
+      "index": 882,
+      "en": "Raises the shield."
+    },
+    {
+      "index": 883,
+      "en": "The Hero raises their sword high!"
+    },
+    {
+      "index": 884,
+      "en": "Drinks the potion. It tastes sweet..."
+    },
+    {
+      "index": 885,
+      "en": "Whoosh, whoosh―building momentum."
+    },
+    {
+      "index": 886,
+      "en": "Nocks an arrow and takes careful aim."
+    },
+    {
+      "index": 887,
+      "en": "Grips it in reverse and bites into the foe."
+    },
+    {
+      "index": 888,
+      "en": "O ice."
+    },
+    {
+      "index": 889,
+      "en": "O ice."
+    },
+    {
+      "index": 890,
+      "en": "O ice."
+    },
+    {
+      "index": 891,
+      "en": "Frost crackles as it swirls upward."
+    },
+    {
+      "index": 892,
+      "en": "Sharp pillars of ice shoot forth."
+    },
+    {
+      "index": 893,
+      "en": "Drinks the potion. No taste at all..."
+    },
+    {
+      "index": 894,
+      "en": "Raaaaagh!!! Beat 'em to death!!!",
+      "note": "The Japanese wording (ousatsu, 'beating to death') is a deliberate homophonic pun with the Japanese wording (ousatsu, 'total slaughter') on its sibling weapon, the Massacre Rod."
+    },
+    {
+      "index": 895,
+      "en": "Raaaaagh!!! Slaughter 'em all!!!",
+      "note": "The Japanese wording (ousatsu, 'total slaughter/massacre') is a deliberate homophonic pun with the Japanese wording (ousatsu, 'beating to death') on its sibling weapon."
+    },
+    {
+      "index": 897,
+      "en": "Even scrap iron hurts if it hits."
+    },
+    {
+      "index": 898,
+      "en": "Raises the shield."
+    },
+    {
+      "index": 899,
+      "en": "Raises the iron sword overhead."
+    },
+    {
+      "index": 900,
+      "en": "Raises the hammer high."
+    },
+    {
+      "index": 901,
+      "en": "Strikes at the vital spot."
+    },
+    {
+      "index": 902,
+      "en": "Light deflects the enemy's attack."
+    },
+    {
+      "index": 903,
+      "en": "Focus... a single flash."
+    },
+    {
+      "index": 904,
+      "en": "Here lies the boundary of fate."
+    },
+    {
+      "index": 905,
+      "en": "Grips the final club tightly."
+    },
+    {
+      "index": 906,
+      "en": "The segmented sword thrashes wildly.",
+      "note": "The Japanese wording literally refers to an accordion- or serpent-belly-like segmented whip-sword."
+    },
+    {
+      "index": 907,
+      "en": "Offense is the best defense, and defense is the best offense."
+    },
+    {
+      "index": 908,
+      "en": "The blade materializes the instant it is gripped."
+    },
+    {
+      "index": 909,
+      "en": "Grips the sword. A sensation of life being drained away."
+    },
+    {
+      "index": 910,
+      "en": "Grips it tightly."
+    },
+    {
+      "index": 911,
+      "en": "Lightning pours down, bringing down the hammer of judgment.",
+      "note": "The Japanese wording ('bring down an iron hammer') is an idiom for delivering severe judgment or punishment."
+    },
+    {
+      "index": 912,
+      "en": "Traces a spell with the tip of the staff."
+    },
+    {
+      "index": 914,
+      "en": "Let's conduct the battlefield."
+    },
+    {
+      "index": 915,
+      "en": "Beams fire from the bits."
+    },
+    {
+      "index": 916,
+      "en": "Magic glimmers."
+    },
+    {
+      "index": 917,
+      "en": "Thrusts the fork."
+    },
+    {
+      "index": 918,
+      "en": "A shrill shriek echoes all around...!"
+    },
+    {
+      "index": 920,
+      "en": "Grasps that ever-shifting thing,"
+    },
+    {
+      "index": 921,
+      "en": "Resists the entrancing voice and swings the sword."
+    },
+    {
+      "index": 922,
+      "en": "Grips the wand tightly."
+    },
+    {
+      "index": 924,
+      "en": "Drinks the potion. It tastes salty..."
+    },
+    {
+      "index": 925,
+      "en": "Hand-to-hand combat. Swings a fist."
+    },
+    {
+      "index": 926,
+      "en": "Now's the chance."
+    },
+    {
+      "index": 927,
+      "en": "Drips thick and sludgy."
+    },
+    {
+      "index": 928,
+      "en": "At a gesture of the hand, the sword moves freely."
+    },
+    {
+      "index": 929,
+      "en": "With every pang of pain, strength grows."
+    },
+    {
+      "index": 930,
+      "en": "Its jagged teeth are shaped to gouge flesh."
+    },
+    {
+      "index": 931,
+      "en": "Strikes at the vital spot."
+    },
+    {
+      "index": 932,
+      "en": "Venom drips from the fang. A dangerous weapon."
+    },
+    {
+      "index": 933,
+      "en": "Aims the spear with precision."
+    },
+    {
+      "index": 934,
+      "en": "Drinks the potion. It tastes bitter..."
+    },
+    {
+      "index": 935,
+      "en": "Strength sprouts within the body."
+    },
+    {
+      "index": 936,
+      "en": "The Priest brandishes a black light."
+    },
+    {
+      "index": 937,
+      "en": "Swings the staff."
+    },
+    {
+      "index": 938,
+      "en": "Deploys defensive magic."
+    },
+    {
+      "index": 939,
+      "en": "Rain begins to fall."
+    },
+    {
+      "index": 940,
+      "en": "Readies the spear."
+    },
+    {
+      "index": 941,
+      "en": "Straight along the centerline.",
+      "note": "The Japanese wording (seichuu) is a fencing and martial-arts term referring to the opponent's centerline."
+    },
+    {
+      "index": 942,
+      "en": "Every time it breaks, it grows stronger."
+    },
+    {
+      "index": 943,
+      "en": "At last, freed from pain and discomfort."
+    },
+    {
+      "index": 944,
+      "en": "Touch this stone, and wounds mysteriously mend..."
+    },
+    {
+      "index": 945,
+      "en": "Need to make emergency repairs."
+    },
+    {
+      "index": 946,
+      "en": "Aim true."
+    },
+    {
+      "index": 947,
+      "en": "Drinks the potion. It tastes sour..."
+    },
+    {
+      "index": 948,
+      "en": "Grips the sword tightly."
+    },
+    {
+      "index": 949,
+      "en": "Peers through the scope."
+    },
+    {
+      "index": 951,
+      "en": "A potion infused with hidden power."
+    },
+    {
+      "index": 952,
+      "en": "Countless arrows take flight."
+    },
+    {
+      "index": 953,
+      "en": "The heroic spirit's fighting will speaks to me."
+    },
+    {
+      "index": 954,
+      "en": "Raises the sword..."
+    },
+    {
+      "index": 955,
+      "en": "Cleaves space without a sound."
+    },
+    {
+      "index": 956,
+      "en": "Recites a secret incantation."
+    },
+    {
+      "index": 957,
+      "en": "Raises the sword."
+    },
+    {
+      "index": 958,
+      "en": "Naturally, spikes make it hurt more on impact."
+    },
+    {
+      "index": 959,
+      "en": "Defends, and throws in a counterattack too."
+    },
+    {
+      "index": 960,
+      "en": "Light gathers within."
+    },
+    {
+      "index": 961,
+      "en": "Turns the sharp point toward the enemy."
+    },
+    {
+      "index": 962,
+      "en": "What was painted begins to take real form."
+    },
+    {
+      "index": 963,
+      "en": "A wave of the staff summons a school of fish."
+    },
+    {
+      "index": 964,
+      "en": "Cracks the tail-made whip with a sharp whoosh."
+    },
+    {
+      "index": 965,
+      "en": "Magic arrows home in on the target."
+    },
+    {
+      "index": 966,
+      "en": "A sound like something warping."
+    },
+    {
+      "index": 967,
+      "en": "Slimy."
+    },
+    {
+      "index": 969,
+      "en": "Thunder rumbles―not from above, but right in hand."
+    },
+    {
+      "index": 970,
+      "en": "O thunder."
+    },
+    {
+      "index": 971,
+      "en": "O thunder."
+    },
+    {
+      "index": 972,
+      "en": "O thunder."
+    },
+    {
+      "index": 973,
+      "en": "Crackling bolts of lightning scatter."
+    },
+    {
+      "index": 974,
+      "en": "Raises the massive shield."
+    },
+    {
+      "index": 975,
+      "en": "What could be inside?"
+    },
+    {
+      "index": 976,
+      "en": "Where to set the trap..."
+    },
+    {
+      "index": 977,
+      "en": "The power to drain life―that very force dwells within."
+    },
+    {
+      "index": 978,
+      "en": "Brandishes the fang."
+    },
+    {
+      "index": 979,
+      "en": "The Warrior readies his twin blades."
+    },
+    {
+      "index": 980,
+      "en": "Hurls the head."
+    },
+    {
+      "index": 981,
+      "en": "Feet light as a feather."
+    },
+    {
+      "index": 983,
+      "en": "The coin purse clinks and jingles..."
+    },
+    {
+      "index": 984,
+      "en": "The enemy's form flickers across the raised mirror shard."
+    },
+    {
+      "index": 985,
+      "en": "Hoists the stone slab, poised to slam it down."
+    },
+    {
+      "index": 986,
+      "en": "Rubs the poison mushroom right on!!"
+    },
+    {
+      "index": 987,
+      "en": "Grips the lance. Life drains away in measure with its power."
+    },
+    {
+      "index": 988,
+      "en": "Raises, the, sword,",
+      "note": "The Japanese wording fragments the default sword caption with unnatural commas to convey the hollow, glitching nature of the Wraith Sword."
+    },
+    {
+      "index": 989,
+      "en": "Raises... the sword."
+    },
+    {
+      "index": 990,
+      "en": "It squirms and wriggles as if still alive..."
+    },
+    {
+      "index": 991,
+      "en": "Go on, fetch!!"
+    },
+    {
+      "index": 992,
+      "en": "With a wide snap, blue spreads out.",
+      "note": "The Japanese wording (bakuri to) is an onomatopoeia for opening wide to swallow or devour something whole, matching the Hero's Predation skill. The original EN mistranslated it as the source wording."
+    },
+    {
+      "index": 993,
+      "en": "Raises the sword."
+    },
+    {
+      "index": 994,
+      "en": "The grudge lingering in the execution device traps the target inside!"
+    },
+    {
+      "index": 996,
+      "en": "The red thread binds together.",
+      "note": "Plays on the Japanese 'red thread of fate', twisted here into the Villainess's puppet strings."
+    },
+    {
+      "index": 999,
+      "en": "The eye gleams darkly."
+    },
+    {
+      "index": 1000,
+      "en": "Pivoting at its joints, it serves as both weapon and shield."
+    },
+    {
+      "index": 1001,
+      "en": "Readies the twin blades."
+    },
+    {
+      "index": 1002,
+      "en": "Black venom drips."
+    },
+    {
+      "index": 1003,
+      "en": "An absurdly flashy light spreads out."
+    },
+    {
+      "index": 1005,
+      "en": "Hero of Justice!<BR>They excel in both the strength to wield a sword<BR>and the magic power to cast spells!<BR><BR>And their Sanity never drops!<BR>In return, Sanity checks are much harder."
+    },
+    {
+      "index": 1006,
+      "en": "It seems the Hero can only say<BR>\"Yes\" and \"No\" now.<BR><BR>What on earth happened to leave them like this?<BR>Could it have something to do with eating moss?"
+    },
+    {
+      "index": 1007,
+      "en": "A Mage who lost her magic!<BR>She's quick on her feet,<BR>though she may not be much use in battle.<BR><BR>Instead, she can avoid dungeon traps,<BR>spot hidden shortcuts,<BR>and use her knowledge to aid your adventure!"
+    },
+    {
+      "index": 1008,
+      "en": "It seems the Mage has lost all of her magic.<BR><BR>She looks completely drained right now.<BR>Wanting to cheer her up even a little―<BR>maybe that really is meddlesome, just like she said.<BR><BR>I guess I can't truly understand how someone born with a special gift feels."
+    },
+    {
+      "index": 1009,
+      "en": "Fighting is his trade―the Warrior!<BR>He throws himself into reckless attacks with no regard for his own safety.<BR><BR>Yet the strength he relies on most is gone.<BR>Still, he's nimble with his hands―so with the right weapon, perhaps..."
+    },
+    {
+      "index": 1010,
+      "en": "It seems the Warrior's ex-fiancée took off with his body.<BR><BR>It's surprising enough that someone like him ever had a fiancée,<BR>and we might even run into the one who stole it in the dungeon.<BR><BR>He says he's going to become a pop idol once we get out, but... really?"
+    },
+    {
+      "index": 1011,
+      "en": "The unreadable Priest!<BR><BR>He'll never stand on the front lines for you,<BR>but with his healing magic, no wound is anything to fear!<BR><BR>Still, the more you rely on him, the more your heart and sanity wear away."
+    },
+    {
+      "index": 1012,
+      "en": "What even is the Great God?<BR>I have no idea what the Priest is thinking,<BR>so if I'm going to travel with him, I'd better brace myself.<BR><BR>So that I don't end up replaced by something else.<BR>I must never trust him too much.<BR>Even if he makes the journey easier, if I keep drifting toward the easy path, I'm sure I'll..."
+    },
+    {
+      "index": 1015,
+      "en": "-Hand",
+      "note": "Suffix appended directly to a weapon name when modifying the Warrior's arm (e.g., Greatsword-Hand). Added hyphen to prevent words colliding without a separator."
+    },
+    {
+      "index": 1016,
+      "en": "Return to the title screen? (Unsaved progress will be lost.)"
+    },
+    {
+      "index": 1017,
+      "en": "This language is currently in beta and may contain inaccuracies. Help us improve it by sharing localization feedback on the Steam Community or through our survey."
+    },
+    {
+      "index": 1018,
+      "en": "Finish Selection"
+    },
+    {
+      "index": 1020,
+      "en": "Confirm creation?"
+    },
+    {
+      "index": 1021,
+      "en": "CONFIRM"
+    },
+    {
+      "index": 1022,
+      "en": "CANCEL"
+    },
+    {
+      "index": 1023,
+      "en": "You cannot create an item you already own."
+    },
+    {
+      "index": 1024,
+      "en": "You have reached your starting item limit."
+    },
+    {
+      "index": 1025,
+      "en": "Not enough Curse."
+    },
+    {
+      "index": 1027,
+      "en": "Select the meat to toss in."
+    },
+    {
+      "index": 1028,
+      "en": "Select the item to throw in."
+    },
+    {
+      "index": 1030,
+      "en": "<size=150%>The Hero learned <color=#ff9999>Katamina</color>!</size><BR>A spell that briefly halves all damage taken by allies."
+    },
+    {
+      "index": 1031,
+      "en": "<size=150%>The Hero learned <color=#ff9999>Predation</color>!</size><BR>Latches onto enemies, turning them into sustenance for their viscous body."
+    },
+    {
+      "index": 1032,
+      "en": "<size=150%>The Hero learned <color=#ff9999>Cross Dreak</color>!</size><BR>Weaves a lightning strike together with a sword slash in a combo attack.",
+      "note": "Fixes original EN typo 'Didreaks' to canonical 'Cross Dreak'."
+    },
+    {
+      "index": 1033,
+      "en": "<size=150%><color=#ff9999>Hero's Ability: Regeneration</color></size><BR>Even if knocked out, the Hero gradually recovers and can eventually return to battle."
+    },
+    {
+      "index": 1034,
+      "en": "<size=150%><color=#ff9999>Warrior's Ability: Berserk</color></size><BR>While in the front line, he can empower himself, but takes more damage."
+    },
+    {
+      "index": 1035,
+      "en": "<size=150%>The Warrior learned <color=#ff9999>Cursed Forging: Magic Blade of Annihilation</color>.</size><BR>Outside combat: Can destroy the roulette.<BR>In combat: Spend Curse and break a weapon to unleash a devastating attack."
+    },
+    {
+      "index": 1036,
+      "en": "<size=150%>The Warrior learned <color=#ff9999>Cursed Forging</color>.</size><BR>After resting, you can use Curse to create items."
+    },
+    {
+      "index": 1037,
+      "en": "<size=150%>The Warrior learned <color=#ff9999>Quadruple Power</color>!</size><BR>Greatly boosts attacks when conditions are met.",
+      "note": "JP uses playful hiragana ('power') in the Japanese wording."
+    },
+    {
+      "index": 1038,
+      "en": "<size=150%>The Warrior learned <color=#ff9999>Whiff Power</color>!</size><BR>Powers up when an attack misses aaaaaah",
+      "note": "Preserves the intentional chaotic/glitched JP breakdown the Japanese wording."
+    },
+    {
+      "index": 1039,
+      "en": "<size=150%>The Warrior learned <color=#ff9999>Hand Modification</color>!</size><BR>Turns the Warrior's hand into a weapon aaah―",
+      "note": "Preserves the intentional chaotic/glitched JP cutoff the Japanese wording."
+    },
+    {
+      "index": 1040,
+      "en": "<size=150%><color=#ff9999>Mage's Ability: Side Path Exploration</color></size><BR>Once per section while exploring, you can take a path normally out of reach. (Shown in red.)"
+    },
+    {
+      "index": 1041,
+      "en": "<size=150%>The Mage learned <color=#ff9999>Elven Eye</color>!</size><BR>Increases the number of choices in treasure chests and upgrades."
+    },
+    {
+      "index": 1042,
+      "en": "<size=150%>The Mage learned <color=#ff9999>All-Out Support</color>!</size><BR>She waits for one turn, then greatly empowers you on the next turn."
+    },
+    {
+      "index": 1043,
+      "en": "<size=150%>The Mage regained her <color=#ff9999>Magic Power</color>!</size><BR>Magical weapons are now effective for her too."
+    },
+    {
+      "index": 1044,
+      "en": "<size=150%><color=#ff9999>Priest's Ability: Dark Heal</color></size><BR>Can heal allies, but..."
+    },
+    {
+      "index": 1045,
+      "en": "<size=150%>The Priest unlocked <color=#ff9999>Dark Holy</color>.</size><BR>Unleashes a powerful spell upon the enemy, but..."
+    },
+    {
+      "index": 1046,
+      "en": "<size=150%>The Priest learned <color=#ff9999>Purify</color>!</size><BR>Can cure allies' status ailments. Though not without a price."
+    },
+    {
+      "index": 1047,
+      "en": "<size=150%>The Priest learned <color=#ff9999>Resurrection: Curse</color>!</size><BR>Your fated death continues to warp."
+    },
+    {
+      "index": 1050,
+      "en": "Skip upgrade (Curse +3)"
+    },
+    {
+      "index": 1051,
+      "en": "Go back without upgrading (Curse +{[VALUE]})"
+    },
+    {
+      "index": 1052,
+      "en": "← Before Merging  After Merging →<BR>Select \"Before Merging\" to cancel, or \"After Merging\" to confirm."
+    },
+    {
+      "index": 1053,
+      "en": "Cannot select: you have no eligible items."
+    },
+    {
+      "index": 1054,
+      "en": "Take Item"
+    },
+    {
+      "index": 1056,
+      "en": "Extra Item Found ({[VALUE]}%)"
+    },
+    {
+      "index": 1057,
+      "en": "The Mage found an extra item ({[VALUE]}%)"
+    },
+    {
+      "index": 1062,
+      "en": "Screen Mode:"
+    },
+    {
+      "index": 1067,
+      "en": "Our world's last Hero's Party has gone missing. We are the Hero's Party Search Squad. We must find them and make it home―even if this place is... the Labyrinth of the Dead...",
+      "note": "Original EN used placeholder the source wording text; restored and translated the actual Japanese preview passage."
+    },
+    {
+      "index": 1068,
+      "en": "Message Speed:"
+    },
+    {
+      "index": 1069,
+      "en": "Auto Delay:"
+    },
+    {
+      "index": 1070,
+      "en": "Skip Mode:"
+    },
+    {
+      "index": 1072,
+      "en": "Font Size:"
+    },
+    {
+      "index": 1073,
+      "en": "Master Volume:"
+    },
+    {
+      "index": 1074,
+      "en": "Music Volume:"
+    },
+    {
+      "index": 1075,
+      "en": "Effects Volume:"
+    },
+    {
+      "index": 1076,
+      "en": "Voice Volume:"
+    },
+    {
+      "index": 1078,
+      "en": "Simplified Chinese",
+      "note": "Original EN left JP kanji; localized to 'Simplified Chinese' for English UI and font/validator compliance."
+    },
+    {
+      "index": 1099,
+      "en": "Choice and Fate"
+    },
+    {
+      "index": 1100,
+      "en": "Through sheer will and resolve,<BR>shatter even fate itself.<BR><BR>In this mode, attacks generally<BR>require timed inputs.<BR><BR>Whether your strikes land<BR>depends on your own skill.",
+      "note": "Restored the opening poetic couplet omitted in original EN."
+    },
+    {
+      "index": 1101,
+      "en": "Exhaust every choice to brace<BR>for cold, unyielding fate.<BR><BR>In this mode, attacks do not<BR>require timed inputs.<BR><BR>Accuracy varies by weapon,<BR>and some weapon effects<BR>change to affect hit rate<BR>instead.",
+      "note": "Restored the opening poetic couplet omitted in original EN."
+    },
+    {
+      "index": 1102,
+      "en": "You can change the Attack Mode"
+    },
+    {
+      "index": 1103,
+      "en": "(Outside combat, you can change this anytime under SETTINGS -> Attack Mode.)"
+    },
+    {
+      "index": 1104,
+      "en": "Import Demo Save"
+    },
+    {
+      "index": 1105,
+      "en": "Demo save data was detected. Would you like to import it?"
+    },
+    {
+      "index": 1107,
+      "en": "Failed to import demo save data."
+    },
+    {
+      "index": 1108,
+      "en": "Your current save data will be overwritten. Are you sure you want to import the demo save?"
+    },
+    {
+      "index": 1109,
+      "en": "Expand Cursor Range"
+    },
+    {
+      "index": 1110,
+      "en": "Expand Cursor Range (Cannot Crit)"
+    },
+    {
+      "index": 1111,
+      "en": "Decrease Cursor Speed"
+    },
+    {
+      "index": 1114,
+      "en": "On enemy defeat: +{[VALUE]} HP"
+    },
+    {
+      "index": 1115,
+      "en": "Reduces Uses to 1, increasing effect based on Uses lost"
+    },
+    {
+      "index": 1116,
+      "en": "Reduces each existing effect by {[VALUE]};<BR>adds self-Block equal to 2× the total reduced"
+    },
+    {
+      "index": 1117,
+      "en": "Grants: {[ExEffect_stopGaugeOnSteal]}"
+    },
+    {
+      "index": 1118,
+      "en": "Increases cursor speed, but multiplies attack effect by {[VALUE]}"
+    },
+    {
+      "index": 1119,
+      "en": "Grants: {[ExEffect_canCursorOperation]}"
+    },
+    {
+      "index": 1120,
+      "en": "Grants: {[ExEffect_cursorRepeat]}"
+    },
+    {
+      "index": 1122,
+      "en": "Allows choosing which enemy to target with enemy-targeted effects"
+    },
+    {
+      "index": 1123,
+      "en": "Grants: {[ExEffect_healMhpOverBlock]}"
+    },
+    {
+      "index": 1124,
+      "en": "Grants: {[ExEffect_hpSacrificeAtk]}"
+    },
+    {
+      "index": 1125,
+      "en": "Multiplies the first attack hit's effect by {[VALUE]}; cancelled if it misses"
+    },
+    {
+      "index": 1126,
+      "en": "Grants: {[ExEffect_canFrontBackUse]}"
+    },
+    {
+      "index": 1127,
+      "en": "Once per battle, can be used without consuming a turn"
+    },
+    {
+      "index": 1128,
+      "en": "If all attacks hit, boosts the final hit's effect<BR>by +{[VALUE]}× per hit<BR>(Only for weapons with 2 or more attacks)"
+    },
+    {
+      "index": 1129,
+      "en": "Doubles effect if unused for {[VALUE]} turn(s)"
+    },
+    {
+      "index": 1130,
+      "en": "Can be used without consuming a turn if an enemy is under Break"
+    },
+    {
+      "index": 1132,
+      "en": "Grants: {[ExEffect_absorbDamageByLimit]}"
+    },
+    {
+      "index": 1133,
+      "en": "Effect ×1.5 when HP is at or below {[VALUE]}%"
+    },
+    {
+      "index": 1134,
+      "en": "Effect ×{[VALUE]} when hitting an enemy planning to attack"
+    },
+    {
+      "index": 1135,
+      "en": "Effect ×{[VALUE]} when hitting an enemy not planning to attack"
+    },
+    {
+      "index": 1136,
+      "en": "Effect ×{[VALUE]} during a Weapon Seizure attack"
+    },
+    {
+      "index": 1137,
+      "en": "On attack miss, inflicts Poison on all enemies"
+    },
+    {
+      "index": 1138,
+      "en": "Stat-scaling effects use your highest stat, but each effect is -5"
+    },
+    {
+      "index": 1139,
+      "en": "Stat-scaling effects use STR, with effect ×{[VALUE]}"
+    },
+    {
+      "index": 1140,
+      "en": "Stat-scaling effects use DEX, and cursor timing becomes easier"
+    },
+    {
+      "index": 1141,
+      "en": "Stat-scaling effects use AGI, and attack count +{[VALUE]}"
+    },
+    {
+      "index": 1142,
+      "en": "Stat-scaling effects use MAG,<BR>and enemy Break Gauge damage on hit +{[VALUE]}%"
+    },
+    {
+      "index": 1143,
+      "en": "Effect +10% on enemy defeat (up to {[VALUE]} times)"
+    },
+    {
+      "index": 1144,
+      "en": "Converts Block-granting effects into Dodge"
+    },
+    {
+      "index": 1145,
+      "en": "Usable only on the turn right after taking damage,<BR>adding {[VALUE]}% of that damage to attack effect"
+    },
+    {
+      "index": 1146,
+      "en": "Healing and Block effects ×{[VALUE]}"
+    },
+    {
+      "index": 1148,
+      "en": "Additional ExEffect"
+    },
+    {
+      "index": 1149,
+      "en": "Summons an enemy with this weapon's effect"
+    },
+    {
+      "index": 1150,
+      "en": "Grants: {[ExEffect_AddAction]}"
+    },
+    {
+      "index": 1151,
+      "en": "Grants: {[ExEffect_AddAction]}"
+    },
+    {
+      "index": 1152,
+      "en": "Grants: {[ExEffect_cureBadStates]}"
+    },
+    {
+      "index": 1153,
+      "en": "Grants: {[ExEffect_ignoreBlockByLimit]}"
+    },
+    {
+      "index": 1154,
+      "en": "Grants: {[ExEffect_dontLossAttackCountIfGaugeHit]}"
+    },
+    {
+      "index": 1155,
+      "en": "Grants: {[ExEffect_idleTurnAttackBoost]}"
+    },
+    {
+      "index": 1156,
+      "en": "Grants: {[ExEffect_divideTargetBlock]}"
+    },
+    {
+      "index": 1157,
+      "en": "Grants: {[ExEffect_increasePowerByHitCount]}"
+    },
+    {
+      "index": 1158,
+      "en": "Grants: {[ExEffect_increasePowerByTargetCount]}"
+    },
+    {
+      "index": 1159,
+      "en": "Grants: {[ExEffect_stealWeaponOnKillReduceLimit]}"
+    },
+    {
+      "index": 1160,
+      "en": "Grants: {[ExEffect_gainEffectByEnemyPlannedValue]}"
+    },
+    {
+      "index": 1161,
+      "en": "Grants: {[ExEffect_rebirthAndAddPowerOnBreak]}"
+    },
+    {
+      "index": 1162,
+      "en": "Grants: {[ExEffect_stealWeaponOnKill]}"
+    },
+    {
+      "index": 1163,
+      "en": "Grants: {[ExEffect_hitRateBonus]}"
+    },
+    {
+      "index": 1164,
+      "en": "Grants: {[ExEffect_hitRateBonusStealWeaponOnly]}"
+    },
+    {
+      "index": 1165,
+      "en": "Grants: {[ExEffect_preventItemBreak]}"
+    },
+    {
+      "index": 1166,
+      "en": "Grants: {[ExEffect_preventItemBreak]}"
+    },
+    {
+      "index": 1167,
+      "en": "Grants: {[ExEffect_gainStateByBrokenItemCountOnTurnStart]}"
+    },
+    {
+      "index": 1168,
+      "en": "Grants: {[ExEffect_gainStateByBrokenItemCountOnTurnStart]}"
+    },
+    {
+      "index": 1169,
+      "en": "Grants: {[ExEffect_surviveFatalDamageOnItemBreak]}"
+    },
+    {
+      "index": 1170,
+      "en": "Once per turn, can be used without consuming a turn"
+    },
+    {
+      "index": 1171,
+      "en": "Grants: {[ExEffect_consumeCurseToGainState]}"
+    },
+    {
+      "index": 1172,
+      "en": "Does not consume a turn when broken"
+    },
+    {
+      "index": 1173,
+      "en": "Expands target to all"
+    },
+    {
+      "index": 1174,
+      "en": "Grants: {[Condition_OnBreak]} {[ExEffect_summonGolemWithItemEffectOnBreak]}"
+    },
+    {
+      "index": 1175,
+      "en": "Grants: {[ExEffect_transferBadStatesOnHit]}"
+    },
+    {
+      "index": 1176,
+      "en": "Combines with another selected item"
+    },
+    {
+      "index": 1177,
+      "en": "Grants: {[ExEffect_ignoreBlock]}"
+    },
+    {
+      "index": 1178,
+      "en": "Grants: {[ExEffect_ignoreStateEffects]}"
+    },
+    {
+      "index": 1180,
+      "en": "Lowers Accuracy, but multiplies attack effect by {[VALUE]}"
+    },
+    {
+      "index": 1181,
+      "en": "Stat-scaling effects use DEX, and Accuracy increases"
+    },
+    {
+      "index": 1183,
+      "en": "Backline Enemy"
+    },
+    {
+      "index": 1185,
+      "en": "Select Enemy"
+    },
+    {
+      "index": 1188,
+      "en": "Protagonist"
+    },
+    {
+      "index": 1198,
+      "en": "Pierce"
+    },
+    {
+      "index": 1199,
+      "en": "Last Damaged"
+    },
+    {
+      "index": 1203,
+      "en": "Select Any"
+    },
+    {
+      "index": 1218,
+      "en": "Target: Battlefield"
+    },
+    {
+      "index": 1220,
+      "en": "Targets both frontline and backline enemies, but will not reach the backline if blocked by the frontline."
+    },
+    {
+      "index": 1222,
+      "en": "Target: All Allies Except Self"
+    },
+    {
+      "index": 1225,
+      "en": "Target: All Units Except Self"
+    },
+    {
+      "index": 1226,
+      "en": "This turn, the effect is increased by {[PROP_VALUE]}."
+    },
+    {
+      "index": 1235,
+      "en": "Thorns"
+    },
+    {
+      "index": 1236,
+      "en": "Petrify"
+    },
+    {
+      "index": 1244,
+      "en": "Double Up"
+    },
+    {
+      "index": 1245,
+      "en": "Attract"
+    },
+    {
+      "index": 1249,
+      "en": "Range Up"
+    },
+    {
+      "index": 1250,
+      "en": "Domination"
+    },
+    {
+      "index": 1252,
+      "en": "Vitality"
+    },
+    {
+      "index": 1258,
+      "en": "Wrath"
+    },
+    {
+      "index": 1259,
+      "en": "Shedding Armor"
+    },
+    {
+      "index": 1273,
+      "en": "Blood Force"
+    },
+    {
+      "index": 1275,
+      "en": "Shared Block"
+    },
+    {
+      "index": 1276,
+      "en": "Weakened Summons"
+    },
+    {
+      "index": 1277,
+      "en": "Hidden Power"
+    },
+    {
+      "index": 1281,
+      "en": "Hesitation"
+    },
+    {
+      "index": 1283,
+      "en": "Resolve"
+    },
+    {
+      "index": 1286,
+      "en": "Brittle Strength"
+    },
+    {
+      "index": 1289,
+      "en": "Extra Action"
+    },
+    {
+      "index": 1294,
+      "en": "Prayer"
+    },
+    {
+      "index": 1296,
+      "en": "Weakened on Hit"
+    },
+    {
+      "index": 1297,
+      "en": "Curse: Promise"
+    },
+    {
+      "index": 1299,
+      "en": "Curse: Destroyer"
+    },
+    {
+      "index": 1300,
+      "en": "Preparing Support"
+    },
+    {
+      "index": 1301,
+      "en": "Rabble",
+      "note": "The Japanese wording (uzoumuzou) is a four-character idiom meaning 'riffraff / rabble / countless nobodies,' fitting both expendable adds and the game's theme of ordinary nobodies."
+    },
+    {
+      "index": 1306,
+      "en": "Royal Command"
+    },
+    {
+      "index": 1307,
+      "en": "When attacking an enemy with this status, {[STATE_RESULT]}<size=75%>({[STATE_VALUE]}/5)</size> extra target section(s) are added. On allies, reduces the cursor width of {[STATE_RESULT]} random weapon(s). Loses 1 stack at the end of each turn."
+    },
+    {
+      "index": 1308,
+      "en": "At the end of each turn, takes damage equal to a percentage of Max HP + {[STATE_VALUE]}×2, then loses 1 stack. <size=75%>(20% normally; 10% for allies and Elites; 5% for bosses.)</size>"
+    },
+    {
+      "index": 1309,
+      "en": "Prevents {[STATE_VALUE]} damage, decreasing by the amount blocked. Resets to 0 at the start of each turn."
+    },
+    {
+      "index": 1310,
+      "en": "At the end of each turn, takes {[STATE_VALUE]}×2 damage and loses 1 stack (loss increases by 1 per 10 stacks). Deals 4× damage to Block."
+    },
+    {
+      "index": 1311,
+      "en": "Attack damage +{[STATE_VALUE]}."
+    },
+    {
+      "index": 1312,
+      "en": "Against enemies with this status, attacks are easier to land cleanly up to {[STATE_RESULT]}<size=75%>({[STATE_VALUE]}/5)</size> time(s) (consumes 1 per hit). On allies, {[STATE_RESULT]} random weapon(s) become harder to land. Loses 1 stack at the end of each turn."
+    },
+    {
+      "index": 1313,
+      "en": "Damage taken +20% + {[STATE_VALUE]}. Loses 1 stack at the end of each turn."
+    },
+    {
+      "index": 1314,
+      "en": "Items that include an attack gain +{[STATE_VALUE]} to their effect. Consumed after the item is used."
+    },
+    {
+      "index": 1315,
+      "en": "Deals {[STATE_VALUE]} damage to attackers. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1316,
+      "en": "Unable to act for {[STATE_VALUE]} turn(s). Damage taken is halved."
+    },
+    {
+      "index": 1321,
+      "en": "At the end of each turn, takes {[STATE_VALUE]} damage, loses Sanity, and loses 1 stack. Persists after battle until you rest. Cannot reduce HP below 1."
+    },
+    {
+      "index": 1322,
+      "en": "Dodges attacks dealing {[STATE_VALUE]} damage or less. Value is halved after each incoming attack, whether dodged or not. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1323,
+      "en": "Ranged attack power +{[STATE_VALUE]}. All stacks are lost upon taking damage."
+    },
+    {
+      "index": 1324,
+      "en": "Doubles the power of the next action."
+    },
+    {
+      "index": 1325,
+      "en": "Random-target effects prioritize units with this status."
+    },
+    {
+      "index": 1326,
+      "en": "Hitting a specific bar on an enemy with this status deals damage equal to its stacks to all enemies."
+    },
+    {
+      "index": 1327,
+      "en": "Parries attacks dealing {[STATE_VALUE]} damage or less, consuming stacks equal to the parried damage. Taking damage also reduces stacks by the damage taken."
+    },
+    {
+      "index": 1328,
+      "en": "Restores {[STATE_VALUE]} HP at the end of each turn, then loses 1 stack."
+    },
+    {
+      "index": 1329,
+      "en": "Expands attack range. Resets to 0 at the start of each turn."
+    },
+    {
+      "index": 1330,
+      "en": "Enemies with this status attack nearby enemies. Cannot be applied to bosses. Loses 1 stack at the end of each turn."
+    },
+    {
+      "index": 1331,
+      "en": "Enemies with this status shield other enemies behind their own bar. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1334,
+      "en": "This enemy splits when its HP drops to {[STATE_VALUE]}% or lower. Does not split if HP drops to 0 or below first."
+    },
+    {
+      "index": 1335,
+      "en": "Gains Block equal to its Break value each turn."
+    },
+    {
+      "index": 1336,
+      "en": "Prevents Block from resetting each turn, losing 1 stack instead."
+    },
+    {
+      "index": 1337,
+      "en": "Gains {[STATE_VALUE]} Strength upon defeating another character."
+    },
+    {
+      "index": 1338,
+      "en": "Gains {[STATE_VALUE]} Strength when taking damage."
+    },
+    {
+      "index": 1339,
+      "en": "Gains {[STATE_VALUE]} Vulnerable when taking damage."
+    },
+    {
+      "index": 1340,
+      "en": "Gets knocked back and shifts position when taking damage."
+    },
+    {
+      "index": 1341,
+      "en": "Drops a random weapon when taking damage."
+    },
+    {
+      "index": 1342,
+      "en": "A weak spot vulnerable to attacks is exposed."
+    },
+    {
+      "index": 1343,
+      "en": "Shares {[STATE_VALUE]}0% of HP with other characters who have this status."
+    },
+    {
+      "index": 1344,
+      "en": "Shares {[STATE_VALUE]}0% of HP with characters who have HP Link: Sub."
+    },
+    {
+      "index": 1345,
+      "en": "Shares {[STATE_VALUE]}0% of HP with characters who have HP Link: Main."
+    },
+    {
+      "index": 1346,
+      "en": "Randomly enhances up to {[STATE_VALUE]} held weapon(s) each turn."
+    },
+    {
+      "index": 1347,
+      "en": "On death, grants {[STATE_VALUE]} Strength to its killer."
+    },
+    {
+      "index": 1348,
+      "en": "Halves damage taken. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1349,
+      "en": "Nullifies incoming damage. Consumes 1 stack each time attacked."
+    },
+    {
+      "index": 1350,
+      "en": "Cannot die even at 0 HP, unless struck by a critical hit. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1351,
+      "en": "On death, deals {[STATE_VALUE]} damage to {[TARGET_ALLY_ALL]}."
+    },
+    {
+      "index": 1352,
+      "en": "Copies and uses the last attack received."
+    },
+    {
+      "index": 1353,
+      "en": "Gains {[STATE_VALUE]} Strength when an ally dies."
+    },
+    {
+      "index": 1354,
+      "en": "When downed, only becomes unable to act, recovering {[STATE_VALUE]} HP at a time and reviving once HP reaches 1 or higher."
+    },
+    {
+      "index": 1355,
+      "en": "Grants {[STATE_VALUE]} Block to all allies each turn. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1356,
+      "en": "Increases by 1 with each summon. Reduces the Max HP of summoned units by {[STATE_VALUE]}×10%."
+    },
+    {
+      "index": 1357,
+      "en": "Harbors hidden power worth {[STATE_VALUE]}×10 HP."
+    },
+    {
+      "index": 1358,
+      "en": "Restores full HP even when defeated, up to {[STATE_VALUE]} time(s)."
+    },
+    {
+      "index": 1359,
+      "en": "While in the frontline, deals 1.5× damage but takes 2× damage. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1361,
+      "en": "Attack aim wavers erratically."
+    },
+    {
+      "index": 1363,
+      "en": "Refined rage, aimed for a fatal blow."
+    },
+    {
+      "index": 1364,
+      "en": "Number of stockpiled corpses. Decreases with each summon."
+    },
+    {
+      "index": 1365,
+      "en": "Loses {[STATE_VALUE]} Strength when taking damage."
+    },
+    {
+      "index": 1366,
+      "en": "Moves to a random position at the start of each turn."
+    },
+    {
+      "index": 1367,
+      "en": "Alternates between hiding and appearing each turn."
+    },
+    {
+      "index": 1368,
+      "en": "Increases number of actions by {[STATE_VALUE]}. Loses 1 stack after acting."
+    },
+    {
+      "index": 1369,
+      "en": "When this value is 4 or higher, doubles the number of attacks."
+    },
+    {
+      "index": 1370,
+      "en": "Attack damage +{[STATE_VALUE]}."
+    },
+    {
+      "index": 1371,
+      "en": "Restores {[STATE_VALUE]} HP at the end of each turn."
+    },
+    {
+      "index": 1372,
+      "en": "Increases action effectiveness by {[STATE_VALUE]}."
+    },
+    {
+      "index": 1374,
+      "en": "Cannot die even at 0 HP or below. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1375,
+      "en": "When taking damage, reduces the next action's effect by {[STATE_VALUE]}0% of the damage taken."
+    },
+    {
+      "index": 1376,
+      "en": "You made a pinky promise.",
+      "note": "The Japanese wording (yubikiri, 'pinky promise / pinky swear') carries the literal historical sense of 'finger-cutting' as the penalty for breaking an oath, fitting a curse-themed RPG."
+    },
+    {
+      "index": 1377,
+      "en": "Reduces attack power by {[STATE_VALUE]}. Loses 1 stack at the start of each turn."
+    },
+    {
+      "index": 1379,
+      "en": "Provides support at the start of the next turn. Canceled if damaged while waiting."
+    },
+    {
+      "index": 1380,
+      "en": "Enemies with this status do not count toward victory conditions; you can still win even if they remain."
+    },
+    {
+      "index": 1381,
+      "en": "Increases Max HP by this value, up to 3× the bearer's level."
+    },
+    {
+      "index": 1382,
+      "note": "JP writes the Japanese wording (koroshita, 'killed') in hiragana rather than kanji and omits a final period, creating an eerie, childlike/unhinged tone."
+    },
+    {
+      "index": 1383,
+      "en": "This enemy splits when its HP drops to {[STATE_VALUE]}% or lower. Does not split if HP drops to 0 or below first. Decreases by 10 each time it splits."
+    },
+    {
+      "index": 1384,
+      "en": "When damaged by an attack, switches its planned action to a defensive one."
+    },
+    {
+      "index": 1385,
+      "en": "Strengthens accompanying allies. The buff ends if the bearer of this status is defeated."
+    },
+    {
+      "index": 1388,
+      "en": "Choose experience,\nor choose safety.\nThe weight of those choices\nwill decide life or death."
+    },
+    {
+      "index": 1390,
+      "en": "Sometimes instinct speaks\nof danger first.\nThe moment your body froze\nat the sight of that shadow,\nit knew beyond a doubt\nthe peril before you."
+    },
+    {
+      "index": 1392,
+      "en": "Few adventurers regret\nopening a treasure chest,\nyet countless regret\nleaving one unopened."
+    },
+    {
+      "index": 1394,
+      "en": "Even in the Labyrinth,\nyou can sometimes find\na place to rest."
+    },
+    {
+      "index": 1396,
+      "en": "The path opens wide.\nThe tangled Labyrinth narrows\ninto a single road.\nThe signs that a master awaits\nhave never changed."
+    },
+    {
+      "index": 1397,
+      "en": "Sign"
+    },
+    {
+      "index": 1398,
+      "en": "While exploring the Labyrinth,\nyou may catch a glimpse\nof fortune's tail.\nWhether you seize it\ndepends on your choices."
+    },
+    {
+      "index": 1400,
+      "en": "If adventure means\ndiving into the unknown,\nthen a door to an unknown\ndestination is the greatest\nadventure of all."
+    },
+    {
+      "index": 1403,
+      "note": "Leading/trailing spaces preserved from original EN to keep roulette slice text sizing balanced with 7-char labels ('Success'/'Failure')."
+    },
+    {
+      "index": 1404,
+      "note": "Leading/trailing spaces preserved from original EN to keep roulette slice text sizing balanced with 7-char labels ('Success'/'Failure')."
+    },
+    {
+      "index": 1409,
+      "en": "A power that brings distortion.<BR>In the dungeon, it gathers naturally, mostly when weapons break.<BR><BR>It can warp outcomes that should have happened―'dodging a boulder that should have fallen on your head,' or 'the contents of a treasure chest turning into something else.'"
+    },
+    {
+      "index": 1410,
+      "en": "Toggle Item Break Mode"
+    },
+    {
+      "index": 1411,
+      "en": "Switches between using items normally and breaking them on their next use.<BR><BR>Most items have stronger effects when broken, so toggling this mode when you have plenty of items to spare can give you an edge in battle."
+    },
+    {
+      "index": 1413,
+      "en": "Swaps the front-line and back-line positions.<BR>Since the front-line character normally takes enemy attacks, moving the back-line character forward can help spread out damage. However, you cannot swap after the front-line character has acted."
+    },
+    {
+      "index": 1415,
+      "en": "Language cannot be changed during gameplay. Please return to the title screen to change it."
+    },
+    {
+      "index": 1416,
+      "en": "Toggle Magic Blade Mode"
+    },
+    {
+      "index": 1417,
+      "en": "Consumes Curse to empower the offensive weapon the Warrior uses.<BR><BR>The weapon used will be destroyed."
+    },
+    {
+      "index": 1419,
+      "en": "Decreases when taking damage. If hit by {[ACTION_stealAttack]} while this gauge is at 0, the character's weapon is stolen, leaving them unable to act for 1 turn and taking double damage."
+    },
+    {
+      "index": 1421,
+      "en": "Decreases when the enemy takes damage. Once it hits 0, using an item capable of stealing items (such as a weapon about to break) adds a steal zone to the attack bar. Landing a hit inside that zone steals the enemy's item. Normal enemies are defeated immediately. An \"Elite Enemy\" or \"BOSS\" enters the CHANCE state, unable to act for 1 turn and taking double damage until their next turn's action begins."
+    },
+    {
+      "index": 1423,
+      "en": "Tip: While an enemy is in Break status, attacking with a breaking weapon or a Weapon Seizure attack defeats them in one hit."
+    }
+  ]
+}

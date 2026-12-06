@@ -1,0 +1,516 @@
+{
+  "chunk_name": "scenario_priest3_04",
+  "entries": [
+    {
+      "id": "7ba98595",
+      "segments": [
+        "Without hesitation, I take the Dropout's hand."
+      ]
+    },
+    {
+      "id": "5583d4aa",
+      "segments": [
+        "\"Right. It's only natural. You're someone special―the one who survived out of the common run of soldiers.\""
+      ]
+    },
+    {
+      "id": "34538255",
+      "segments": [
+        "\"You've walked all this way with nothing at all. You're a Hero in the truest sense.\""
+      ]
+    },
+    {
+      "id": "cc9a624",
+      "segments": [
+        "The Dropout's hand is warm, and their smile is so radiant it tugs at my chest. Seeing it, a sudden rush of joy wells up inside me."
+      ]
+    },
+    {
+      "id": "2802b943",
+      "segments": [
+        "\"I see. So that... is your choice.\""
+      ]
+    },
+    {
+      "id": "ff7b1241",
+      "segments": [
+        "\"...Very well. If this changes fate, then so be it.\""
+      ]
+    },
+    {
+      "id": "b171478",
+      "segments": [
+        "The Priest murmurs with a faint hint of regret. It no longer matters to me. I have a new path ahead of me now."
+      ]
+    },
+    {
+      "id": "a0e190dd",
+      "segments": [
+        "\"Come on, let's go―as the Hero of a new world. You and us together, we're going to save the world!\""
+      ]
+    },
+    {
+      "id": "9166fbaa",
+      "segments": [
+        "Spells and steel echo across the ocean floor. When it ends, only the lone sound of rising bubbles remains. ",
+        "My shoulders heave for breath, the tip of my sword slowly rising and falling."
+      ]
+    },
+    {
+      "id": "4056b37f",
+      "segments": [
+        "\"...I've won. I'll be passing through here.\""
+      ]
+    },
+    {
+      "id": "5728a437",
+      "segments": [
+        null,
+        null,
+        "can't win, huh.\""
+      ]
+    },
+    {
+      "id": "c4c07c22",
+      "segments": [
+        "Having spent every last drop of their curses and magic, the Dropout lies collapsed on the ground, gazing up at the unseen surface of the water. Somehow, they look relieved."
+      ]
+    },
+    {
+      "id": "11cfd077",
+      "segments": [
+        "\"I really am a dropout through and through. And here I wanted to show you that we were right.\""
+      ]
+    },
+    {
+      "id": "fcf341fa",
+      "segments": [
+        "\"In the end, I wasn't strong enough. All I could do was step aside and clear the way for you.\""
+      ]
+    },
+    {
+      "id": "fc00f81c",
+      "segments": [
+        "Watching the Priest slowly walk over, I follow behind him."
+      ]
+    },
+    {
+      "id": "a525d840",
+      "segments": [
+        "I can't have him filling their head with any more strange ideas."
+      ]
+    },
+    {
+      "id": "8f1ccdf8",
+      "segments": [
+        "\"It stings, sure, but I'm satisfied.\""
+      ]
+    },
+    {
+      "id": "81f11b0e",
+      "segments": [
+        "\"If you give up, then the curse will lend you its power no longer.\""
+      ]
+    },
+    {
+      "id": "162d08cb",
+      "segments": [
+        "\"I'd say I've analyzed this power called a 'curse' in my own way.\""
+      ]
+    },
+    {
+      "id": "1c43e8f3",
+      "segments": [
+        "\"It's different from magic―a power born from wishes and longing, the desire to change fate.\""
+      ]
+    },
+    {
+      "id": "d1780f3b",
+      "segments": [
+        "\"You may have been the one who told me it existed, but now it's just my own power―no different from magic.\""
+      ]
+    },
+    {
+      "id": "e57a4c44",
+      "segments": [
+        "\"So I don't think this power is going to wither away.\""
+      ]
+    },
+    {
+      "id": "c8d690",
+      "segments": [
+        "\"I can still make a wish and pass it on―even if all I can do now is fall right here.\""
+      ]
+    },
+    {
+      "id": "accb6054",
+      "segments": [
+        "Their gaze and fingertip both turn toward me."
+      ]
+    },
+    {
+      "id": "98e46da2",
+      "segments": [
+        "\"Did you know? Pointing a finger at someone is famously the simplest magic there is.\""
+      ]
+    },
+    {
+      "id": "ba56e1f",
+      "segments": [
+        "\"If I'm going to step aside for you, '{TranslateCharacterName(\"player\")}', I still want you to become this world's 'Hero.'\""
+      ]
+    },
+    {
+      "id": "e7a115bf",
+      "en_text": "I thought I already told you I won't become the Hero."
+    },
+    {
+      "id": "7f105a72",
+      "segments": [
+        "\"I thought I already told you I won't become the Hero.\""
+      ]
+    },
+    {
+      "id": "573a60d6",
+      "segments": [
+        "\"No matter what you wish for.\""
+      ]
+    },
+    {
+      "id": "a30f96a3",
+      "segments": [
+        "\"The accumulation of someone's feelings―the weight of a fate someone longed to change―that's what makes a person special.\""
+      ]
+    },
+    {
+      "id": "285d62e9",
+      "segments": [
+        "\"Far more than overwhelming power or some special bloodline, that's what makes a person shine.\""
+      ]
+    },
+    {
+      "id": "53728a8",
+      "segments": [
+        "\"Looking at you, I really believe that. After all, that's what this power called a 'curse' is to begin with.\""
+      ]
+    },
+    {
+      "id": "86d89ba7",
+      "segments": [
+        "\"A curse is a longing strong enough to repaint the world.\""
+      ],
+      "note": "JP pairs the Japanese wording ('curse') with the Japanese wording (omoi, 'longing/feelings/thoughts'), echoing the game's recurring the Japanese gloss motif."
+    },
+    {
+      "id": "b57862d8",
+      "segments": [
+        "\"You wish for the strength to fell a dragon with your little finger.\""
+      ]
+    },
+    {
+      "id": "b72cb405",
+      "segments": [
+        "\"You wish to save someone who died. You wish to somehow claim a treasure you once failed to obtain.\""
+      ]
+    },
+    {
+      "id": "10284540",
+      "segments": [
+        "\"You wish to make a meeting that could never have existed come true.\""
+      ]
+    },
+    {
+      "id": "60366cb0",
+      "segments": [
+        "\"If... ",
+        "if... ",
+        "if... ",
+        "if such a thing really exists.\""
+      ]
+    },
+    {
+      "id": "ae5042a6",
+      "segments": [
+        "\"Anyone who wishes that will try to make it real, even if it means breaking the laws of the world.\""
+      ]
+    },
+    {
+      "id": "93ca1487",
+      "segments": [
+        null,
+        "They'll move to make it happen.\""
+      ]
+    },
+    {
+      "id": "9be776a7",
+      "segments": [
+        "\"...Even if others revile it as heresy, it's the power to reach the ending you desire.\""
+      ]
+    },
+    {
+      "id": "60d88ecd",
+      "segments": [
+        "\"Isn't that right, Priest―our dear Evil God?\""
+      ],
+      "note": "JP uses mock-reverent honorific the Japanese wording ('O our Evil God'), addressing the Priest."
+    },
+    {
+      "id": "5fcb7616",
+      "segments": [
+        "\"Who can say? I can only wish that it is so.\""
+      ]
+    },
+    {
+      "id": "39a4b9e3",
+      "segments": [
+        "\"For if so, then surely my journey will not have been in vain.\""
+      ]
+    },
+    {
+      "id": "810c176",
+      "segments": [
+        "The Priest's expression is obscured behind a red curtain, impossible to read."
+      ]
+    },
+    {
+      "id": "288796a2",
+      "segments": [
+        "Even so, it seems his true feelings lie hidden in those words."
+      ]
+    },
+    {
+      "id": "ce24f755",
+      "segments": [
+        "\"...I see. If your original wish still hasn't changed, then maybe you're still worth trusting after all.\""
+      ]
+    },
+    {
+      "id": "2fbabe5f",
+      "segments": [
+        "\"Though if you forget even that, you'll... simply sink into becoming an Evil God.\""
+      ]
+    },
+    {
+      "id": "7f593ba7",
+      "segments": [
+        "\"Of course. I could never forget. I will see my wish fulfilled, without fail.\""
+      ]
+    },
+    {
+      "id": "8ce730fb",
+      "segments": [
+        "\"Wait, please. Do you know something?\""
+      ]
+    },
+    {
+      "id": "a225f4bf",
+      "segments": [
+        "\"Ask the man himself.\""
+      ]
+    },
+    {
+      "id": "86c982c1",
+      "segments": [
+        "\"...I'm not tactless enough to go blabbing about what's deepest in someone else's heart.\""
+      ]
+    },
+    {
+      "id": "5344ff38",
+      "segments": [
+        "\"...Yes. Let us go―the surface must be close now.\""
+      ]
+    },
+    {
+      "id": "84645a5a",
+      "segments": [
+        "\"I shall answer your questions along the way. ...There is no longer any need to hide anything.\""
+      ]
+    },
+    {
+      "id": "a628104c",
+      "segments": [
+        "\"...Ah, we wanted to be heroes who could save the world, too.\""
+      ]
+    },
+    {
+      "id": "b3e3e528",
+      "segments": [
+        "\"To show everyone up with this power...\""
+      ]
+    },
+    {
+      "id": "4c4d70d",
+      "segments": [
+        "\"And laugh in their faces, telling them it's far too late now.\""
+      ]
+    },
+    {
+      "id": "d4d55856",
+      "segments": [
+        "A final murmur. With a quiet 'haha,' the water filling the space begins to recede."
+      ]
+    },
+    {
+      "id": "3890f254",
+      "segments": [
+        "The bubbles of breath loosed with their laugh rise up through the water."
+      ]
+    },
+    {
+      "id": "8777f9a1",
+      "segments": [
+        "\"If we had, could we have stayed beside you all right to the very end?\""
+      ]
+    },
+    {
+      "id": "3e65ef59",
+      "segments": [
+        "When I look back, the Dropout is reaching out toward the light on the water's surface."
+      ]
+    },
+    {
+      "id": "6f58d9d2",
+      "segments": [
+        "If wishing without ever giving up is what makes a person special, then the Dropout must be special, too."
+      ]
+    },
+    {
+      "id": "db649938",
+      "segments": [
+        "I simply couldn't bring myself to dismiss them as nothing more than a pitiful soul led astray by sweet words."
+      ]
+    },
+    {
+      "id": "1bd89aa3",
+      "segments": [
+        null,
+        "am I really just a dropout after all...\""
+      ]
+    },
+    {
+      "id": "efcdb15",
+      "segments": [
+        "I simply look down coldly at their fallen form."
+      ]
+    },
+    {
+      "id": "d512c6b3",
+      "segments": [
+        "The Priest gently rests both hands on my shoulders. Though his touch is a little cold at first, it soon feels warm."
+      ],
+      "note": "In JP, the protagonist's narration shifts from plain the Japanese wording (the Priest) on the denial path to honorific the Japanese wording (Priest-san) on this believer path, reflecting eerie devotion and submission."
+    },
+    {
+      "id": "e85757dc",
+      "segments": [
+        "\"Yes, that is right. Wish even more fervently. Pray to change this reality here and now.\""
+      ]
+    },
+    {
+      "id": "83fa1928",
+      "segments": [
+        "\"If that prayer reaches the Great God, then this world will surely be saved.\""
+      ]
+    },
+    {
+      "id": "7b2c2f08",
+      "segments": [
+        "Two warped mouths, side by side―which one spoke those words? I can no longer tell. I had become the same as the Priest, seeing the very same things."
+      ]
+    },
+    {
+      "id": "b6200a43",
+      "segments": [
+        "The light of curses fills and spreads across the world. How beautiful it is, this world crumbling away from its edges."
+      ]
+    },
+    {
+      "id": "fbdc5f16",
+      "segments": [
+        "\"...Hey, Priest―our Evil God. Are you really sure about them?\""
+      ],
+      "note": "The Japanese wording is a rough, dismissive pronoun ('that one'), referring to the brainwashed protagonist."
+    },
+    {
+      "id": "7bc0367d",
+      "segments": [
+        "\"Even like this, my wish may still be fulfilled.\""
+      ]
+    },
+    {
+      "id": "c8d90fbf",
+      "segments": [
+        "\"Even if it is nothing but crumbling mud, as long as a light remains at the bottom, I do not mind.\""
+      ]
+    },
+    {
+      "id": "94fb4cfb",
+      "segments": [
+        "\"And if it turns out to be a fake, I will simply dispose of it.\""
+      ]
+    },
+    {
+      "id": "200b9296",
+      "segments": [
+        "\"What are you talking about? What could you possibly know about the Priest?\""
+      ]
+    },
+    {
+      "id": "cf3261fe",
+      "segments": [
+        "\"I understand everything about the Priest.\""
+      ]
+    },
+    {
+      "id": "62bb8ca8",
+      "segments": [
+        "Every word of it is completely off the mark. Why is it? I can't shake this fury. In my blurred vision, the swaying tip of my blade; in my grip, the hard feel of the hilt."
+      ]
+    },
+    {
+      "id": "31fe9d",
+      "segments": [
+        "Gasping, shouting something, pathetically reaching out a hand―just a single sacrifice lying before my eyes."
+      ]
+    },
+    {
+      "id": "682eaf2a",
+      "segments": [
+        "<B>\"...Someone like you... ",
+        "just what ",
+        "do you presume to question about the Priest?\"</B>"
+      ]
+    },
+    {
+      "id": "8748c8e9",
+      "segments": [
+        "I quietly bring the raised blade down. This must be my first murder―the first I chose for myself. Red spreads outward, yet strangely, I feel nothing at all."
+      ]
+    },
+    {
+      "id": "d265cfac",
+      "segments": [
+        "\"The Priest is a righteous man. For this world's sake, he is doing what must be done.\""
+      ]
+    },
+    {
+      "id": "8c9b8688",
+      "segments": [
+        "\"There's no such thing as good or bad here.\""
+      ]
+    },
+    {
+      "id": "99708c27",
+      "segments": [
+        "\"Isn't that right?\""
+      ]
+    },
+    {
+      "id": "30a6bd90",
+      "segments": [
+        "The righteousness called \"another\" that has taken shape inside me affirms everything I do. ",
+        "Ah―so this must be what God is, I thought."
+      ]
+    }
+  ]
+}

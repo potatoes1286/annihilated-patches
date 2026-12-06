@@ -1,0 +1,865 @@
+{
+  "chunk_name": "scenario_mage2_01",
+  "entries": [
+    {
+      "id": "40a1c7ac",
+      "segments": [
+        "For a while after that, only our footsteps echo around us. ",
+        "The further we go along the stairs, the more I feel a different kind of air drifting out from the darkness ahead."
+      ]
+    },
+    {
+      "id": "788cadda",
+      "segments": [
+        "It's the kind of cold air you walk into when you come home to an empty house. ",
+        "If I had to put a name to it, I'd call it loneliness."
+      ]
+    },
+    {
+      "id": "9f5d553d",
+      "segments": [
+        "\"We'd better keep our guard up a bit tighter from here on.\""
+      ]
+    },
+    {
+      "id": "1dc9f19c",
+      "segments": [
+        "As if confirming that strange sensation, her quiet voice carries from behind me. Taking it as permission, I glance back slightly."
+      ]
+    },
+    {
+      "id": "6aa2e3c",
+      "segments": [
+        "\"Are you all right?\""
+      ]
+    },
+    {
+      "id": "7551e86f",
+      "segments": [
+        "\"I should be the one asking you that.\""
+      ]
+    },
+    {
+      "id": "fa042f90",
+      "segments": [
+        "Her reply comes back as prickly as ever."
+      ]
+    },
+    {
+      "id": "4362783c",
+      "segments": [
+        "Even so, I can somehow tell. ",
+        "Her grip on her staff is unsteady, and her eyes keep darting about in tension."
+      ]
+    },
+    {
+      "id": "4f7f58b2",
+      "segments": [
+        "A single resigned sigh echoes through the gloom."
+      ]
+    },
+    {
+      "id": "c95997f1",
+      "segments": [
+        "\"Let's take a short break around here.\""
+      ]
+    },
+    {
+      "id": "52e3072b",
+      "segments": [
+        "Walking alongside the Mage is far slower―slower, perhaps, than the way in with all the other ordinary people."
+      ]
+    },
+    {
+      "id": "d44150f5",
+      "segments": [
+        "Because of that, even someone like me isn't struggling to keep up."
+      ]
+    },
+    {
+      "id": "34a6d6f4",
+      "segments": [
+        "...If anything, I'm making my way through with room to spare."
+      ]
+    },
+    {
+      "id": "1de0c892",
+      "segments": [
+        "\"Normally, I've got a bit more stamina and energy to spare.\""
+      ]
+    },
+    {
+      "id": "6cdbe3bb",
+      "segments": [
+        "In a slightly wider clearing, we set down our packs to rest. As soon as we catch our breath, the Mage begins letting her words fall, bit by bit."
+      ]
+    },
+    {
+      "id": "5778586f",
+      "segments": [
+        "I'd pegged her for the quiet type, yet she's far more talkative than I expected―and she's always the one to start speaking. The thought drifts idly through my head."
+      ]
+    },
+    {
+      "id": "78cb773c",
+      "segments": [
+        "\"Magic's a handy thing―it's always right there with you. Swordsmanship may be your own skill, too, but you can't swing a sword you don't have.\""
+      ]
+    },
+    {
+      "id": "5c250a92",
+      "segments": [
+        "\"Magic, though―you can still use it even without a staff.\""
+      ]
+    },
+    {
+      "id": "f3248fc0",
+      "segments": [
+        "\"So it's closer to you than any sword―like a reliable other half that's been walking beside you all along.\""
+      ]
+    },
+    {
+      "id": "2bff8690",
+      "segments": [
+        "\"And now it's gone from my side. Just that alone leaves me feeling this helpless.\""
+      ]
+    },
+    {
+      "id": "f5ab5e43",
+      "segments": [
+        "Inside the Labyrinth, light from some unknown source flickers dimly over her."
+      ]
+    },
+    {
+      "id": "e85aadc1",
+      "segments": [
+        "She once held up the whole party with formidable magic, yet now she looks like nothing more than a slightly clever girl."
+      ]
+    },
+    {
+      "id": "51eaa62a",
+      "segments": [
+        "I feel like I understand a little of what she was trying to describe."
+      ]
+    },
+    {
+      "id": "a584152d",
+      "segments": [
+        "\"It's been a long time since I walked anywhere feeling this scared.\""
+      ]
+    },
+    {
+      "id": "8ffd352d",
+      "segments": [
+        "\"So long ago I can barely remember it.\""
+      ]
+    },
+    {
+      "id": "bad348db",
+      "segments": [
+        "\"...Probably not since the first time I ever set foot outside my homeland.\""
+      ]
+    },
+    {
+      "id": "92e9a3e3",
+      "en_text": "I'm right beside you now."
+    },
+    {
+      "id": "ea915962",
+      "en_text": "What was your homeland like?"
+    },
+    {
+      "id": "b76f243a",
+      "en_text": "Would you like to hold hands?"
+    },
+    {
+      "id": "351bd2da",
+      "segments": [
+        "\"That's... yeah.\""
+      ]
+    },
+    {
+      "id": "c074ff53",
+      "segments": [
+        "\"As a replacement for magic, you don't exactly inspire confidence.\""
+      ]
+    },
+    {
+      "id": "2259c764",
+      "segments": [
+        "She gives me a sour look."
+      ]
+    },
+    {
+      "id": "509e66ed",
+      "segments": [
+        "Yeah, I may have gotten a bit too full of myself there."
+      ]
+    },
+    {
+      "id": "6bd93757",
+      "segments": [
+        "\"Well, if you're going to talk that big, you'd better pull your weight.\""
+      ]
+    },
+    {
+      "id": "cf0cdf1b",
+      "segments": [
+        "...Still, she seems to trust me a bit more than when we first spoke."
+      ]
+    },
+    {
+      "id": "45156cb4",
+      "segments": [
+        "\"...My homeland?\""
+      ]
+    },
+    {
+      "id": "67798367",
+      "segments": [
+        "Maybe I just have nothing else to keep the conversation going, or maybe it's pure curiosity―the homeland of the pointed-eared elves."
+      ]
+    },
+    {
+      "id": "742c9e56",
+      "segments": [
+        "Most elves are said to shut themselves away deep in the woods or in remote lands far from human settlements, rarely showing their faces to outsiders."
+      ]
+    },
+    {
+      "id": "7c73ba4b",
+      "segments": [
+        "I can't help wondering what a place like that is actually like."
+      ]
+    },
+    {
+      "id": "6ccf740b",
+      "segments": [
+        "\"Didn't I just say I barely remember it?\""
+      ]
+    },
+    {
+      "id": "e9363cdb",
+      "segments": [
+        "She lets out an exasperated little laugh, then lowers her eyes slightly. ",
+        "She must be reaching back across years of memory, sorting out what she still remembers to tell me."
+      ]
+    },
+    {
+      "id": "8ef57c6d",
+      "segments": [
+        "\"I don't have any fond memories of the place.\""
+      ]
+    },
+    {
+      "id": "a50bcffa",
+      "segments": [
+        "\"It was always insular and musty, and everyone around me nagged constantly about how wrong it was to go outside.\""
+      ]
+    },
+    {
+      "id": "64991e75",
+      "segments": [
+        "\"The kind of place where people would rather accept completely irrational customs than ever think to question them.\""
+      ]
+    },
+    {
+      "id": "da335a5f",
+      "segments": [
+        "\"Even as a kid, I remember thinking, 'So this is what happens when you stay in one place too long.' ...That much I remember clearly.\""
+      ]
+    },
+    {
+      "id": "528e7f09",
+      "segments": [
+        "\"Even the first time I stepped outside, everyone around me did their absolute best to terrify me.\""
+      ]
+    },
+    {
+      "id": "fb5f3c38",
+      "segments": [
+        "\"I walked out into the world scared, just like they told me to be. That's why it felt so frightening out there.\""
+      ]
+    },
+    {
+      "id": "2165b047",
+      "segments": [
+        "\"Turned out the outside world wasn't nearly as scary as they'd made it out to be.\""
+      ]
+    },
+    {
+      "id": "723a08ce",
+      "segments": [
+        "\"The wind was gentle, and the starry sky was gorgeous. ...Sure, there were vicious beasts too, but none of them were a match for my magic.\""
+      ]
+    },
+    {
+      "id": "3747db13",
+      "segments": [
+        "\"That's when I made up my mind to set out on a journey.\""
+      ]
+    },
+    {
+      "id": "b4390e4e",
+      "segments": [
+        "At first listen, it sounds like she's speaking ill of her homeland, yet her voice stays calm throughout―as though all of it were fallen leaves, long since swallowed deep into the earth."
+      ]
+    },
+    {
+      "id": "4f850c48",
+      "segments": [
+        "Even the stifling feelings of back then―all of it together must have become the nourishment that grew the great tree that is the Mage."
+      ]
+    },
+    {
+      "id": "893131e8",
+      "segments": [
+        "\"...Listen to me, rambling on like an old-timer. I've calmed right down, though.\""
+      ]
+    },
+    {
+      "id": "c9d30947",
+      "segments": [
+        "\"You know, thinking of it as the same feeling I had back then... this fear isn't so bad.\""
+      ]
+    },
+    {
+      "id": "19e69f77",
+      "segments": [
+        "\"All I did was listen, though.\""
+      ]
+    },
+    {
+      "id": "b60a1f91",
+      "segments": [
+        "Once she's said her piece, she cuts the conversation off just like that."
+      ]
+    },
+    {
+      "id": "996abc7",
+      "segments": [
+        "Pretty one-sided of her, sure, but it looks like she managed to steady her nerves."
+      ]
+    },
+    {
+      "id": "b1c82a20",
+      "segments": [
+        "She hits me with a blistering glare, as if wondering what on earth has possessed me. ",
+        "Those eyes, like an overcast winter sky, narrow as tight as they can go, boring straight into me."
+      ]
+    },
+    {
+      "id": "328630d1",
+      "segments": [
+        "\"Ah, no, I mean...\""
+      ]
+    },
+    {
+      "id": "f6f3678e",
+      "segments": [
+        "\"I just thought it might help steady the nerves a little.\""
+      ],
+      "note": "JP leaves the subject of the Japanese wording ('unease/helplessness') unstated, setting up the Mage's sharp 'Whose nerves?' and the player's choice to claim it as their own or hers."
+    },
+    {
+      "id": "32d6af48",
+      "segments": [
+        "\"...Whose nerves?\""
+      ]
+    },
+    {
+      "id": "10944619",
+      "segments": [
+        "\"Well, I do owe you for getting us this far. If it's just while we're resting, I don't mind.\""
+      ]
+    },
+    {
+      "id": "4d5ae12f",
+      "segments": [
+        "\"...Just for now, though.\""
+      ]
+    },
+    {
+      "id": "3dd06bf",
+      "segments": [
+        "The Mage reluctantly holds out her hand."
+      ]
+    },
+    {
+      "id": "f5aa0311",
+      "segments": [
+        "When I take her hand, it feels cooler than a human's. ",
+        "Maybe it's only because my own hands are burning up with nerves. ",
+        "Though that thought doesn't even cross my mind until much later."
+      ]
+    },
+    {
+      "id": "aa8b13aa",
+      "segments": [
+        "...Truth be told, I barely remember a word of what we talked about after that."
+      ]
+    },
+    {
+      "id": "d6b1c99a",
+      "segments": [
+        "\"...Don't be ridiculous.\""
+      ]
+    },
+    {
+      "id": "d68bfb2b",
+      "segments": [
+        "\"Sure, losing my magic leaves me feeling unsteady. But that's just like losing a favorite weapon―nothing more than that.\""
+      ]
+    },
+    {
+      "id": "858f0f2d",
+      "segments": [
+        "\"I may have brought up old times, sure, but that doesn't mean my state of mind went back there too.\""
+      ]
+    },
+    {
+      "id": "784cac8a",
+      "segments": [
+        "\"Hold hands? Seriously? Just how old do you think I am?\""
+      ]
+    },
+    {
+      "id": "56b0936a",
+      "segments": [
+        "\"I'm not that delicate. Quit fussing over me like that.\""
+      ]
+    },
+    {
+      "id": "2fc8f01",
+      "segments": [
+        "The sword at my hip feels just a little lighter."
+      ]
+    },
+    {
+      "id": "605d4bcf",
+      "segments": [
+        "It's hard to notice when you're cornered and running on desperation, but the fatigue really does pile up."
+      ]
+    },
+    {
+      "id": "89e305c",
+      "segments": [
+        "\"Ready to move on? That turned into a pretty long break.\""
+      ]
+    },
+    {
+      "id": "20a970c",
+      "segments": [
+        "\"Yes, let's go.\""
+      ]
+    },
+    {
+      "id": "ee785563",
+      "segments": [
+        "Our footsteps echo through the dark as we push on."
+      ]
+    },
+    {
+      "id": "17c231a4",
+      "segments": [
+        "I push open the door ahead of us, and the sight beyond stops me in my tracks."
+      ]
+    },
+    {
+      "id": "f3f1f3e5",
+      "segments": [
+        "Even the Mage's eyes go wide. She blinks a few times and mutters under her breath."
+      ]
+    },
+    {
+      "id": "f926891d",
+      "segments": [
+        "This is clearly abnormal."
+      ]
+    },
+    {
+      "id": "b03c9433",
+      "segments": [
+        "Inside a Labyrinth carved from stone and packed earth, what greets us on the other side is the interior of a mansion."
+      ]
+    },
+    {
+      "id": "de2a64ca",
+      "segments": [
+        "\"Still, what do you make of this? This mansion that popped up out of nowhere... well, a place that looks like a mansion, at least.\""
+      ]
+    },
+    {
+      "id": "a56b15d",
+      "segments": [
+        "\"I have no idea. At the very least, there was nothing like this here when we came down.\""
+      ]
+    },
+    {
+      "id": "1edeff8f",
+      "segments": [
+        "\"No doubt about it―it was the same when I came down. This is supposed to be a plain, rundown dungeon with old stone walls.\""
+      ]
+    },
+    {
+      "id": "5495f706",
+      "segments": [
+        "\"Yet now it's like this. I thought it might be some kind of illusion or hallucination, except you can touch it and even pick things up.\""
+      ]
+    },
+    {
+      "id": "b8bb6e94",
+      "segments": [
+        "\"...I suppose it's not impossible we're just 'seeing' rocks or moss as this doll, except its weight matches how it looks, too.\""
+      ]
+    },
+    {
+      "id": "54584fff",
+      "segments": [
+        "\"An illusion that fools not just sight but the rest of your senses too, cast on a scale big enough to cover a whole dungeon... magic like that just isn't realistic.\""
+      ]
+    },
+    {
+      "id": "e6914b7d",
+      "segments": [
+        "The Mage holds up a nearby doll and turns back toward me."
+      ]
+    },
+    {
+      "id": "52a1d2e7",
+      "segments": [
+        "Even though we're in the middle of a serious discussion, the sight of the Mage holding a doll nearly breaks my face into a smile."
+      ]
+    },
+    {
+      "id": "fa2abb3a",
+      "segments": [
+        "\"You just thought something rude, didn't you? ",
+        "Right while I'm trying to have a serious conversation.\""
+      ]
+    },
+    {
+      "id": "e132be07",
+      "en_text": "The doll suits you."
+    },
+    {
+      "id": "62e23aa1",
+      "en_text": "The doll really doesn't suit you."
+    },
+    {
+      "id": "2bfcad9",
+      "segments": [
+        "The frail yet pretty Mage, paired with a cute yet eerie doll."
+      ]
+    },
+    {
+      "id": "6103bf58",
+      "segments": [
+        "Somehow, the two actually look like a fitting pair."
+      ]
+    },
+    {
+      "id": "7a7e4e98",
+      "segments": [
+        "\"Is that sarcasm? Are you making fun of me?\""
+      ]
+    },
+    {
+      "id": "c443e22f",
+      "segments": [
+        "\"Saying a pretty little doll suits me better than a staff, are you?\""
+      ]
+    },
+    {
+      "id": "d77b6049",
+      "segments": [
+        "\"N-No, I didn't mean it like that. ",
+        "...I just thought it looked kind of cute.\""
+      ]
+    },
+    {
+      "id": "b0eaff5",
+      "segments": [
+        "\"Are you getting stupider by the minute?\""
+      ]
+    },
+    {
+      "id": "9e378b45",
+      "segments": [
+        "The sharp-looking Mage, paired with a cute yet eerie doll."
+      ]
+    },
+    {
+      "id": "15c1f27a",
+      "segments": [
+        "Yeah... they really don't seem to go together."
+      ]
+    },
+    {
+      "id": "39ef7c38",
+      "segments": [
+        "\"Well, obviously. How old do you think I am?\""
+      ]
+    },
+    {
+      "id": "b5c1265d",
+      "segments": [
+        "\"Honestly... Well, it's better than staying wound tight forever, I suppose.\""
+      ]
+    },
+    {
+      "id": "cc9c2bf0",
+      "segments": [
+        "She gives me the whole package in return―an exasperated glare topped off with a heavy sigh."
+      ]
+    },
+    {
+      "id": "c56cee9",
+      "segments": [
+        "Even though it's an abnormal situation, just like the Mage said, I somehow feel a little less tense in this part of the Labyrinth."
+      ]
+    },
+    {
+      "id": "a4cef96f",
+      "segments": [
+        "Unlike the suffocating Labyrinth of stone and dust we were just in, this mansion―eerie as it is―at least looks like someone might actually live here."
+      ]
+    },
+    {
+      "id": "febc77ae",
+      "segments": [
+        "...Along with that practical impression, though, there's something else―a strange sensation, you might call it. Yes..."
+      ]
+    },
+    {
+      "id": "164179cb",
+      "segments": [
+        "\"Somehow, this mansion feels a lot more welcoming than the dungeon we were just walking through.\""
+      ]
+    },
+    {
+      "id": "53d05858",
+      "segments": [
+        "\"Welcoming? Now that really is bad news.\""
+      ]
+    },
+    {
+      "id": "eaeef632",
+      "segments": [
+        "\"Whenever you're welcomed into a lavish mansion like this, the master of the house usually turns out to be a monster―\""
+      ]
+    },
+    {
+      "id": "9bf28d44",
+      "segments": [
+        "\"and if you let your guard down and accept their hospitality, you end up nicely cooked and eaten. That's practically a given.\""
+      ]
+    },
+    {
+      "id": "c62a409e",
+      "segments": [
+        "\"Going by all the dolls scattered around this place, I'd bet on getting turned into a doll instead.\""
+      ]
+    },
+    {
+      "id": "7453f3f",
+      "segments": [
+        "\"...Dolls...\""
+      ]
+    },
+    {
+      "id": "686b70bb",
+      "segments": [
+        "\"...Come to think of it, the Warrior said it was his ex-fiancée who attacked him and turned him into a doll.\""
+      ]
+    },
+    {
+      "id": "9618b202",
+      "segments": [
+        "\"Turned into a doll... you mean like the Warrior?\""
+      ]
+    },
+    {
+      "id": "713ef103",
+      "segments": [
+        "\"...So that's it. In that case, I have an idea about this mansion.\""
+      ]
+    },
+    {
+      "id": "d884c0d",
+      "segments": [
+        "\"An idea?\""
+      ]
+    },
+    {
+      "id": "1319f6f",
+      "segments": [
+        "\"Yeah―more accurately, I have an idea who the owner of this mansion is.\""
+      ]
+    },
+    {
+      "id": "30b641de",
+      "segments": [
+        "\"When we were attacked, she didn't spare me―no, she didn't pay attention to anyone except the Warrior, so I never got a proper look at her face.\""
+      ]
+    },
+    {
+      "id": "92b57100",
+      "segments": [
+        "\"She's the daughter of a prominent house in the town where we recruited the Warrior―his fiancée. If I remember right, she specialized in doll magic.\""
+      ]
+    },
+    {
+      "id": "834bd6a1",
+      "segments": [
+        "\"...I don't think she was capable of turning a person into a doll on her own, though. We'll have to assume this 'Evil God' lent her a hand.\""
+      ]
+    },
+    {
+      "id": "eb16b914",
+      "segments": [
+        "\"...Wait, the Warrior wasn't just joking about that?\""
+      ]
+    },
+    {
+      "id": "fd68c503",
+      "segments": [
+        "\"About what?\""
+      ]
+    },
+    {
+      "id": "5d55aaef",
+      "segments": [
+        "\"W-Wait a second―a fiancée?!\""
+      ]
+    },
+    {
+      "id": "1e00360b",
+      "segments": [
+        "\"It's just... I found it a little hard to believe the Warrior of all people had a fiancée...\""
+      ]
+    },
+    {
+      "id": "c1d33ee2",
+      "segments": [
+        "\"Ah, well, he's a cute little doll now, so I guess it's hard to picture.\""
+      ]
+    },
+    {
+      "id": "8e6c03de",
+      "segments": [
+        "\"He was actually pretty handsome, you know. Sure, he might've been a bit of an idiot, but humans seem to prefer that sort anyway, don't they?\""
+      ]
+    },
+    {
+      "id": "c42c2f8f",
+      "segments": [
+        "\"I seem to recall someone who told me they hated me saying I was too smart to be endearing.\""
+      ]
+    },
+    {
+      "id": "e081da00",
+      "segments": [
+        "\"...I think that really depends on the person. Everyone has different tastes.\""
+      ]
+    },
+    {
+      "id": "a01bdc52",
+      "segments": [
+        "I push back with a wry smile. Tastes differ from person to person, and so do dislikes."
+      ],
+      "note": "Renders the four-character idiom the Japanese wording (lit. 'ten people, ten colors') idiomatically."
+    },
+    {
+      "id": "6ad808a8",
+      "segments": [
+        "What one person hates might be the very thing another falls for, and vice versa."
+      ]
+    },
+    {
+      "id": "7be0f1a4",
+      "segments": [
+        "That's why a person's flaws and virtues are always just whatever other people arbitrarily decide they are."
+      ]
+    },
+    {
+      "id": "ace3dd4",
+      "segments": [
+        "My own assumption―that someone like the Warrior couldn't possibly have a fiancée―might just be me jumping to conclusions."
+      ]
+    },
+    {
+      "id": "2d587189",
+      "segments": [
+        "...Sorry about that, I silently apologize to the Warrior in my head."
+      ]
+    },
+    {
+      "id": "16351dd4",
+      "segments": [
+        "\"Still, even if we've got a good guess who's waiting ahead, that doesn't tell us what this mansion actually is.\""
+      ]
+    },
+    {
+      "id": "429a3919",
+      "segments": [
+        "\"If it's a real mansion, maybe we were quietly teleported straight inside it from the dungeon?\""
+      ]
+    },
+    {
+      "id": "dd375968",
+      "segments": [
+        "\"Seems a bit too big for that. Even with all the money in the world, no thanks―who'd want to live in a house big enough for the two of us to go on an 'adventure' in?\""
+      ]
+    },
+    {
+      "id": "31823e8f",
+      "segments": [
+        "\"How do I put this... It's as if everything that used to be in the dungeon―the walls, the floors, the clutter, even the monsters―got swapped out for 'things you'd find in a mansion.'\""
+      ]
+    },
+    {
+      "id": "ed1d140b",
+      "segments": [
+        "\"...That's probably the way to think about it. The dungeon's usual mechanisms are all still intact, after all.\""
+      ]
+    },
+    {
+      "id": "cddc55de",
+      "segments": [
+        "\"Must be the power of that 'Evil God,' huh?\""
+      ]
+    },
+    {
+      "id": "b7b5a762",
+      "segments": [
+        "\"If a power that can do anything like that really exists, then the age of magic is finished.\""
+      ]
+    },
+    {
+      "id": "938aaff4",
+      "segments": [
+        "\"I'd much rather it just be an illusion cast with amplified magic, at the very least.\""
+      ]
+    },
+    {
+      "id": "a8c2b4c9",
+      "segments": [
+        "The Mage shrugs in surrender. ",
+        "Having apparently tabled the question of what this mansion is for now, she stops inspecting the walls and dolls as we walk."
+      ]
+    },
+    {
+      "id": "db5c89ca",
+      "segments": [
+        "Instinctively, I still feel that strange sense of \"being welcomed.\""
+      ]
+    },
+    {
+      "id": "5906f839",
+      "segments": [
+        "Not that we're following its invitation, yet the Mage and I press deeper into the mansion."
+      ]
+    }
+  ]
+}

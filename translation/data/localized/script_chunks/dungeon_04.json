@@ -1,0 +1,887 @@
+{
+  "chunk_name": "dungeon_04",
+  "entries": [
+    {
+      "id": "71298a60",
+      "segments": [
+        "If I step into that happiness, I'll never leave that room again."
+      ]
+    },
+    {
+      "id": "49527cdc",
+      "segments": [
+        "Suppressing the gulp in my throat, I turn my back on that room."
+      ]
+    },
+    {
+      "id": "1a9037fa",
+      "segments": [
+        "A sound like something massive walking has been echoing nonstop. ",
+        "A few steps farther, and I see at once what's making it."
+      ]
+    },
+    {
+      "id": "fa81ca80",
+      "segments": [
+        "Countless iron pillars are raining down into the room without pause. ",
+        "The moment they strike, they vanish back into the darkness above."
+      ]
+    },
+    {
+      "id": "5995ff80",
+      "segments": [
+        "Get crushed by one, and I'd burst apart spectacularly―just another red stain painting the floor."
+      ]
+    },
+    {
+      "id": "ba5fc9b6",
+      "en_text": "Weave through[dodge][dex:7;success:2/death:2]"
+    },
+    {
+      "id": "7e94061",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Turn back"
+    },
+    {
+      "id": "c10793b3",
+      "segments": [
+        "I weave my way through the rain of falling iron pillars. ",
+        "The spots where they drop seem to be fixed."
+      ]
+    },
+    {
+      "id": "75317b25",
+      "segments": [
+        "As long as I stay calm and keep moving, there's little chance of getting crushed."
+      ]
+    },
+    {
+      "id": "8da4bf4b",
+      "segments": [
+        "A massive shadow falls over the foot I just stepped forward with. ",
+        "Not even having time to look up in alarm might, in a way, have been a mercy."
+      ]
+    },
+    {
+      "id": "c1e150e2",
+      "segments": [
+        "<size=150%>\"Look out!!!!!\"</size>"
+      ]
+    },
+    {
+      "id": "1e1b4ee5",
+      "segments": [
+        "\"...I'm counting on you.\""
+      ]
+    },
+    {
+      "id": "cd541741",
+      "segments": [
+        "\"Really now... that is dangerous, you know.\""
+      ]
+    },
+    {
+      "id": "1f999f",
+      "segments": [
+        "Instead of my life flashing before my eyes, I feel a shove at my back and hear a voice."
+      ]
+    },
+    {
+      "id": "c96d5d93",
+      "segments": [
+        "The instant I sprawl forward, a sound echoes behind me―like rotten vegetables slammed hard against the floor."
+      ]
+    },
+    {
+      "id": "a5cfef41",
+      "segments": [
+        "A sound like rotten vegetables slammed against the floor echoed out―"
+      ]
+    },
+    {
+      "id": "81339c35",
+      "segments": [
+        "And that was all."
+      ]
+    },
+    {
+      "id": "9bea4c21",
+      "segments": [
+        "I'm not about to throw my life away just to get through here. ",
+        "I decide to look for another path."
+      ]
+    },
+    {
+      "id": "3a2508d2",
+      "segments": [
+        "The scent of old books fills an eerily orderly room."
+      ]
+    },
+    {
+      "id": "359de191",
+      "segments": [
+        "Several medicine bottles are lined up on the desk."
+      ]
+    },
+    {
+      "id": "3219e602",
+      "en_text": "Drink one down[drink][luk:50;success:2/death:2]"
+    },
+    {
+      "id": "3c464cdf",
+      "en_text": "Leave them alone"
+    },
+    {
+      "id": "1a66ccfb",
+      "segments": [
+        "(Glug, glug, glug!)"
+      ]
+    },
+    {
+      "id": "919c2ad0",
+      "segments": [
+        "\"......\""
+      ]
+    },
+    {
+      "id": "9482dec0",
+      "segments": [
+        "\"...How is it...?\""
+      ]
+    },
+    {
+      "id": "f33bab89",
+      "segments": [
+        "\"...Yes!!!!!!!!!\""
+      ]
+    },
+    {
+      "id": "35d5f11c",
+      "segments": [
+        "Looks like it tasted good."
+      ]
+    },
+    {
+      "id": "d0e85e12",
+      "segments": [
+        "Did it taste terrible, maybe...?"
+      ]
+    },
+    {
+      "id": "b66dd63d",
+      "segments": [
+        "\"...Are you feeling alright?\""
+      ],
+      "note": "Rephrased positively from the Japanese wording ('No ill effects?') so the Hero's 'Yes!' response stays clear and unambiguous in English."
+    },
+    {
+      "id": "437ffaf#1",
+      "segments": [
+        "\"Yes!\""
+      ]
+    },
+    {
+      "id": "456f1a4b",
+      "segments": [
+        "They seem to be alright, at least..."
+      ]
+    },
+    {
+      "id": "2bab9cfe",
+      "segments": [
+        "\"......\""
+      ]
+    },
+    {
+      "id": "1442b919",
+      "segments": [
+        "\"......How is it?\""
+      ]
+    },
+    {
+      "id": "7cbd95c8",
+      "segments": [
+        "\"Nothin's happenin'―――!!!\""
+      ]
+    },
+    {
+      "id": "671e29c7",
+      "segments": [
+        "\"My gut's sloshin' around like crazy, though!!!\""
+      ]
+    },
+    {
+      "id": "dc123d69",
+      "segments": [
+        "And so, for a while after that, we are stuck listening to that sloshing sound."
+      ]
+    },
+    {
+      "id": "794fab67",
+      "segments": [
+        "Before long, the Warrior yells, \"Too damn loud!!!\" and throws it all back up."
+      ]
+    },
+    {
+      "id": "aefa0639",
+      "segments": [
+        "\"......\""
+      ]
+    },
+    {
+      "id": "8ded8e21",
+      "segments": [
+        "\"...This is... some kind of potion.\""
+      ]
+    },
+    {
+      "id": "ed3b3913",
+      "segments": [
+        "\"As if I'd drink some mystery concoction like this.\""
+      ]
+    },
+    {
+      "id": "f2f06fc3",
+      "segments": [
+        "Crash. ",
+        "The sound of the bottle she tossed shattering echoes through the room."
+      ]
+    },
+    {
+      "id": "c28dd33c",
+      "segments": [
+        "\"You want me to drink this...? Very well.\""
+      ]
+    },
+    {
+      "id": "e814dad7",
+      "segments": [
+        "\"Though I must say, this one is a touch lacking in amusement.\""
+      ]
+    },
+    {
+      "id": "b9385315",
+      "segments": [
+        "\"And this one, well now...\""
+      ]
+    },
+    {
+      "id": "b2b90fc2",
+      "segments": [
+        "Wearing a knowing smile, the Priest drains the bottle."
+      ]
+    },
+    {
+      "id": "a1fcc9e8",
+      "segments": [
+        "\"Heh, hehehehe. It would be a shame to waste the occasion―please, watch closely.\""
+      ]
+    },
+    {
+      "id": "15da6f4f",
+      "segments": [
+        "As he laughs, the Priest's body begins to melt away from the edges."
+      ]
+    },
+    {
+      "id": "49f23d8d",
+      "segments": [
+        "His fingertips melt into thick sludge, hitting the floor with a sickening sound. His face dissolves, and his eyes spill out, bursting with a wet splat."
+      ]
+    },
+    {
+      "id": "83ee21da",
+      "segments": [
+        "\"Haha, hahahaha... Well? How do you like the sight you wished for...?\""
+      ]
+    },
+    {
+      "id": "bf93feb2",
+      "segments": [
+        "Even after his speaking mouth melts into thick sludge and falls silent, the demented spectacle drags on."
+      ]
+    },
+    {
+      "id": "ca2c16bd",
+      "segments": [
+        "By the time the Priest's entire body is nothing more than a puddle spreading across the floor―"
+      ]
+    },
+    {
+      "id": "477237e5",
+      "segments": [
+        "\"How was that? ",
+        "If it added even a touch of color to your adventure, I could not be more pleased.\""
+      ]
+    },
+    {
+      "id": "5edcfe36",
+      "segments": [
+        "Reforming as if played in reverse, the Priest smiles as he speaks."
+      ]
+    },
+    {
+      "id": "23309d3e",
+      "segments": [
+        "...Just thinking about what would've happened if I'd drunk that makes my skin crawl."
+      ]
+    },
+    {
+      "id": "9f226ebc",
+      "segments": [
+        "Thick and syrupy, the chosen concoction slides down into my stomach."
+      ]
+    },
+    {
+      "id": "26fd855a",
+      "segments": [
+        "I squeeze my eyes shut and wait, and wait―but death never comes."
+      ]
+    },
+    {
+      "id": "b92b7f35",
+      "segments": [
+        "If anything, strength is surging through my body."
+      ]
+    },
+    {
+      "id": "6b777ea6",
+      "segments": [
+        "Aside from the unease of having swallowed an unknown concoction, nothing seems to be wrong."
+      ]
+    },
+    {
+      "id": "25f61e9f",
+      "segments": [
+        "Light and smooth, the chosen concoction slides down into my stomach."
+      ]
+    },
+    {
+      "id": "90b6a81e",
+      "segments": [
+        "I neither let go nor felt my grip give out, yet the bottle slips from my hand and shatters against the floor."
+      ]
+    },
+    {
+      "id": "9992e270",
+      "segments": [
+        "What used to be my hand is still there. ",
+        "My fingers melt into my palm, and my palm melts into my arm―"
+      ]
+    },
+    {
+      "id": "8c6d39a7",
+      "segments": [
+        "A heavy lump gives way under its own weight, dropping onto the broken glass with an ugly, wet splat."
+      ]
+    },
+    {
+      "id": "2e59f5e2",
+      "segments": [
+        "That's as long as I can stay on my feet. ",
+        "The sound echoes closer and closer― ",
+        "because I'm getting shorter."
+      ]
+    },
+    {
+      "id": "97b3a0e9",
+      "segments": [
+        "Soon even that sound fades away, and the consciousness left to recognize my own body―"
+      ]
+    },
+    {
+      "id": "160fe1e3",
+      "segments": [
+        "Ah, ",
+        "blrrghbarlbbabrba."
+      ],
+      "note": "The Japanese wording represents the narrator's consciousness dissolving into garbled, wet syllables as their body melts."
+    },
+    {
+      "id": "6376a3d6",
+      "segments": [
+        "I'm not touching some mystery concoction."
+      ]
+    },
+    {
+      "id": "723921e7",
+      "segments": [
+        "Leaving everything in the room untouched, I hurry on ahead."
+      ]
+    },
+    {
+      "id": "3d2d7b62",
+      "segments": [
+        "I brace myself at the sight of a figure blocking my path, and {SoldierEnHe} mirrors my stance."
+      ]
+    },
+    {
+      "id": "b0d84606",
+      "segments": [
+        "A calm look makes it obvious―it's a mirror."
+      ]
+    },
+    {
+      "id": "3f6139ef",
+      "segments": [
+        "What's reflected in the wavering glass is, of course, my own figure..."
+      ]
+    },
+    {
+      "id": "69107e27",
+      "en_text": "Ask, 'Who are you?'{tempEventTag}"
+    },
+    {
+      "id": "288c6f9a",
+      "en_text": "Shatter the mirror and take a shard"
+    },
+    {
+      "id": "13e5cbb1",
+      "en_text": "[cif=curse>=tempNeedCurse]( <sprite name=\"curse\">Curse -{tempNeedCurse}) Turn back"
+    },
+    {
+      "id": "ab51301f",
+      "segments": [
+        "The Hero tilts their head at the reflection, patting at the mirror... though."
+      ]
+    },
+    {
+      "id": "6f0d0907",
+      "segments": [
+        "\"What a laughably childish ambush.\""
+      ]
+    },
+    {
+      "id": "393bc6e1",
+      "segments": [
+        "\"...You'd be doing yourself a favor by disappearing right now.\""
+      ]
+    },
+    {
+      "id": "1d139149",
+      "segments": [
+        "\"Always wanted to try this just once.\""
+      ]
+    },
+    {
+      "id": "2619906",
+      "segments": [
+        "\"Mirror, mirror, who's the cutest of 'em all... y'know?\""
+      ],
+      "note": "Parodies Snow White's the source wording line using kawaii ('cutest'), tying into the Warrior's pop-idol ambition."
+    },
+    {
+      "id": "6e780366",
+      "segments": [
+        "\"Not like you can answer when we've got the exact same face, eh?\""
+      ]
+    },
+    {
+      "id": "12f12de",
+      "segments": [
+        "\"Am I still the same 'me' I have always been?\""
+      ]
+    },
+    {
+      "id": "e06fd550",
+      "segments": [
+        "\"...What an absurd question to ask.\""
+      ]
+    },
+    {
+      "id": "52f31935",
+      "segments": [
+        "The figure ripples and collapses."
+      ]
+    },
+    {
+      "id": "de8b8c5c",
+      "segments": [
+        "What I thought was a mirror turns out to be nothing more than a silver plate."
+      ]
+    },
+    {
+      "id": "d5af55f1",
+      "segments": [
+        "Nothing reflects in it at all. The shadow I saw must have been a monster."
+      ]
+    },
+    {
+      "id": "e3abf01c",
+      "segments": [
+        "...This silver plate might at least work as a makeshift shield."
+      ]
+    },
+    {
+      "id": "76b553bf",
+      "segments": [
+        "It's just an ordinary mirror."
+      ]
+    },
+    {
+      "id": "1fb6b12f",
+      "segments": [
+        "Have I really been pushed so far that I'm doubting my own reflection?"
+      ]
+    },
+    {
+      "id": "f4d13b",
+      "segments": [
+        "Looking back at me from the mirror, my own eyes seem clouded a deep, murky shade."
+      ]
+    },
+    {
+      "id": "34c708c1",
+      "segments": [
+        "I smash the mirror in front of me with everything I have."
+      ]
+    },
+    {
+      "id": "52132683",
+      "segments": [
+        "Surely I only imagined my own face twisting in astonishment―"
+      ]
+    },
+    {
+      "id": "df83b914",
+      "segments": [
+        "The mirror simply lies shattered in quiet pieces across the floor."
+      ]
+    },
+    {
+      "id": "1c5e6d34",
+      "segments": [
+        "A few flying shards cut into me, sure, but an edge this sharp will definitely make a decent weapon."
+      ]
+    },
+    {
+      "id": "7e64cf68",
+      "segments": [
+        "It's just an ordinary mirror. Better to ignore it and turn back."
+      ]
+    },
+    {
+      "id": "9bc5d66",
+      "segments": [
+        "I spot a stone tablet resting on the pedestal ahead."
+      ]
+    },
+    {
+      "id": "6b1296bb",
+      "segments": [
+        "Glowing faintly, it holds a strange allure."
+      ]
+    },
+    {
+      "id": "3f9480e7",
+      "segments": [
+        "...Taking it with me will weigh down my pack, though."
+      ]
+    },
+    {
+      "id": "2c160635",
+      "segments": [
+        "\"Yes!! Yes!!!\""
+      ]
+    },
+    {
+      "id": "1ef81314",
+      "segments": [
+        "The Hero seems pretty excited about it."
+      ]
+    },
+    {
+      "id": "9e77ddc",
+      "segments": [
+        "\"This is for disarming magical mechanisms in the Labyrinth.\""
+      ]
+    },
+    {
+      "id": "bd8b4514",
+      "segments": [
+        "\"...Take it along and it might come in handy someday, sure. Until that day comes, though, it'll probably just be dead weight.\""
+      ]
+    },
+    {
+      "id": "6ea36901",
+      "segments": [
+        "\"Eh, might as well grab it, right? If it gets in the way, we can just smash it later.\""
+      ]
+    },
+    {
+      "id": "6b937900",
+      "segments": [
+        "\"...Gonna be a pain if it's crazy sturdy, though―――!!\""
+      ]
+    },
+    {
+      "id": "523e111a",
+      "segments": [
+        "\"Please, do as you see fit.\""
+      ]
+    },
+    {
+      "id": "e9860a0d",
+      "en_text": "Leave it behind"
+    },
+    {
+      "id": "b84276a2",
+      "segments": [
+        "I decide to take the stone tablet with me."
+      ]
+    },
+    {
+      "id": "2bed1dc8",
+      "segments": [
+        "Heavy and dense, the tablet takes up a hefty chunk of my pack."
+      ]
+    },
+    {
+      "id": "ee09bb33",
+      "segments": [
+        "Still, it should come in handy someday. ...Probably."
+      ]
+    },
+    {
+      "id": "7d6fb5df",
+      "segments": [
+        "I turn my back on the stone tablet and press on."
+      ]
+    },
+    {
+      "id": "a93c0d5a",
+      "segments": [
+        "Beyond the flickering light, masses of mushrooms are sprouting from a misshapen lump."
+      ]
+    },
+    {
+      "id": "a80e42fa",
+      "segments": [
+        "The faintly glowing mushrooms paint a sight you'd never see on the surface."
+      ]
+    },
+    {
+      "id": "d2aabcf7",
+      "en_text": "Pick a Safe<BR>Shimeji Mushroom",
+      "note": "The Japanese wording plays on bunan ('safe/unremarkable') and bunashimeji (brown beech mushroom)."
+    },
+    {
+      "id": "a04fb915",
+      "en_text": "Pick a vividly<BR>colored mushroom"
+    },
+    {
+      "id": "6e66db62",
+      "en_text": "Eat the faintly glowing mystery mushroom{tempEventTag}"
+    },
+    {
+      "id": "26d9966",
+      "en_text": "Ignore them<BR>and move on"
+    },
+    {
+      "id": "f04948eb",
+      "segments": [
+        "I pick out a few safe-looking mushrooms from the sparse patch and tuck them into my pack."
+      ]
+    },
+    {
+      "id": "4184d92",
+      "segments": [
+        "Still, I have no desire whatsoever to touch the rest of them."
+      ]
+    },
+    {
+      "id": "3cfd1f34",
+      "segments": [
+        "I deliberately pick out the most vividly colored mushrooms."
+      ]
+    },
+    {
+      "id": "b65c25d4",
+      "segments": [
+        "I wouldn't dream of eating mushrooms grown in a place like this anyway. Better to put them to use against monsters."
+      ]
+    },
+    {
+      "id": "ce5ec42b",
+      "segments": [
+        "\"...(munch, munch)\""
+      ]
+    },
+    {
+      "id": "69c8da22",
+      "segments": [
+        "\"...How is it?\""
+      ]
+    },
+    {
+      "id": "f7d36453",
+      "segments": [
+        "\"...Come to think of it, asking you to taste-test for poison doesn't really mean anything, does it?\""
+      ]
+    },
+    {
+      "id": "1ee22ad7",
+      "segments": [
+        "\"Wooooah, pluck 'em, pluck 'em, and eat 'em up!!!!!!\""
+      ]
+    },
+    {
+      "id": "18bd3d7e",
+      "segments": [
+        "\"Look!!! The inside of my mouth is glowin'―――!!!!!!!\""
+      ]
+    },
+    {
+      "id": "1d38cfc3",
+      "segments": [
+        "...Asking the Warrior to taste-test for poison seems completely pointless."
+      ]
+    },
+    {
+      "id": "1adcc33",
+      "segments": [
+        "\"Hmm... Well, the ones over here should be safe to eat.\""
+      ]
+    },
+    {
+      "id": "f92dfeb2",
+      "segments": [
+        "\"There's a fair haul here, too. Let's cook them all up at our next rest.\""
+      ]
+    },
+    {
+      "id": "d000c2cb",
+      "segments": [
+        "\"...Should make for a real feast, for once. Good news.\""
+      ]
+    },
+    {
+      "id": "4ec13c30",
+      "segments": [
+        "\"You do seem like the type to enjoy mushrooms.\""
+      ]
+    },
+    {
+      "id": "561080f4",
+      "segments": [
+        "\"What's that supposed to mean? ...Well, I do like them, though.\""
+      ]
+    },
+    {
+      "id": "78fe4503",
+      "segments": [
+        "\"Oh, you had best avoid eating that one and that one.\""
+      ]
+    },
+    {
+      "id": "a44c1414",
+      "segments": [
+        "\"Still, with this many, perhaps we can cook them up at our next rest.\""
+      ]
+    },
+    {
+      "id": "8049f0ae",
+      "en_text": "As for me, "
+    },
+    {
+      "id": "5cf5cdc7",
+      "en_text": "I cautiously put a mushroom in my mouth."
+    },
+    {
+      "id": "9654afb0",
+      "segments": [
+        "A rich aroma and crisp bite fill my mouth."
+      ]
+    },
+    {
+      "id": "9c77aff3",
+      "segments": [
+        "I clench and open my hands a few times, and it seems there's no price to pay for this little bliss after all."
+      ]
+    },
+    {
+      "id": "74a0af92",
+      "segments": [
+        "With the long-missed satisfaction of a full stomach, I press onward."
+      ]
+    },
+    {
+      "id": "bffbfb12",
+      "segments": [
+        "\"...Telling me to eat something this shady―are you out of your mind?\""
+      ]
+    },
+    {
+      "id": "991c2522",
+      "segments": [
+        "\"Well, I suppose you figured it's fine even if I die, huh?",
+        "<BR>...Not that I mind.\""
+      ]
+    },
+    {
+      "id": "8b4f7f64",
+      "segments": [
+        "The moment I swallow the mushroom, something goes wrong."
+      ]
+    },
+    {
+      "id": "76041f15",
+      "segments": [
+        "Something writhing deep inside my body."
+      ]
+    },
+    {
+      "id": "151d0fad",
+      "segments": [
+        "I curl in on myself, thrashing in agony across the floor."
+      ]
+    },
+    {
+      "id": "e3790064",
+      "segments": [
+        "The instant the pain recedes, fading away from deep within me―"
+      ]
+    },
+    {
+      "id": "39c3a78c",
+      "segments": [
+        "...It bursts out from my body."
+      ]
+    },
+    {
+      "id": "b7b129e9",
+      "segments": [
+        "One, two, three, sprouting straight from my body. Mushrooms."
+      ]
+    },
+    {
+      "id": "d4d7dd62",
+      "segments": [
+        "For the first time, I realize what that misshapen lump really is."
+      ]
+    },
+    {
+      "id": "761da807",
+      "segments": [
+        "That was what I was going to become."
+      ]
+    },
+    {
+      "id": "7d3ed026",
+      "segments": [
+        "\"...Satisfied now...?\""
+      ]
+    },
+    {
+      "id": "679f4afe",
+      "segments": [
+        "\"...Haha, if it is a trial bestowed by you, I do not mind.\""
+      ]
+    },
+    {
+      "id": "c18be40a",
+      "segments": [
+        "\"Even so, I would rather keep dying like that to a minimum.\""
+      ]
+    }
+  ]
+}

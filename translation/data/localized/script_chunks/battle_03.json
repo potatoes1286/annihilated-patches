@@ -1,0 +1,805 @@
+{
+  "chunk_name": "battle_03",
+  "entries": [
+    {
+      "id": "7b6c88fb",
+      "segments": [
+        "\"My, my... It seems your feelings only go this far.\""
+      ]
+    },
+    {
+      "id": "bc6cd4e",
+      "segments": [
+        "\"At this rate, it will all be taken from you again―everything you wish for.\""
+      ]
+    },
+    {
+      "id": "78851440",
+      "segments": [
+        "\"...Be quiet... if you please...\""
+      ],
+      "note": "JP pairs blunt 'urusai' ('shut up / be quiet') with refined ojou-sama copula 'desuwa', showing the Villainess clinging to aristocratic manners even as her composure cracks."
+    },
+    {
+      "id": "322dfc82#1",
+      "segments": [
+        "\"Yes. I wasn't strong enough. I lost everything.\""
+      ]
+    },
+    {
+      "id": "5dcbfc96#1",
+      "segments": [
+        "\"The one I loved, ",
+        "Father, ",
+        "Mother. ",
+        "My standing. ",
+        "Everything, ",
+        "everything.\""
+      ]
+    },
+    {
+      "id": "fc93e81",
+      "segments": [
+        "\"Why would you say things to back her into a corner like that!!\""
+      ]
+    },
+    {
+      "id": "5a6cd655",
+      "segments": [
+        "\"There is no need to worry. No matter the wound, I shall heal it for you.\""
+      ]
+    },
+    {
+      "id": "f40dcda2#1",
+      "segments": [
+        "\"To think she truly meant to kiss it... How surprising.\""
+      ]
+    },
+    {
+      "id": "52b13932#1",
+      "segments": [
+        "\"Still, drawing power from thinking of someone else―that is indeed the very foundation of a curse.\""
+      ]
+    },
+    {
+      "id": "23d03a3f#1",
+      "segments": [
+        "\"After all, a person's strongest feelings are never turned inward―they are always directed at someone else.\""
+      ]
+    },
+    {
+      "id": "4c569f67#1",
+      "segments": [
+        "\"So unless we take that away from her, this battle won't end.\""
+      ]
+    },
+    {
+      "id": "ff10b09a#1",
+      "segments": [
+        "\"...So it would seem.\""
+      ]
+    },
+    {
+      "id": "c3c2ed12#1",
+      "segments": [
+        "Its cold touch makes me hesitate. ",
+        "Should I really destroy this?"
+      ]
+    },
+    {
+      "id": "f26492c4#1",
+      "segments": [
+        "\"What is the matter? Surely there is no reason to hesitate now.\""
+      ]
+    },
+    {
+      "id": "58ad01ee#1",
+      "segments": [
+        "\"...You're right. Unless I destroy this, her curse won't end.\""
+      ]
+    },
+    {
+      "id": "9371cb19#2",
+      "segments": [
+        "...I make up my mind and put my strength into it."
+      ]
+    },
+    {
+      "id": "a4080990#1",
+      "segments": [
+        "\"Are you certain you wish to entrust such an important role to me?\""
+      ]
+    },
+    {
+      "id": "1311ccd9#1",
+      "segments": [
+        "\"Very well, then―if you truly insist on asking me to destroy it.\""
+      ]
+    },
+    {
+      "id": "7677e880#1",
+      "segments": [
+        "\"I shall do it... in your place.\""
+      ]
+    },
+    {
+      "id": "91271893",
+      "segments": [
+        "Seizing a split-second opening, I sever the strings."
+      ]
+    },
+    {
+      "id": "4a163423",
+      "segments": [
+        "And I seize her \"weapon\"―",
+        "truly taking the Warrior back."
+      ]
+    },
+    {
+      "id": "71e683d9",
+      "segments": [
+        "\"Sorry, but looks like I can't stay a doll in your game of pretend.\""
+      ]
+    },
+    {
+      "id": "afcdb4c9",
+      "segments": [
+        "\"I'm... ",
+        "going with {SoldierEnHim}.\""
+      ]
+    },
+    {
+      "id": "1e69b07d",
+      "segments": [
+        null,
+        "Ah... taken from me again. The one most dear to me.\""
+      ]
+    },
+    {
+      "id": "1cd514d2",
+      "segments": [
+        null,
+        null,
+        "that's right, ",
+        "you are right here.\""
+      ]
+    },
+    {
+      "id": "aa0d988e",
+      "segments": [
+        null,
+        "The one over there is merely a doll.\""
+      ]
+    },
+    {
+      "id": "9fedc879",
+      "segments": [
+        "\"That isn't the you I loved, ",
+        "nor the you who loved me.\""
+      ]
+    },
+    {
+      "id": "1990409f",
+      "segments": [
+        "\"In that case, ",
+        "I don't need either of you anymore.\""
+      ]
+    },
+    {
+      "id": "538e5cbe",
+      "segments": [
+        "\"A you who would abandon me,",
+        " <B>and you, who would steal him from me...!!!\"</B>"
+      ],
+      "note": "JP repeats 'anata' ('you') for both the Warrior and the protagonist ('anata wo ubau, anata nante' = lit. 'the you who steals you'), creating an eerie blur rendered distinctly here for clarity."
+    },
+    {
+      "id": "cb93f287",
+      "segments": [
+        "<B><size=125%>\"Aha, ",
+        "ahaha, ",
+        "AHAHAHAHAHAHA!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "ea201177",
+      "segments": [
+        "Crack, crunch―the sounds echo out, coming from her back."
+      ]
+    },
+    {
+      "id": "e46f3f88",
+      "segments": [
+        "Grotesque arms stretch outward. Her legs, too, warp into monstrous shapes."
+      ]
+    },
+    {
+      "id": "c872287e",
+      "segments": [
+        "And there before us stands a giant, half-human spider."
+      ]
+    },
+    {
+      "id": "bbdb450d",
+      "segments": [
+        null,
+        "Now, then.\""
+      ]
+    },
+    {
+      "id": "b6929467",
+      "segments": [
+        "\"I shall crunch you right up, starting from your heads!!\""
+      ]
+    },
+    {
+      "id": "daa7f904",
+      "segments": [
+        "\"Are you quite sure you won't raise your guard?\""
+      ]
+    },
+    {
+      "id": "cdf07fc1",
+      "segments": [
+        "\"I shall bind you up in an instant, and crunch you right up, starting from your head.\""
+      ]
+    },
+    {
+      "id": "8356ab98",
+      "segments": [
+        "This is the abomination I must fight now."
+      ]
+    },
+    {
+      "id": "6e8074d",
+      "segments": [
+        "\"I cannot forgive anyone who leaves me behind.\""
+      ]
+    },
+    {
+      "id": "12c6ef93",
+      "segments": [
+        "\"From now on, inside my house, you will come again and again just to talk with me.\""
+      ]
+    },
+    {
+      "id": "f57584f5",
+      "segments": [
+        null,
+        null,
+        "Isn't that so?\""
+      ]
+    },
+    {
+      "id": "f3b2bea",
+      "segments": [
+        "\"So that's her true form. Utterly grotesque.\""
+      ]
+    },
+    {
+      "id": "33350691",
+      "segments": [
+        "At her words beside me, I swallow hard as the tension of battle fills the air. ",
+        "The sound of stepping forward overlaps with a clattering in the shadows of the mansion."
+      ]
+    },
+    {
+      "id": "7568b235#1",
+      "segments": [
+        "\"Damn, what a sick trick to pull...!\""
+      ]
+    },
+    {
+      "id": "3a62d0d1#1",
+      "segments": [
+        "\"You were always my doll, after all.",
+        " Fight for me, ",
+        "protect me.\""
+      ]
+    },
+    {
+      "id": "90ba0b84#1",
+      "segments": [
+        null,
+        "You wouldn't hesitate to kill even your dearest companions―yes, <B>if it's for my sake!!\"</B>"
+      ]
+    },
+    {
+      "id": "8ab503ec#1",
+      "segments": [
+        "\"And then, once more, you'll tell me of your adventures... ",
+        "your memories of battle.\""
+      ]
+    },
+    {
+      "id": "ab18e172#1",
+      "segments": [
+        "\"{TranslateCharacterName(\"player\")}, I can be repaired and I don't feel pain anyway! Don't worry about me―do it!!\""
+      ]
+    },
+    {
+      "id": "14118f9c#1",
+      "segments": [
+        "\"I can't just do that...\""
+      ]
+    },
+    {
+      "id": "91271893#1",
+      "segments": [
+        "Seizing a split-second opening, I sever the strings."
+      ]
+    },
+    {
+      "id": "4a163423#1",
+      "segments": [
+        "And I seize her \"weapon\"―",
+        "truly taking the Warrior back."
+      ]
+    },
+    {
+      "id": "71e683d9#1",
+      "segments": [
+        "\"Sorry, but looks like I can't stay a doll in your game of pretend.\""
+      ]
+    },
+    {
+      "id": "afcdb4c9#1",
+      "segments": [
+        "\"I'm... ",
+        "going with {SoldierEnHim}.\""
+      ]
+    },
+    {
+      "id": "1e69b07d#1",
+      "segments": [
+        null,
+        "Ah... taken from me again. The one most dear to me.\""
+      ]
+    },
+    {
+      "id": "1cd514d2#1",
+      "segments": [
+        null,
+        null,
+        "that's right, ",
+        "you are right here.\""
+      ]
+    },
+    {
+      "id": "aa0d988e#1",
+      "segments": [
+        null,
+        "The one over there is merely a doll.\""
+      ]
+    },
+    {
+      "id": "9fedc879#1",
+      "segments": [
+        "\"That isn't the you I loved, ",
+        "nor the you who loved me.\""
+      ]
+    },
+    {
+      "id": "1990409f#1",
+      "segments": [
+        "\"In that case, ",
+        "I don't need either of you anymore.\""
+      ]
+    },
+    {
+      "id": "538e5cbe#1",
+      "segments": [
+        "\"A you who would abandon me,",
+        " <B>and you, who would steal him from me...!!!\"</B>"
+      ],
+      "note": "JP repeats 'anata' ('you') for both the Warrior and the protagonist ('anata wo ubau, anata nante' = lit. 'the you who steals you'), creating an eerie blur rendered distinctly here for clarity."
+    },
+    {
+      "id": "6054e941#1",
+      "segments": [
+        "\"...Here comes a big one―watch out...!\""
+      ]
+    },
+    {
+      "id": "572680cf#1",
+      "segments": [
+        "\"What you're holding is just an empty shell―it's not the person you loved!\""
+      ]
+    },
+    {
+      "id": "45187ff3#1",
+      "segments": [
+        "\"Why can't you see that?!\""
+      ]
+    },
+    {
+      "id": "b6b57f17#1",
+      "segments": [
+        "\"Words ain't gonna get through to her. We'll just have to show her―\""
+      ]
+    },
+    {
+      "id": "11170b3#1",
+      "segments": [
+        "\"That what she's got there is nothing but an object!\""
+      ]
+    },
+    {
+      "id": "9277daee#1",
+      "segments": [
+        "...I wind up to throw it with all my strength... ",
+        "and stop to think."
+      ]
+    },
+    {
+      "id": "a550163c#1",
+      "segments": [
+        "Still... is it really okay to hurl someone's head hard enough to shatter it?"
+      ]
+    },
+    {
+      "id": "70107764#1",
+      "segments": [
+        "\"It's fine. Go ahead.\""
+      ]
+    },
+    {
+      "id": "c07c8589#1",
+      "segments": [
+        "\"Are you sure?!\""
+      ]
+    },
+    {
+      "id": "b129622c#1",
+      "segments": [
+        "<B>\"I don't need that thing―! ",
+        "DO IT―!!!!\"</B>"
+      ]
+    },
+    {
+      "id": "6376e444#1",
+      "segments": [
+        "\"...Warrior, um... ",
+        "That looks like it's going to break, you know?\""
+      ]
+    },
+    {
+      "id": "74acdc16#1",
+      "segments": [
+        "\"Yeah, that's right.\""
+      ]
+    },
+    {
+      "id": "159c98#1",
+      "segments": [
+        "<B><size=125%>\"I'M SMASHING IT―!!!!!\"</size></B>"
+      ]
+    },
+    {
+      "id": "269e1db7#1",
+      "segments": [
+        "\"So you'll protect that person... ",
+        "Why won't you protect me?\""
+      ]
+    },
+    {
+      "id": "8256020b#1",
+      "segments": [
+        "\"I've always taken good care of the people I like. ",
+        "...Right from the start.\""
+      ]
+    },
+    {
+      "id": "db307f56#1",
+      "segments": [
+        "\"The one beside you is merely a doll―not even worth protecting.\""
+      ]
+    },
+    {
+      "id": "d538693#1",
+      "segments": [
+        "\"No. He's my partner, and we're going to keep traveling together.\""
+      ]
+    },
+    {
+      "id": "538efae7#1",
+      "segments": [
+        "\"And we will make it back to the surface―without fail.\""
+      ]
+    },
+    {
+      "id": "45acbfb6#1",
+      "segments": [
+        "\"Ah, ",
+        "give it back, ",
+        "please, give it back!\""
+      ]
+    },
+    {
+      "id": "58ee9797#1",
+      "segments": [
+        "\"That belongs to me―",
+        "the only thing I have left in my hands!\""
+      ]
+    },
+    {
+      "id": "de04d571#1",
+      "segments": [
+        "\"My precious memories, ",
+        "Father and Mother who supported me...",
+        " it has all become the past.\""
+      ]
+    },
+    {
+      "id": "6e98e40c#1",
+      "segments": [
+        null,
+        "All burned to ashes.\""
+      ]
+    },
+    {
+      "id": "b33ec23f#1",
+      "segments": [
+        "\"So at least leave me that. ",
+        "The you I loved―the you who was mine alone.\""
+      ]
+    },
+    {
+      "id": "35b724cb#1",
+      "segments": [
+        "Yet, driven on by tragedy and madness, she was forced into a corner where she could only hate him."
+      ]
+    },
+    {
+      "id": "b06f3c93#1",
+      "segments": [
+        "...And so she hated everything in the Warrior's heart, hated it over and over. ",
+        "And yet, the one thing she could still say she \"loved\"―unchanged―was his face."
+      ]
+    },
+    {
+      "id": "24722249#1",
+      "segments": [
+        "She hated him, yet she still loved his face. ",
+        "Those were the only words she had left to love the Warrior."
+      ]
+    },
+    {
+      "id": "9df521ef#1",
+      "segments": [
+        null,
+        "This creepy little doll game―",
+        "let's end it already.\""
+      ]
+    },
+    {
+      "id": "e18fb12f#1",
+      "segments": [
+        null,
+        "Yes.\""
+      ]
+    },
+    {
+      "id": "d2f5b2c0",
+      "segments": [
+        "Even if they can use magic, without a staff in hand, they shouldn't be able to do anything."
+      ]
+    },
+    {
+      "id": "8f0d02ac",
+      "segments": [
+        null,
+        "Don't tell me you think I can't do anything without a staff.\""
+      ]
+    },
+    {
+      "id": "d096095b",
+      "segments": [
+        null,
+        " Even if I've got nothing in my hands... ",
+        null
+      ]
+    },
+    {
+      "id": "a8c0254b",
+      "segments": [
+        "\"Forget the cheap tricks. <B>It's all ridiculous!</B> ",
+        "Right? I have power. Just crushing everything with raw force...\""
+      ]
+    },
+    {
+      "id": "56fb7eb7",
+      "segments": [
+        "<size=150%>\"...suits my mood right now!!\"</size>"
+      ]
+    },
+    {
+      "id": "288343f4",
+      "segments": [
+        null,
+        "It's not that I ever wanted to fight. I fought simply because I could.\""
+      ]
+    },
+    {
+      "id": "5b98b946",
+      "segments": [
+        "\"I just had a talent for it. A talent for fighting.\""
+      ]
+    },
+    {
+      "id": "17835258",
+      "segments": [
+        "\"Born into a martial noble house, I was training to fight from the moment I knew who I was.\""
+      ]
+    },
+    {
+      "id": "203bdfee",
+      "segments": [
+        "\"I took it completely for granted, and I didn't really dislike the training itself.\""
+      ]
+    },
+    {
+      "id": "808299f7",
+      "segments": [
+        "\"Still, ",
+        null,
+        "that memory is stained into me.\""
+      ]
+    },
+    {
+      "id": "a78cf7be",
+      "segments": [
+        "\"I didn't panic or anything. I could move just as I'd planned.\""
+      ]
+    },
+    {
+      "id": "b70747b4",
+      "segments": [
+        "\"I had the ability to actually carry out what I was capable of―right from the start.\""
+      ]
+    },
+    {
+      "id": "f6f4fa62",
+      "segments": [
+        "\"Still.\""
+      ]
+    },
+    {
+      "id": "57bca73",
+      "segments": [
+        "\"The feel of tearing through flesh stuck to my hands.\""
+      ]
+    },
+    {
+      "id": "b180aa61",
+      "segments": [
+        "\"Even when I joked about it to her, it never went away.\""
+      ]
+    },
+    {
+      "id": "376fb7f",
+      "segments": [
+        "\"I figured if I cut down enough of them, I'd forget it eventually.\""
+      ]
+    },
+    {
+      "id": "fd98e954",
+      "segments": [
+        "\"But all I did was get used to it. ",
+        "Even now, I still remember the feel of every single one.\""
+      ]
+    },
+    {
+      "id": "b4fda5d2",
+      "segments": [
+        "\"The fight to survive by taking lives has already started,",
+        " and there's no stopping it. ",
+        "Just keep killing...\""
+      ]
+    },
+    {
+      "id": "6f6dee19",
+      "segments": [
+        "\"It's not like I'm going to quit. I can keep going.",
+        " I'm capable of it, so I do it.",
+        " I won't bend, and I won't break.\""
+      ]
+    },
+    {
+      "id": "d15dfcc4",
+      "segments": [
+        "\"From the first time I ever trained, from the moment I killed that monster back then, all I do is see that path through.\""
+      ]
+    },
+    {
+      "id": "758113aa",
+      "segments": [
+        "\"It's not some price for sin. Just a natural chain of events.\""
+      ]
+    },
+    {
+      "id": "cc350df7",
+      "segments": [
+        null,
+        "I could even kill you.\""
+      ]
+    },
+    {
+      "id": "701d00c8",
+      "segments": [
+        "\"Keep your eyes forward, please. I can cover a few openings for you, at least.\""
+      ]
+    },
+    {
+      "id": "128a8207",
+      "segments": [
+        "\"That voice...\""
+      ]
+    },
+    {
+      "id": "e1d2f5ad",
+      "segments": [
+        null,
+        "Looks like there's no time to explain. I'll back you up―let's finish this.\""
+      ]
+    },
+    {
+      "id": "98c3e6e4",
+      "segments": [
+        "\"Hah, ",
+        null,
+        "I just figured out what I'm still able to do, as I am now.\""
+      ]
+    },
+    {
+      "id": "ac3b0f8d",
+      "segments": [
+        null,
+        "Don't waver now. You chose to cut others down to get here... ",
+        "didn't you?\""
+      ]
+    },
+    {
+      "id": "2620e5a9",
+      "segments": [
+        null,
+        "I can tell... ",
+        "Those eyes of yours are just like the Warrior's...\""
+      ]
+    },
+    {
+      "id": "f15bd377",
+      "segments": [
+        "That's right. I've already made my choice. ",
+        "A path where I move forward by killing others―I chose it myself."
+      ]
+    },
+    {
+      "id": "a2d8e3c4",
+      "segments": [
+        "Even if the Warrior was the one who actually did the killing, ",
+        "I have to share the weight in his heart and keep moving forward with him."
+      ]
+    },
+    {
+      "id": "dd4bea73",
+      "segments": [
+        "\"Even so, there were things I gained because I could fight.\""
+      ]
+    },
+    {
+      "id": "c85f89d",
+      "segments": [
+        "\"Not battle. ",
+        "That was when I learned the concept of adventure.\""
+      ]
+    },
+    {
+      "id": "7f8ce65b",
+      "segments": [
+        "\"I thought maybe I'd been living inside a narrow well all along.\""
+      ],
+      "note": "Alludes to the Japanese idiom 'i no naka no kawazu' (the source wording), evoking someone who only knew a tiny, sheltered world."
+    }
+  ]
+}

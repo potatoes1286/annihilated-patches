@@ -64,7 +64,7 @@ def literal(command, key, value):
 RESET = "@vcam rotation:0,0,0 time:0 wait:true"
 
 
-def patch_dungeon(tree):
+def patch_skip_to_end(tree):
     script = Script(tree)
     # Reuse the game's own end-of-section marker placement before processing
     # the final tile. The Mage detour has two different story endpoints.
@@ -105,6 +105,9 @@ def patch_dungeon(tree):
     script.set_text(332, f'@choice "Skip to end of map" button:{button} pos:0,-95 '
                     f'handler:ExplorationMapSide show:false do:"@set mapChoiceAction=\\"{action}\\"" isTrans:false if:{allowed}')
 
+
+def patch_dungeon_camera(tree):
+    script = Script(tree)
     # Give true map-to-story transitions a level camera. The new entry point
     # falls through into the existing UI helper, which stories also call mid-scene.
     entry = "EnterStoryFromMap"
@@ -182,7 +185,7 @@ def patch_sword(table_name, tree):
     all_enemies = row("name", "atkEnemyAll")
     assert attack["actionNames"] == all_enemies["actionNames"] == [1]
     attack["actionTargets"] = deepcopy(all_enemies["actionTargets"])
-    attack["actionValues"] = [1_000_000.0]
+    attack["actionValues"] = [10_000.0]
     attack["actionStatusCalcs"] = ["0"]
     for source_name, effect in (("scythe", "ignoreStateEffects"), ("lasorSword", "ignoreBlock")):
         source = row("name", source_name)

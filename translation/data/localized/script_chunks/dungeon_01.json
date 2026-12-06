@@ -1,0 +1,672 @@
+{
+  "chunk_name": "dungeon_01",
+  "entries": [
+    {
+      "id": "d5a078f2",
+      "en_text": "Floor: ${dungeonId} Section: ${sectionId}"
+    },
+    {
+      "id": "d78c3ea2",
+      "en_text": "[cif=showPartnerStatus!=true]Show Partner"
+    },
+    {
+      "id": "8179c0c8",
+      "en_text": "[cif=forwardCharacter=\"player\"]Frontline-Only Selection Test"
+    },
+    {
+      "id": "24e9e60c",
+      "en_text": "Treasure Chest Test"
+    },
+    {
+      "id": "528a74df",
+      "en_text": "Proceed to Next Section"
+    },
+    {
+      "id": "192a761a",
+      "segments": [
+        "Would you like to view the tutorial?"
+      ]
+    },
+    {
+      "id": "79cfe9be",
+      "en_text": "<size=200%>Start Tutorial</size> <size=150%>Want to gather info first? Pick this!</size>"
+    },
+    {
+      "id": "352a736",
+      "en_text": "<size=200%>Skip</size> <size=150%>Confident? Learn as you play!</size>"
+    },
+    {
+      "id": "c871db3f",
+      "segments": [
+        "Choose a partner to fight alongside."
+      ]
+    },
+    {
+      "id": "88725415",
+      "segments": [
+        "Which floor would you like to start from?"
+      ]
+    },
+    {
+      "id": "a50e2794",
+      "segments": [
+        "When you enter the dungeon, the map will appear like this."
+      ]
+    },
+    {
+      "id": "200b674",
+      "segments": [
+        "You will start moving from the left edge of the map."
+      ]
+    },
+    {
+      "id": "4d88d299",
+      "en_text": "Available destinations are shown here. Select one to decide where to go."
+    },
+    {
+      "id": "785d25a5",
+      "segments": [
+        "You have moved, and a marker now shows your current position on the map."
+      ]
+    },
+    {
+      "id": "e7c88d1c",
+      "segments": [
+        "When tiles are connected by a line like this, you can only move to a connected tile."
+      ]
+    },
+    {
+      "id": "260343af",
+      "segments": [
+        "Therefore, your next destination must be this tile."
+      ]
+    },
+    {
+      "id": "cd7a3b09",
+      "segments": [
+        "If there are no connecting lines on the map..."
+      ]
+    },
+    {
+      "id": "7608cdef",
+      "en_text": " you can freely choose your next tile."
+    },
+    {
+      "id": "2a583ade",
+      "en_text": "Modify the Warrior's Hand"
+    },
+    {
+      "id": "9ae3a913",
+      "en_text": "Don't talk"
+    },
+    {
+      "id": "19d1380a",
+      "en_text": "I take a good rest and restore my HP."
+    },
+    {
+      "id": "99c19e2a",
+      "segments": [
+        "There are no items available to upgrade."
+      ]
+    },
+    {
+      "id": "d8750ee5",
+      "en_text": "[cif=curse>=reinforceRetryCost&&cifRetry==true&&reinforceRerollTargetAvailable][tooltip=|{reinforceRerollUnavailableTooltip}]-{reinforceRetryCost}/Reroll upgrades"
+    },
+    {
+      "id": "290d9c84",
+      "segments": [
+        "← Before Upgrade | After Upgrade →<BR>Select Before to cancel, or After to upgrade."
+      ]
+    },
+    {
+      "id": "7f34552d",
+      "en_text": "[cif=curse>=treasureRetryCost&&cifText==true]Reroll ( <sprite name=\"curse\">Curse -{treasureRetryCost})"
+    },
+    {
+      "id": "68d121f8",
+      "segments": [
+        "The flagstones groan ominously..."
+      ]
+    },
+    {
+      "id": "a16e6e08",
+      "segments": [
+        "With a thunderous roar, the ceiling comes crashing down!"
+      ]
+    },
+    {
+      "id": "4656576a",
+      "en_text": "Sprint to the next room[run][agi:6;success:2/death:2]"
+    },
+    {
+      "id": "170ba82",
+      "en_text": "Search for a release mechanism[search][dex:7;success:2/death:2]"
+    },
+    {
+      "id": "a2c0a240",
+      "en_text": "With {TranslateName(\"partner\")} leading the way, "
+    },
+    {
+      "id": "3dc736a5",
+      "en_text": "I break into an all-out sprint!"
+    },
+    {
+      "id": "15809a5d",
+      "segments": [
+        "...I manage to make it to the next room."
+      ]
+    },
+    {
+      "id": "ef2b174",
+      "segments": [
+        "The ceiling is dropping faster than I thought!"
+      ]
+    },
+    {
+      "id": "ca9e6c3c",
+      "segments": [
+        "I'm going to be crushed! The very instant that thought flashes through my mind..."
+      ]
+    },
+    {
+      "id": "726bc544",
+      "segments": [
+        "For a split second, a figure blocks the falling ceiling."
+      ]
+    },
+    {
+      "id": "55cb25c1",
+      "segments": [
+        "\"Go! I'll toss this thing right ba...\""
+      ]
+    },
+    {
+      "id": "43c11e8e",
+      "segments": [
+        "\"...If I still had my magic, I could've stopped this another way.\""
+      ]
+    },
+    {
+      "id": "ae4450e",
+      "segments": [
+        "\"...I'm sure we'll see each other again very soon.\""
+      ]
+    },
+    {
+      "id": "b11f8310",
+      "segments": [
+        "Seizing that split second, I dash through and make it into the next room."
+      ]
+    },
+    {
+      "id": "3b97d7dc",
+      "segments": [
+        "...Crack, creak, snap. The rest of his words are replaced by the sound of shattering."
+      ]
+    },
+    {
+      "id": "bc2dc2ed",
+      "segments": [
+        "Even that stops almost at once.<BR>",
+        "I can only stare blankly at the scattered white shards, unrecognizable now."
+      ]
+    },
+    {
+      "id": "95749ce7",
+      "segments": [
+        "...Only the wet, creaking sound of flesh being crushed echoes from behind me."
+      ]
+    },
+    {
+      "id": "d570e009",
+      "segments": [
+        "There is no mistaking what the red creeping up to my feet is."
+      ]
+    },
+    {
+      "id": "4a1814c5",
+      "segments": [
+        "...You were crushed."
+      ]
+    },
+    {
+      "id": "cea98972",
+      "segments": [
+        "\"Traps like this usually have a disarm mechanism somewhere nearby. ",
+        "Sometimes they don't, though, and in that case...\""
+      ]
+    },
+    {
+      "id": "9ae6e7f",
+      "segments": [
+        "\"Yes!!! (Thud! Thud! Thunk!...)\""
+      ]
+    },
+    {
+      "id": "f72e2acf",
+      "segments": [
+        "\"I know how these work! With stuff like this, you just do this right around heeere!!\""
+      ]
+    },
+    {
+      "id": "ba60e90a",
+      "segments": [
+        "It seems the trap is disarmed. As the ceiling grinds to a halt, a sigh of relief escapes me."
+      ]
+    },
+    {
+      "id": "8951ad92",
+      "segments": [
+        "\"...Looks like I worried for nothing.\""
+      ]
+    },
+    {
+      "id": "e8a4ebc1",
+      "segments": [
+        "Searching blindly only wastes what little time is left."
+      ]
+    },
+    {
+      "id": "11a07005",
+      "segments": [
+        "Mercilessly, the ceiling bears down to crush us."
+      ]
+    },
+    {
+      "id": "c2b7da64",
+      "segments": [
+        "A thunderous roar echoes from the darkness."
+      ]
+    },
+    {
+      "id": "c4241ba7",
+      "segments": [
+        "A giant boulder! A boulder's rolling straight this way!"
+      ]
+    },
+    {
+      "id": "8b99feef",
+      "en_text": "Dodge on instinct[avoid_by_instinct][agi:7;success:2/death:2]"
+    },
+    {
+      "id": "f7e4da14",
+      "en_text": "Dodge by calculation[avoid_by_calculation][dex:8;success:2/death:2]"
+    },
+    {
+      "id": "9acca481",
+      "segments": [
+        "\"Allllright! Probably this waaaay!!\""
+      ]
+    },
+    {
+      "id": "2a81989f",
+      "segments": [
+        "\"...This way. Oh, and don't trip on that ledge there.\""
+      ]
+    },
+    {
+      "id": "ed69da53",
+      "en_text": "Guided by {TranslateName(\"partner\")}, "
+    },
+    {
+      "id": "4a3e3dc0",
+      "en_text": "I frantically duck into a side passage."
+    },
+    {
+      "id": "618b534c",
+      "segments": [
+        "The boulder roars past at tremendous speed and disappears out of sight."
+      ]
+    },
+    {
+      "id": "93f4f494",
+      "segments": [
+        "I twist my body to dodge it."
+      ]
+    },
+    {
+      "id": "fec1985d",
+      "segments": [
+        "But the Labyrinth's uneven floor deflects the boulder off course―"
+      ]
+    },
+    {
+      "id": "ddfc5bc2",
+      "segments": [
+        "<size=150%>\"Hup!\"</size>"
+      ]
+    },
+    {
+      "id": "b82ac7b5",
+      "segments": [
+        "\"...Ngh.\""
+      ]
+    },
+    {
+      "id": "25a0d744",
+      "segments": [
+        "\"Oh my, that won't do at all.\""
+      ]
+    },
+    {
+      "id": "5cde8d28",
+      "segments": [
+        "With the jolt of being shoved aside, the massive boulder sweeps past right before my eyes."
+      ]
+    },
+    {
+      "id": "b0a1b420",
+      "segments": [
+        "That neck, twisted at a sickening angle where the boulder caved into it―the pair of eyes staring from above it lingered strangely in my mind."
+      ]
+    },
+    {
+      "id": "4a1814c5#1",
+      "segments": [
+        "...You were crushed."
+      ]
+    },
+    {
+      "id": "ac1573f7",
+      "segments": [
+        "I study the floor and calculate which way the boulder will roll."
+      ]
+    },
+    {
+      "id": "33e4884b",
+      "segments": [
+        "It takes only a few seconds―a split-second judgment, yet it yields the exact answer."
+      ]
+    },
+    {
+      "id": "618b534c#1",
+      "segments": [
+        "The boulder roars past at tremendous speed and disappears out of sight."
+      ]
+    },
+    {
+      "id": "3fa85588",
+      "segments": [
+        "In so little time, an accurate prediction is impossible."
+      ]
+    },
+    {
+      "id": "510c4b73",
+      "segments": [
+        "Unsure which way to move, my feet freeze in place."
+      ]
+    },
+    {
+      "id": "6dfe68c6",
+      "segments": [
+        "A cliffside bristling with thorns yawns open before me. ",
+        "Their tips glint eerily, as if waiting to pierce my body."
+      ]
+    },
+    {
+      "id": "117db4ff",
+      "en_text": "Leap across[jump][agi:7.5;success:2/death:2]"
+    },
+    {
+      "id": "f15da4f6",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Look for a detour"
+    },
+    {
+      "id": "d28f4fb8",
+      "segments": [
+        "{TranslateName(\"partner\")} leaps for the far side of the chasm."
+      ]
+    },
+    {
+      "id": "11412d02",
+      "segments": [
+        "\"WHOOOOOAAA!!! I'm the strongest!!!!\""
+      ]
+    },
+    {
+      "id": "eadb29e1",
+      "segments": [
+        "\"...There. ...If I could float, I wouldn't have to take risks like this.\""
+      ]
+    },
+    {
+      "id": "1041dc0f",
+      "segments": [
+        "\"...Come this way, now. I'll catch you gently in my arms.\""
+      ]
+    },
+    {
+      "id": "756fcdcf",
+      "segments": [
+        "Seeing the safe landing, I let out a breath of relief."
+      ]
+    },
+    {
+      "id": "d0dd109f",
+      "segments": [
+        "Of course, I still have to cross myself... With a helping hand, though, I make it over safely too."
+      ]
+    },
+    {
+      "id": "9b7e4b7",
+      "segments": [
+        "I leap for the far side of the chasm."
+      ]
+    },
+    {
+      "id": "4529e41e",
+      "segments": [
+        "My feet somehow find solid ground, and I finally breathe easy."
+      ]
+    },
+    {
+      "id": "9112ec8",
+      "segments": [
+        "Those sharp thorns won't be piercing me now."
+      ]
+    },
+    {
+      "id": "e673d0bb",
+      "segments": [
+        "The leaping body never finds solid ground again; outstretched hands claw vainly at empty air."
+      ]
+    },
+    {
+      "id": "a4a40fd2",
+      "segments": [
+        "It takes no time at all for the falling body to be impaled upon the sharp thorns."
+      ]
+    },
+    {
+      "id": "c024af58",
+      "segments": [
+        "I turn on my heel to look for a detour."
+      ]
+    },
+    {
+      "id": "40876521",
+      "segments": [
+        "A row of eerie stone statues lines the corridor ahead. ",
+        "Their eyes glare this way, looking ready to move at any moment."
+      ]
+    },
+    {
+      "id": "f3c8af22",
+      "en_text": "Smash through them[break][str:4.5;success:2/failure:2]"
+    },
+    {
+      "id": "c8d4162e",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Look for a detour"
+    },
+    {
+      "id": "aa73ffa7",
+      "segments": [
+        "\"Yeeees!!!!!\""
+      ]
+    },
+    {
+      "id": "a12e90b0",
+      "segments": [
+        "\"Gyahahaha!! Smash 'em! Smash 'em aaall!!!\""
+      ]
+    },
+    {
+      "id": "d773ec41",
+      "segments": [
+        "With a fierce battle cry, an iron fist comes crashing down on the statues!"
+      ]
+    },
+    {
+      "id": "395933a1",
+      "segments": [
+        "The stone statues shatter to smithereens."
+      ]
+    },
+    {
+      "id": "abbbd61a",
+      "segments": [
+        "Whether that paranoia was madness or not, there's no way to know now."
+      ]
+    },
+    {
+      "id": "6090cf06",
+      "segments": [
+        "The only thing certain is that this path is safe now."
+      ]
+    },
+    {
+      "id": "407ac",
+      "segments": [
+        "\"...My hand hurts...\""
+      ]
+    },
+    {
+      "id": "f7711a69",
+      "segments": [
+        "With a fierce battle cry, a fist swings straight into the stone statue!"
+      ]
+    },
+    {
+      "id": "e941dd78",
+      "segments": [
+        "Ow!!! It won't break!!!"
+      ]
+    },
+    {
+      "id": "8d7d6c93",
+      "segments": [
+        "How foolish―as if bare fists could break solid stone."
+      ]
+    },
+    {
+      "id": "86d43e01",
+      "segments": [
+        "\"...Doing something this stupid... I guess I'm an idiot too.\""
+      ]
+    },
+    {
+      "id": "f7f508b",
+      "segments": [
+        "And to top it all off, the bleeding hand proves fatal. How foolish."
+      ]
+    },
+    {
+      "id": "3f3b6748",
+      "note": "Written entirely in hiragana in JP, parodying classic 8-bit JRPG game-over text."
+    },
+    {
+      "id": "ce50b7",
+      "segments": [
+        "Still, the pain brings me to my senses―these statues are nothing more than stone."
+      ]
+    },
+    {
+      "id": "fd3a1306",
+      "segments": [
+        "Their eyes are solid rock through and through, and bodies of rock don't move."
+      ]
+    },
+    {
+      "id": "c6465ecb",
+      "segments": [
+        "With a wry smile, I press on."
+      ]
+    },
+    {
+      "id": "c024af58#1",
+      "segments": [
+        "I turn on my heel to look for a detour."
+      ]
+    },
+    {
+      "id": "b6892c2d",
+      "segments": [
+        "A chest sits in the corner of the room, as if forgotten."
+      ]
+    },
+    {
+      "id": "b75c50ae",
+      "segments": [
+        "The weathered box looks like a treasure chest―and yet somehow not like one at all."
+      ]
+    },
+    {
+      "id": "52b866b7",
+      "en_text": "Inspect it[check][dex:8.5;success:2/failure:2]"
+    },
+    {
+      "id": "5466c5d0",
+      "en_text": "[cif=curse>=backEventReduceCurse]( <sprite name=\"curse\">Curse -{backEventReduceCurse}) Leave it alone"
+    },
+    {
+      "id": "11ba7391",
+      "segments": [
+        "\"Aaah―this thing... what a damn paaain―?!?!\""
+      ]
+    },
+    {
+      "id": "a075ec42",
+      "segments": [
+        "\"...Even when I know how it works, doing it by hand is a bit of a hassle.\""
+      ]
+    },
+    {
+      "id": "6aefde80",
+      "segments": [
+        "Calmly, the trap set on the chest is disarmed, and I take what's inside."
+      ]
+    },
+    {
+      "id": "f64a1eab",
+      "segments": [
+        "Just thinking about what would happen if disarming such a gruesome trap went wrong makes my skin crawl―yet for that very reason, I'm tricked into believing whatever's inside must be worth it."
+      ]
+    },
+    {
+      "id": "59570f52",
+      "segments": [
+        "Not knowing how to inspect it, I carelessly open the box."
+      ]
+    },
+    {
+      "id": "cccd318e",
+      "segments": [
+        "Since ancient times, there have been countless tales of nothing good coming from opening a box."
+      ]
+    },
+    {
+      "id": "929aa848",
+      "segments": [
+        "All the despair in the world came pouring out, or the opener was sucked right inside, or the box itself turned out to be a monster."
+      ],
+      "note": "Alludes to Pandora's box (the source wording), folkloric sealing/cursed boxes, and classic RPG mimics."
+    },
+    {
+      "id": "870a5f18",
+      "segments": [
+        "As for which kind this box turned out to be... I could never bring myself to speak of it."
+      ]
+    }
+  ]
+}

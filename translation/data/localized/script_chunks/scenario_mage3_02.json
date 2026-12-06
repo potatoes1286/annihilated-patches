@@ -1,0 +1,926 @@
+{
+  "chunk_name": "scenario_mage3_02",
+  "entries": [
+    {
+      "id": "f7b47c70",
+      "segments": [
+        "The presence of the curse is growing thicker. Yes, it must be just as the Mage said."
+      ]
+    },
+    {
+      "id": "3f1d94a3",
+      "segments": [
+        "Something that clearly doesn't belong in the Labyrinth lies \"sunken\" there."
+      ]
+    },
+    {
+      "id": "ef35178c",
+      "segments": [
+        "\"...Is this... a shipwreck?\""
+      ]
+    },
+    {
+      "id": "f2d0e850",
+      "segments": [
+        "The Mage gives a weary shrug and kicks a nearby chest."
+      ]
+    },
+    {
+      "id": "b74af27c",
+      "segments": [
+        "Instead of gold or treasure, worn old books spill out."
+      ]
+    },
+    {
+      "id": "793343ff",
+      "segments": [
+        "\"Looks like it. Pretty shabby excuse for a ship, though.\""
+      ]
+    },
+    {
+      "id": "c31f9dd",
+      "segments": [
+        "\"I recognize this place. It may look like a shipwreck on the outside... but this is the Dropout's home.\""
+      ]
+    },
+    {
+      "id": "b51d1ca8",
+      "segments": [
+        "I pick up one of the spilled books and lightly brush off its cover."
+      ]
+    },
+    {
+      "id": "62c03d46",
+      "segments": [
+        "Once the cover is clear enough to make out, I see it's a fairy tale."
+      ]
+    },
+    {
+      "id": "daac1bde",
+      "segments": [
+        "\"They used to read books like this?\""
+      ]
+    },
+    {
+      "id": "12daf86b",
+      "segments": [
+        "A commonplace heroic tale―a hero setting out on a journey to save the world. That sort of story."
+      ]
+    },
+    {
+      "id": "fca62086",
+      "segments": [
+        "I used to hear it plenty when I was little, too."
+      ]
+    },
+    {
+      "id": "c285f4f",
+      "segments": [
+        "Even after the Demon King appeared and darkness slowly closed in on the world, people kept telling this story as a hope to cling to."
+      ]
+    },
+    {
+      "id": "c39ea88d",
+      "segments": [
+        "\"Nothing good about being a hero, if you ask me.\""
+      ]
+    },
+    {
+      "id": "4a0aa26a",
+      "segments": [
+        "The Mage, who knows what a hero is really like, says it with a cynical edge."
+      ]
+    },
+    {
+      "id": "752350a5",
+      "segments": [
+        "\"Do you think they dreamed of a story like this, too?\""
+      ]
+    },
+    {
+      "id": "3c540505",
+      "segments": [
+        "\"...Hard to say. I wouldn't have pegged them as the type, though...\""
+      ]
+    },
+    {
+      "id": "ae89cf6e",
+      "segments": [
+        "Just as the Mage starts to slip into thought, a huge shadow sways down behind her."
+      ]
+    },
+    {
+      "id": "3129b91c",
+      "segments": [
+        "On instinct, I yank her slender arm toward me."
+      ]
+    },
+    {
+      "id": "3dd556df",
+      "segments": [
+        "With a thunderous crash, bubbles and debris swirl through the water in our wake."
+      ]
+    },
+    {
+      "id": "3f5feb64",
+      "segments": [
+        "I know then that I made the right call."
+      ]
+    },
+    {
+      "id": "3be12b1a",
+      "segments": [
+        "\"...My bad. Thanks for the save.\""
+      ]
+    },
+    {
+      "id": "fe68ebe2",
+      "segments": [
+        "\"Still, this one...\""
+      ]
+    },
+    {
+      "id": "91b20ad4",
+      "segments": [
+        "\"Now there's a face I haven't seen in a long time.\""
+      ]
+    },
+    {
+      "id": "ccd2c50",
+      "segments": [
+        "Looming before us is a monster―something like a cross between a fish and a dragon."
+      ]
+    },
+    {
+      "id": "be41d7a1",
+      "segments": [
+        "Yet the Mage says it straight to a face that couldn't possibly belong to anyone she knows."
+      ]
+    },
+    {
+      "id": "e8efdad2",
+      "segments": [
+        "With the monster brought down, the Mage steps up to stand before its face once more."
+      ]
+    },
+    {
+      "id": "f59160c9",
+      "segments": [
+        "Even knowing it won't move again, seeing her stand right in front of those massive jaws still sets my nerves on edge."
+      ]
+    },
+    {
+      "id": "7dae69d7",
+      "segments": [
+        "Before I even realize it, my stomach twists into an uneasy knot."
+      ]
+    },
+    {
+      "id": "21622b6a",
+      "segments": [
+        "\"Well... maybe this is the kind of monster they saw.\""
+      ]
+    },
+    {
+      "id": "3f7917a5",
+      "segments": [
+        "\"This is the Dropout's parent.\""
+      ]
+    },
+    {
+      "id": "72cc6e2f",
+      "segments": [
+        "\"Wait―you mean the Dropout was born from a monster?\""
+      ]
+    },
+    {
+      "id": "75d79556",
+      "segments": [
+        "She pierces me with an exasperated look that clearly says I'm hopeless."
+      ]
+    },
+    {
+      "id": "d1dfe3d9",
+      "segments": [
+        "\"Idiot, of course not. It was warped by their 'curse.'\""
+      ]
+    },
+    {
+      "id": "ea1c9ad1",
+      "segments": [
+        "\"...Just like this Labyrinth.\""
+      ]
+    },
+    {
+      "id": "d5f99498",
+      "segments": [
+        "Still unable to swallow what she just said, I stare at the monster―at its face in particular... You really can almost see a human face in it."
+      ]
+    },
+    {
+      "id": "95503a6e",
+      "segments": [
+        "\"Yeah. Truth be told, they really were quite the dreamer, and their parents were always scolding them for it.\""
+      ]
+    },
+    {
+      "id": "e2b51e56",
+      "segments": [
+        "\"Told them to walk a steady, sensible path instead of chasing starry-eyed dreams.\""
+      ]
+    },
+    {
+      "id": "ab2ebec3",
+      "segments": [
+        "\"Adventurer, wanderer―sure, those are the glamorous careers for a mage, in a way. Still, there are quieter paths you can take.\""
+      ]
+    },
+    {
+      "id": "987f40e6",
+      "segments": [
+        "\"Striking down enemies and saving the world isn't all magic is for.\""
+      ]
+    },
+    {
+      "id": "460e5832",
+      "segments": [
+        "\"In a way, it's something rooted much deeper in everyday life. And that's exactly why.\""
+      ]
+    },
+    {
+      "id": "2af86cb3",
+      "segments": [
+        "\"Do you think the Dropout's ship was sunk by this monster?\""
+      ]
+    },
+    {
+      "id": "dcf55836",
+      "segments": [
+        "\"Maybe so. Always shouting and thrashing around―just like how it wrecked those bookshelves a minute ago.\""
+      ]
+    },
+    {
+      "id": "ec589c9f",
+      "segments": [
+        "Seeing the Mage look up, I follow her gaze from the swaying seabed to a distant glow far above―a light like the sun shining beyond the water's surface."
+      ]
+    },
+    {
+      "id": "91c6a5cf",
+      "segments": [
+        "This ship must have been meant to set out on an adventure, chasing after that sun above."
+      ]
+    },
+    {
+      "id": "7fb10453",
+      "segments": [
+        "\"Truth is, I used to think maybe the two of us could travel together.\""
+      ]
+    },
+    {
+      "id": "d5d7eedb",
+      "segments": [
+        "\"Not that I ever actually invited them, though.\""
+      ]
+    },
+    {
+      "id": "929613c",
+      "segments": [
+        "\"They were just enough of an idiot to sneak out of the house and tag along on my journey anyway.\""
+      ]
+    },
+    {
+      "id": "a232ab75",
+      "segments": [
+        "The Mage lowers her gaze back to the path ahead in the Labyrinth and tightens her grip on her staff."
+      ]
+    },
+    {
+      "id": "18108db8",
+      "segments": [
+        "There's a hint of loneliness in her eyes, and for some reason it leaves me feeling restless."
+      ]
+    },
+    {
+      "id": "93c18e49",
+      "segments": [
+        "\"Never turned out that way, though.\""
+      ]
+    },
+    {
+      "id": "fb401a31",
+      "segments": [
+        "\"Guess this one caught them when they tried to slip out.\""
+      ]
+    },
+    {
+      "id": "dc3af9eb",
+      "segments": [
+        "The master of the Labyrinth waiting ahead―my thoughts turn to the Mage's old friend."
+      ]
+    },
+    {
+      "id": "513296af",
+      "segments": [
+        "Someone who doesn't matter. Not a nemesis. Yes, that's certainly what the Mage claimed."
+      ]
+    },
+    {
+      "id": "ef42c57c",
+      "segments": [
+        "Yet her expression and bearing tell more than a little of what's truly in her heart."
+      ]
+    },
+    {
+      "id": "a267465",
+      "segments": [
+        "A memory surfaces―some long-ago day spent playing by the water."
+      ]
+    },
+    {
+      "id": "d4f6514c",
+      "segments": [
+        "One careless step, my footing vanishing beneath me as my whole body plunged into deep water. ",
+        "A memory of that split-second terror."
+      ]
+    },
+    {
+      "id": "a4a6acd4",
+      "segments": [
+        "I draw my sword and grip it tight."
+      ]
+    },
+    {
+      "id": "151205fd",
+      "segments": [
+        "\"I know you're there. You can hide, sure, but I can still tell.\""
+      ]
+    },
+    {
+      "id": "894c9587",
+      "segments": [
+        "\"It's not every day you reunite with an old friend―how about a tea party?\""
+      ]
+    },
+    {
+      "id": "8cd9f671",
+      "segments": [
+        "Shielded behind me, the Mage calls out into the expanse of blue ahead. At that very instant―"
+      ]
+    },
+    {
+      "id": "7c2488c5",
+      "segments": [
+        "\"Sorry, I'll have to pass on that. I despise you―surely you know that.\""
+      ]
+    },
+    {
+      "id": "68e17a4e",
+      "segments": [
+        "The deep water ahead ripples, ",
+        "bringing a silhouette into view."
+      ]
+    },
+    {
+      "id": "5574bd8d",
+      "segments": [
+        "About the same height as the Mage. Anywhere else, I would have taken this for an ordinary chat between friends."
+      ]
+    },
+    {
+      "id": "fad66511",
+      "segments": [
+        "They carry an air strangely similar to hers. This is the one who could only be called the \"Dropout\" of the magic academy."
+      ]
+    },
+    {
+      "id": "6abda59a",
+      "segments": [
+        "\"I figured you'd be the first to give up. Anyone thinking rationally can see how absurd it is to climb the Labyrinth without magic.\""
+      ]
+    },
+    {
+      "id": "19e378d8",
+      "segments": [
+        "\"And the one beside you―compared to the Hero's Party, utterly ordinary and nowhere near strong enough.\""
+      ]
+    },
+    {
+      "id": "fe884dd5",
+      "segments": [
+        "\"Fair enough. Honestly, I didn't expect much, and I did give up.\""
+      ]
+    },
+    {
+      "id": "1e362544",
+      "segments": [
+        "\"Figured spending the rest of my days quietly at the bottom of the Labyrinth wouldn't be so bad, all things considered.\""
+      ]
+    },
+    {
+      "id": "ac141ad7",
+      "segments": [
+        "\"But this one didn't give up―and climbed all the way up here to you.\""
+      ]
+    },
+    {
+      "id": "398c2d8c",
+      "segments": [
+        "\"Yeah―{SoldierEnHe} reminds me of the old you, actually. Back when you had no magic and still gave it everything you had.\""
+      ]
+    },
+    {
+      "id": "51ae06c0",
+      "segments": [
+        "At those words, the Dropout's face twists. ",
+        "That makes me certain―we're the same. They fought with everything they had just to stand beside someone special. ",
+        "To earn the Mage's recognition. To beat her."
+      ]
+    },
+    {
+      "id": "acc09efc",
+      "segments": [
+        "\"Even after you left the academy, ",
+        "I worked myself to the bone.\""
+      ]
+    },
+    {
+      "id": "bb8ca529",
+      "segments": [
+        "\"None of it mattered.",
+        " All anyone could think about was you, long after you were gone.\""
+      ]
+    },
+    {
+      "id": "6c7646e6",
+      "segments": [
+        "\"Everything I slaved over―",
+        "they'd laugh and say you would've pulled it off without breaking a sweat.\""
+      ],
+      "note": "JP uses the kanji (read warau), specifically denoting derisive, mocking laughter."
+    },
+    {
+      "id": "32e99ee6",
+      "segments": [
+        "\"My proudest work―",
+        "they'd sneer and say you could have done it better.\""
+      ]
+    },
+    {
+      "id": "291d75fe",
+      "segments": [
+        "\"I'll never beat you as long as I live. ",
+        "What you left behind―",
+        "it lingers even inside my own heart, and it never fades.\""
+      ]
+    },
+    {
+      "id": "200f1b88",
+      "segments": [
+        null,
+        "I can't forgive it... ",
+        "it's unforgivable, isn't it.\"</shake></B>"
+      ]
+    },
+    {
+      "id": "624ff022",
+      "segments": [
+        "Beneath their calm tone, barely concealed fury flickers. ",
+        "Pulsing and surging like a volcano blazing on the ocean floor."
+      ]
+    },
+    {
+      "id": "7a23d29c",
+      "segments": [
+        "Their eyes say it all: there's nothing left to talk about. They have no intention of chatting like they used to."
+      ]
+    },
+    {
+      "id": "18190745",
+      "segments": [
+        "\"Mage, with them...\""
+      ]
+    },
+    {
+      "id": "9e5e39e9",
+      "segments": [
+        "\"I know. Once you climbed up here with me, it was obvious it'd come to this.\""
+      ]
+    },
+    {
+      "id": "2254c68c",
+      "segments": [
+        "If it had been anyone else standing beside me, maybe we could have talked things over calmly."
+      ]
+    },
+    {
+      "id": "1be3cd0f",
+      "segments": [
+        "Maybe we could even have walked side by side. ",
+        "After all, we must be so much alike―two people who longed for the very same thing."
+      ]
+    },
+    {
+      "id": "b085effd",
+      "segments": [
+        "But the one standing before me now has taken all that old admiration and drive―",
+        "even their feelings for the person beside me now―",
+        "and twisted it all into hatred and curses, becoming an inhuman monster."
+      ]
+    },
+    {
+      "id": "9477c81b",
+      "segments": [
+        "As if mirroring what lies within, ",
+        "their form warps ",
+        "and twists out of shape."
+      ]
+    },
+    {
+      "id": "84b1947f",
+      "segments": [
+        "My final thrust sinks into their chest. ",
+        "A mage's vital point, the heart that generates magic―the exact same spot as the stake in the one they admired."
+      ]
+    },
+    {
+      "id": "7b753bc7",
+      "segments": [
+        "\"Haah...!\""
+      ]
+    },
+    {
+      "id": "fb7e416d",
+      "segments": [
+        "The breath I'd been holding bursts out all at once. ",
+        "With every opponent before this, there was at least some room to talk. ",
+        "Not this time. This was nothing but a fight to crush and kill each other."
+      ]
+    },
+    {
+      "id": "a5aafd06",
+      "segments": [
+        "The breath I'd been holding bursts out all at once. ",
+        "With every opponent before this, there was at least some room to talk. ",
+        "Not this time. There was no stopping them until they'd poured out every last thing they had."
+      ]
+    },
+    {
+      "id": "b3b5f142",
+      "segments": [
+        "Just as the water flooding the chamber recedes, their form returns to human."
+      ]
+    },
+    {
+      "id": "e793a536",
+      "segments": [
+        "\"No good... ",
+        "After all this, ",
+        "I still can't become you.\""
+      ]
+    },
+    {
+      "id": "33a8b752",
+      "segments": [
+        "\"No matter what, ",
+        "right when it counts, ",
+        "I let my emotions take over.\""
+      ]
+    },
+    {
+      "id": "6be97857",
+      "segments": [
+        "\"No matter what I do, ",
+        "right when it counts, ",
+        "I always let my emotions take over.\""
+      ]
+    },
+    {
+      "id": "764e9c6",
+      "segments": [
+        null,
+        "I'm the same.\""
+      ]
+    },
+    {
+      "id": "db68aa6f",
+      "segments": [
+        "\"Sometimes that leads you astray, and sometimes it ends up being the right call.\""
+      ]
+    },
+    {
+      "id": "548c0b59",
+      "segments": [
+        "\"That's just what being human is, isn't it?\""
+      ]
+    },
+    {
+      "id": "302c8804",
+      "segments": [
+        "Leaving the sword where it stands, I catch every word that spills from them. ",
+        "The Mage standing quietly beside me seems to be doing the same."
+      ]
+    },
+    {
+      "id": "621b9621",
+      "segments": [
+        "The way the two of them speak, their bearing, the air around them―somehow, they're strikingly alike. ",
+        "The Dropout must have strived to be that way. ",
+        "Decided to carry themselves just like the person they once looked up to."
+      ]
+    },
+    {
+      "id": "75c37841",
+      "segments": [
+        "\"And look―this time, you turned out right after all.\""
+      ]
+    },
+    {
+      "id": "6418bc50",
+      "segments": [
+        "\"In the end, down to the very last moment, ",
+        null
+      ]
+    },
+    {
+      "id": "41d6af",
+      "segments": [
+        "\"Down to the very last moment, ",
+        null
+      ]
+    },
+    {
+      "id": "b9073add",
+      "segments": [
+        "\"If only you'd gotten more emotional...",
+        " If only you'd been consumed by hatred for the one who stole your magic.\""
+      ]
+    },
+    {
+      "id": "c8128c1b",
+      "segments": [
+        "\"If only your own powerlessness",
+        " and the terror of being left behind ",
+        "had made you curl up and cower.\""
+      ]
+    },
+    {
+      "id": "dbb74241",
+      "segments": [
+        "\"If only, facing power you didn't have, ",
+        "you'd been forced to stare into your own ugly feelings.\""
+      ]
+    },
+    {
+      "id": "4dca9e1",
+      "segments": [
+        null,
+        "If even one of those had come true... ",
+        "that would've been enough for me.\""
+      ]
+    },
+    {
+      "id": "f11c3fd2",
+      "segments": [
+        "\"Even after losing every drop of your magic, ",
+        "you were still you.\""
+      ]
+    },
+    {
+      "id": "d9f6f1d2",
+      "segments": [
+        "\"...Making the impossible possible―",
+        "the one I always strove to become―",
+        "that special mage.\""
+      ]
+    },
+    {
+      "id": "29b41768",
+      "segments": [
+        "At those words, the Mage shakes her head."
+      ]
+    },
+    {
+      "id": "814e391b",
+      "segments": [
+        "\"No, I was just an ordinary person too. ",
+        "I only happened to have magic.\""
+      ]
+    },
+    {
+      "id": "162af3c3",
+      "segments": [
+        "\"Losing it, ",
+        "walking on, ",
+        "living through it... ",
+        "that's how I finally understood.\""
+      ]
+    },
+    {
+      "id": "5a588556",
+      "segments": [
+        "\"Yeah―",
+        "every single thing you just named, ",
+        "I became all of it.\""
+      ]
+    },
+    {
+      "id": "946b595f",
+      "segments": [
+        null,
+        "Still, you don't have to be someone 'special' to go on a journey with somebody.\""
+      ]
+    },
+    {
+      "id": "23002138",
+      "segments": [
+        "The Mage glances slightly in my direction."
+      ]
+    },
+    {
+      "id": "b166d509",
+      "segments": [
+        "I'd like to think I'm not dense enough to miss what that means."
+      ]
+    },
+    {
+      "id": "8ccf8bf3",
+      "segments": [
+        null,
+        "without trying to hide the smile warming my face, ",
+        null
+      ]
+    },
+    {
+      "id": "a1ea273e",
+      "segments": [
+        "\"Everything's an experience, huh. ",
+        "I'd hardly ever have gotten a chance like this otherwise. ",
+        "So―I'll give you my thanks.\""
+      ]
+    },
+    {
+      "id": "87267ae",
+      "segments": [
+        "Though they mutter it in utter frustration, their face somehow looks glad. ",
+        "Drawing a slightly deeper breath, they muster the last of their strength into their failing body."
+      ]
+    },
+    {
+      "id": "df8d09e5",
+      "segments": [
+        "With a bitter look and a moment's hesitation, they let out their next words in resignation."
+      ]
+    },
+    {
+      "id": "376a7366",
+      "segments": [
+        null,
+        null,
+        "Right now, ",
+        "I can still return it to take the place of your heart.\""
+      ]
+    },
+    {
+      "id": "a9e304a1",
+      "segments": [
+        null,
+        "I wanted you to be just an ordinary person. ",
+        "You didn't need to become some hero. ",
+        null
+      ]
+    },
+    {
+      "id": "cd2af665",
+      "segments": [
+        "\"Hating the special―",
+        "crucifying them beside the ordinary.\""
+      ],
+      "note": "JP uses the Japanese wording (haritsuke, 'crucifixion'), directly echoing the stake driven through the Mage's heart."
+    },
+    {
+      "id": "79df0c5e",
+      "segments": [
+        "\"The fruit of that curse ",
+        "is the very stake driven through your heart.\""
+      ]
+    },
+    {
+      "id": "615feb1c",
+      "segments": [
+        "The Dropout points at the stake driven through the Mage's heart."
+      ],
+      "note": "JP uses the Japanese wording (kokoro, 'heart/mind') here rather than the anatomical the Japanese wording (shinzou) in the preceding line, blending the literal stake in her chest with the emotional wound."
+    },
+    {
+      "id": "fa1f79c3",
+      "segments": [
+        "\"Just as the Warrior wouldn't go back to normal even if the Villainess died...",
+        " If I simply die here, what my curse wrought will stay behind.\""
+      ]
+    },
+    {
+      "id": "66001855",
+      "segments": [
+        "\"But right now... ",
+        "if you, of all people, want to become special again... ",
+        "I can use the last of my magic and curse to pull that stake out.\""
+      ]
+    },
+    {
+      "id": "5778e2e4",
+      "segments": [
+        "My heart gives a sharp thump. ",
+        "Here is the answer to all my doubts―if the Mage reclaims what made her special, if she goes back to being the Mage \"of the Hero's Party\"..."
+      ]
+    },
+    {
+      "id": "73f3296d",
+      "segments": [
+        "After taking even an old friend's life, ",
+        "her resolve will only grow stronger. ",
+        "And that's exactly why..."
+      ]
+    },
+    {
+      "id": "8f8b6fd2",
+      "segments": [
+        "The thought hits me: she surely won't stay by my side anymore."
+      ]
+    },
+    {
+      "id": "72edae32",
+      "segments": [
+        "\"I've already burned through quite a lot of it,",
+        " so you probably won't get all of your old strength back right away.\""
+      ]
+    },
+    {
+      "id": "78db04a3",
+      "segments": [
+        "\"Even so―well, ",
+        "you should be able to cast powerful support magic right away, at least.\""
+      ]
+    },
+    {
+      "id": "3e07868a",
+      "segments": [
+        null,
+        " If you take it back here... it's sure to serve you well ahead.\""
+      ]
+    },
+    {
+      "id": "9b2474a3",
+      "segments": [
+        "\"Your adventure isn't over yet. ",
+        "If you take it back... it's sure to serve you well ahead.\""
+      ]
+    },
+    {
+      "id": "35b33ff7",
+      "segments": [
+        "\"It's the least I can offer... ",
+        "by way of atonement.\""
+      ]
+    },
+    {
+      "id": "cbf6b9ef",
+      "segments": [
+        "I look at the Mage. From her face, from her eyes, I can't read a single thing."
+      ]
+    },
+    {
+      "id": "7b2e7b53",
+      "segments": [
+        "She has no reason to refuse, surely. Take back her magic, return to the surface, rejoin the Hero's Party. ",
+        "And I'll go back to being just another nameless soldier―and that will be the end of it."
+      ]
+    },
+    {
+      "id": "4a103c1a",
+      "segments": [
+        "If she takes her magic back here... She'll reclaim her power, return to the surface, and rejoin the Hero's Party. ",
+        "And I'll go back to being just another nameless soldier―and that will be the end of it."
+      ]
+    },
+    {
+      "id": "d419f775",
+      "segments": [
+        "After that, she'll go defeat the Demon King or whatever else waits, and become this world's savior, I suppose."
+      ]
+    },
+    {
+      "id": "be39f4bb",
+      "segments": [
+        "There won't be any place for me on that journey. That's what being \"special\" means. ",
+        "An inescapable role―one the world simply refuses to leave alone."
+      ]
+    },
+    {
+      "id": "6056f7d",
+      "segments": [
+        "Through my blurring vision, her lips part. The Mage's answer is―"
+      ]
+    }
+  ]
+}
